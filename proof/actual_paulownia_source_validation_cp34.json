@@ -1,0 +1,50 @@
+[
+  {
+    "municipal_id": 108936,
+    "active_source_anchors": 505,
+    "candidate_source_anchors": 516,
+    "held_source_points": 334,
+    "actual_active_anchor_held_fraction_within_.85m": 0.9161676646706587,
+    "median_distance_m": 0.5072179800268222,
+    "p90_distance_m": 0.7889748983429066,
+    "root_height_difference_from_local_source_m": 0.03919696807861328,
+    "old_actual_synthetic_component_top_minus_source_98pct_top_m": -3.4666020202636716,
+    "new_modeled_leaf_bounds_top_minus_source_98pct_top_m": 0.11140281677246122,
+    "actual_cards": 1396,
+    "inward_fallback_count": 43,
+    "max_fallback_shift_m": 0.0,
+    "limits": "Occupied source anchor proximity and modeled canopy envelope only; not a validation of exact individual leaves or independent photo similarity."
+  },
+  {
+    "municipal_id": 108956,
+    "active_source_anchors": 141,
+    "candidate_source_anchors": 142,
+    "held_source_points": 78,
+    "actual_active_anchor_held_fraction_within_.85m": 1.0,
+    "median_distance_m": 0.3904929778461596,
+    "p90_distance_m": 0.5436184131816156,
+    "root_height_difference_from_local_source_m": 0.03110504150390625,
+    "old_actual_synthetic_component_top_minus_source_98pct_top_m": 9.14710334777832,
+    "new_modeled_leaf_bounds_top_minus_source_98pct_top_m": 0.19999984741210852,
+    "actual_cards": 391,
+    "inward_fallback_count": 9,
+    "max_fallback_shift_m": 0.15899839639663682,
+    "limits": "Occupied source anchor proximity and modeled canopy envelope only; not a validation of exact individual leaves or independent photo similarity."
+  },
+  {
+    "municipal_id": 2030964,
+    "active_source_anchors": 144,
+    "candidate_source_anchors": 145,
+    "held_source_points": 76,
+    "actual_active_anchor_held_fraction_within_.85m": 0.8947368421052632,
+    "median_distance_m": 0.47164578831944903,
+    "p90_distance_m": 0.9590264331883908,
+    "root_height_difference_from_local_source_m": 0.010515213012695312,
+    "old_actual_synthetic_component_top_minus_source_98pct_top_m": 3.318925323486326,
+    "new_modeled_leaf_bounds_top_minus_source_98pct_top_m": -0.25750404357910384,
+    "actual_cards": 414,
+    "inward_fallback_count": 7,
+    "max_fallback_shift_m": 0.0,
+    "limits": "Occupied source anchor proximity and modeled canopy envelope only; not a validation of exact individual leaves or independent photo similarity."
+  }
+]
