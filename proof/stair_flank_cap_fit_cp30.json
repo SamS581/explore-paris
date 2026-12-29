@@ -1,0 +1,136 @@
+{
+  "source": "Actual municipal PVP stair-outline plus IGN classified ground returns. Both sides fitted independently; documentary open aerial supports continuous mineral strips; cap outer edge approximate from observed narrow plateau, no precise facade/railing survey, no protected sculpture geometry.",
+  "side_count": 2,
+  "source_bounds": "Station 49.65..53.20 only, excludes upper beginning and lower uncertain pedestal transitions.",
+  "records": [
+    {
+      "side": "positive",
+      "front_plan_record": 13685672,
+      "front_plan_line_station_cross_m": [
+        [
+          48.96414651633774,
+          8.737527382832074
+        ],
+        [
+          53.3642149133853,
+          8.709494675244336
+        ]
+      ],
+      "station_extent_m": [
+        49.65,
+        53.2
+      ],
+      "measured_cap_reference_cross_m": [
+        9.1,
+        10.25
+      ],
+      "outer_reference_cross_m": [
+        10.7,
+        11.6
+      ],
+      "inferred_outer_cap_edge_cross_m": 10.25,
+      "inferred_cap_width_m_at_endpoints": [
+        1.5168421697340726,
+        1.5394591163259115
+      ],
+      "cap_plane_origin_s_cross_m": [
+        49.65,
+        9.675
+      ],
+      "cap_plane_coefficients": [
+        11.968556530659123,
+        -0.0013895081476398702,
+        0.017391562452637052
+      ],
+      "cap_train_points": 27,
+      "cap_retained_train_points": 27,
+      "cap_held_points": 11,
+      "cap_held_median_error_m": 0.016780348514606303,
+      "cap_held_p90_error_m": 0.02432328718729515,
+      "outer_plane_origin_s_cross_m": [
+        49.65,
+        11.149999999999999
+      ],
+      "outer_plane_coefficients": [
+        11.721649457313118,
+        -0.004896679265733206,
+        0.06331910096482264
+      ],
+      "outer_train_points": 24,
+      "outer_held_points": 7,
+      "outer_held_median_error_m": 0.007118891254012993,
+      "outer_held_p90_error_m": 0.04232017123182992,
+      "stair_side_source_point_count": 24,
+      "cap_minus_stair_adjacent_height_quantiles_m": [
+        0.618928706391082,
+        0.990793328188178,
+        1.473484269026574
+      ]
+    },
+    {
+      "side": "negative",
+      "front_plan_record": 13685672,
+      "front_plan_line_station_cross_m": [
+        [
+          49.0373673978582,
+          -14.06078273989931
+        ],
+        [
+          53.44101657826616,
+          -14.01455571647426
+        ]
+      ],
+      "station_extent_m": [
+        49.65,
+        53.2
+      ],
+      "measured_cap_reference_cross_m": [
+        -15.5,
+        -14.35
+      ],
+      "outer_reference_cross_m": [
+        -16.6,
+        -15.65
+      ],
+      "inferred_outer_cap_edge_cross_m": -15.5,
+      "inferred_cap_width_m_at_endpoints": [
+        1.445648331353178,
+        1.4829142275306122
+      ],
+      "cap_plane_origin_s_cross_m": [
+        49.65,
+        -14.925
+      ],
+      "cap_plane_coefficients": [
+        11.977632840124741,
+        -0.00587215219143295,
+        0.002503670853812634
+      ],
+      "cap_train_points": 37,
+      "cap_retained_train_points": 37,
+      "cap_held_points": 13,
+      "cap_held_median_error_m": 0.014800584220626689,
+      "cap_held_p90_error_m": 0.016781478692631423,
+      "outer_plane_origin_s_cross_m": [
+        49.65,
+        -16.125
+      ],
+      "outer_plane_coefficients": [
+        11.730012112643145,
+        0.00430377219610612,
+        0.18529628788050287
+      ],
+      "outer_train_points": 26,
+      "outer_held_points": 12,
+      "outer_held_median_error_m": 0.009961576008696404,
+      "outer_held_p90_error_m": 0.09807712586963896,
+      "stair_side_source_point_count": 22,
+      "cap_minus_stair_adjacent_height_quantiles_m": [
+        0.6217358885517085,
+        1.0658240802739112,
+        1.4691760798586433
+      ]
+    }
+  ],
+  "limits": "Measured top and adjacent outer ground plane fits, inferred vertical mineral faces; do not flatten detected ridge or infer geometry beyond independent support. Existing stair CP26 is separate geometry basis. No actual face assignment or rendering yet."
+}

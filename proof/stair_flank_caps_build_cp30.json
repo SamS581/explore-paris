@@ -1,0 +1,32 @@
+{
+  "sides": [
+    {
+      "side": "positive",
+      "cap_planar_area_m2": 5.424934782756505,
+      "source_area_removed_m2": 4.633799970324617,
+      "source_fragments_preserved_m2": 1.148454422786017,
+      "clipped_original_faces": 88,
+      "area_conservation_m2": 4.3655745685100555e-11,
+      "stair_planar_overlap_m2": 0.0,
+      "modeled_cap_front_outer_panels": 12,
+      "unmodeled_end_faces": 2
+    },
+    {
+      "side": "negative",
+      "cap_planar_area_m2": 5.198198542018718,
+      "source_area_removed_m2": 4.316350309367408,
+      "source_fragments_preserved_m2": 1.344347312260652,
+      "clipped_original_faces": 88,
+      "area_conservation_m2": 1.4551915228366852e-11,
+      "stair_planar_overlap_m2": 7.277197523444212e-14,
+      "modeled_cap_front_outer_panels": 24,
+      "unmodeled_end_faces": 2
+    }
+  ],
+  "cap_mesh_vertices": 96,
+  "cap_mesh_faces": 24,
+  "removed_original_faces": 176,
+  "new_preserved_fragments": 114,
+  "untouched_original_faces": 302097,
+  "limits": "Physical geometry inferred from source top/adjacent planes and direct PVP stair boundary. Source only cut within cap footprint, no extension to uncertain end transitions and no ornamental detail. CP26 proof separately stored, no CP29 material override mixed."
+}
