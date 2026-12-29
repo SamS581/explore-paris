@@ -1,0 +1,74 @@
+[
+  {
+    "year_layer": "2016-2020",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS2016-2020",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=CRS%3A84&BBOX=2.2889678967939813%2C48.86138959966907%2C2.289799195058925%2C48.8619381263352&WIDTH=1000&HEIGHT=1000&FORMAT=image%2Fjpeg",
+    "file": "cascade_ortho_2016-2020_cp36.jpg",
+    "bounds_xy_m": [
+      -406,
+      348,
+      -345,
+      409
+    ],
+    "requested_px": [
+      1000,
+      1000
+    ],
+    "sha256": "2837e4646e86b7da15d70014c67eb9cfb01b3e5b828b822965561050be7e9354",
+    "license": "IGN open BD ORTHO, Licence Ouverte 2.0; documentary source only, actual acquisition day/native GSD unverified, not ground-level image texture."
+  },
+  {
+    "year_layer": "2021-2023",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS2021-2023",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2021-2023&STYLES=&CRS=CRS%3A84&BBOX=2.2889678967939813%2C48.86138959966907%2C2.289799195058925%2C48.8619381263352&WIDTH=1000&HEIGHT=1000&FORMAT=image%2Fjpeg",
+    "file": "cascade_ortho_2021-2023_cp36.jpg",
+    "bounds_xy_m": [
+      -406,
+      348,
+      -345,
+      409
+    ],
+    "requested_px": [
+      1000,
+      1000
+    ],
+    "sha256": "2356203a9c2d1e8e53826ee600ffc4f1ad3a4d570da991560b2880c442d8f7de",
+    "license": "IGN open BD ORTHO, Licence Ouverte 2.0; documentary source only, actual acquisition day/native GSD unverified, not ground-level image texture."
+  },
+  {
+    "year_layer": "2017",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS2017",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2017&STYLES=&CRS=CRS%3A84&BBOX=2.2889678967939813%2C48.86138959966907%2C2.289799195058925%2C48.8619381263352&WIDTH=1000&HEIGHT=1000&FORMAT=image%2Fjpeg",
+    "file": "cascade_ortho_2017_cp36.jpg",
+    "bounds_xy_m": [
+      -406,
+      348,
+      -345,
+      409
+    ],
+    "requested_px": [
+      1000,
+      1000
+    ],
+    "sha256": "d63914bf617edd354d0ee79c30093618612814ea97de994214647c3f18c8e722",
+    "license": "IGN open BD ORTHO, Licence Ouverte 2.0; documentary source only, actual acquisition day/native GSD unverified, not ground-level image texture."
+  },
+  {
+    "year_layer": "2024",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS2024",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2024&STYLES=&CRS=CRS%3A84&BBOX=2.2889678967939813%2C48.86138959966907%2C2.289799195058925%2C48.8619381263352&WIDTH=1000&HEIGHT=1000&FORMAT=image%2Fjpeg",
+    "file": "cascade_ortho_2024_cp36.jpg",
+    "bounds_xy_m": [
+      -406,
+      348,
+      -345,
+      409
+    ],
+    "requested_px": [
+      1000,
+      1000
+    ],
+    "sha256": "8ae04ff6511fd4630d153ea502a96e70e9ff70cee97bf2136195172eb20d02ef",
+    "license": "IGN open BD ORTHO, Licence Ouverte 2.0; documentary source only, actual acquisition day/native GSD unverified, not ground-level image texture."
+  }
+]

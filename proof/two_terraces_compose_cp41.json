@@ -1,0 +1,15 @@
+{
+  "independent_components": [
+    "CP36 ordinary central apron",
+    "CP37+39 upper east source platform with verified corrected edge"
+  ],
+  "base_cp34": "7d9b9c911b29ddab4989cebcbe3eaddb08ed0f63",
+  "combined_projected_area_m2": 311.4530737777655,
+  "source_candidate_distance_m": 4.9543407165966125,
+  "shared_original_faces_removed": 0,
+  "combined_removed_faces": 2412,
+  "combined_new_outside_fragment_faces": 638,
+  "combined_model_faces": 2524,
+  "combined_boundary_joins": 331,
+  "limits": "Exact disjoint cut composition only, CP35 not included. Both actual scoped components qualified independently; no automatic selection before combined actual visual/physical gates."
+}
