@@ -285,13 +285,46 @@ for wall in TC.WALL_SEGMENTS:
 # All-return planes selected before viewing actual render; materials remain
 # generic stone analogue rather than unregistered photograph transfer.
 WMEAS=np.load(D/'measured_central_wall_cp6.npz')
-batches['limestone'].add(WMEAS['vertices'].tolist(),WMEAS['faces'].tolist())
+# Source-bounded continuous faces now replace fragmented main face patches.
+# All nine intervening openings remain separate from this structure.
+WPIERS=np.load(D/'measured_piers_cp6.npz')
+batches['limestone'].add(WPIERS['vertices'].tolist(),WPIERS['faces'].tolist())
 WSECOND=np.load(D/'measured_wall_secondary_cp6.npz')
-for part,material in [('recess','palace_stone'),('cap','limestone'),('ledge','limestone')]:
+for part,material in [('cap','limestone'),('ledge','limestone')]:
  v,f=WSECOND[part+'_vertices'],WSECOND[part+'_faces']
  batches[material].add(v.tolist(),f.tolist())
  wall_audit['source_'+part+'_triangles']=len(f)
 wall_audit['source_main_face_triangles']=len(WMEAS['faces'])
+wall_audit['source_pier_faces_drawn']=len(WPIERS['faces'])
+# Nine distinct physically recessed bays corroborated by licensed reference.
+# No photo radiance or protected reliefs transferred. Heights of upper stone
+# and glass inferred from visible proportions; lower ledger z16.43 independently
+# measured. Window shape/depth approximate, not directly measured glazing.
+PIER=json.load(open(F/'pier_fit_cp6.json'))['piers']
+BACK=json.load(open(F/'wall_secondary_fit_cp6.json'))
+RW=BACK['recess_plane']['coefficient_s_cross_z_minus20']
+LEDGE=BACK['lower_ledge']['coefficient_z_cross_s_minus7_2'][0]
+wall_audit['photo_supported_inferred_recess_bays']=0
+for i,(left,right) in enumerate(zip(PIER,PIER[1:])):
+ q0=left['front_cross_bounds'][1];q1=right['front_cross_bounds'][0]
+ bottom=max(left['drawn_height_bounds_m'][0],right['drawn_height_bounds_m'][0])
+ top=min(left['drawn_height_bounds_m'][1],right['drawn_height_bounds_m'][1])
+ zglaze=min(top-.25,22.0)
+ st=RW[0]+RW[1]*(q0+q1)/2 # source recess depth at z20; panel vertical and inferred
+ def panel(k,h0,h1):
+  if h1-h0<.05:return
+  batches[k].add([(*TC.xy(st,q),h)for q,h in [(q0,h0),(q1,h0),(q1,h1),(q0,h1)]],[(0,1,2,3)])
+ panel('palace_stone',zglaze,top)
+ panel('window',LEDGE,zglaze)
+ panel('window',bottom,LEDGE)
+ # Plain mullions from visually observed subdivisions, not protected relief
+ # geometry or ornament copied. Neutral metal material, modest dimensions.
+ for h in (LEDGE,LEDGE+(zglaze-LEDGE)*.42,LEDGE+(zglaze-LEDGE)*.78):
+  beam('window_frame',(*TC.xy(st+.025,q0),h),(*TC.xy(st+.025,q1),h),.045,4)
+ for q in (q0,q1,(q0+q1)/2):
+  beam('window_frame',(*TC.xy(st+.025,q),bottom),(*TC.xy(st+.025,q),zglaze),.04,4)
+ wall_audit['photo_supported_inferred_recess_bays']+=1
+
 # Flat reflecting main reservoir and separate upper/lower mapped basin levels.
 for pool in BASINS:
  p=pool['ring_m'];z=pool['level_rel_m'];poly('basin',p,[z]*len(p));poly('basin_bottom',p,[z-.24]*len(p))

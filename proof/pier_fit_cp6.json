@@ -1,0 +1,546 @@
+{
+  "source_lidar": "IGN LiDAR HD, Licence Ouverte 2.0, March 2023, 0.5m bounded crop; same-flight independent point split from previous plane fit",
+  "source_photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:56404-Paris_-_37214785651.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "sha256": "4f002e90075757bcc70b312638083f0c4161e7bd053cce8dcc54a06bbfd18e79",
+    "crop_display_mapping": "original pixel crop (1750,700)-(2375,920), displayed at 2x for manual center annotations only",
+    "whole_photo_pose_claim": false,
+    "photo_texture_used": false,
+    "protected_reliefs_omitted": true,
+    "explicitly_visible": "ten structural piers, nine glazed bays, plain stone bands; no relief or sculpture reproduced",
+    "training_center_ids": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      9
+    ],
+    "reserved_center_ids": [
+      1,
+      3,
+      6,
+      8
+    ],
+    "marked_x_display_px": [
+      114.0,
+      233.0,
+      351.0,
+      467.0,
+      587.0,
+      705.0,
+      824.0,
+      943.0,
+      1064.0,
+      1199.0
+    ],
+    "predicted_x_display_px": [
+      117.32193825741776,
+      231.47549377735456,
+      346.1570995402234,
+      463.92066223087113,
+      584.1639793324844,
+      706.1347130184726,
+      820.4974290317779,
+      949.9687165440131,
+      1067.9097980274285,
+      1195.2535532638642
+    ],
+    "training_median_px": 3.5341924967767753,
+    "reserved_median_px": 3.2909543686755
+  },
+  "pier_centers_cross_m": [
+    -24.237311370143924,
+    -19.543576290168122,
+    -14.872437882951825,
+    -10.121329992988327,
+    -5.317129935196667,
+    -0.49167528339281324,
+    3.9897194348213194,
+    9.01358720510592,
+    13.54489329319672,
+    18.389833246292522
+  ],
+  "median_pier_spacing_m": 4.751107889963498,
+  "piers": [
+    {
+      "center_cross_m": -24.237311370143924,
+      "front_width_m": 1.6549013220161157,
+      "front_cross_bounds": [
+        -25.01813376716385,
+        -23.363232445147734
+      ],
+      "front_height_bounds_m": [
+        15.09000015258789,
+        24.450000762939453
+      ],
+      "drawn_height_bounds_m": [
+        15.09000015258789,
+        24.450000762939453
+      ],
+      "base_extension": {
+        "observations": 2,
+        "selected": false
+      },
+      "training_face_points": 22,
+      "reserved_face_points": 3,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": -25.01813376716385,
+          "source_points": 4,
+          "reserved_points": 2,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": -23.363232445147734,
+          "source_points": 10,
+          "reserved_points": 1,
+          "accepted": true,
+          "rear_station_m": 7.4779163609368595,
+          "z_range_m": [
+            16.06999969482422,
+            24.100000381469727
+          ]
+        }
+      ]
+    },
+    {
+      "center_cross_m": -19.543576290168122,
+      "front_width_m": 1.718551539828983,
+      "front_cross_bounds": [
+        -20.315261056044065,
+        -18.596709516215082
+      ],
+      "front_height_bounds_m": [
+        14.529999732971191,
+        24.270000457763672
+      ],
+      "drawn_height_bounds_m": [
+        14.529999732971191,
+        24.270000457763672
+      ],
+      "base_extension": {
+        "observations": 2,
+        "selected": false
+      },
+      "training_face_points": 23,
+      "reserved_face_points": 3,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": -20.315261056044065,
+          "source_points": 3,
+          "reserved_points": 1,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": -18.596709516215082,
+          "source_points": 5,
+          "reserved_points": 1,
+          "accepted": true,
+          "rear_station_m": 7.679427565333073,
+          "z_range_m": [
+            14.529999732971191,
+            24.260000228881836
+          ]
+        }
+      ]
+    },
+    {
+      "center_cross_m": -14.872437882951825,
+      "front_width_m": 1.4851458990946078,
+      "front_cross_bounds": [
+        -15.477963908198836,
+        -13.992818009104228
+      ],
+      "front_height_bounds_m": [
+        15.40999984741211,
+        24.5
+      ],
+      "drawn_height_bounds_m": [
+        15.40999984741211,
+        24.5
+      ],
+      "base_extension": {
+        "observations": 2,
+        "selected": false
+      },
+      "training_face_points": 17,
+      "reserved_face_points": 4,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.7299995422363281,
+        0.0,
+        0.03540854039045982
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": -15.477963908198836,
+          "source_points": 2,
+          "reserved_points": 0,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": -13.992818009104228,
+          "source_points": 8,
+          "reserved_points": 1,
+          "accepted": true,
+          "rear_station_m": 7.562190927022206,
+          "z_range_m": [
+            15.40999984741211,
+            24.3799991607666
+          ]
+        }
+      ]
+    },
+    {
+      "center_cross_m": -10.121329992988327,
+      "front_width_m": 1.7043742223283598,
+      "front_cross_bounds": [
+        -10.789141645585605,
+        -9.084767423257246
+      ],
+      "front_height_bounds_m": [
+        14.770000457763672,
+        24.43000030517578
+      ],
+      "drawn_height_bounds_m": [
+        13.5,
+        24.43000030517578
+      ],
+      "base_extension": {
+        "observations": 3,
+        "selected": true,
+        "training_points": 2,
+        "reserved_points": 1,
+        "base_m": 13.5,
+        "held_abs_z_m": 0.09000015258789062
+      },
+      "training_face_points": 27,
+      "reserved_face_points": 1,
+      "reserved_outside_extent_m": [
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": -10.789141645585605,
+          "source_points": 3,
+          "reserved_points": 2,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": -9.084767423257246,
+          "source_points": 8,
+          "reserved_points": 0,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "center_cross_m": -5.317129935196667,
+      "front_width_m": 1.48520237788403,
+      "front_cross_bounds": [
+        -6.065059498039359,
+        -4.579857120155329
+      ],
+      "front_height_bounds_m": [
+        14.789999961853027,
+        24.40999984741211
+      ],
+      "drawn_height_bounds_m": [
+        14.789999961853027,
+        24.40999984741211
+      ],
+      "base_extension": {
+        "observations": 1,
+        "selected": false
+      },
+      "training_face_points": 17,
+      "reserved_face_points": 6,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.18384802223800278,
+        0.2900593154298967,
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": -6.065059498039359,
+          "source_points": 2,
+          "reserved_points": 2,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": -4.579857120155329,
+          "source_points": 12,
+          "reserved_points": 1,
+          "accepted": true,
+          "rear_station_m": 7.526267688682417,
+          "z_range_m": [
+            15.630000114440918,
+            24.229999542236328
+          ]
+        }
+      ]
+    },
+    {
+      "center_cross_m": -0.49167528339281324,
+      "front_width_m": 1.951922071673053,
+      "front_cross_bounds": [
+        -1.4327848220383979,
+        0.5191372496346551
+      ],
+      "front_height_bounds_m": [
+        14.420000076293945,
+        23.950000762939453
+      ],
+      "drawn_height_bounds_m": [
+        13.470000267028809,
+        23.950000762939453
+      ],
+      "base_extension": {
+        "observations": 4,
+        "selected": true,
+        "training_points": 3,
+        "reserved_points": 1,
+        "base_m": 13.470000267028809,
+        "held_abs_z_m": 0.020000457763671875
+      },
+      "training_face_points": 21,
+      "reserved_face_points": 8,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.45999908447265625
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": -1.4327848220383979,
+          "source_points": 3,
+          "reserved_points": 3,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": 0.5191372496346551,
+          "source_points": 9,
+          "reserved_points": 0,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "center_cross_m": 3.9897194348213194,
+      "front_width_m": 1.8317525066426277,
+      "front_cross_bounds": [
+        3.3832531580164313,
+        5.215005664659059
+      ],
+      "front_height_bounds_m": [
+        14.020000457763672,
+        24.239999771118164
+      ],
+      "drawn_height_bounds_m": [
+        13.454999923706055,
+        24.239999771118164
+      ],
+      "base_extension": {
+        "observations": 5,
+        "selected": true,
+        "training_points": 4,
+        "reserved_points": 1,
+        "base_m": 13.454999923706055,
+        "held_abs_z_m": 0.10499954223632812
+      },
+      "training_face_points": 16,
+      "reserved_face_points": 3,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": 3.3832531580164313,
+          "source_points": 3,
+          "reserved_points": 1,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": 5.215005664659059,
+          "source_points": 7,
+          "reserved_points": 1,
+          "accepted": true,
+          "rear_station_m": 7.4763018768842215,
+          "z_range_m": [
+            15.210000038146973,
+            24.239999771118164
+          ]
+        }
+      ]
+    },
+    {
+      "center_cross_m": 9.01358720510592,
+      "front_width_m": 1.5204976662014982,
+      "front_cross_bounds": [
+        8.192358237733082,
+        9.71285590393458
+      ],
+      "front_height_bounds_m": [
+        14.859999656677246,
+        23.920000076293945
+      ],
+      "drawn_height_bounds_m": [
+        14.859999656677246,
+        23.920000076293945
+      ],
+      "base_extension": {
+        "observations": 1,
+        "selected": false
+      },
+      "training_face_points": 21,
+      "reserved_face_points": 1,
+      "reserved_outside_extent_m": [
+        0.039999961853027344
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": 8.192358237733082,
+          "source_points": 5,
+          "reserved_points": 0,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": 9.71285590393458,
+          "source_points": 8,
+          "reserved_points": 3,
+          "accepted": true,
+          "rear_station_m": 7.55018621186266,
+          "z_range_m": [
+            14.859999656677246,
+            23.920000076293945
+          ]
+        }
+      ]
+    },
+    {
+      "center_cross_m": 13.54489329319672,
+      "front_width_m": 1.5062989788017571,
+      "front_cross_bounds": [
+        12.973087018055216,
+        14.479385996856973
+      ],
+      "front_height_bounds_m": [
+        14.550000190734863,
+        24.399999618530273
+      ],
+      "drawn_height_bounds_m": [
+        13.559999942779541,
+        24.399999618530273
+      ],
+      "base_extension": {
+        "observations": 3,
+        "selected": true,
+        "training_points": 2,
+        "reserved_points": 1,
+        "base_m": 13.559999942779541,
+        "held_abs_z_m": 0.07000017166137695
+      },
+      "training_face_points": 22,
+      "reserved_face_points": 5,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.007095761705000925,
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": 12.973087018055216,
+          "source_points": 8,
+          "reserved_points": 0,
+          "accepted": false
+        },
+        {
+          "edge_cross_m": 14.479385996856973,
+          "source_points": 8,
+          "reserved_points": 0,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "center_cross_m": 18.389833246292522,
+      "front_width_m": 1.782194888146254,
+      "front_cross_bounds": [
+        17.66887042040134,
+        19.451065308547594
+      ],
+      "front_height_bounds_m": [
+        14.729999542236328,
+        24.280000686645508
+      ],
+      "drawn_height_bounds_m": [
+        13.424999713897705,
+        24.280000686645508
+      ],
+      "base_extension": {
+        "observations": 5,
+        "selected": true,
+        "training_points": 4,
+        "reserved_points": 1,
+        "base_m": 13.424999713897705,
+        "held_abs_z_m": 0.16500043869018555
+      },
+      "training_face_points": 24,
+      "reserved_face_points": 3,
+      "reserved_outside_extent_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "side_surfaces": [
+        {
+          "edge_cross_m": 17.66887042040134,
+          "source_points": 5,
+          "reserved_points": 1,
+          "accepted": true,
+          "rear_station_m": 7.760663629310088,
+          "z_range_m": [
+            17.459999084472656,
+            22.809999465942383
+          ]
+        },
+        {
+          "edge_cross_m": 19.451065308547594,
+          "source_points": 8,
+          "reserved_points": 0,
+          "accepted": false
+        }
+      ]
+    }
+  ],
+  "reserved_total_face_points": 37,
+  "reserved_within_exact_training_extent": 30,
+  "reserved_within_0_85m_training_extent": 37,
+  "faces": 17,
+  "limits": "Per-pier face extents derived only from training extrema; reserved point containment is not source survey accuracy. Edges admitted only when separate side evidence meets count/extent/holdout gates. Horizontal photo pitch tests 1D projection, not calibrated camera/world pose. Pier base extension only with separate actual near-plane base source evidence, photograph corroboration, and a reserved source check; no crest extension."
+}
