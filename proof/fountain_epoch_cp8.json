@@ -1,0 +1,212 @@
+{
+  "overlap": {
+    "old_points": 11282,
+    "new_points": 11244,
+    "matched_under_5mm": 10862,
+    "median_nearest_m": 0.00026252213339363485,
+    "p95_nearest_m": 0.000587017335866435,
+    "classification_agreement": 0.9971636234710157
+  },
+  "source_acquisition": "2023-03-03 IGN LiDAR HD, Licence Ouverte 2.0",
+  "main_basin_sections": [
+    {
+      "station_range_m": [
+        85.0,
+        95.0
+      ],
+      "source_points": 2217,
+      "class_histogram": {
+        "1": 438,
+        "2": 1779
+      },
+      "z_quantiles_rel_m": [
+        3.059999942779541,
+        3.1700000762939453,
+        6.369999885559082
+      ]
+    },
+    {
+      "station_range_m": [
+        95.0,
+        105.0
+      ],
+      "source_points": 2990,
+      "class_histogram": {
+        "1": 684,
+        "2": 136,
+        "6": 2170
+      },
+      "z_quantiles_rel_m": [
+        6.389999866485596,
+        17.139999389648438,
+        17.420000076293945
+      ]
+    },
+    {
+      "station_range_m": [
+        105.0,
+        115.0
+      ],
+      "source_points": 2839,
+      "class_histogram": {
+        "6": 2839
+      },
+      "z_quantiles_rel_m": [
+        17.040000915527344,
+        17.270000457763672,
+        17.420000076293945
+      ]
+    },
+    {
+      "station_range_m": [
+        115.0,
+        125.0
+      ],
+      "source_points": 2872,
+      "class_histogram": {
+        "6": 2872
+      },
+      "z_quantiles_rel_m": [
+        17.040000915527344,
+        17.260000228881836,
+        17.420000076293945
+      ]
+    },
+    {
+      "station_range_m": [
+        125.0,
+        135.0
+      ],
+      "source_points": 2907,
+      "class_histogram": {
+        "6": 2907
+      },
+      "z_quantiles_rel_m": [
+        17.030000686645508,
+        17.239999771118164,
+        17.399999618530273
+      ]
+    },
+    {
+      "station_range_m": [
+        135.0,
+        145.0
+      ],
+      "source_points": 2885,
+      "class_histogram": {
+        "6": 2885
+      },
+      "z_quantiles_rel_m": [
+        17.040000915527344,
+        17.239999771118164,
+        17.389999389648438
+      ]
+    },
+    {
+      "station_range_m": [
+        145.0,
+        155.0
+      ],
+      "source_points": 2913,
+      "class_histogram": {
+        "6": 2913
+      },
+      "z_quantiles_rel_m": [
+        17.030000686645508,
+        17.25,
+        17.399999618530273
+      ]
+    },
+    {
+      "station_range_m": [
+        155.0,
+        165.0
+      ],
+      "source_points": 2905,
+      "class_histogram": {
+        "6": 2905
+      },
+      "z_quantiles_rel_m": [
+        17.020000457763672,
+        17.229999542236328,
+        17.3799991607666
+      ]
+    },
+    {
+      "station_range_m": [
+        165.0,
+        175.0
+      ],
+      "source_points": 2886,
+      "class_histogram": {
+        "6": 2886
+      },
+      "z_quantiles_rel_m": [
+        17.030000686645508,
+        17.229999542236328,
+        17.389999389648438
+      ]
+    },
+    {
+      "station_range_m": [
+        175.0,
+        185.0
+      ],
+      "source_points": 2990,
+      "class_histogram": {
+        "1": 582,
+        "2": 11,
+        "6": 2384,
+        "65": 13
+      },
+      "z_quantiles_rel_m": [
+        6.519999980926514,
+        17.219999313354492,
+        17.440000534057617
+      ]
+    },
+    {
+      "station_range_m": [
+        185.0,
+        195.0
+      ],
+      "source_points": 1068,
+      "class_histogram": {
+        "1": 386,
+        "2": 255,
+        "6": 427
+      },
+      "z_quantiles_rel_m": [
+        2.869999885559082,
+        6.329999923706055,
+        18.31999969482422
+      ]
+    }
+  ],
+  "anomalous_high_roof_points_between_105_175": 20207,
+  "class6_fraction": 1.0,
+  "high_roof_median_z_rel_m": 17.25,
+  "epoch_context": [
+    {
+      "source": "https://www.fhcm.paris/media/edition/pdf/pfwr-womenswear-official-calendar-februarymarch-2023.pdf",
+      "publisher": "F\u00e9d\u00e9ration de la Haute Couture et de la Mode",
+      "evidence": "Saint Laurent show on 28 February 2023, 20:00 Paris"
+    },
+    {
+      "source": "https://www.vogue.co.uk/fashion/gallery/saint-laurent-aw23",
+      "publisher": "British Vogue",
+      "evidence": "Contemporaneous coverage locates show enclosure at Place de Varsovie"
+    },
+    {
+      "source": "https://cdn.paris.fr/paris/2023/02/09/carnet-balade-urbaine-climat_ma16_031222_compressed-fWgJ.pdf",
+      "publisher": "Ville de Paris",
+      "evidence": "Permanent gardens include cascade basins and a large basin with 20 fountain cannons"
+    },
+    {
+      "source": "https://cdn.paris.fr/paris/2022/02/24/1054e53b732acae1263e43bb808bba3f.pdf",
+      "publisher": "Ville de Paris",
+      "evidence": "Planned site works 2022-2023, fountain and Place de Varsovie included"
+    }
+  ],
+  "decision": "High roof over mapped main fountain is physically observed but likely temporary event/works enclosure. Exclude from modern permanent scene; not independently identified as a particular event structure. No photographic media copied."
+}
