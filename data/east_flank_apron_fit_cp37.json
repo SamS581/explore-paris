@@ -1,0 +1,156 @@
+{
+  "source_wall_pvp_objectid": 4688376,
+  "source_wall_polygon_sc": [
+    [
+      75.72812290330589,
+      27.241272068805202
+    ],
+    [
+      75.72060952550405,
+      28.239141321620558
+    ],
+    [
+      64.8348428454523,
+      28.17617818128671
+    ],
+    [
+      53.615232742498485,
+      28.164247391241524
+    ],
+    [
+      53.618097919140865,
+      17.343592655024754
+    ],
+    [
+      53.6872938974167,
+      10.500006309110919
+    ],
+    [
+      48.96958782759077,
+      10.4821966351987
+    ],
+    [
+      48.96414651633774,
+      8.737527382832074
+    ],
+    [
+      54.697997181047484,
+      8.700750346792127
+    ],
+    [
+      54.63399371677502,
+      27.082725569190643
+    ]
+  ],
+  "footprint_sc_m": [
+    [
+      53.4,
+      10.6
+    ],
+    [
+      53.4,
+      27.8
+    ],
+    [
+      49.05,
+      27.8
+    ],
+    [
+      49.05,
+      10.6
+    ]
+  ],
+  "footprint_xy_m": [
+    [
+      -377.7281645226761,
+      385.4770388026891
+    ],
+    [
+      -365.68388423011356,
+      397.7560987110938
+    ],
+    [
+      -368.78934414880894,
+      400.8021812269453
+    ],
+    [
+      -380.83362444137146,
+      388.52312131854063
+    ]
+  ],
+  "projected_area_m2": 74.82000000000004,
+  "source_candidate": "Ordinary upper east mineral terrace interior, explicitly not narrow wall cap or lower pre-event center apron. Old 2016\u20132020 and 2017 aerial and source PVP edge; no current 2024 stripe surface projected.",
+  "model_comparison": {
+    "plane": {
+      "coef": [
+        11.736085053913527,
+        -0.04052180610159524,
+        -0.0035827037198583834
+      ],
+      "held_median_m": 0.03487823827565961,
+      "held_p90_m": 0.08563626345652402,
+      "held_max_m": 0.2140658923863139,
+      "training": 414,
+      "held": 109
+    },
+    "quadratic": {
+      "coef": [
+        11.743709822866839,
+        -0.018793129749616597,
+        0.003964802640859872,
+        0.006274150974341668,
+        -0.0026386128718124766,
+        -0.0009042651720052331
+      ],
+      "held_median_m": 0.029468612808326355,
+      "held_p90_m": 0.06103130158221896,
+      "held_max_m": 0.18389919399585963,
+      "training": 414,
+      "held": 109
+    }
+  },
+  "independent_pvp_edge_grade_ids": [
+    1246661,
+    1246665,
+    1246666,
+    1246731
+  ],
+  "pvp_edge_sc_z_m": [
+    [
+      48.96958782759077,
+      10.4821966351987,
+      11.71
+    ],
+    [
+      53.6872938974167,
+      10.500006309110919,
+      11.75
+    ],
+    [
+      48.980382990705195,
+      17.337687125322955,
+      11.89
+    ],
+    [
+      53.61739022505293,
+      17.342885887561266,
+      11.809999999999995
+    ]
+  ],
+  "pvp_edge_abs_residual_m": [
+    0.037160522006331576,
+    0.0157284273075593,
+    0.06595955176815238,
+    0.08435176653861198
+  ],
+  "held_spatial_blocks": "0.5m x/y blocks hashed mod5, no outlier rejection, same IGN flight",
+  "support_grid_points": 1173,
+  "training_point_distance_fraction_le_85cm": 0.8653026427962489,
+  "training_point_distance_fraction_le_1p15m": 0.9190110826939472,
+  "training_point_distance_max_m": 2.07435639128775,
+  "max_model_grade_deg": 4.380532840670143,
+  "mapped_connector_clearance_m": 7.318997778945505,
+  "wall_overlap_m2": 0.0,
+  "basin_overlap_m2": 0.0,
+  "limits": "Bounded smooth grade inference, source observed near-field fragmented surface; no measured continuous surface claim. Partial source shadow remains. Actual CP36 selection pending; no render or physical addition at this source study."
+}

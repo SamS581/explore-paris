@@ -1,0 +1,18 @@
+{
+  "baseline_source_face_count": 303443,
+  "removed_faces": 728,
+  "outside_fragment_faces": 211,
+  "unaffected_faces": 302715,
+  "area_original_affected_m2": 61.40097542759031,
+  "area_inside_removed_m2": 53.67306505981612,
+  "area_outside_preserved_m2": 7.727910367774185,
+  "area_conservation_abs_m2": 7.993605777301127e-15,
+  "source_union_inside_m2": 53.67306505981614,
+  "apron_area_m2": 74.81999999999998,
+  "new_area_where_source_mesh_has_holes_m2": 21.14693494018389,
+  "prior_cp29_qualified_faces_intersected": 251,
+  "bounded_source_boundary_transitions": 113,
+  "uncertain_height_transition_segments_left_explicit": 0,
+  "max_transition_height_m": 0.24,
+  "limits": "Only exact candidate polygon clips source triangles. Outside source geometry/semantic identity and heights preserved. Bounded side seam joins where source triangle crosses boundary; no arbitrary walls or changes to measured source data. Smooth source-fit upper platform uses independent held IGN grade, archival photo and municipal boundary evidence; not an exact contemporary scan."
+}
