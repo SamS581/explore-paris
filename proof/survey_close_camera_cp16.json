@@ -1,0 +1,18 @@
+{
+  "camera": "survey_boundary_close",
+  "source_wall": 4616782,
+  "source_path": "OSM way/79742896",
+  "camera_xy_m": [
+    -301.28810992063774,
+    370.5755667016388
+  ],
+  "source_terrain_ground_estimate_m": 9.61,
+  "eye_height_m": 1.65,
+  "target_m": [
+    -298.5,
+    369.27,
+    10.3
+  ],
+  "lens_mm": 27,
+  "limits": "Normal eye position on source-mapped footpath nearest qualifying wall, low side; exact terrain support and horizontal clearance require actual build ray checks. Predeclared from known map and source grade before any camera render. Not yet tested."
+}
