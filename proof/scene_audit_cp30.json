@@ -1,0 +1,1769 @@
+{
+  "quality_combination": {
+    "accepted_components": {
+      "CP10": "source-supported adaptive ground closure",
+      "CP12": "native daylight scoped appearance",
+      "CP14": "source eave envelopes, generic modeled context facade",
+      "CP15": "24 mapped yews with modeled foliage",
+      "CP17": "shading-only shallow normals",
+      "CP21": "43.383m official paired-plan parapet, source held cap/upper grade, inferred faces, no stair overlap",
+      "CP22": "source-inconsistent 273 visual leaf blobs omitted, original occupancy retained diagnostic"
+    },
+    "optional_components": {
+      "CP19": "exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology"
+    },
+    "limits": "Optional tested-subcomponent integration; CP2 main retained. CP18 rejected foliage envelope, CP16 wall, untinted CP13, CP23 small floor note and untested CP24 tree registry excluded. Integrated CP26 quality gate pending.",
+    "verified_component_commits": {
+      "CP10": "6b24f08c274e340751929c1ef0922c3e3830cc99",
+      "CP12": "f9b1d13a3d6c2fbd914582a49aef2a87c5c89672",
+      "CP14": "96acbfd88a9fac16beff47c79f140b4b4dd5ffc8",
+      "CP15": "9c5a9f2e0349a31b07c743a87651fa9ed2a15f6a",
+      "CP17": "9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b",
+      "CP19": "fb4cb107b24cb59897daceb9e55cb7871b657604",
+      "CP20": "9d5c82a73d1df8c6c4ea4bf05cef9c103673310f",
+      "CP21": "006b2478e9d7a1e4881e6b94356701ea79e486b9",
+      "CP22": "ca00cef72d9c4d885c03cf7d19dd6b3a53b4f0e6"
+    },
+    "selected_main_cp2": "0050e03ee1d8d55cc0f26aee6928177cdb2a8e83",
+    "predeclared_views": {
+      "trocadero": "fixed CP2 position/target/lens for broad matched scene comparison, current terrain clearance may differ",
+      "fountain_side": "same CP12/19 fixed normal eye",
+      "lower_a": "same CP12/19 fixed normal eye",
+      "lower_a_translate2m": "2m along mapped edge from lower_a with same target/lens, requires actual support and clearance"
+    }
+  },
+  "context_source_geometry": {
+    "source_eave_buildings": 326,
+    "declared_floor_buildings": 251,
+    "frustum_detail_buildings": 96,
+    "original_modeled_context_windows": 10685,
+    "wall_material_families": {
+      "wall": 84,
+      "city_concrete": 15,
+      "city_millstone": 13,
+      "city_brick": 14,
+      "city_stone": 120,
+      "city_stone_brick": 80
+    },
+    "roof_material_families": {
+      "roof": 169,
+      "city_roof_concrete": 19,
+      "city_slate_zinc": 99,
+      "city_slate": 34,
+      "city_tile": 5
+    },
+    "invalid_eave_candidates": 0,
+    "source_limit": "Source eave height and declared floors/structural material; generic model windows and finishes, not surveyed."
+  },
+  "mapped_yew_geometry": {
+    "mapped_yew_count": 24,
+    "mapped_yew_modeled_needles": 21600,
+    "source_supported_ground_bases": 2,
+    "ground_basis": [
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "actual source ground or spatially validated same-level gap",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "actual source ground or spatially validated same-level gap",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)"
+    ]
+  },
+  "source_surface_normal_smoothing": {
+    "eligible_shallow_faces": 352761,
+    "total_faces": 364775,
+    "smooth_shared_edges": 496456,
+    "preserved_sharp_edges": 59090,
+    "maximum_smoothing_face_slope_deg": 26.5651,
+    "maximum_smoothing_dihedral_deg": 20,
+    "geometry_unchanged": true,
+    "limit": "Render shading normal interpolation only. No physical geometry change or source terrain correction; no smoothing across material or grade breaks."
+  },
+  "type": "CP0026 accepted-only CP20 baseline plus CP21 real parapet and CP22 source semantic correction; combined actual gate pending",
+  "normalized_scans": {
+    "grass": {
+      "scan": "leafy_grass",
+      "median_source_linear": [
+        0.3005437944157765,
+        0.2232279573168085,
+        0.09530746663096469
+      ],
+      "target_cp12_procedural_nominal_linear": [
+        0.045,
+        0.103,
+        0.022
+      ],
+      "multiplier": [
+        0.1497285947543018,
+        0.4614117390942248,
+        0.23083186215813611
+      ],
+      "computed_corrected_median_linear": [
+        0.04499999999999999,
+        0.103,
+        0.022
+      ],
+      "fraction_clipped": 0.0
+    },
+    "garden_asphalt": {
+      "scan": "asphalt_03",
+      "median_source_linear": [
+        0.0822827071298148,
+        0.05612849004960009,
+        0.03954623527673283
+      ],
+      "target_cp12_procedural_nominal_linear": [
+        0.105,
+        0.108,
+        0.108
+      ],
+      "multiplier": [
+        1.2760883016931475,
+        1.924156518455452,
+        2.730980566019699
+      ],
+      "computed_corrected_median_linear": [
+        0.105,
+        0.108,
+        0.10800000000000001
+      ],
+      "fraction_clipped": 1.239776611328125e-05
+    }
+  },
+  "measured_patch": {
+    "source_mesh_vertices": 155858,
+    "source_mesh_triangles": 302211,
+    "adaptive_spatially_validated_gap_triangles": 399,
+    "exact_material_boundary_replaced_faces": 2556,
+    "exact_material_boundary_subdivided_faces": 7680,
+    "asphalt_source_faces": 17793,
+    "crop_rectangles_scene_xy_m": [
+      [
+        -466.5826721191406,
+        363.2577819824219,
+        -348.5473327636719,
+        476.8059387207031
+      ],
+      [
+        -400.7070617675781,
+        265.3028869628906,
+        -273.6577453613281,
+        381.4350280761719
+      ]
+    ],
+    "omitted_inferred_stair_flights": [
+      "way/14853073",
+      "way/14853075",
+      "way/14856298",
+      "way/42448202",
+      "way/51183811",
+      "way/79749361",
+      "way/79749380",
+      "way/595908338",
+      "way/595908341",
+      "way/595908348",
+      "way/595908364",
+      "way/595908366",
+      "way/595908373",
+      "way/1213647861",
+      "way/1213647885",
+      "way/1213647888",
+      "way/1213647949"
+    ],
+    "actual_source_wall_triangles": 238,
+    "unsupported_gaps": "explicit, no old terrain or huge inferred wall fill"
+  },
+  "terrace": {
+    "exact_terrain_cut": {
+      "cut_triangles": 63056,
+      "removed_planar_area_m2": 27249.08993841459,
+      "generated_boundary_vertices": 7860
+    },
+    "data_grid_samples": 3248,
+    "data_feature_points": 1027,
+    "mapped_stair_flights": 32,
+    "accepted_flights": 5,
+    "rejected_flights": [
+      {
+        "source": "way/79738440",
+        "start_xy_m": [
+          -252.84,
+          205.5
+        ],
+        "end_xy_m": [
+          -253.41,
+          204.71
+        ],
+        "source_step_count": 4,
+        "modeled_step_count": 4,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": -1.9000000000000021,
+        "ground_end_m": -4.890000000000004,
+        "source_midpoint_rel_m": -4.890000000000004,
+        "riser_m": 0.7475000000000005,
+        "tread_depth_m": 0.24354157755914846,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/79870892",
+        "start_xy_m": [
+          -543.74,
+          427.58
+        ],
+        "end_xy_m": [
+          -540.13,
+          431.32
+        ],
+        "source_step_count": 36,
+        "modeled_step_count": 36,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 26.22,
+        "ground_end_m": 25.949999999999996,
+        "source_midpoint_rel_m": 26.22,
+        "riser_m": 0.0075000000000000865,
+        "tread_depth_m": 0.14439021417886122,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/595908328",
+        "start_xy_m": [
+          -406.17,
+          332.58
+        ],
+        "end_xy_m": [
+          -408.19,
+          330.54
+        ],
+        "source_step_count": 8,
+        "modeled_step_count": 8,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 11.11,
+        "ground_end_m": 11.11,
+        "source_midpoint_rel_m": 11.11,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.35886104553154907,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1115318514",
+        "start_xy_m": [
+          -441.9,
+          529.79
+        ],
+        "end_xy_m": [
+          -445.95,
+          525.82
+        ],
+        "source_step_count": 22,
+        "modeled_step_count": 22,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 24.79,
+        "ground_end_m": 25.159999999999997,
+        "source_midpoint_rel_m": 25.159999999999997,
+        "riser_m": 0.0168181818181817,
+        "tread_depth_m": 0.25778538706668913,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647866",
+        "start_xy_m": [
+          -340.12,
+          228.1
+        ],
+        "end_xy_m": [
+          -338.23,
+          226.23
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 2,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": 5.109999999999999,
+        "ground_end_m": 4.829999999999998,
+        "source_midpoint_rel_m": 4.829999999999998,
+        "riser_m": 0.14000000000000057,
+        "tread_depth_m": 1.3293795545291012,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": null,
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647870",
+        "start_xy_m": [
+          -344.61,
+          268.64
+        ],
+        "end_xy_m": [
+          -342.46,
+          270.92
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": 6.5,
+        "ground_end_m": 6.5,
+        "source_midpoint_rel_m": 6.5,
+        "riser_m": 0.0,
+        "tread_depth_m": 3.1338315206788447,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": null,
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647943",
+        "start_xy_m": [
+          -235.47,
+          329.61
+        ],
+        "end_xy_m": [
+          -238.2,
+          332.26
+        ],
+        "source_step_count": 7,
+        "modeled_step_count": 7,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 4.140000000000001,
+        "ground_end_m": 4.140000000000001,
+        "source_midpoint_rel_m": 4.140000000000001,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.5435221490708623,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647945",
+        "start_xy_m": [
+          -247.0,
+          329.56
+        ],
+        "end_xy_m": [
+          -246.03,
+          330.55
+        ],
+        "source_step_count": 4,
+        "modeled_step_count": 4,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 5.089999999999996,
+        "ground_end_m": 5.089999999999996,
+        "source_midpoint_rel_m": 5.089999999999996,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.3465003607501744,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647964",
+        "start_xy_m": [
+          -259.59,
+          197.38
+        ],
+        "end_xy_m": [
+          -263.55,
+          192.87
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": -2.360000000000003,
+        "ground_end_m": -2.3800000000000026,
+        "source_midpoint_rel_m": -2.3800000000000026,
+        "riser_m": 0.019999999999999574,
+        "tread_depth_m": 6.001808060909663,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647966",
+        "start_xy_m": [
+          -254.39,
+          203.46
+        ],
+        "end_xy_m": [
+          -258.5,
+          198.68
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": -2.5000000000000036,
+        "ground_end_m": -2.360000000000003,
+        "source_midpoint_rel_m": -2.5000000000000036,
+        "riser_m": 0.14000000000000057,
+        "tread_depth_m": 6.3040066624330375,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      }
+    ],
+    "source_counted_flights": 5,
+    "modeled_treads": 82,
+    "actual_tread_top_rays_passed": 82,
+    "connector_tread_rays_total": 0,
+    "connector_tread_rays_passed": 0,
+    "tread_failure_examples": [],
+    "terrain_overlap_max_m": 0,
+    "wall_segment_candidates": 248,
+    "wall_actual_geometry": {
+      "mapped_segments_drawn": 85,
+      "graded_stair_side_caps": 0,
+      "crossing_rejected": 0,
+      "source_cap_triangles": 1520,
+      "source_ledge_triangles": 69,
+      "pvp_upper_parapet": {
+        "source_rear_wall_ids": [
+          4493727,
+          4388269,
+          4444538,
+          4656486,
+          4582569,
+          4342326,
+          4569551,
+          4619536,
+          4369438,
+          4621089
+        ],
+        "source_front_wall_ids": [
+          4445871,
+          4460997
+        ],
+        "cross_bounds_m": [
+          -24.54161627586183,
+          18.841719561884307
+        ],
+        "length_m": 43.38333583774614,
+        "width_range_m": [
+          0.5861190956407203,
+          0.6013572515543197
+        ],
+        "top_projected_area_m2": 25.7624607269012,
+        "upper_ground_train": 545,
+        "upper_ground_held": 158,
+        "upper_ground_held_median_m": 0.01164206560933323,
+        "upper_ground_held_p90_m": 0.03133523580383724,
+        "upper_ground_plane_cross_station_minus6": [
+          24.761181221689977,
+          0.00020606778026094412,
+          -0.0036855641477991654
+        ],
+        "independent_upper_grade_labels": [
+          {
+            "source_id": 1249500,
+            "station_cross": [
+              6.610922538358535,
+              -2.869561866108739
+            ],
+            "source_rel_z": 24.799999999999997,
+            "pred_rel_z": 24.75833830324145,
+            "abs_error_m": 0.041661696758545474
+          }
+        ],
+        "cap_held_points": 91,
+        "cap_held_median_m": 0.04592337592838547,
+        "cap_held_p90_m": 0.13018298995197597,
+        "parapet_nominal_height_range_m": [
+          1.094263893908881,
+          1.107051225022765
+        ],
+        "mapped_stair_overlaps": [],
+        "connector_plan_min_clearance_m": 6.277313034453498,
+        "original_cap_area_m2": 77.72327879909426,
+        "original_cap_area_replaced_inside_strip_m2": 24.228620493074875,
+        "original_cap_area_retained_m2": 53.49465830601947,
+        "clipped_source_plane_float_roundoff_m": 2.1564315630939745e-06,
+        "new_parapet_faces": 586,
+        "limits": "Exact surveyed paired wall plan overlap only; cap and upper ground planes validated held sectors. Vertical parapet geometry inferred, photo corroborated broad continuous band, no exact stone carving/protected relief. Existing outside cap triangles kept, no broad ground/unknown stair fill. Separate lower elevation labels are different level and excluded by actual s-position; no claim exact surveyed face heights."
+      },
+      "source_main_face_triangles": 238,
+      "source_pier_faces_drawn": 17,
+      "photo_supported_inferred_recess_bays": 9,
+      "source_lateral_qualified_segments": 9,
+      "source_cap_fascia_qualified_segments": 9,
+      "source_head_water_triangles": 2341,
+      "inferred_main_water_area_m2": 2453.28440306066,
+      "prior_source_narrow_side_grade_triangles": 3881
+    },
+    "basin_main_level_abs_m": 37.3,
+    "basin_plane_count": 9,
+    "actual_terrain_material_faces": {
+      "paving": 99742,
+      "grass": 35251,
+      "garden_asphalt": 17793
+    },
+    "connector_support": {
+      "samples": 418,
+      "supported": 417,
+      "max_adjacent_change_m": 0.27729034423828125,
+      "changes_gt_.30m": 0,
+      "probe_limit": "Support samples in terrain/tread meshes only, no continuous character collision or certified stair grade."
+    },
+    "connector_length_m": 206.36,
+    "connector_join_offset_m": 0.0046,
+    "combined_route_length_m": 914.64,
+    "grade_basis": "Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only."
+  },
+  "foliage_actual_geometry": {
+    "detailed_mapped_trees": 19,
+    "leaf_meshes": 40128,
+    "secondary_branches": 836,
+    "municipal_source_trees": 17,
+    "qualified_measured_canopies": 15,
+    "unassigned_observed_voxels": 3483,
+    "uncertain_source_cluster_visual_omitted": 273,
+    "uncertain_cluster_source_voxel_count": 273,
+    "uncertain_cluster_semantic_limits": "Omit only uncertain visual leaf blobs in this bounded region in experimental coherent view. Preserve original raw classified LiDAR and all source indices; not a deletion or claim class5 data invalid. No new surface/unsupported opaque fill."
+  },
+  "facade_actual_geometry": {
+    "palace_mapped_wings": 4,
+    "actual_recessed_bay_count": 129,
+    "generic_context_buildings": 5,
+    "inner_edge_derived": 19,
+    "actual_source_roof_pieces": 4
+  },
+  "tower_calibration": {
+    "candidate_widths_m": [
+      68.93,
+      40.17,
+      16.59
+    ],
+    "prior_widths_m": [
+      73,
+      42,
+      17
+    ],
+    "width_fit_proof": "proof/tower_profile_calibration.json"
+  },
+  "pbr_scan_sources": [
+    "Poly Haven pavement_01,1.5m",
+    "Poly Haven sandstone_blocks_08,3.0m",
+    "Poly Haven leafy_grass,2.0m",
+    "Poly Haven asphalt_03,2.0m"
+  ],
+  "provider_credit": "Powered by Poly Haven",
+  "isolated_native_daylight": {
+    "source_sun": {
+      "elevation_deg": 31.162924700965466,
+      "azimuth_clockwise_north_deg": 262.4842408114586,
+      "scene_vector_toward_sun_east_north_up": [
+        -0.848347910346676,
+        -0.1119245119843982,
+        0.5174734066862591
+      ],
+      "world_azimuth_rad_from_east_ccw": 3.2727673972168576,
+      "blender_nishita_sun_rotation_rad": 1.701971070421961
+    },
+    "sky_native_disc": true,
+    "artificial_sun_count": 0,
+    "exposure_stops": -0.7,
+    "sky_strength": 0.35,
+    "dust_density": 0.65,
+    "ozone_density": 1.2,
+    "scene_geometry_materials": "CP20 accepted experimental components plus CP21 source parapet and CP22 visual correction only"
+  },
+  "camera_checks": [
+    {
+      "name": "trocadero",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.780000686645508
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "fixed prior CP2 camera anchor for matched comparison",
+      "terrain_ray_ground_m": 24.823776245117188,
+      "eye_clearance_above_terrain_m": 1.9562244415283203,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 24.823776245117188,
+      "eye_clearance_above_support_m": 1.9562244415283203,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "trocadero_actual",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.47377586364746
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 24.823776245117188,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 24.823776245117188,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "bridge",
+      "position_m": [
+        -177.5675048828125,
+        172.92250061035156,
+        1.7699998617172241
+      ],
+      "target_m": [
+        0,
+        0,
+        116
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 22,
+      "ground_basis": "inferred bridge grade",
+      "terrain_ray_ground_m": -7.989990234375,
+      "eye_clearance_above_terrain_m": 9.759990096092224
+    },
+    {
+      "name": "tower_approach",
+      "position_m": [
+        -62.0,
+        58.0,
+        3.1405439376831055
+      ],
+      "target_m": [
+        0,
+        0,
+        135
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 17,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 1.5612030029296875,
+      "eye_clearance_above_terrain_m": 1.579340934753418
+    },
+    {
+      "name": "stair_mid",
+      "position_m": [
+        -395.9122009277344,
+        423.5159912109375,
+        16.891225814819336
+      ],
+      "target_m": [
+        -400.21,
+        419.07,
+        14.041226196289063
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 15.241226196289062,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 15.241226196289062,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_a",
+      "position_m": [
+        -389.2799987792969,
+        394.3384094238281,
+        13.637777328491211
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.987777709960938,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.987777709960938,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_b",
+      "position_m": [
+        -377.95001220703125,
+        405.6816101074219,
+        13.592168807983398
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.942153930664062,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.942169189453125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "fountain_side",
+      "position_m": [
+        -302.0950012207031,
+        346.19500732421875,
+        8.723882675170898
+      ],
+      "target_m": [
+        -294.73026032788573,
+        285.0157631823169,
+        7.8
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 7.073883056640625,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 7.073883056640625,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "palace_reverse",
+      "position_m": [
+        -377.95001220703125,
+        405.6816101074219,
+        13.592168807983398
+      ],
+      "target_m": [
+        -431,
+        447,
+        25
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 24,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.942153930664062,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.942169189453125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_a_translate2m",
+      "position_m": [
+        -387.8666076660156,
+        395.7534484863281,
+        13.590307235717773
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.9403076171875,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.9403076171875,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "mapped_stair_approach",
+      "position_m": [
+        -389.0772399902344,
+        381.7610778808594,
+        13.319097518920898
+      ],
+      "target_m": [
+        -384.3655136623225,
+        377.13943744507816,
+        10.569097900390625
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.669082641601562,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.669097900390625,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "mapped_stair_below",
+      "position_m": [
+        -384.65106201171875,
+        377.4195251464844,
+        11.905035018920898
+      ],
+      "target_m": [
+        -387.57805840580045,
+        380.2905572890625,
+        11.5
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 28,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 10.255035400390625,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 10.255035400390625,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    }
+  ],
+  "route_point_count": 59,
+  "route_length_m": 802.62,
+  "route_bridge_edges": 2,
+  "route_z_extent_m": [
+    -1.59776283514879,
+    13.386436462402344
+  ],
+  "route_direct_bare_earth_samples": 59,
+  "tower_approx_height_m": 330.0,
+  "tower_nominal_base_m": 125,
+  "official_floor_heights_m": [
+    57,
+    115,
+    276
+  ],
+  "terrain_sample_count": 2530,
+  "local_terrain_detail_sample_count": 289,
+  "local_detail_step_m": 5,
+  "terrain_source_elevation_extent_m": [
+    26.34,
+    68.84
+  ],
+  "terrain_grid_step_m": 25,
+  "water_level_inferred_rel_m": -7.3900000000000015,
+  "building_count": 670,
+  "tree_points": 4278,
+  "mesh_objects": 42,
+  "tri_or_quad_faces": 996299,
+  "mesh_vertices": 1184194,
+  "orthophoto_loaded": true,
+  "bridge_length_m_derived": 33.025387204391706,
+  "bridge_width_m_source": 35,
+  "notes": [
+    "All world geometry in metres, x east/y north/z above tower datum.",
+    "Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.",
+    "Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet."
+  ],
+  "isolated_lower_stair_cp26": {
+    "baseline_cp25": "d3e185af2fafc35e822f01372e69046ed9a1889b",
+    "source_fit": {
+      "plan_source_ids": [
+        14739080,
+        13980268,
+        14413332,
+        14720339,
+        13015830,
+        13931257,
+        14117918,
+        14858598,
+        14697849,
+        13346389,
+        14269439,
+        13685673
+      ],
+      "source_step_designation": "independently mapped DETAIL DE BATI parallel strips, polygon and direction arrow; tread interpretation supported by measured descending grades",
+      "line_count": 12,
+      "tread_count": 11,
+      "source_width_m": 22.760373623257777,
+      "mean_tread_depth_m": 0.4001689807934325,
+      "interior_riser_range_m": [
+        0.077930423801714,
+        0.13321304972069115
+      ],
+      "training_points": 534,
+      "heldout_points": 202,
+      "fits": [
+        {
+          "index": 0,
+          "source_edges": [
+            14739080,
+            13980268
+          ],
+          "train": 58,
+          "held": 18,
+          "retained_train": 58,
+          "z_intercept_m": 11.57450255714428,
+          "cross_slope": -0.00037990618473877094,
+          "held_median_abs_m": 0.01237274133304389,
+          "held_p90_abs_m": 0.03343243923870869,
+          "all_tread_interior_p90_m": 0.03170056614122618,
+          "tread_vertices_m": [
+            [
+              -398.11132769903617,
+              370.9266632923572,
+              11.579844335469435
+            ],
+            [
+              -397.8117317839917,
+              370.6564213071852,
+              11.579837927873443
+            ],
+            [
+              -381.91541744352776,
+              386.97233562453175,
+              11.571183935449621
+            ],
+            [
+              -382.19910945925676,
+              387.2536230962937,
+              11.571183116452218
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "source_edges": [
+            13980268,
+            14413332
+          ],
+          "train": 42,
+          "held": 19,
+          "retained_train": 42,
+          "z_intercept_m": 11.496572133342566,
+          "cross_slope": 5.122114617622258e-05,
+          "held_median_abs_m": 0.023844576598138545,
+          "held_p90_abs_m": 0.0436947980845904,
+          "all_tread_interior_p90_m": 0.0562044742421115,
+          "tread_vertices_m": [
+            [
+              -397.8117317839917,
+              370.6564213071852,
+              11.495852787843596
+            ],
+            [
+              -397.5250655489235,
+              370.37806175503596,
+              11.495852891163999
+            ],
+            [
+              -381.6327246821941,
+              386.6909391246722,
+              11.497019418838335
+            ],
+            [
+              -381.91541744352776,
+              386.97233562453175,
+              11.4970195690879
+            ]
+          ]
+        },
+        {
+          "index": 2,
+          "source_edges": [
+            14413332,
+            14720339
+          ],
+          "train": 50,
+          "held": 19,
+          "retained_train": 50,
+          "z_intercept_m": 11.363359083621875,
+          "cross_slope": 0.0008786493118106537,
+          "held_median_abs_m": 0.022556450731068267,
+          "held_p90_abs_m": 0.05450031641633508,
+          "all_tread_interior_p90_m": 0.05335903204468728,
+          "tread_vertices_m": [
+            [
+              -397.5250655489235,
+              370.37806175503596,
+              11.351021178432312
+            ],
+            [
+              -397.2433369523028,
+              370.09265672472753,
+              11.351015493403649
+            ],
+            [
+              -381.3410847718899,
+              386.4156239992225,
+              11.371038576673618
+            ],
+            [
+              -381.6327246821941,
+              386.6909391246722,
+              11.371031834475357
+            ]
+          ]
+        },
+        {
+          "index": 3,
+          "source_edges": [
+            14720339,
+            13015830
+          ],
+          "train": 50,
+          "held": 18,
+          "retained_train": 50,
+          "z_intercept_m": 11.235624121488284,
+          "cross_slope": 0.0013203774177731869,
+          "held_median_abs_m": 0.030177869994317597,
+          "held_p90_abs_m": 0.049068572672283574,
+          "all_tread_interior_p90_m": 0.04992597574634595,
+          "tread_vertices_m": [
+            [
+              -397.2433369523028,
+              370.09265672472753,
+              11.217074971606397
+            ],
+            [
+              -396.954788532959,
+              369.8163143725428,
+              11.217081276695891
+            ],
+            [
+              -381.0643208498703,
+              386.12617296371127,
+              11.24714742026279
+            ],
+            [
+              -381.3410847718899,
+              386.4156239992225,
+              11.247164367487649
+            ]
+          ]
+        },
+        {
+          "index": 4,
+          "source_edges": [
+            13015830,
+            13931257
+          ],
+          "train": 47,
+          "held": 19,
+          "retained_train": 47,
+          "z_intercept_m": 11.127538737016744,
+          "cross_slope": 0.0024617922315824724,
+          "held_median_abs_m": 0.02247959586843784,
+          "held_p90_abs_m": 0.06400300978529003,
+          "all_tread_interior_p90_m": 0.05861117804828808,
+          "tread_vertices_m": [
+            [
+              -396.954788532959,
+              369.8163143725428,
+              11.092966325638837
+            ],
+            [
+              -396.6671312462072,
+              369.5389638383774,
+              11.092974773188022
+            ],
+            [
+              -380.7806280368047,
+              385.8447854228354,
+              11.14901799684499
+            ],
+            [
+              -381.0643208498703,
+              386.12617296371127,
+              11.149023478442516
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "source_edges": [
+            13931257,
+            14117918
+          ],
+          "train": 46,
+          "held": 16,
+          "retained_train": 46,
+          "z_intercept_m": 10.998592976054017,
+          "cross_slope": 0.0018956686791105361,
+          "held_median_abs_m": 0.034063574524457074,
+          "held_p90_abs_m": 0.04439667572272654,
+          "all_tread_interior_p90_m": 0.0492277881204247,
+          "tread_vertices_m": [
+            [
+              -396.6671312462072,
+              369.5389638383774,
+              10.971977479093942
+            ],
+            [
+              -396.37747373890676,
+              369.2616312988262,
+              10.97198666353585
+            ],
+            [
+              -380.4969262570599,
+              385.56239780794607,
+              11.015127217150985
+            ],
+            [
+              -380.7806280368047,
+              385.8447854228354,
+              11.01513277969159
+            ]
+          ]
+        },
+        {
+          "index": 6,
+          "source_edges": [
+            14117918,
+            14858598
+          ],
+          "train": 43,
+          "held": 21,
+          "retained_train": 43,
+          "z_intercept_m": 10.87750525174278,
+          "cross_slope": 0.0007652819324561669,
+          "held_median_abs_m": 0.03313195334289176,
+          "held_p90_abs_m": 0.06718133949808447,
+          "all_tread_interior_p90_m": 0.06548180070972676,
+          "tread_vertices_m": [
+            [
+              -396.37747373890676,
+              369.2616312988262,
+              10.866764276548217
+            ],
+            [
+              -396.0898174076683,
+              368.9843807452753,
+              10.866766956695674
+            ],
+            [
+              -380.21222437060896,
+              385.2800191733751,
+              10.884178424370834
+            ],
+            [
+              -380.4969262570599,
+              385.56239780794607,
+              10.884180129118674
+            ]
+          ]
+        },
+        {
+          "index": 7,
+          "source_edges": [
+            14858598,
+            14697849
+          ],
+          "train": 40,
+          "held": 22,
+          "retained_train": 40,
+          "z_intercept_m": 10.747667717588493,
+          "cross_slope": 0.0006589255684649587,
+          "held_median_abs_m": 0.022216619975400143,
+          "held_p90_abs_m": 0.04763626869281801,
+          "all_tread_interior_p90_m": 0.04763626869281801,
+          "tread_vertices_m": [
+            [
+              -396.0898174076683,
+              368.9843807452753,
+              10.738421795441148
+            ],
+            [
+              -395.8011690839296,
+              368.70803923304464,
+              10.738424988446319
+            ],
+            [
+              -379.92954077616866,
+              384.9996226534984,
+              10.75341200795747
+            ],
+            [
+              -380.21222437060896,
+              385.2800191733751,
+              10.753413474649937
+            ]
+          ]
+        },
+        {
+          "index": 8,
+          "source_edges": [
+            14697849,
+            13346389
+          ],
+          "train": 57,
+          "held": 21,
+          "retained_train": 57,
+          "z_intercept_m": 10.634703376119038,
+          "cross_slope": 0.0023540059028962367,
+          "held_median_abs_m": 0.022227391974578126,
+          "held_p90_abs_m": 0.03684569590390652,
+          "all_tread_interior_p90_m": 0.05783732596401716,
+          "tread_vertices_m": [
+            [
+              -395.8011690839296,
+              368.70803923304464,
+              10.601683806078317
+            ],
+            [
+              -395.51251178357256,
+              368.43069764363986,
+              10.601693547206922
+            ],
+            [
+              -379.6459390941243,
+              384.71723409040123,
+              10.655217729802441
+            ],
+            [
+              -379.92954077616866,
+              384.9996226534984,
+              10.65522480385483
+            ]
+          ]
+        },
+        {
+          "index": 9,
+          "source_edges": [
+            13346389,
+            14269439
+          ],
+          "train": 51,
+          "held": 16,
+          "retained_train": 51,
+          "z_intercept_m": 10.50884277491428,
+          "cross_slope": 0.0010456848333094005,
+          "held_median_abs_m": 0.02851794493037918,
+          "held_p90_abs_m": 0.04473751641667345,
+          "all_tread_interior_p90_m": 0.051342935601929436,
+          "tread_vertices_m": [
+            [
+              -395.51251178357256,
+              368.43069764363986,
+              10.494179312345613
+            ],
+            [
+              -395.22385451818127,
+              368.1533560376414,
+              10.494183639463486
+            ],
+            [
+              -379.3612372907374,
+              384.4348554194823,
+              10.517953229953852
+            ],
+            [
+              -379.6459390941243,
+              384.71723409040123,
+              10.517955559417278
+            ]
+          ]
+        },
+        {
+          "index": 10,
+          "source_edges": [
+            14269439,
+            13685673
+          ],
+          "train": 50,
+          "held": 13,
+          "retained_train": 50,
+          "z_intercept_m": 10.394553257920155,
+          "cross_slope": 0.0019305411242109983,
+          "held_median_abs_m": 0.031578913077307647,
+          "held_p90_abs_m": 0.05848249166301578,
+          "all_tread_interior_p90_m": 0.054926364058942315,
+          "tread_vertices_m": [
+            [
+              -395.22385451818127,
+              368.1533560376414,
+              10.367489593102933
+            ],
+            [
+              -394.9351972729287,
+              367.8760144174198,
+              10.367497581771955
+            ],
+            [
+              -379.0775356417638,
+              384.1524677255756,
+              10.41136729556181
+            ],
+            [
+              -379.3612372907374,
+              384.4348554194823,
+              10.411372960715791
+            ]
+          ]
+        }
+      ],
+      "outline_xy_m": [
+        [
+          -398.11132769903617,
+          370.9266632923572
+        ],
+        [
+          -394.9351972729287,
+          367.8760144174198
+        ],
+        [
+          -379.0775356417638,
+          384.1524677255756
+        ],
+        [
+          -382.19910945925676,
+          387.2536230962937
+        ]
+      ],
+      "limits": "Independent spatial held LiDAR block estimates, not direct measured riser faces/precise construction survey. The same source contributed to prior TIN. Fit only treads between mapped line extents and keep adjacent unknown walls; no unobserved rail or steps elsewhere inferred."
+    },
+    "cut": {
+      "footprint_m2": 100.19218374648064,
+      "original_terrain_area_removed_m2": 99.50849364082387,
+      "original_affected_area_m2": 111.0225269193761,
+      "area_fragments_preserved_m2": 11.514033278552233,
+      "area_conservation_abs_m2": 0.0,
+      "removed_faces": 1636,
+      "new_clipped_original_faces": 466,
+      "unchanged_source_faces": 301807,
+      "footprint_basin_overlap_m2": 0,
+      "mapped_connector_overlap_m": 0.0,
+      "landing_fits": [
+        {
+          "edge_index": 0,
+          "train": 88,
+          "held": 33,
+          "held_median_m": 0.014519127248179942,
+          "held_p90_m": 0.030492198152779437,
+          "landing_minus_tread_edge_m": [
+            0.054155608162387736,
+            0.05142268304650344
+          ]
+        },
+        {
+          "edge_index": -1,
+          "train": 93,
+          "held": 32,
+          "held_median_m": 0.012716761023901846,
+          "held_p90_m": 0.0460228507136959,
+          "landing_minus_tread_edge_m": [
+            -0.10963110093133821,
+            -0.12880467902376758
+          ]
+        }
+      ],
+      "limits": "No original surface removed outside exact mapped stair footprint. Landing transition source-fit faces only; neighboring grade unknown. Connector overlap does not certify physically traversable route."
+    },
+    "static_transects": [
+      {
+        "cross_m": -8.0,
+        "support_samples": 55,
+        "supported": 55,
+        "max_adjacent_height_m": 0.13983154296875,
+        "changes_over_.20m": 0,
+        "body_probe_hits": []
+      },
+      {
+        "cross_m": 0.0,
+        "support_samples": 55,
+        "supported": 55,
+        "max_adjacent_height_m": 0.1332244873046875,
+        "changes_over_.20m": 0,
+        "body_probe_hits": []
+      },
+      {
+        "cross_m": 5.0,
+        "support_samples": 55,
+        "supported": 55,
+        "max_adjacent_height_m": 0.1323699951171875,
+        "changes_over_.20m": 0,
+        "body_probe_hits": []
+      }
+    ],
+    "local_tread_ray_count": 33,
+    "local_tread_ray_failures": []
+  },
+  "isolated_stair_flank_caps_cp30": {
+    "baseline_cp26": "f9494f66fa7c885da5c4e09a72466acdfe72dbbb",
+    "source_fit": {
+      "source": "Actual municipal PVP stair-outline plus IGN classified ground returns. Both sides fitted independently; documentary open aerial supports continuous mineral strips; cap outer edge approximate from observed narrow plateau, no precise facade/railing survey, no protected sculpture geometry.",
+      "side_count": 2,
+      "source_bounds": "Station 49.65..53.20 only, excludes upper beginning and lower uncertain pedestal transitions.",
+      "records": [
+        {
+          "side": "positive",
+          "front_plan_record": 13685672,
+          "front_plan_line_station_cross_m": [
+            [
+              48.96414651633774,
+              8.737527382832074
+            ],
+            [
+              53.3642149133853,
+              8.709494675244336
+            ]
+          ],
+          "station_extent_m": [
+            49.65,
+            53.2
+          ],
+          "measured_cap_reference_cross_m": [
+            9.1,
+            10.25
+          ],
+          "outer_reference_cross_m": [
+            10.7,
+            11.6
+          ],
+          "inferred_outer_cap_edge_cross_m": 10.25,
+          "inferred_cap_width_m_at_endpoints": [
+            1.5168421697340726,
+            1.5394591163259115
+          ],
+          "cap_plane_origin_s_cross_m": [
+            49.65,
+            9.675
+          ],
+          "cap_plane_coefficients": [
+            11.968556530659123,
+            -0.0013895081476398702,
+            0.017391562452637052
+          ],
+          "cap_train_points": 27,
+          "cap_retained_train_points": 27,
+          "cap_held_points": 11,
+          "cap_held_median_error_m": 0.016780348514606303,
+          "cap_held_p90_error_m": 0.02432328718729515,
+          "outer_plane_origin_s_cross_m": [
+            49.65,
+            11.149999999999999
+          ],
+          "outer_plane_coefficients": [
+            11.721649457313118,
+            -0.004896679265733206,
+            0.06331910096482264
+          ],
+          "outer_train_points": 24,
+          "outer_held_points": 7,
+          "outer_held_median_error_m": 0.007118891254012993,
+          "outer_held_p90_error_m": 0.04232017123182992,
+          "stair_side_source_point_count": 24,
+          "cap_minus_stair_adjacent_height_quantiles_m": [
+            0.618928706391082,
+            0.990793328188178,
+            1.473484269026574
+          ]
+        },
+        {
+          "side": "negative",
+          "front_plan_record": 13685672,
+          "front_plan_line_station_cross_m": [
+            [
+              49.0373673978582,
+              -14.06078273989931
+            ],
+            [
+              53.44101657826616,
+              -14.01455571647426
+            ]
+          ],
+          "station_extent_m": [
+            49.65,
+            53.2
+          ],
+          "measured_cap_reference_cross_m": [
+            -15.5,
+            -14.35
+          ],
+          "outer_reference_cross_m": [
+            -16.6,
+            -15.65
+          ],
+          "inferred_outer_cap_edge_cross_m": -15.5,
+          "inferred_cap_width_m_at_endpoints": [
+            1.445648331353178,
+            1.4829142275306122
+          ],
+          "cap_plane_origin_s_cross_m": [
+            49.65,
+            -14.925
+          ],
+          "cap_plane_coefficients": [
+            11.977632840124741,
+            -0.00587215219143295,
+            0.002503670853812634
+          ],
+          "cap_train_points": 37,
+          "cap_retained_train_points": 37,
+          "cap_held_points": 13,
+          "cap_held_median_error_m": 0.014800584220626689,
+          "cap_held_p90_error_m": 0.016781478692631423,
+          "outer_plane_origin_s_cross_m": [
+            49.65,
+            -16.125
+          ],
+          "outer_plane_coefficients": [
+            11.730012112643145,
+            0.00430377219610612,
+            0.18529628788050287
+          ],
+          "outer_train_points": 26,
+          "outer_held_points": 12,
+          "outer_held_median_error_m": 0.009961576008696404,
+          "outer_held_p90_error_m": 0.09807712586963896,
+          "stair_side_source_point_count": 22,
+          "cap_minus_stair_adjacent_height_quantiles_m": [
+            0.6217358885517085,
+            1.0658240802739112,
+            1.4691760798586433
+          ]
+        }
+      ],
+      "limits": "Measured top and adjacent outer ground plane fits, inferred vertical mineral faces; do not flatten detected ridge or infer geometry beyond independent support. Existing stair CP26 is separate geometry basis. No actual face assignment or rendering yet."
+    },
+    "geometry": {
+      "sides": [
+        {
+          "side": "positive",
+          "cap_planar_area_m2": 5.424934782756505,
+          "source_area_removed_m2": 4.633799970324617,
+          "source_fragments_preserved_m2": 1.148454422786017,
+          "clipped_original_faces": 88,
+          "area_conservation_m2": 4.3655745685100555e-11,
+          "stair_planar_overlap_m2": 0.0,
+          "modeled_cap_front_outer_panels": 12,
+          "unmodeled_end_faces": 2
+        },
+        {
+          "side": "negative",
+          "cap_planar_area_m2": 5.198198542018718,
+          "source_area_removed_m2": 4.316350309367408,
+          "source_fragments_preserved_m2": 1.344347312260652,
+          "clipped_original_faces": 88,
+          "area_conservation_m2": 1.4551915228366852e-11,
+          "stair_planar_overlap_m2": 7.277197523444212e-14,
+          "modeled_cap_front_outer_panels": 24,
+          "unmodeled_end_faces": 2
+        }
+      ],
+      "cap_mesh_vertices": 96,
+      "cap_mesh_faces": 24,
+      "removed_original_faces": 176,
+      "new_preserved_fragments": 114,
+      "untouched_original_faces": 302097,
+      "limits": "Physical geometry inferred from source top/adjacent planes and direct PVP stair boundary. Source only cut within cap footprint, no extension to uncertain end transitions and no ornamental detail. CP26 proof separately stored, no CP29 material override mixed."
+    },
+    "actual_cap_top_probes": [
+      {
+        "side": "positive",
+        "station_m": 50.24166666666667,
+        "expected_m": 11.967734405005103,
+        "actual_m": 11.967733383178711
+      },
+      {
+        "side": "positive",
+        "station_m": 50.833333333333336,
+        "expected_m": 11.966912279351083,
+        "actual_m": 11.966912269592285
+      },
+      {
+        "side": "positive",
+        "station_m": 51.425,
+        "expected_m": 11.966090153697062,
+        "actual_m": 11.966090202331543
+      },
+      {
+        "side": "positive",
+        "station_m": 52.016666666666666,
+        "expected_m": 11.965268028043042,
+        "actual_m": 11.9652681350708
+      },
+      {
+        "side": "positive",
+        "station_m": 52.608333333333334,
+        "expected_m": 11.964445902389022,
+        "actual_m": 11.964446067810059
+      },
+      {
+        "side": "negative",
+        "station_m": 50.24166666666667,
+        "expected_m": 11.974158483411477,
+        "actual_m": 11.97415828704834
+      },
+      {
+        "side": "negative",
+        "station_m": 50.833333333333336,
+        "expected_m": 11.970684126698211,
+        "actual_m": 11.970684051513672
+      },
+      {
+        "side": "negative",
+        "station_m": 51.425,
+        "expected_m": 11.967209769984947,
+        "actual_m": 11.967209815979004
+      },
+      {
+        "side": "negative",
+        "station_m": 52.016666666666666,
+        "expected_m": 11.963735413271683,
+        "actual_m": 11.963735580444336
+      },
+      {
+        "side": "negative",
+        "station_m": 52.608333333333334,
+        "expected_m": 11.96026105655842,
+        "actual_m": 11.960261344909668
+      }
+    ],
+    "actual_stair_flank_body_probes": [
+      {
+        "side": "positive",
+        "station_m": 49.85,
+        "inset_m": 0.37,
+        "support_m": 11.370712280273438,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "positive",
+        "station_m": 50.45,
+        "inset_m": 0.37,
+        "support_m": 11.246673583984375,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "positive",
+        "station_m": 51.05,
+        "inset_m": 0.37,
+        "support_m": 11.014419555664062,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "positive",
+        "station_m": 51.65,
+        "inset_m": 0.37,
+        "support_m": 10.8839111328125,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "positive",
+        "station_m": 52.25,
+        "inset_m": 0.37,
+        "support_m": 10.65435791015625,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "positive",
+        "station_m": 52.85,
+        "inset_m": 0.37,
+        "support_m": 10.517578125,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "negative",
+        "station_m": 49.85,
+        "inset_m": 0.37,
+        "support_m": 11.351333618164062,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "negative",
+        "station_m": 50.45,
+        "inset_m": 0.37,
+        "support_m": 11.217575073242188,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "negative",
+        "station_m": 51.05,
+        "inset_m": 0.37,
+        "support_m": 10.972671508789062,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "negative",
+        "station_m": 51.65,
+        "inset_m": 0.37,
+        "support_m": 10.867050170898438,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "negative",
+        "station_m": 52.25,
+        "inset_m": 0.37,
+        "support_m": 10.602569580078125,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      },
+      {
+        "side": "negative",
+        "station_m": 52.85,
+        "inset_m": 0.37,
+        "support_m": 10.494583129882812,
+        "object": "terrace_treads",
+        "body_probe_hits": []
+      }
+    ],
+    "limits": "No CP29 material update; modeled cap outer edges and vertical profiles; incomplete end transitions. No full route navigation or photorealism claim."
+  }
+}
