@@ -1,5 +1,6 @@
 {
   "solar_equations": "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF",
+  "blender_4_3_2_sky_direction_source": "https://github.com/blender/blender/blob/v4.3.2/intern/cycles/kernel/svm/sky.h (Nishita uses sun rotation + pi/2 for world spherical direction)",
   "sources": {
     "forward_train": {
       "source_page": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_from_trocadero.jpg",
@@ -23,7 +24,8 @@
           -0.1119245119843982,
           0.5174734066862591
         ],
-        "nishita_rotation_rad_east_counterclockwise": 3.2727673972168576
+        "world_azimuth_rad_from_east_ccw": 3.2727673972168576,
+        "blender_nishita_sun_rotation_rad": 1.701971070421961
       },
       "display_palette": {
         "sky_hi": {
@@ -203,7 +205,8 @@
           -0.3287514476008686,
           0.7631318835938253
         ],
-        "nishita_rotation_rad_east_counterclockwise": 3.675280721300841
+        "world_azimuth_rad_from_east_ccw": 3.675280721300841,
+        "blender_nishita_sun_rotation_rad": 2.1044843945059446
       },
       "display_palette": {
         "sky_hi": {
