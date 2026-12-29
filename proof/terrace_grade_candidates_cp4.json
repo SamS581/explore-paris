@@ -501,6 +501,144 @@
       "limits": "Approximate plane from bare-earth samples, edge exclusions and robust fitting; retained physical stair count/grade separate."
     },
     {
+      "name": "upper_front_subcell",
+      "source_boundary": "intersection of mapped OSM upper plaza with predetermined station/cross box near retaining way/1501601915",
+      "ring_station_cross_m": [
+        [
+          -6.84683711394813,
+          41.0
+        ],
+        [
+          -6.841354355843091,
+          39.51028940134188
+        ],
+        [
+          7.7129553296871975,
+          39.652660668387064
+        ],
+        [
+          8.090790711454526,
+          20.188528516547258
+        ],
+        [
+          7.320694471523486,
+          20.25960440024942
+        ],
+        [
+          7.3136404830655355,
+          -25.159911782127995
+        ],
+        [
+          8.076870734231086,
+          -25.209707200650353
+        ],
+        [
+          8.091370300515216,
+          -43.0
+        ],
+        [
+          -13.0,
+          -43.0
+        ],
+        [
+          -13.0,
+          41.0
+        ]
+      ],
+      "anchor": [
+        0,
+        0,
+        59.01
+      ],
+      "plane_abs_m_coefficients": [
+        59.01,
+        -0.08865384615384686,
+        0.0019230769230766847
+      ],
+      "slope_fraction": 0.08867470136810171,
+      "train_2m": {
+        "count": 356,
+        "median_abs_m": 0.21115384615384514,
+        "p90_abs_m": 1.466153846153837,
+        "fraction_within_.35m": 0.7191011235955056
+      },
+      "held_5m": {
+        "count": 63,
+        "median_abs_m": 0.2527217763334946,
+        "p90_abs_m": 1.573035634066784,
+        "fraction_within_.35m": 0.6190476190476191
+      },
+      "held_flat_median_baseline": {
+        "count": 63,
+        "median_abs_m": 0.6799999999999997,
+        "p90_abs_m": 2.1400000000000006,
+        "fraction_within_.35m": 0.23809523809523808
+      },
+      "selected_candidate": false,
+      "limits": "Approximate plane from bare-earth samples, edge exclusions and robust fitting; retained physical stair count/grade separate."
+    },
+    {
+      "name": "upper_front_core",
+      "source_boundary": "mapped upper plaza intersection with central apron near source retaining edge, narrower candidate",
+      "ring_station_cross_m": [
+        [
+          7.6,
+          24.0
+        ],
+        [
+          7.6,
+          20.233825950453138
+        ],
+        [
+          7.320694471523486,
+          20.25960440024942
+        ],
+        [
+          7.3138206259867085,
+          -24.000000000000004
+        ],
+        [
+          -8.0,
+          -24.000000000000014
+        ],
+        [
+          -8.0,
+          24.0
+        ]
+      ],
+      "anchor": [
+        0,
+        0,
+        59.01
+      ],
+      "plane_abs_m_coefficients": [
+        59.01,
+        -0.08968750000000075,
+        0.005937499999999709
+      ],
+      "slope_fraction": 0.0898838225850466,
+      "train_2m": {
+        "count": 157,
+        "median_abs_m": 0.265625,
+        "p90_abs_m": 2.7349999999999923,
+        "fraction_within_.35m": 0.643312101910828
+      },
+      "held_5m": {
+        "count": 23,
+        "median_abs_m": 0.3061473753096706,
+        "p90_abs_m": 5.464381048462059,
+        "fraction_within_.35m": 0.5217391304347826
+      },
+      "held_flat_median_baseline": {
+        "count": 23,
+        "median_abs_m": 0.6400000000000006,
+        "p90_abs_m": 5.769999999999996,
+        "fraction_within_.35m": 0.21739130434782608
+      },
+      "selected_candidate": false,
+      "limits": "Approximate plane from bare-earth samples, edge exclusions and robust fitting; retained physical stair count/grade separate."
+    },
+    {
       "name": "lower_apron_candidate",
       "source_boundary": "inferred rectangle around lower mapped pedestrian connector and flat regional samples, not OSM polygon",
       "ring_station_cross_m": [

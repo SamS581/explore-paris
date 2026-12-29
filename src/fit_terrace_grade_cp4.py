@@ -52,6 +52,23 @@ defs=[]
 for area in t.DATA['paving_areas']:
  ring=[t.station(p)for p in area['points_m']]
  defs.append({'name':area['source'],'source_boundary':'mapped OSM pedestrian area','ring_station_cross_m':ring,'anchor':[0,0,59.01]if area['source']=='way/79749382'else None})
+# Try a predefined subcell of the mapped upper polygon instead of accepting a
+# poor whole-polygon fit. Clip in axial coordinates; no expansion of mapped boundary.
+def slab_clip(r,axis,value,sign):
+ out=[]
+ for a,b in zip(r,r[1:]+r[:1]):
+  da=(a[axis]-value)*sign;db=(b[axis]-value)*sign;ia=da>=0;ib=db>=0
+  if ia:out.append(a)
+  if ia!=ib:
+   u=da/(da-db);out.append(tuple(a[j]+(b[j]-a[j])*u for j in range(2)))
+ return out
+upper=next(d for d in defs if d['name']=='way/79749382')
+front=upper['ring_station_cross_m']
+for axis,lim,sign in [(0,-13,1),(0,8.4,-1),(1,-43,1),(1,41,-1)]:front=slab_clip(front,axis,lim,sign)
+defs.append({'name':'upper_front_subcell','source_boundary':'intersection of mapped OSM upper plaza with predetermined station/cross box near retaining way/1501601915','ring_station_cross_m':front,'anchor':[0,0,59.01]})
+core=upper['ring_station_cross_m']
+for axis,lim,sign in [(0,-8,1),(0,7.6,-1),(1,-24,1),(1,24,-1)]:core=slab_clip(core,axis,lim,sign)
+defs.append({'name':'upper_front_core','source_boundary':'mapped upper plaza intersection with central apron near source retaining edge, narrower candidate','ring_station_cross_m':core,'anchor':[0,0,59.01]})
 defs.append({'name':'lower_apron_candidate','source_boundary':'inferred rectangle around lower mapped pedestrian connector and flat regional samples, not OSM polygon','ring_station_cross_m':[(23.5,-28),(47,-28),(47,37),(23.5,37)],'anchor':None})
 results=[]
 for d in defs:
@@ -60,8 +77,9 @@ for d in defs:
  w=fit(p,d['anchor']);tr=metrics(p,w);ho=metrics(h,w);med=[statistics.median([q[2]for q in p]),0,0];baseline=metrics(h,med)
  selected=tr['median_abs_m']<.35 and ho.get('median_abs_m',10)<.45 and len(h)>=3
  if d['name']=='lower_apron_candidate':selected=selected and tr['fraction_within_.35m']>.68
+ if d['name'] in ('upper_front_subcell','upper_front_core'):selected=selected and ho.get('p90_abs_m',10)<.85
  d.update({'plane_abs_m_coefficients':w.tolist(),'slope_fraction':float(np.linalg.norm(w[1:])),'train_2m':tr,'held_5m':ho,'held_flat_median_baseline':baseline,'selected_candidate':bool(selected),'limits':'Approximate plane from bare-earth samples, edge exclusions and robust fitting; retained physical stair count/grade separate.'});results.append(d)
  print(d['name'],len(p),len(h),'train median',round(tr['median_abs_m'],3),'held median',round(ho.get('median_abs_m',999),3),'slope',round(d['slope_fraction'],4),'selected',selected)
 res={'source':'IGN Licence Ouverte 2.0 derived plane candidates; OSM boundary separately identified ODbL','training':'2m grid within source/inferred polygon, 1.2m boundary clearance plus fitted stair footprint exclusion','validation':'separate previous 5m-grid coordinates; masks fixed by geometry','fit_rule':'deterministic robust 0.28m inlier fit, maximum 9% plane slope, exact upper camera anchor. Candidate if held-out median <0.45m, training median <.35m and >=3 held points. Inferred apron additionally requires >68% training coverage within .35m.','cells':results}
 p=ROOT/'proof/terrace_grade_candidates_cp4.json';p.write_text(json.dumps(res,indent=2)+'\n')
-assert len(results)==5
+assert len(results)==7
