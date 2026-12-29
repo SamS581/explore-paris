@@ -1,0 +1,12 @@
+# CP0025 integrated accepted-only actual gate
+
+**Disposition: optional experimental quality branch; main remains CP2.** The two localized corrections survive integration, but the translated normal-eye view still exhibits substantial faceted unsupported near-ground/basin geometry, distant simplified buildings and rough modeled vegetation. Not lifelike; no playable or full-navigation assertion.
+
+- Inputs: CP20 optional tested physical combination + CP21 surveyed paired-plan upper parapet + CP22 omission of erroneous synthetic green blobs. CP23 tiny floor patch and CP24 source tree registry excluded, as is rejected CP18.
+- Actual 640×360 raw Cycles, 10 samples, one thread, both independently saved: `trocadero_day_raw_cp25.png` (12.54 s, peak 763.23 MiB reported), `lower_a_translate2m_day_raw_cp25.png` (14.93 s, peak 557.52 MiB). Build and translated process exited 0.
+- Broad CP2 exactly fixed position/target/lens for matched comparison; now actual support clearance 1.956 m, not walking eye. CP25 continuous parapet and greater context detail visible, but parapet presently dark/rough and lower scenery simplified.
+- Translated lower view at 2m along same mapped connector, actual eye 1.6499996m above support, zero 24cm radius body probes hit. False suspended foliage removed; underlying missing/faceted physical surfaces remain plainly exposed. 417/418 ground support samples, max adjacent 0.2773m and no >0.30m changes; one unsupported sample means no claim of fully continuous walking physics.
+- Combined actual mean absolute RGB8 differences vs CP21 broad 0.00089 and CP22 translated 0.00440. Versus CP20 broad 3.84837 / translated 4.91784; broad vs CP2 23.94949. These are descriptive render differences only, not real-photo error.
+- Scene 1,182,266 mesh vertices / 997,484 triangle-or-quad faces. Prior source/inference distinctions preserved, all exact component SHAs in `quality_combination_cp25.json` and `scene_audit_cp25.json`.
+- Candidate and first proof: `a198cb212d82a1fa43c8b05ad9066bef41e2959d`. Second proof: `8425f4dec673531f44297e73db8e0b8f1b78de17`.
+- Next geometry priority: identify and source-validate the continuous lower terrace and cascade-basin vertical boundaries rather than smoothing unsupported areas or inventing foliage; mapped source tree registry remains separate. Actual interactive movement, broader scene and nighttime protected tower illumination not delivered.
