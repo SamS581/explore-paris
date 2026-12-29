@@ -1,0 +1,98 @@
+{
+  "basis": "ODbL map boundary segment geometry, not measured facade face or survey; only mapped interior axial rhythmic strip included",
+  "references": [
+    {
+      "file": "L\u2019escalier du Trocadero, Paris 2013.jpg",
+      "author": "Jean-Fran\u00e7ois Gornet",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27escalier_du_Trocadero,_Paris_2013.jpg",
+      "use": "visually observed tall rectangular glazing and plain stone jambs in separate viewpoint; no pixels reused"
+    },
+    {
+      "file": "Palais de Chaillot in July 2022.jpg",
+      "author": "DiscoA340",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_in_July_2022.jpg",
+      "use": "general wing appearance context; no pixels reused"
+    }
+  ],
+  "strips": [
+    {
+      "mapped_footprint": "relation/6826569:0",
+      "centers_and_straight_edge_lengths_m": [
+        [
+          -73.33103531219162,
+          3.910613762569739
+        ],
+        [
+          -67.98130506568062,
+          3.848766036017257
+        ],
+        [
+          -62.59958587151144,
+          4.115750235376287
+        ],
+        [
+          -57.2217774209433,
+          4.136725758374626
+        ],
+        [
+          -51.78753956270768,
+          4.130108957400501
+        ],
+        [
+          -46.31828926176115,
+          3.853738444679392
+        ],
+        [
+          -41.6472134048028,
+          3.0704397079246055
+        ]
+      ],
+      "median_pitch_m": 5.379763822368659,
+      "median_flat_span_m": 3.910613762569739,
+      "modeled_recess_width_m": 2.4636866704189355
+    },
+    {
+      "mapped_footprint": "relation/6826569:1",
+      "centers_and_straight_edge_lengths_m": [
+        [
+          -83.03600218245252,
+          3.446229824025094
+        ],
+        [
+          -78.16687739955142,
+          4.129721540249437
+        ],
+        [
+          -72.89472052611112,
+          4.009800493790155
+        ],
+        [
+          -67.56627074477987,
+          3.9740407647632434
+        ],
+        [
+          -62.22697598119385,
+          4.031401741330172
+        ],
+        [
+          -56.84202854230685,
+          4.081041533726396
+        ],
+        [
+          -51.45303386004226,
+          4.122438598693768
+        ],
+        [
+          -46.10000711892506,
+          4.009600977653523
+        ]
+      ],
+      "median_pitch_m": 5.339294763586018,
+      "median_flat_span_m": 4.0206011175601635,
+      "modeled_recess_width_m": 2.532978704062903
+    }
+  ],
+  "limits": "A projected prominent OSM footprint edge is not evidence of exact bay aperture width, roof detail, copyrighted ornament, or survey-grade step height."
+}

@@ -526,8 +526,8 @@ for name,edge,t,target_lens in [('stair_mid',5,.43,27),('lower_a',9,.28,27),('lo
  # leave frame, reflecting normal walking gaze rather than forced postcard.
  target=(0,0,53) if name!='stair_mid' else (connector[6][0],connector[6][1],z-1.2)
  cameras[name]=(xy,z,target,target_lens)
-# Additional reverse view of the palace from the same lower-a camera position.
-xy,z,_,lens=cameras['lower_a'];cameras['palace_reverse']=(xy,z,(-431,447,25),24)
+# Reverse view of the palace from the second, translated lower camera position.
+xy,z,_,lens=cameras['lower_b'];cameras['palace_reverse']=(xy,z,(-431,447,25),24)
 checks=[]
 for name,(xy,z,target,lens)in cameras.items():
  c=bpy.data.cameras.new(name);c.lens=lens;c.clip_end=3200;o=bpy.data.objects.new('AUDIT '+name,c);bpy.context.collection.objects.link(o);o.location=(*xy,z+1.65);o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler();checks.append({'name':name,'position_m':list(o.location),'target_m':target,'eye_height_m':1.65,'lens_mm':lens,'ground_basis':'direct IGN point sample' if name=='trocadero' else 'inferred bridge grade' if name=='bridge' else 'actual terrain or tread support ray'});

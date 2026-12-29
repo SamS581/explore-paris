@@ -12,7 +12,7 @@ Rebuild when the render slot is available:
 
 ```bash
 python src/terrace_cut_cp3.py
-blender -b -t 1 -P src/build_scene_cp3.py -- --render --camera trocadero --resolution 640 --samples 10 --render-additional lower_a,lower_b
+blender -b -t 1 -P src/build_scene_cp3.py -- --render --camera trocadero --resolution 640 --samples 10 --render-additional lower_a,palace_reverse
 ```
 
 ## Reference provenance additions
@@ -22,3 +22,5 @@ blender -b -t 1 -P src/build_scene_cp3.py -- --render --camera trocadero --resol
 - [Ville de Paris, Jardins du Trocadéro](https://www.paris.fr/lieux/jardins-du-trocadero-1789) describes retained mature tree-lined garden pathways. Existing OSM coordinates and known heights remain provenance for tree placement. Original procedural crown and branch geometry does not assert exact species, number of leaves or canopy extents.
 
 No actual result until static and render tests complete.
+
+The mapped inner-wing straight edge rhythm supports a more defensible geometry scale than CP2's generic window rows: seven east-wing segments and eight west-wing segments yield median center pitches of 5.380 m and 5.339 m. The median modeled recessed aperture widths are derived from the mapped flat spans (not surveyed apertures). Reproduce using `python src/verify_bay_spacing_cp3.py`; the source data and exact segment sample are in `proof/palace_bay_spacing_cp3.json`.
