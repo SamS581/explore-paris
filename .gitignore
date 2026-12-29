@@ -1,0 +1,6 @@
+paris.osm
+data/osm_extract_odbl.json
+proof/*.blend
+proof/*.blend1
+proof/*.log
+__pycache__/

@@ -1,0 +1,7 @@
+# Independent geographic source layers
+
+- `osm_extract_odbl.json.gz` (OpenStreetMap derived data, ODbL 1.0, © OpenStreetMap contributors): geometric footprints, roads/paths, tree points, park/fountain outlines and route. Raw acquisition: `https://api.openstreetmap.org/api/0.6/map?bbox=2.2820,48.8537,2.3010,48.8655`. `src/extract_osm.py` reads `paris.osm` at repository root, creates the UTF-8 derived JSON; `gzip.compress(...,mtime=0)` provides deterministic archive. Map original SHA is in derived data. Do not replace the pinned source snapshot silently. No contributor accounts or contact metadata included.
+- `terrain_ign_open.json`, `terrain_detail_ign_open.json`: IGN RGE ALTI point samples, Licence Ouverte 2.0, recorded public geographic coordinates and one-metre scene units. Generate the optional detail script only after extracting the pinned OSM route to plain JSON.
+- `ortho_ign_open.jpg`, `ortho_ign_meta.json`: unmodified open IGN WMS image, Licence Ouverte 2.0; exact query and checksum recorded. `src/acquire_ortho.py` demonstrates reproducible acquisition. Do not confuse aerial surface detail with ground level texture.
+
+The decimal-degree-to-metre coordinate transform uses WGS84 local tangent distances at the tower footprint midpoint (x east, y north, z above IGN tower base sample, 33.88m absolute). It is adequate for this bounded pilot, not a full city-scale projection or formal surveying tool.

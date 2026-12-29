@@ -1,0 +1,96 @@
+{
+  "type": "static scene geometry audit",
+  "camera_checks": [
+    {
+      "name": "trocadero",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.780000686645508
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "direct IGN point sample",
+      "terrain_ray_ground_m": 25.1300048828125,
+      "eye_clearance_above_terrain_m": 1.6499958038330078
+    },
+    {
+      "name": "bridge",
+      "position_m": [
+        -177.5675048828125,
+        172.92250061035156,
+        1.7699998617172241
+      ],
+      "target_m": [
+        0,
+        0,
+        116
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 22,
+      "ground_basis": "inferred bridge grade",
+      "terrain_ray_ground_m": -7.989990234375,
+      "eye_clearance_above_terrain_m": 9.759990096092224
+    },
+    {
+      "name": "tower_approach",
+      "position_m": [
+        -62.0,
+        58.0,
+        3.1405439376831055
+      ],
+      "target_m": [
+        0,
+        0,
+        135
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 17,
+      "ground_basis": "interpolated terrain",
+      "terrain_ray_ground_m": 1.5612030029296875,
+      "eye_clearance_above_terrain_m": 1.579340934753418
+    }
+  ],
+  "route_point_count": 59,
+  "route_length_m": 802.62,
+  "route_bridge_edges": 2,
+  "route_z_extent_m": [
+    -1.8055652095999974,
+    13.258979756799995
+  ],
+  "route_direct_bare_earth_samples": 59,
+  "tower_approx_height_m": 330.0,
+  "tower_nominal_base_m": 125,
+  "official_floor_heights_m": [
+    57,
+    115,
+    276
+  ],
+  "terrain_sample_count": 2530,
+  "local_terrain_detail_sample_count": 289,
+  "local_detail_step_m": 5,
+  "terrain_source_elevation_extent_m": [
+    26.34,
+    68.84
+  ],
+  "terrain_grid_step_m": 25,
+  "water_level_inferred_rel_m": -7.3900000000000015,
+  "building_count": 670,
+  "tree_points": 4278,
+  "mesh_objects": 17,
+  "tri_or_quad_faces": 183961,
+  "mesh_vertices": 207710,
+  "orthophoto_loaded": true,
+  "bridge_length_m_derived": 156.39378384385998,
+  "bridge_width_m_source": 35,
+  "notes": [
+    "All world geometry in metres, x east/y north/z above tower datum.",
+    "Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.",
+    "Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet."
+  ]
+}
