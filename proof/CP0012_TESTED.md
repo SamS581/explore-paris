@@ -1,0 +1,5 @@
+# CP0012 isolated native daylight — experimental component selected
+
+Exact CP10 geometry/material bindings, coherent crowns and fixed cameras retained. Native Nishita disc only, source approximate 2011 NOAA sun position 31.16° elevation / 262.48° bearing, strength .35, -0.70 EV, dust .65, ozone1.2. No artificial second light; no photo pixel transfer. Two actual fixed Cycles 640×360/10 samples, 1 thread, 10.88s/10.58s, peak586.88MB, clean exit. Static support 417/418, no >0.30m adjacent discontinuity.
+
+Actual fountain-side sky median [204,213,222]→[176,190,202], close surface [202,200,198]→[187,183,178]; lower sky [181,195,210]→[195,203,212], near surface [209,206,203]→[207,200,194]. These are matched display patch measures, not calibrated photo errors. Directional sunlight and tree shadows visibly stronger, no severe blue CP11 underexposure. Whole scene remains pale with terrain gaps and blocky trees. Adopt experimental native physical daylight component with CP10 adaptive source ground. CP0002 public selected main remains unchanged. Next exact source-mapped asphalt/grass PBR isolated against CP12; no new geometry or light direction.
