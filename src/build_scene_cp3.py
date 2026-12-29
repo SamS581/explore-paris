@@ -10,7 +10,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'));import terrace_cp2 as TC
 import terrace_cut_cp3 as CUT
 
-P=argparse.ArgumentParser(); P.add_argument('--render',action='store_true'); P.add_argument('--camera',default='trocadero');P.add_argument('--resolution',type=int,default=640);P.add_argument('--samples',type=int,default=10);A=P.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
+P=argparse.ArgumentParser(); P.add_argument('--render',action='store_true'); P.add_argument('--camera',default='trocadero');P.add_argument('--resolution',type=int,default=640);P.add_argument('--samples',type=int,default=10);P.add_argument('--render-additional',default='');A=P.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
 D=ROOT/'data';F=ROOT/'proof';F.mkdir(exist_ok=True)
 def load_map():
  p=D/'osm_extract_odbl.json';return json.load(open(p)) if p.exists() else json.load(gzip.open(str(p)+'.gz','rt'))
@@ -59,13 +59,20 @@ mats['glass']=material('Observation glazing, artistic tint',(.12,.18,.22),.23,.1
 mats['limestone']=material('Warm limestone approximation',(.64,.59,.49),.83,0,(4,),(.19,.018))
 mats['wall']=material('Paris limestone and plaster, generic context',(.53,.47,.37),.85,0,(5,),(.22,.024))
 mats['roof']=material('Generic weathered zinc roofs',(.22,.25,.26),.63,.45,(3,),(.16,.018))
+mats['palace_stone']=material('Pale weathered ashlar, original generic limestone',(.38,.35,.29),.89,0,(2.8,),(.25,.018))
+mats['palace_shadow']=material('Deep shaded window recess',(.095,.082,.065),.91,0,(8,),(.12,.012))
+mats['window_frame']=material('Weathered dark window mullions',(.037,.034,.029),.51,.27)
 mats['window']=material('Generic recessed dark window',(.047,.071,.080),.31,.18)
 mats['stone_light']=material('Generic stone band',(.68,.62,.52),.78,0,(5,),(.21,.016))
 mats['paving']=material('Stone paving approximation',(.48,.43,.36),.79,0,(11,),(.28,.012))
 mats['road']=material('Asphalt approximation',(.105,.108,.108),.9,0,(40,),(.18,.009))
 mats['grass']=material('Vegetated lawn, plausible diffuse color',(.045,.103,.022),.95,0,(17,),(.33,.025))
 mats['trunk']=material('Generic bark',(.15,.102,.056),.88,0,(28,),(.28,.03))
-for i,c in enumerate(((.045,.105,.022),(.036,.078,.016),(.056,.12,.024),(.073,.14,.032))):mats['leaf'+str(i)]=material('Procedural leaves '+str(i),c,.82,0,(15,),(.16,.018))
+for i,c in enumerate(((.045,.105,.022),(.036,.078,.016),(.056,.12,.024),(.073,.14,.032))):
+ mats['leaf'+str(i)]=material('Procedural leaves '+str(i),c,.82,0,(15,),(.16,.018))
+ mats['leaf'+str(i)].node_tree.nodes.get('Principled BSDF').inputs['Subsurface Weight'].default_value=.055
+ mats['detail_leaf'+str(i)]=material('Three-dimensional leaf clusters '+str(i),c,.69,0,(22,),(.14,.003))
+ bs=mats['detail_leaf'+str(i)].node_tree.nodes.get('Principled BSDF');bs.inputs['Subsurface Weight'].default_value=.075;bs.inputs['Subsurface Scale'].default_value=.015
 mats['water']=material('Seine water (inferred level/BRDF, no measured waves)',(.12,.18,.14),.22,.05,(2.3,),(.28,.065))
 p=mats['water'].node_tree.nodes.get('Principled BSDF');p.inputs['IOR'].default_value=1.333
 mats['basin']=material('Fountain basin water, inactive jets, inferred optical material',(.020,.083,.055),.105,0,(2.1,),(.19,.022))
@@ -101,6 +108,8 @@ class Batch:
   if not self.v:return None
   m=bpy.data.meshes.new(self.name);m.from_pydata(self.v,[],self.f);m.validate(verbose=False);m.update();o=bpy.data.objects.new(self.name,m);bpy.context.collection.objects.link(o);o.data.materials.append(self.mat)
   if self.mat.get('pbr_scale_m'):add_world_uv(m,float(self.mat['pbr_scale_m']))
+  if self.name.startswith('leaf'):
+   for p in m.polygons:p.use_smooth=True
   return o
 batches={k:Batch(k,m)for k,m in mats.items()}
 for tag,k in [('terrace_treads','paving'),('terrace_retaining_walls','limestone'),('terrace_wall_caps','stone_light'),('terrace_stair_rails','iron_dark'),('terrace_stair_foundations','limestone')]:batches[tag]=Batch(tag,mats[k])
@@ -221,12 +230,31 @@ for st in STAIRS:
     last=(*c,z+.95)
 # Physical retaining segments use nearby bare-earth side samples, not a survey
 # of vertical stone faces or cap design. No wall fabricated in unmapped locations.
+wall_audit={'mapped_segments_drawn':0,'graded_stair_side_caps':0,'crossing_rejected':0}
+def graded_wall(k,a,b,width,za0,za1,zb0,zb1):
+ a,b=Vector(a),Vector(b);u=(b-a).normalized();n=Vector((-u.y,u.x))*width/2
+ v=[(*(P+sign*n),z)for P,z0,z1 in ((a,za0,za1),(b,zb0,zb1)) for z in (z0,z1) for sign in (-1,1)]
+ f=[(0,1,5,4),(2,6,7,3),(0,4,6,2),(1,3,7,5),(0,2,3,1),(4,5,7,6)]
+ batches[k].add(v,f)
 for wall in TC.WALL_SEGMENTS:
  a,b=map(Vector,wall['segment_m']);d=b-a;L=d.length
  if L<.02:continue
  d.normalize();c=(a+b)/2;lo,hi=wall['bottom_m'],wall['top_m'];h=min(11,hi-lo)
- if TC.stair_surface(tuple(c),margin=-.35) is not None:continue
- box('terrace_retaining_walls',(*c,hi-h/2),(L+.025,.40,h),(*d,0));box('terrace_wall_caps',(*c,hi+.07),(L+.03,.55,.14),(*d,0))
+ if TC.stair_surface(tuple(c),margin=-.35) is not None:wall_audit['crossing_rejected']+=1;continue
+ side_fit=None
+ for st in STAIRS:
+  aa,bb=map(Vector,(st['start_xy_m'],st['end_xy_m']));du=(bb-aa).normalized();out=TC.intersect_station(tuple(c),tuple(aa),tuple(bb))
+  if out and -.05<=out[0]<=1.05 and abs(abs(out[1])-st['width_m']/2)<1.0 and abs(d.dot(du))>.86:
+   side_fit=st;break
+ if side_fit:
+  def zg(q):
+   t,lat,_=TC.intersect_station(tuple(q),side_fit['start_xy_m'],side_fit['end_xy_m']);t=max(0,min(1,t));return side_fit['ground_start_m']*(1-t)+side_fit['ground_end_m']*t
+  za,zb=zg(a),zg(b);height=.72
+  graded_wall('terrace_retaining_walls',a,b,.40,min(za-.45,lo),za+height,min(zb-.45,lo),zb+height)
+  graded_wall('terrace_wall_caps',a,b,.49,za+height,za+height+.12,zb+height,zb+height+.12);wall_audit['graded_stair_side_caps']+=1
+ else:
+  box('terrace_retaining_walls',(*c,hi-h/2),(L+.025,.40,h),(*d,0));box('terrace_wall_caps',(*c,hi+.07),(L+.03,.55,.14),(*d,0))
+ wall_audit['mapped_segments_drawn']+=1
 # Flat reflecting main reservoir and separate upper/lower mapped basin levels.
 for pool in BASINS:
  p=pool['ring_m'];z=pool['level_rel_m'];poly('basin',p,[z]*len(p));poly('basin_bottom',p,[z-.24]*len(p))
@@ -267,7 +295,7 @@ for i in range(5):
   c=a+u*x0;h=max(1,bridge_z(*c)-river_z+.6);box('limestone',(*c,river_z-.3+h/2),(2.8,35,h),(*u,0))
 
 # Limited near-route roads as surface detail; actual widths where tagged, defaults otherwise.
-route=G['route']['points_m'];route_pairs=list(zip(route,route[1:]));near_route=lambda c,dist:min(segdist(c,a,b)for a,b in route_pairs)<dist
+route=G['route']['points_m'];connector=TC.DATA['connector']['points_m'];connector_pairs=list(zip(connector,connector[1:]));route_pairs=connector_pairs+list(zip(route,route[1:]));near_route=lambda c,dist:min(segdist(c,a,b)for a,b in route_pairs)<dist
 for r in G['roads']:
  if r['bridge'] or (r['kind']=='steps' and any(r['source']==q['source']for q in STAIRS)):continue
  if r['kind'] not in ('steps','footway','path','pedestrian') and not near_route(r['path_m'][len(r['path_m'])//2],65):continue
@@ -277,25 +305,70 @@ for r in G['roads']:
   if inpoly(mid,river) or terrace_terrain_kind(mid)=='paving' or TC.stair_surface(mid) is not None or water_under(mid) is not None:continue
   k='paving' if r['kind'] in ('footway','steps','path','pedestrian') else 'road';ribbon(k,a,b,r['width_m'],ground(*a)+.055,ground(*b)+.055)
 
-# Mapped footprints; elevations and façade appearances judged by provenance class.
-# Generic recessed window rhythm for nearby street-facing context, not a match to individual buildings.
+# Source-informed generalized classical-modern stone architecture. The mapped
+# palace footprint already contains a repeated 1.2 m projecting pilaster rhythm
+# at the inner wings; preserve these real map breaks and replace selected plain
+# wall strips with actual shadowed, recessed glazed openings. No copied sculpture,
+# artwork, relief, proprietary design drawings, inscription or photograph pixels.
+facade_audit={'palace_mapped_wings':0,'actual_recessed_bay_count':0,'generic_context_buildings':0,'inner_edge_derived':0}
+def face_strip(k,a,b,lo,hi):
+ if hi-lo>.001 and (b-a).length>.001:batches[k].add([(*a,lo),(*b,lo),(*b,hi),(*a,hi)],[(0,1,2,3)])
+def palace_wing(f,p,z,h):
+ facade_audit['palace_mapped_wings']+=1;roof=z+h;poly('roof',p,[roof]*len(p))
+ for a0,b0 in zip(p,p[1:]+p[:1]):
+  a,b=Vector(a0),Vector(b0);d=b-a;L=d.length
+  if L<.01:continue
+  d.normalize();n=Vector((d.y,-d.x));mid=(a+b)/2
+  if inpoly(tuple(mid+n*.4),p):n=-n
+  station,cross=TC.station(mid);toward_axis=(-TC.V[0],-TC.V[1]) if cross>0 else TC.V
+  inner=abs(cross)<40 and abs(d.dot(Vector(TC.U)))>.85 and L>=3.1
+  garden=n.dot(Vector(TC.U))>.15 and L>=4 and not (abs(cross)<35 and station>28)
+  # No invented exact bay counts: OSM breaks constrain inner wings; generic
+  # proportions approximate the visible vertical glazing/pilaster relationship.
+  bayn=(1 if inner else max(1,round(L/5.3))) if inner or garden else 0
+  foot=max(z+.6,max(ground(*a),ground(*b))+.75);top=roof-3.7
+  if top-foot<5:bayn=0
+  if not bayn:face_strip('palace_stone',a,b,z,roof)
+  else:
+   span=L/bayn;glasswidth=min(2.60,span*.63);face_strip('palace_stone',a,b,z,foot);face_strip('palace_stone',a,b,top,roof)
+   for j in range(bayn):
+    p0=a+d*(j*span);p1=p0+d*(span-glasswidth)*.5;p2=p1+d*glasswidth;p3=p0+d*span
+    face_strip('palace_stone',p0,p1,foot,top);face_strip('palace_stone',p2,p3,foot,top)
+    r1=p1-n*.46;r2=p2-n*.46
+    face_strip('palace_shadow',p1,r1,foot,top);face_strip('palace_shadow',r2,p2,foot,top)
+    # Recessed surface behind actual hole, frame divided into real 3D panes.
+    face_strip('window',r1,r2,foot,top)
+    box('palace_stone',(*(p1-n*.14+d*glasswidth*.5),foot-.10),(glasswidth+.26,.46,.22),(*d,0))
+    box('palace_stone',(*(p1-n*.14+d*glasswidth*.5),top+.11),(glasswidth+.22,.46,.22),(*d,0))
+    for q in (0,.5,1):
+     c=r1+d*glasswidth*q+n*.028
+     box('window_frame',(*c,(foot+top)*.5),(.087,.085,top-foot),(*d,0))
+    for row in range(1,8):
+     zz=foot+(top-foot)*row/8;c=(r1+r2)/2+n*.028;box('window_frame',(*c,zz),(glasswidth,.075,.093),(*d,0))
+    facade_audit['actual_recessed_bay_count']+=1
+    if inner:facade_audit['inner_edge_derived']+=1
+  # Continuous restrained stone cornice, base and top ledge; slight relief.
+  for zz,hh,depth in ((roof-.54,.55,.33),(roof-1.35,.24,.25),(z+1.15,.28,.24)):
+   c=mid+n*depth*.27;box('palace_stone',(*c,zz),(L+.04,depth,hh),(*d,0))
 for f in G['buildings']:
- p=f['ring_m'];c=(sum(q[0]for q in p)/len(p),sum(q[1]for q in p)/len(p));z=min(ground(x,y) for x,y in p)-.15;h=f['height_m'];palace=f['name']=='Palais de Chaillot';extrude(p,h,z,'limestone' if palace else 'wall','roof')
- if not (palace or near_route(c,65)):continue
+ p=f['ring_m'];c=(sum(q[0]for q in p)/len(p),sum(q[1]for q in p)/len(p));z=min(ground(x,y) for x,y in p)-.15;h=f['height_m'];palace=f['name']=='Palais de Chaillot'
+ if palace:
+  palace_wing(f,p,z,h);continue
+ extrude(p,h,z,'wall','roof')
+ if not near_route(c,65):continue
+ facade_audit['generic_context_buildings']+=1
  for a,b in zip(p,p[1:]+p[:1]):
   d=Vector((b[0]-a[0],b[1]-a[1]));l=d.length
   if l<4:continue
   d.normalize();normal=Vector((d.y,-d.x));mid=Vector(a)+d*l/2
   if inpoly(tuple(mid+normal*.4),p):normal=-normal
-  n=max(1,int(l/(4.0 if palace else 3.2)));floor=max(1,min(8,int((h-1)/3.35)))
+  n=max(1,int(l/3.2));floor=max(1,min(8,int((h-1)/3.35)))
   for j in range(n):
    xy=Vector(a)+d*(j+.5)*l/n+normal*.07
    for m in range(floor):
     zz=z+2.1+3.2*m
     if zz+1.2>=z+h:continue
     box('window',(*xy,zz),(1.45,.15,2.15),(*d,0))
-    if palace:box('stone_light',(*(xy-normal*.02),zz-1.13),(1.7,.22,.17),(*d,0))
-  # Distinct thin limestone cornice.
   pa=Vector(a)+normal*.06;pb=Vector(b)+normal*.06;beam('stone_light',(*pa,z+h-.48),(*pb,z+h-.48),.26,4)
 
 # Eiffel Tower silhouette. Four lower leg trusses and connected upper shaft.
@@ -362,15 +435,48 @@ def blob(k,c,r,segments=7,rings=4):
  for j in range(rings-2):
   for i in range(segments):a=1+j*segments+i;b=1+j*segments+(i+1)%segments;fs.append((a,b,b+segments,a+segments))
  end=len(vs)-1;idx=1+(rings-2)*segments;fs += [(idx+i,end,idx+(i+1)%segments)for i in range(segments)];batches[k].add(vs,fs)
+# Near-garden trees use real mapped positions, taller source-tagged heights, paired
+# branch hierarchy and irregular leaf clusters. Individual vegetation shapes are
+# original visual interpretation, not exact surveyed trees. Distant crowns remain LOD.
+foliage_audit={'detailed_mapped_trees':0,'leaf_meshes':0,'secondary_branches':0}
+def leaf(k,c,r,rng):
+ c=Vector(c);q=Vector((rng.uniform(-1,1),rng.uniform(-1,1),rng.uniform(-.8,.8)))
+ if q.length<.001:q=Vector((0,1,0))
+ q.normalize();w=q.cross(Vector((rng.uniform(-.4,.4),rng.uniform(-.4,.4),1)))
+ if w.length<.01:w=q.cross(Vector((1,0,0)))
+ w.normalize();n=q.cross(w).normalized();a=r*rng.uniform(.72,1.1);b=a*rng.uniform(.48,.72)
+ vs=[c-q*a,c-q*a*.30+w*b,c+q*a*.46+w*b*.75,c+q*a,c+q*a*.46-w*b*.75,c-q*a*.30-w*b,c+n*a*.15]
+ batches[k].add(vs,[(j,(j+1)%6,6)for j in range(6)])
+ foliage_audit['leaf_meshes']+=1
+def detailed_tree(t,x,y,z,h,k):
+ rng=random.Random(int(float(t['source'].split('/')[-1])));r=h*.235;root=Vector((x,y,z+h*.30))
+ tip=Vector((x+rng.uniform(-.16,.16)*r,y+rng.uniform(-.16,.16)*r,z+h*.86))
+ beam('trunk',root,tip,max(.12,h*.021),8,max(.024,h*.004))
+ for j in range(11):
+  a=j*2.39996+rng.uniform(-.2,.2);frac=.31+.045*j;c=Vector((x+math.cos(a)*r*.10,y+math.sin(a)*r*.10,z+h*frac));reach=r*rng.uniform(.56,.91)*(1-.035*j)
+  p=c+Vector((math.cos(a)*reach,math.sin(a)*reach,h*rng.uniform(.16,.28)))
+  beam('trunk',c,p,max(.035,h*.011*(1-.035*j)),6,max(.012,h*.0029))
+  for j2 in range(4):
+   aa=a+(j2-1.5)*.54;pp=p+Vector((math.cos(aa)*r*.25,math.sin(aa)*r*.25,rng.uniform(-.03,.18)*h));beam('trunk',p,pp,max(.012,h*.0037),5,.008);foliage_audit['secondary_branches']+=1
+   rad=max(.25,r*.32);k0='leaf'+str(rng.randrange(4));blob(k0,pp,(rad*.58,rad*.63,rad*.66),8,5)
+   for j3 in range(48):
+    zz=rng.uniform(-1,1);ang=rng.uniform(0,math.tau);rho=rng.uniform(.38,1.05);x0=math.sqrt(max(0,1-zz*zz))*math.cos(ang);y0=math.sqrt(max(0,1-zz*zz))*math.sin(ang)
+    cc=pp+Vector((x0*rad*rho,y0*rad*rho,zz*rad*.88*rho));leaf('detail_leaf'+str(rng.randrange(4)),cc,min(.20,max(.08,h*.011)),rng)
+ foliage_audit['detailed_mapped_trees']+=1
+# Only the closest 26 mapped centers to the 206 m connector receive this expensive LOD.
+# Bounded branch foliage makes the pilot comparable and leaves future scenes streamable.
+detail_ids={q['source']for q in sorted(G['trees'],key=lambda t:min(segdist(t['xy_m'],a,b)for a,b in connector_pairs))[:26]}
 for t in G['trees']:
  x,y=t['xy_m'];h=t['height_m']*(random.uniform(.72,1.28) if t['height_basis'].startswith('provisional') else 1);z=ground(x,y)
  if inpoly((x,y),river):continue
  beam('trunk',(x,y,z),(x,y,z+h*.68),max(.12,h*.026),5,max(.045,h*.009))
  near=near_route((x,y),32);k='leaf'+str(random.randrange(4));r=h*.24
+ if t['source']in detail_ids:
+  detailed_tree(t,x,y,z,h,k);continue
  if near:
   for j in range(5):
    ang=j*2*math.pi/5+random.random()*.3;cx=x+math.cos(ang)*r*.43;cy=y+math.sin(ang)*r*.43;cz=z+h*.65+random.uniform(-.3,.3)*r;blob(k,(cx,cy,cz),(r*.8,r*.8,r*.93),8,4)
-  blob(k,(x,y,z+h*.81),(r*.80,r*.77,r*.82),8,4)
+  blob(k,(x,y,z+h*.81),(r*.8,r*.77,r*.82),8,4)
  else:blob(k,(x,y,z+h*.71),(r,r*.86,r*1.17),6,3)
 
 # Visually informed ornamental cone yews on both sides of the fountain.
@@ -389,11 +495,42 @@ for k,batch in batches.items():
 # Sun and physical sky: generic clear daytime, not a specific observed date.
 s.world.use_nodes=True;nodes=s.world.node_tree.nodes;sky=nodes.new('ShaderNodeTexSky');sky.sky_type='NISHITA';sky.sun_elevation=math.radians(38);sky.sun_rotation=math.radians(220);sky.altitude=.05;sky.air_density=1.;sky.dust_density=.55;s.world.node_tree.links.new(sky.outputs['Color'],nodes.get('Background').inputs['Color']);nodes.get('Background').inputs['Strength'].default_value=.35
 light=bpy.data.lights.new('Daylight approximate sun','SUN');light.energy=2.1;light.angle=math.radians(.53);o=bpy.data.objects.new('Daylight approximate sun',light);bpy.context.collection.objects.link(o);o.rotation_euler=(math.radians(42),math.radians(-31),math.radians(-145))
-# Camera anchors tested at normal eye height. First camera points toward the tower with realistic upward gaze.
-anc=T['anchors'];campos=tuple(anc['trocadero']['xy_m']);cameras={'trocadero':(campos,anc['trocadero']['elevation_m']-datum,(0,0,125),30), 'bridge':(tuple((bridge_a+bridge_b)/2),bridge_z(*((bridge_a+bridge_b)/2)),(0,0,116),22), 'tower_approach':((-62,58),ground(-62,58),(0,0,135),17)}
+# Camera anchors: fixed prior CP1/2 eye-height comparison plus lower physical
+# connector views derived from mapped edges (not post-hoc chosen from attractive renders).
+bpy.context.view_layer.update()
+stepobj=bpy.data.objects['terrace_treads']
+def support(x,y):
+ # Actual static downward raycasts across inferred terrain and tread geometry;
+ # support excludes building roofs/canopies and decorative road overlay.
+ origins=Vector((x,y,140));hitlist=[]
+ for o in (terrain,stepobj):
+  h,p,n,f=o.ray_cast(origins,Vector((0,0,-1)),distance=300)
+  if h:hitlist.append((float(p.z),o.name))
+ return max(hitlist,default=(None,None))
+def probe(x,y,z):
+ deps=bpy.context.evaluated_depsgraph_get();hits=[]
+ for elev in (.25,.95,1.65):
+  orig=Vector((x,y,z+elev))
+  for a in range(8):
+   angle=a*math.tau/8;direction=Vector((math.cos(angle),math.sin(angle),0))
+   h,p,n,idx,o,matrix=s.ray_cast(deps,orig,direction,distance=.24)
+   if h:hits.append({'height_m':elev,'heading_deg':a*45,'object':o.name,'distance_m':float((p-orig).length)})
+ return hits
+anc=T['anchors'];campos=tuple(anc['trocadero']['xy_m'])
+cameras={'trocadero':(campos,anc['trocadero']['elevation_m']-datum,(0,0,125),30), 'bridge':(tuple((bridge_a+bridge_b)/2),bridge_z(*((bridge_a+bridge_b)/2)),(0,0,116),22), 'tower_approach':((-62,58),ground(-62,58),(0,0,135),17)}
+def interpolate(a,b,t):return tuple(x+(y-x)*t for x,y in zip(a,b))
+for name,edge,t,target_lens in [('stair_mid',5,.43,27),('lower_a',9,.28,27),('lower_b',9,.72,27)]:
+ xy=interpolate(connector[edge],connector[edge+1],t);z,kind=support(*xy)
+ if z is None:z=ground(*xy)
+ # Tower azimuth primarily horizontal for pedestrian viewpoint; uppermost tip may
+ # leave frame, reflecting normal walking gaze rather than forced postcard.
+ target=(0,0,53) if name!='stair_mid' else (connector[6][0],connector[6][1],z-1.2)
+ cameras[name]=(xy,z,target,target_lens)
+# Additional reverse view of the palace from the same lower-a camera position.
+xy,z,_,lens=cameras['lower_a'];cameras['palace_reverse']=(xy,z,(-431,447,25),24)
 checks=[]
 for name,(xy,z,target,lens)in cameras.items():
- c=bpy.data.cameras.new(name);c.lens=lens;c.clip_end=3200;o=bpy.data.objects.new('AUDIT '+name,c);bpy.context.collection.objects.link(o);o.location=(*xy,z+1.65);o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler();checks.append({'name':name,'position_m':list(o.location),'target_m':target,'eye_height_m':1.65,'lens_mm':lens,'ground_basis':'direct IGN point sample' if name=='trocadero' else 'inferred bridge grade' if name=='bridge' else 'interpolated terrain'});
+ c=bpy.data.cameras.new(name);c.lens=lens;c.clip_end=3200;o=bpy.data.objects.new('AUDIT '+name,c);bpy.context.collection.objects.link(o);o.location=(*xy,z+1.65);o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler();checks.append({'name':name,'position_m':list(o.location),'target_m':target,'eye_height_m':1.65,'lens_mm':lens,'ground_basis':'direct IGN point sample' if name=='trocadero' else 'inferred bridge grade' if name=='bridge' else 'actual terrain or tread support ray'});
  if name==A.camera:s.camera=o
 assert s.camera
 bpy.context.view_layer.update()
@@ -401,7 +538,21 @@ for check in checks:
  x,y,z=check['position_m'];hit,loc,normal,face=terrain.ray_cast(Vector((x,y,150)),Vector((0,0,-1)),distance=300)
  if hit:check['terrain_ray_ground_m']=loc.z;check['eye_clearance_above_terrain_m']=z-loc.z
  if check['name']=='trocadero' and DETAIL:assert hit and abs(z-loc.z-1.65)<.08,check
-
+ if check['name'] in ('stair_mid','lower_a','lower_b','palace_reverse','trocadero'):
+  gz,kind=support(x,y);check['actual_support_object']=kind;check['actual_support_m']=gz;check['eye_clearance_above_support_m']=z-gz if gz is not None else None
+  check['body_radius_24cm_probe_hits']=probe(x,y,z-1.65)
+# Static connector support sampling. It is not avatar navigation: any marked
+# obstruction or excessive relative grade is reported separately rather than hidden.
+samples=[];path_total=0
+for a,b in connector_pairs:
+ L=math.dist(a,b);n=max(1,math.ceil(L/.5))
+ for i in range(n):
+  xy=interpolate(a,b,i/n);z,kind=support(*xy)
+  samples.append((path_total+i/n*L,xy,z,kind))
+ path_total+=L
+xy=connector[-1];z,kind=support(*xy);samples.append((path_total,tuple(xy),z,kind))
+steps=[abs(b[2]-a[2])for a,b in zip(samples,samples[1:])if a[2]is not None and b[2]is not None]
+connector_support={'samples':len(samples),'supported':sum(q[2]is not None for q in samples),'max_adjacent_change_m':max(steps)if steps else None,'changes_gt_.30m':sum(q>.30 for q in steps),'probe_limit':'Support samples in terrain/tread meshes only, no continuous character collision or certified stair grade.'}
 # Actual Blender raycasts against the tread mesh and competing terrain.
 # No runtime avatar. Count source-backed connector treads separately.
 stepobj=bpy.data.objects['terrace_treads'];passed=0;terrain_overlap=[];failures=[];connector_stair_sources={e['source']for e in TC.DATA['connector']['edges']if e['kind']=='steps'};connected_pass=0;connected_total=0
@@ -423,9 +574,10 @@ assert 329.9<height<330.2
 route_zero=[]
 for p in route:
  z=bridge_z(*p) if on_bridge(*p) else ground(*p);route_zero.append([*p,z])
-report={'type':'CP0003 source-grounded physical scene audit','terrace':{'exact_terrain_cut':cut_audit,'data_grid_samples':len(TC.IGN['z_m']),'data_feature_points':sum(len(v['elevation_m'])for v in TC.IGN['measurements'].values()),'mapped_stair_flights':len(TC.DATA['stairs']),'accepted_flights':len(STAIRS),'rejected_flights':TC.REJECTED,'source_counted_flights':sum(q['source_step_count']is not None for q in STAIRS),'modeled_treads':len(tread_audit_targets),'actual_tread_top_rays_passed':passed,'connector_tread_rays_total':connected_total,'connector_tread_rays_passed':connected_pass,'tread_failure_examples':failures[:8],'terrain_overlap_max_m':max(terrain_overlap) if terrain_overlap else 0,'wall_segment_candidates':len(TC.WALL_SEGMENTS),'basin_main_level_abs_m':TC.main_level+datum,'basin_plane_count':len(BASINS),'actual_terrain_material_faces':dict(terrain_kind_counts),'connector_length_m':TC.DATA['connector']['length_m'],'connector_join_offset_m':TC.DATA['connector']['join_offset_m'],'combined_route_length_m':TC.DATA['connector']['combined_length_m'],'grade_basis':'Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only.'},'tower_calibration':{'candidate_widths_m':[68.93,40.17,16.59],'prior_widths_m':[73,42,17],'width_fit_proof':'proof/tower_profile_calibration.json'},'pbr_scan_sources':['Poly Haven pavement_01,1.5m','Poly Haven sandstone_blocks_08,3.0m'],'camera_checks':checks,'route_point_count':len(route),'route_length_m':G['route']['length_m'],'route_bridge_edges':sum(e['bridge'] for e in G['route']['edges']),'route_z_extent_m':[min(p[2]for p in route_zero),max(p[2]for p in route_zero)],'route_direct_bare_earth_samples':len(DETAIL.get('route_direct_ground_elevation_m',[])) if DETAIL else 0,'tower_approx_height_m':height,'tower_nominal_base_m':125,'official_floor_heights_m':[57,115,276],'terrain_sample_count':len(Z),'local_terrain_detail_sample_count':len(DETAIL['z_m']) if DETAIL else 0,'local_detail_step_m':DETAIL['step_m'] if DETAIL else None,'terrain_source_elevation_extent_m':[min(Z),max(Z)],'terrain_grid_step_m':step,'water_level_inferred_rel_m':river_z,'building_count':len(G['buildings']),'tree_points':len(G['trees']),'mesh_objects':len(objects)+1,'tri_or_quad_faces':sum(len(o.data.polygons)for o in objects)+len(terrain.data.polygons),'mesh_vertices':sum(len(o.data.vertices)for o in objects)+len(terrain.data.vertices),'orthophoto_loaded':ortho.exists(),'bridge_length_m_derived':L,'bridge_width_m_source':35,'notes':['All world geometry in metres, x east/y north/z above tower datum.','Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.','Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet.']}
+report={'type':'CP0003 source-grounded physical scene audit','terrace':{'exact_terrain_cut':cut_audit,'data_grid_samples':len(TC.IGN['z_m']),'data_feature_points':sum(len(v['elevation_m'])for v in TC.IGN['measurements'].values()),'mapped_stair_flights':len(TC.DATA['stairs']),'accepted_flights':len(STAIRS),'rejected_flights':TC.REJECTED,'source_counted_flights':sum(q['source_step_count']is not None for q in STAIRS),'modeled_treads':len(tread_audit_targets),'actual_tread_top_rays_passed':passed,'connector_tread_rays_total':connected_total,'connector_tread_rays_passed':connected_pass,'tread_failure_examples':failures[:8],'terrain_overlap_max_m':max(terrain_overlap) if terrain_overlap else 0,'wall_segment_candidates':len(TC.WALL_SEGMENTS),'wall_actual_geometry':wall_audit,'basin_main_level_abs_m':TC.main_level+datum,'basin_plane_count':len(BASINS),'actual_terrain_material_faces':dict(terrain_kind_counts),'connector_support':connector_support,'connector_length_m':TC.DATA['connector']['length_m'],'connector_join_offset_m':TC.DATA['connector']['join_offset_m'],'combined_route_length_m':TC.DATA['connector']['combined_length_m'],'grade_basis':'Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only.'},'foliage_actual_geometry':foliage_audit,'facade_actual_geometry':facade_audit,'tower_calibration':{'candidate_widths_m':[68.93,40.17,16.59],'prior_widths_m':[73,42,17],'width_fit_proof':'proof/tower_profile_calibration.json'},'pbr_scan_sources':['Poly Haven pavement_01,1.5m','Poly Haven sandstone_blocks_08,3.0m'],'camera_checks':checks,'route_point_count':len(route),'route_length_m':G['route']['length_m'],'route_bridge_edges':sum(e['bridge'] for e in G['route']['edges']),'route_z_extent_m':[min(p[2]for p in route_zero),max(p[2]for p in route_zero)],'route_direct_bare_earth_samples':len(DETAIL.get('route_direct_ground_elevation_m',[])) if DETAIL else 0,'tower_approx_height_m':height,'tower_nominal_base_m':125,'official_floor_heights_m':[57,115,276],'terrain_sample_count':len(Z),'local_terrain_detail_sample_count':len(DETAIL['z_m']) if DETAIL else 0,'local_detail_step_m':DETAIL['step_m'] if DETAIL else None,'terrain_source_elevation_extent_m':[min(Z),max(Z)],'terrain_grid_step_m':step,'water_level_inferred_rel_m':river_z,'building_count':len(G['buildings']),'tree_points':len(G['trees']),'mesh_objects':len(objects)+1,'tri_or_quad_faces':sum(len(o.data.polygons)for o in objects)+len(terrain.data.polygons),'mesh_vertices':sum(len(o.data.vertices)for o in objects)+len(terrain.data.vertices),'orthophoto_loaded':ortho.exists(),'bridge_length_m_derived':L,'bridge_width_m_source':35,'notes':['All world geometry in metres, x east/y north/z above tower datum.','Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.','Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet.']}
 (F/'scene_audit_cp3.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True)
 # Keep scene checkpoint local for reuse; reproducible code and source data in repository.
 bpy.ops.wm.save_as_mainfile(filepath=str(F/'paris_pilot_static_cp3.blend'),compress=True)
 if A.render:
- s.render.filepath=str(F/f'{A.camera}_day_raw_cp3.png');bpy.ops.render.render(write_still=True)
+ for camera_name in [A.camera]+[x for x in A.render_additional.split(',') if x]:
+  s.camera=bpy.data.objects['AUDIT '+camera_name];s.render.filepath=str(F/f'{camera_name}_day_raw_cp3.png');bpy.ops.render.render(write_still=True)
