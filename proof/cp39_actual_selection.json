@@ -1,0 +1,40 @@
+{
+  "baseline_cp37": "9260971153c5ef4d4ba1b1b2492388d8b82d8164",
+  "baseline_cp34": "7d9b9c911b29ddab4989cebcbe3eaddb08ed0f63",
+  "views": [
+    {
+      "camera": "lower_a_translate2m",
+      "cp39_cp37_mean_abs_RGB8": 0.0430931712962963,
+      "cp39_cp37_pixels_gt5_fraction": 0.0010460069444444445,
+      "cp39_cp34_mean_abs_RGB8": 0.34845052083333333,
+      "cp39_cp34_pixels_gt5_fraction": 0.02245659722222222
+    },
+    {
+      "camera": "trocadero",
+      "cp39_cp37_mean_abs_RGB8": 1.4467592592592592e-06,
+      "cp39_cp37_pixels_gt5_fraction": 0.0,
+      "cp39_cp34_mean_abs_RGB8": 4.484953703703704e-05,
+      "cp39_cp34_pixels_gt5_fraction": 0.0
+    }
+  ],
+  "frozen_seam_roi": {
+    "pixels_originally_darkened_gt20": 114,
+    "actual_cp39_still_darkened_gt20": 0,
+    "actual_cp39_total_new_darkened_gt20_in_roi": 0,
+    "mean_luma_on_frozen_dark_mask_cp34_cp37_cp39": [
+      211.99707602339183,
+      136.33333333333334,
+      208.54678362573102
+    ]
+  },
+  "visual_selection": "Scoped CP37+39 upper east source-qualified smooth terrace accepted: matched translated dark clipping seam eliminated, no new broad-view distortion. CP36 independently accepted; combination still requires actual integration gate. Overall lifelike realism unmet, CP2 main unchanged.",
+  "actual_physical": {
+    "support_rays": 315,
+    "source_boundary_knots": 10,
+    "near_knot_max_residual_m": 8.058457660986562e-05,
+    "connector": 417,
+    "connector_total": 418,
+    "eye_clearance_m": 1.6499996185302734,
+    "body_probe_hits": 0
+  }
+}

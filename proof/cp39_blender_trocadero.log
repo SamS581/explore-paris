@@ -1,0 +1,137 @@
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp39.blend"
+Fra:1 Mem:130.21M (Peak 130.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_flank_apron_boundary_cp37
+Fra:1 Mem:130.26M (Peak 130.26M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_stair_foundations
+Fra:1 Mem:130.36M (Peak 130.36M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_stair_rails
+Fra:1 Mem:130.38M (Peak 130.38M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_wall_caps
+Fra:1 Mem:130.46M (Peak 130.46M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_retaining_walls
+Fra:1 Mem:130.63M (Peak 130.63M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_treads
+Fra:1 Mem:130.73M (Peak 130.73M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_roof_concrete
+Fra:1 Mem:130.76M (Peak 130.76M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_tile
+Fra:1 Mem:130.76M (Peak 130.76M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_slate
+Fra:1 Mem:130.82M (Peak 130.82M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_slate_zinc
+Fra:1 Mem:131.04M (Peak 131.04M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_concrete
+Fra:1 Mem:131.86M (Peak 131.86M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_brick
+Fra:1 Mem:132.07M (Peak 132.07M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_millstone
+Fra:1 Mem:132.36M (Peak 132.36M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_stone_brick
+Fra:1 Mem:135.12M (Peak 135.12M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_stone
+Fra:1 Mem:140.22M (Peak 140.22M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | nozzles
+Fra:1 Mem:140.27M (Peak 140.27M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | basin_bottom
+Fra:1 Mem:140.27M (Peak 140.27M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | basin
+Fra:1 Mem:140.56M (Peak 140.56M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | water
+Fra:1 Mem:140.57M (Peak 140.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_spray_cp34_2
+Fra:1 Mem:140.86M (Peak 140.86M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_spray_cp34_1
+Fra:1 Mem:141.14M (Peak 141.14M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_spray_cp34_0
+Fra:1 Mem:141.41M (Peak 141.41M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_bark_cp34
+Fra:1 Mem:144.54M (Peak 144.91M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_3
+Fra:1 Mem:146.29M (Peak 146.57M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_2
+Fra:1 Mem:147.98M (Peak 147.98M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_1
+Fra:1 Mem:149.69M (Peak 149.69M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_0
+Fra:1 Mem:151.42M (Peak 151.70M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_bark_cp31
+Fra:1 Mem:161.68M (Peak 162.87M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf3
+Fra:1 Mem:169.93M (Peak 171.17M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf3
+Fra:1 Mem:176.22M (Peak 176.22M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf2
+Fra:1 Mem:184.51M (Peak 185.77M) | Time:00:00.33 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf2
+Fra:1 Mem:190.68M (Peak 191.32M) | Time:00:00.36 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf1
+Fra:1 Mem:198.88M (Peak 200.12M) | Time:00:00.41 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf1
+Fra:1 Mem:206.77M (Peak 207.59M) | Time:00:00.45 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf0
+Fra:1 Mem:215.05M (Peak 216.30M) | Time:00:00.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf0
+Fra:1 Mem:221.14M (Peak 221.77M) | Time:00:00.52 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | trunk
+Fra:1 Mem:228.00M (Peak 228.00M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | road
+Fra:1 Mem:228.03M (Peak 228.03M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paving
+Fra:1 Mem:231.26M (Peak 231.26M) | Time:00:00.59 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | stone_light
+Fra:1 Mem:234.49M (Peak 234.87M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window
+Fra:1 Mem:238.12M (Peak 238.12M) | Time:00:00.62 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window_frame
+Fra:1 Mem:239.50M (Peak 239.50M) | Time:00:00.63 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | palace_shadow
+Fra:1 Mem:246.72M (Peak 248.04M) | Time:00:00.68 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | palace_stone
+Fra:1 Mem:248.48M (Peak 248.48M) | Time:00:00.68 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | roof
+Fra:1 Mem:249.23M (Peak 249.23M) | Time:00:00.69 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | wall
+Fra:1 Mem:252.60M (Peak 252.60M) | Time:00:00.71 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | limestone
+Fra:1 Mem:254.75M (Peak 254.75M) | Time:00:00.75 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | glass
+Fra:1 Mem:254.75M (Peak 254.75M) | Time:00:00.75 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | iron_dark
+Fra:1 Mem:255.14M (Peak 255.14M) | Time:00:00.75 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | iron
+Fra:1 Mem:256.94M (Peak 256.94M) | Time:00:00.75 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | IGN terrain, 25 m grid, ground datum at tower
+Fra:1 Mem:355.76M (Peak 402.91M) | Time:00:03.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:355.55M (Peak 402.91M) | Time:00:03.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading original_paulownia_spray_cp34_2.png
+Fra:1 Mem:356.46M (Peak 402.91M) | Time:00:03.21 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Images | Loading original_paulownia_spray_cp34_1.png
+Fra:1 Mem:357.35M (Peak 402.91M) | Time:00:03.22 | Mem:1.79M, Peak:1.79M | Scene, ViewLayer | Updating Images | Loading original_paulownia_spray_cp34_0.png
+Fra:1 Mem:358.24M (Peak 402.91M) | Time:00:03.22 | Mem:2.68M, Peak:2.68M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_3.png
+Fra:1 Mem:359.02M (Peak 402.91M) | Time:00:03.23 | Mem:3.45M, Peak:3.45M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_2.png
+Fra:1 Mem:359.79M (Peak 402.91M) | Time:00:03.23 | Mem:4.22M, Peak:4.22M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_1.png
+Fra:1 Mem:360.56M (Peak 402.91M) | Time:00:03.23 | Mem:5.00M, Peak:5.00M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_0.png
+Fra:1 Mem:361.34M (Peak 402.91M) | Time:00:03.24 | Mem:5.77M, Peak:5.77M | Scene, ViewLayer | Updating Images | Loading sandstone_blocks_08_rough_1k.jpg
+Fra:1 Mem:365.34M (Peak 402.91M) | Time:00:03.24 | Mem:9.77M, Peak:9.77M | Scene, ViewLayer | Updating Images | Loading sandstone_blocks_08_normal_1k.jpg
+Fra:1 Mem:369.34M (Peak 402.91M) | Time:00:03.26 | Mem:13.77M, Peak:13.77M | Scene, ViewLayer | Updating Images | Loading sandstone_blocks_08_diff_1k.jpg
+Fra:1 Mem:373.34M (Peak 402.91M) | Time:00:03.27 | Mem:17.77M, Peak:17.77M | Scene, ViewLayer | Updating Images | Loading asphalt_03_rough_1k.jpg
+Fra:1 Mem:377.34M (Peak 402.91M) | Time:00:03.29 | Mem:21.77M, Peak:21.77M | Scene, ViewLayer | Updating Images | Loading asphalt_03_normal_1k.jpg
+Fra:1 Mem:381.34M (Peak 402.91M) | Time:00:03.31 | Mem:25.77M, Peak:25.77M | Scene, ViewLayer | Updating Images | Loading asphalt_03_diff_1k.jpg
+Fra:1 Mem:385.34M (Peak 402.91M) | Time:00:03.33 | Mem:29.77M, Peak:29.77M | Scene, ViewLayer | Updating Images | Loading leafy_grass_rough_1k.jpg
+Fra:1 Mem:389.34M (Peak 402.91M) | Time:00:03.35 | Mem:33.77M, Peak:33.77M | Scene, ViewLayer | Updating Images | Loading leafy_grass_normal_1k.jpg
+Fra:1 Mem:393.34M (Peak 402.91M) | Time:00:03.37 | Mem:37.77M, Peak:37.77M | Scene, ViewLayer | Updating Images | Loading leafy_grass_diff_1k.jpg
+Fra:1 Mem:397.34M (Peak 405.35M) | Time:00:03.40 | Mem:41.77M, Peak:41.77M | Scene, ViewLayer | Updating Images | Loading pavement_01_rough_1k.jpg
+Fra:1 Mem:401.34M (Peak 409.35M) | Time:00:03.41 | Mem:45.77M, Peak:45.77M | Scene, ViewLayer | Updating Images | Loading pavement_01_normal_1k.jpg
+Fra:1 Mem:405.34M (Peak 413.35M) | Time:00:03.43 | Mem:49.77M, Peak:49.77M | Scene, ViewLayer | Updating Images | Loading pavement_01_diff_1k.jpg
+Fra:1 Mem:409.34M (Peak 417.35M) | Time:00:03.46 | Mem:53.77M, Peak:53.77M | Scene, ViewLayer | Updating Images | Loading ortho_ign_open.jpg
+Fra:1 Mem:418.02M (Peak 449.35M) | Time:00:03.57 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:418.02M (Peak 449.35M) | Time:00:03.57 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:418.02M (Peak 449.35M) | Time:00:03.57 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:418.02M (Peak 449.35M) | Time:00:03.57 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:418.26M (Peak 449.35M) | Time:00:03.57 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:418.26M (Peak 449.35M) | Time:00:03.57 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:418.26M (Peak 449.35M) | Time:00:03.57 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:418.26M (Peak 449.35M) | Time:00:03.57 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:418.26M (Peak 449.35M) | Time:00:03.57 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:418.26M (Peak 449.35M) | Time:00:03.57 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:418.27M (Peak 449.35M) | Time:00:03.57 | Mem:67.28M, Peak:67.28M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:418.27M (Peak 449.35M) | Time:00:03.57 | Mem:67.28M, Peak:67.28M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:418.27M (Peak 449.35M) | Time:00:03.57 | Mem:67.28M, Peak:67.28M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:418.27M (Peak 449.35M) | Time:00:03.57 | Mem:67.28M, Peak:67.28M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:441.36M (Peak 449.35M) | Time:00:03.68 | Mem:67.28M, Peak:67.28M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:519.26M (Peak 519.26M) | Time:00:03.98 | Mem:67.28M, Peak:67.28M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:03.99 | Mem:145.17M, Peak:145.17M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_2 15/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:03.99 | Mem:145.22M, Peak:145.22M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_2 15/15 | Building BVH 0%
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:03.99 | Mem:145.27M, Peak:145.31M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_1 14/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.00 | Mem:145.36M, Peak:145.41M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_0 13/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.00 | Mem:145.46M, Peak:145.50M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_3 12/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.01 | Mem:146.05M, Peak:146.33M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_2 11/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.01 | Mem:146.62M, Peak:146.89M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_1 10/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.02 | Mem:147.20M, Peak:147.47M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_0 9/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.04 | Mem:147.78M, Peak:148.06M | Scene, ViewLayer | Updating Geometry BVH detail_leaf3 8/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.07 | Mem:152.32M, Peak:154.21M | Scene, ViewLayer | Updating Geometry BVH leaf3 7/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.14 | Mem:156.72M, Peak:159.05M | Scene, ViewLayer | Updating Geometry BVH detail_leaf2 6/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.17 | Mem:161.28M, Peak:163.18M | Scene, ViewLayer | Updating Geometry BVH leaf2 5/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.22 | Mem:165.58M, Peak:167.86M | Scene, ViewLayer | Updating Geometry BVH detail_leaf1 4/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.24 | Mem:169.62M, Peak:169.62M | Scene, ViewLayer | Updating Geometry BVH detail_leaf1 4/15 | Building BVH 47%
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.27 | Mem:170.10M, Peak:171.98M | Scene, ViewLayer | Updating Geometry BVH leaf1 3/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.33 | Mem:175.65M, Peak:178.61M | Scene, ViewLayer | Updating Geometry BVH detail_leaf0 2/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.37 | Mem:180.21M, Peak:182.10M | Scene, ViewLayer | Updating Geometry BVH leaf0 1/15 | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.43 | Mem:184.45M, Peak:186.71M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.43 | Mem:184.45M, Peak:186.71M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.64 | Mem:213.99M, Peak:213.99M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:04.89 | Mem:251.99M, Peak:251.99M | Scene, ViewLayer | Updating Scene BVH | Building BVH 69%
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:05.03 | Mem:242.46M, Peak:269.99M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:519.25M (Peak 519.26M) | Time:00:05.03 | Mem:242.46M, Peak:269.99M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:591.44M (Peak 591.44M) | Time:00:05.22 | Mem:242.46M, Peak:269.99M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:591.44M (Peak 591.44M) | Time:00:05.22 | Mem:314.65M, Peak:314.65M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:591.44M (Peak 591.44M) | Time:00:05.22 | Mem:314.65M, Peak:314.65M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:591.44M (Peak 591.44M) | Time:00:05.22 | Mem:314.65M, Peak:314.65M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:591.44M (Peak 591.44M) | Time:00:05.22 | Mem:314.65M, Peak:314.65M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:592.44M (Peak 592.44M) | Time:00:05.61 | Mem:315.65M, Peak:315.65M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:592.44M (Peak 592.44M) | Time:00:05.61 | Mem:315.65M, Peak:315.65M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:592.44M (Peak 592.44M) | Time:00:05.61 | Mem:315.73M, Peak:315.73M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:592.44M (Peak 592.44M) | Time:00:05.61 | Mem:315.73M, Peak:315.73M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:593.44M (Peak 597.94M) | Time:00:05.65 | Mem:316.75M, Peak:319.24M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:593.44M (Peak 597.94M) | Time:00:05.65 | Mem:316.75M, Peak:319.24M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:593.44M (Peak 597.94M) | Time:00:05.65 | Mem:316.75M, Peak:319.24M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:593.45M (Peak 597.94M) | Time:00:05.65 | Mem:316.66M, Peak:319.24M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:593.45M (Peak 597.94M) | Time:00:05.65 | Mem:316.75M, Peak:319.24M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:593.45M (Peak 597.94M) | Time:00:05.65 | Mem:316.75M, Peak:319.24M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:593.45M (Peak 597.94M) | Time:00:05.65 | Mem:316.75M, Peak:319.24M | Scene, ViewLayer | Sample 0/10
+Fra:1 Mem:601.36M (Peak 601.36M) | Time:00:06.77 | Remaining:00:10.08 | Mem:324.66M, Peak:324.66M | Scene, ViewLayer | Sample 1/10
+Fra:1 Mem:604.88M (Peak 611.91M) | Time:00:14.19 | Mem:324.66M, Peak:324.66M | Scene, ViewLayer | Sample 10/10
+Fra:1 Mem:604.88M (Peak 611.91M) | Time:00:14.20 | Mem:324.66M, Peak:324.66M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/trocadero_day_raw_cp39.png'
+Time: 00:14.50 (Saving: 00:00.25)
+
+
+Blender quit
