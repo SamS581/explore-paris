@@ -1,0 +1,18 @@
+{
+  "cp34_baseline": "7d9b9c911b29ddab4989cebcbe3eaddb08ed0f63",
+  "matched_translated_raw": "lower_a_translate2m_day_raw_cp35.png",
+  "mean_abs_rgb8_change": 0.09823061342592593,
+  "changed_pixel_fraction_gt_5rgb8": 0.0034852430555555557,
+  "dedicated_reverse": "cascade_reverse_cp35_day_raw_cp35.png",
+  "reverse_comparison": "New singular diagnostic, no matched baseline rendered; not a photo holdout.",
+  "visual_decision": "Unselected scene. Historical upper basin structures qualify source and direct mesh checks but translated view retains severe near apron tears and reverse is still fragmented; no promotion. CP34 remains scoped optional.",
+  "physical_gate": {
+    "fascia": 21,
+    "coping": 7,
+    "water": 3,
+    "connector": 417,
+    "connector_total": 418,
+    "reverse_eye_clearance_m": 1.6499996185302734,
+    "reverse_body_probe_hits": 0
+  }
+}
