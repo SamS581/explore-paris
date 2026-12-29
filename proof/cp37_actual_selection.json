@@ -1,0 +1,30 @@
+{
+  "base": "7d9b9c911b29ddab4989cebcbe3eaddb08ed0f63",
+  "views": [
+    {
+      "camera": "lower_a_translate2m",
+      "baseline": "lower_a_translate2m_day_raw_cp34.png",
+      "candidate": "lower_a_translate2m_day_raw_cp37.png",
+      "mean_abs_rgb8_change": 0.38590422453703704,
+      "changed_pixel_fraction_gt_5": 0.02290798611111111,
+      "comparison": "Matched actual render, not held photo-error metric."
+    },
+    {
+      "camera": "trocadero",
+      "baseline": "trocadero_day_raw_cp34.png",
+      "candidate": "trocadero_day_raw_cp37.png",
+      "mean_abs_rgb8_change": 4.340277777777778e-05,
+      "changed_pixel_fraction_gt_5": 0.0,
+      "comparison": "Matched actual render, not held photo-error metric."
+    }
+  ],
+  "selection": "Unselected. Upper left source-supported platform is smoother but new thin dark line visible near translated x108\u2013168 y302; determine true boundary vs cut/seam before selecting. Broad actual essentially unchanged. CP36 accepted independent; CP38 combination withheld.",
+  "physical": {
+    "restored_support_and_paving_rays": 315,
+    "max_model_height_interpolation_error_m": 5.5224587510949164e-05,
+    "connector_supported": 417,
+    "connector_samples": 418,
+    "eye_clearance_m": 1.6499996185302734,
+    "body_radius_24cm_hits": 0
+  }
+}
