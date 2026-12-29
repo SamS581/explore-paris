@@ -5,7 +5,7 @@ from mathutils import Vector
 def draw_tree(rec,points,z,batches,beam):
  x,y=rec['osm_xy_m'];root=Vector((x,y,z));up=Vector((0,0,1));rr=rec['source_trunk_radius_assumed_1.3m_m'];rng=random.Random(34000+rec['municipal_id'])
  lo,hi=np.array(rec['canopy_05_95_bounds_m']);lo-=.65;hi+=.65;hi[2]=min(hi[2],rec['source_top_world_m']+.20)
- audit={'wood_segments':0,'cards':0,'active_anchor_indices':[],'modeled_leaf_bounds_m':[None,None]}
+ audit={'wood_segments':0,'cards':0,'active_anchor_indices':[],'actual_card_centers_m':[],'inward_fallback_shifts_m':[],'modeled_leaf_bounds_m':[None,None]}
  bounds=[]
  def wood(a,b,r0,r1,sides=6):
   if (b-a).length<.03:return
@@ -42,7 +42,26 @@ def draw_tree(rec,points,z,batches,beam):
    if chosen is None:continue
    base=(chosen[0]+chosen[1])/2;wood(sec,base,rr*.035,.009,5)
    batches['paulownia_spray_cp34_'+str(rng.randrange(3))].add(chosen,[(0,1,2,3)])
-   audit['cards']+=1;made+=1;bounds.extend([list(v)for v in chosen])
+   audit['cards']+=1;made+=1;bounds.extend([list(v)for v in chosen]);audit['actual_card_centers_m'].append(list(pt))
+  if not made and np.all(p>=lo) and np.all(p<=hi):
+   # At measured boundary, fit an original spray parallel to the face with
+   # smallest physically necessary inward center translation (<=.35m).
+   # Envelope and original active-anchor gate remain unchanged. This is a
+   # bounded modeled location variation, not new observed source evidence.
+   axes=[Vector((1,0,0)),Vector((0,1,0)),Vector((0,0,1))]
+   for scale in (.65,.48):
+    candidates=[]
+    for u,v0 in ((0,1),(0,2),(1,2)):
+     du=axes[u]*1.25*scale/2;dv=axes[v0]*1.4*scale/2;margin=np.abs(np.array(du))+np.abs(np.array(dv))
+     if np.any(hi-lo<2*margin):continue
+     center=np.clip(p,lo+margin,hi-margin);shift=float(np.linalg.norm(center-p))
+     if shift<=.35:candidates.append((shift,Vector(center),du,dv))
+    if not candidates:continue
+    shift,c0,du,dv=min(candidates,key=lambda a:a[0]);chosen=[c0-du-dv,c0-du+dv,c0+du+dv,c0+du-dv]
+    if not (np.all(np.array(chosen)>=lo-1e-5)and np.all(np.array(chosen)<=hi+1e-5)):continue
+    base=(chosen[0]+chosen[1])/2;wood(sec,base,rr*.035,.009,5)
+    batches['paulownia_spray_cp34_'+str(rng.randrange(3))].add(chosen,[(0,1,2,3)])
+    audit['cards']+=1;made+=1;bounds.extend([list(v)for v in chosen]);audit['actual_card_centers_m'].append(list(c0));audit['inward_fallback_shifts_m'].append(shift);break
   if made:audit['active_anchor_indices'].append(j)
  assert len(audit['active_anchor_indices'])>=.90*len(P),(rec['municipal_id'],len(audit['active_anchor_indices']),len(P))
  B=np.array(bounds);audit['modeled_leaf_bounds_m']=[B.min(0).tolist(),B.max(0).tolist()];assert np.all(B>=lo-1e-5)and np.all(B<=hi+1e-5)

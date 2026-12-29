@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/build_scene_cp34.py", line 685, in <module>
+    a=q['source_anchor_start'];pa_audit['actual_replacements'].append(PAUL.draw_tree(q,PAX[a:a+q['source_anchor_count']],float(loc.z),batches,beam))
+                                                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/measured_paulownia_geometry_cp34.py", line 47, in draw_tree
+    assert len(audit['active_anchor_indices'])>=.90*len(P),(rec['municipal_id'],len(audit['active_anchor_indices']),len(P))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (108936, 462, 516)
+Blender 4.3.2
+
+Blender quit
