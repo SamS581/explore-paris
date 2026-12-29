@@ -1,0 +1,53 @@
+{
+  "method": "Normalize actual CC0 scan channel medians in linear RGB to prior CP12 nominal material color, retain scan spatial variation and PBR normals/roughness. NOT actual on-site calibrated reflectance; physically plausible generic prior.",
+  "materials": {
+    "grass": {
+      "scan": "leafy_grass",
+      "median_source_linear": [
+        0.3005437944157765,
+        0.2232279573168085,
+        0.09530746663096469
+      ],
+      "target_cp12_procedural_nominal_linear": [
+        0.045,
+        0.103,
+        0.022
+      ],
+      "multiplier": [
+        0.1497285947543018,
+        0.4614117390942248,
+        0.23083186215813611
+      ],
+      "computed_corrected_median_linear": [
+        0.04499999999999999,
+        0.103,
+        0.022
+      ],
+      "fraction_clipped": 0.0
+    },
+    "garden_asphalt": {
+      "scan": "asphalt_03",
+      "median_source_linear": [
+        0.0822827071298148,
+        0.05612849004960009,
+        0.03954623527673283
+      ],
+      "target_cp12_procedural_nominal_linear": [
+        0.105,
+        0.108,
+        0.108
+      ],
+      "multiplier": [
+        1.2760883016931475,
+        1.924156518455452,
+        2.730980566019699
+      ],
+      "computed_corrected_median_linear": [
+        0.105,
+        0.108,
+        0.10800000000000001
+      ],
+      "fraction_clipped": 1.239776611328125e-05
+    }
+  }
+}
