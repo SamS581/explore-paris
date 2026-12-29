@@ -1,0 +1,324 @@
+{
+  "solar_equations": "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF",
+  "sources": {
+    "forward_train": {
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_from_trocadero.jpg",
+      "author": "NonOmnisMoriar",
+      "license": "CC BY-SA 3.0",
+      "sha256": "e41df8a29ccf84dfd426e70916b4f86c11d822e8b82094d45abea77b22de9d48",
+      "source_wh": [
+        4038,
+        2596
+      ],
+      "preview_wh": [
+        1200,
+        771
+      ],
+      "assumed_utc_from_exif_local_cest": "2011-07-31T16:11:00Z",
+      "solar": {
+        "elevation_deg": 31.162924700965466,
+        "azimuth_clockwise_north_deg": 262.4842408114586,
+        "scene_vector_toward_sun_east_north_up": [
+          -0.848347910346676,
+          -0.1119245119843982,
+          0.5174734066862591
+        ],
+        "nishita_rotation_rad_east_counterclockwise": 3.2727673972168576
+      },
+      "display_palette": {
+        "sky_hi": {
+          "preview_xyxy": [
+            110,
+            60,
+            290,
+            145
+          ],
+          "median_display_rgb": [
+            68.0,
+            131.0,
+            215.0
+          ],
+          "mean_rgb_quantile25_75": [
+            134.0,
+            143.33333333333334
+          ]
+        },
+        "sky_right": {
+          "preview_xyxy": [
+            900,
+            80,
+            1090,
+            180
+          ],
+          "median_display_rgb": [
+            86.0,
+            154.0,
+            228.0
+          ],
+          "mean_rgb_quantile25_75": [
+            152.0,
+            160.0
+          ]
+        },
+        "sky_low": {
+          "preview_xyxy": [
+            810,
+            410,
+            950,
+            465
+          ],
+          "median_display_rgb": [
+            174.0,
+            200.0,
+            207.0
+          ],
+          "mean_rgb_quantile25_75": [
+            192.0,
+            195.0
+          ]
+        },
+        "left_grass": {
+          "preview_xyxy": [
+            365,
+            630,
+            480,
+            674
+          ],
+          "median_display_rgb": [
+            92.0,
+            92.0,
+            38.0
+          ],
+          "mean_rgb_quantile25_75": [
+            59.666666666666664,
+            95.66666666666667
+          ]
+        },
+        "right_grass": {
+          "preview_xyxy": [
+            735,
+            630,
+            830,
+            669
+          ],
+          "median_display_rgb": [
+            46.0,
+            51.0,
+            25.0
+          ],
+          "mean_rgb_quantile25_75": [
+            31.0,
+            67.33333333333333
+          ]
+        },
+        "left_path": {
+          "preview_xyxy": [
+            23,
+            695,
+            113,
+            735
+          ],
+          "median_display_rgb": [
+            121.0,
+            85.0,
+            66.0
+          ],
+          "mean_rgb_quantile25_75": [
+            85.0,
+            95.66666666666667
+          ]
+        },
+        "right_path": {
+          "preview_xyxy": [
+            1000,
+            685,
+            1100,
+            720
+          ],
+          "median_display_rgb": [
+            94.0,
+            65.0,
+            49.0
+          ],
+          "mean_rgb_quantile25_75": [
+            38.333333333333336,
+            78.0
+          ]
+        },
+        "stone_trim": {
+          "preview_xyxy": [
+            48,
+            654,
+            118,
+            671
+          ],
+          "median_display_rgb": [
+            217.5,
+            189.0,
+            140.0
+          ],
+          "mean_rgb_quantile25_75": [
+            118.08333333333333,
+            199.66666666666666
+          ]
+        },
+        "tower_leg": {
+          "preview_xyxy": [
+            540,
+            477,
+            560,
+            510
+          ],
+          "median_display_rgb": [
+            105.0,
+            75.0,
+            50.0
+          ],
+          "mean_rgb_quantile25_75": [
+            40.916666666666664,
+            111.41666666666666
+          ]
+        }
+      }
+    },
+    "reverse_reserved": {
+      "source_page": "https://commons.wikimedia.org/wiki/File:56404-Paris_-_37214785651.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "sha256": "4f002e90075757bcc70b312638083f0c4161e7bd053cce8dcc54a06bbfd18e79",
+      "source_wh": [
+        3000,
+        2003
+      ],
+      "preview_wh": [
+        1200,
+        801
+      ],
+      "assumed_utc_from_exif_local_cest": "2017-05-26T14:13:51Z",
+      "solar": {
+        "elevation_deg": 49.74108122513386,
+        "azimuth_clockwise_north_deg": 239.42192614366485,
+        "scene_vector_toward_sun_east_north_up": [
+          -0.5563741672138216,
+          -0.3287514476008686,
+          0.7631318835938253
+        ],
+        "nishita_rotation_rad_east_counterclockwise": 3.675280721300841
+      },
+      "display_palette": {
+        "sky_hi": {
+          "preview_xyxy": [
+            100,
+            60,
+            280,
+            130
+          ],
+          "median_display_rgb": [
+            164.0,
+            199.0,
+            236.0
+          ],
+          "mean_rgb_quantile25_75": [
+            198.0,
+            201.0
+          ]
+        },
+        "sky_right": {
+          "preview_xyxy": [
+            910,
+            40,
+            1000,
+            100
+          ],
+          "median_display_rgb": [
+            119.0,
+            171.0,
+            221.0
+          ],
+          "mean_rgb_quantile25_75": [
+            168.66666666666666,
+            171.66666666666666
+          ]
+        },
+        "grass": {
+          "preview_xyxy": [
+            40,
+            635,
+            175,
+            710
+          ],
+          "median_display_rgb": [
+            121.0,
+            138.0,
+            78.0
+          ],
+          "mean_rgb_quantile25_75": [
+            101.66666666666667,
+            123.33333333333333
+          ]
+        },
+        "stone": {
+          "preview_xyxy": [
+            475,
+            405,
+            560,
+            440
+          ],
+          "median_display_rgb": [
+            130.0,
+            126.0,
+            130.0
+          ],
+          "mean_rgb_quantile25_75": [
+            119.66666666666667,
+            135.0
+          ]
+        },
+        "water": {
+          "preview_xyxy": [
+            760,
+            441,
+            815,
+            465
+          ],
+          "median_display_rgb": [
+            158.0,
+            190.0,
+            191.0
+          ],
+          "mean_rgb_quantile25_75": [
+            168.33333333333334,
+            184.33333333333334
+          ]
+        },
+        "pale_stone": {
+          "preview_xyxy": [
+            710,
+            305,
+            726,
+            342
+          ],
+          "median_display_rgb": [
+            122.0,
+            120.0,
+            121.0
+          ],
+          "mean_rgb_quantile25_75": [
+            114.66666666666667,
+            126.0
+          ]
+        }
+      }
+    }
+  },
+  "candidate": {
+    "sun_solar_source": "forward_train",
+    "exposure_stops": -1.35,
+    "sky_dust_density": 0.25,
+    "sky_air_density": 1.0,
+    "sky_strength": 0.35,
+    "direct_sun_energy": 2.1,
+    "rationale": "Existing source textures are midtone but raw scene overexposed/pale. Use physically aligned 2011 approximate afternoon sun vector and sky, reduce exposure in scene not postprocess, test distinct grass and garden asphalt PBR. Reserved reverse photo has different sun/time, used for qualitative corroboration only, not forced numeric fit."
+  },
+  "limitations": "Licensed photographs viewed/quantified internally, no image data in scene or repo. EXIF time may be wrong, 2011 file edited and auto white-balance/exposure, patch medians include source illumination and perspective; no physical reflectance, exact photo lighting or calibrated color-transfer claim."
+}

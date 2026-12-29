@@ -1,0 +1,36 @@
+{
+  "asset": "asphalt_03",
+  "author": "Charlotte Baglioni (photography); Dario Barresi (processing)",
+  "license": "CC0 1.0",
+  "asset_url": "https://polyhaven.com/a/asphalt_03",
+  "provider_license": "https://polyhaven.com/license",
+  "manifest_url": "https://api.polyhaven.com/files/asphalt_03",
+  "scale_m": 2.0,
+  "files": [
+    {
+      "path": "asphalt_03_diff_1k.jpg",
+      "role": "diff",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_diff_1k.jpg",
+      "size": 788840,
+      "source_md5": "1dba74b167b3d8460717776b22ca42c5",
+      "sha256": "95ad02e2631c41cf9fdd6a37596cf75adb4fb8a8b6880567cc78ed1c41dc5681"
+    },
+    {
+      "path": "asphalt_03_normal_1k.jpg",
+      "role": "normal",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_nor_gl_1k.jpg",
+      "size": 974676,
+      "source_md5": "e24cfa2b2c30c16374424eecbebfc201",
+      "sha256": "978de8349ce2e9989325099a6fd1f5ea6b2826528e1264606a5c51296b1e2888"
+    },
+    {
+      "path": "asphalt_03_rough_1k.jpg",
+      "role": "rough",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_rough_1k.jpg",
+      "size": 590105,
+      "source_md5": "475b1ae5bce5abb88a73b14abc5eab5d",
+      "sha256": "069b6ea342aaad04fd1582f59c16fbbe5c7a6f0f3a87bc9d57648ed53336fb3a"
+    }
+  ],
+  "limits": "Generic scanned asphalt analogue; source actual Paris walkway color and aggregate are not directly measured by this asset. No provider sample render reused. Powered by Poly Haven."
+}
