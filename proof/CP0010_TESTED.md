@@ -1,0 +1,7 @@
+# CP0010 isolated adaptive ground — selected component, not complete scene
+
+Actual CP8 scene and coherent crown code/lighting/source materials restored unchanged. Only the 399 spatially validated CP9 extra ground triangles (391.36m²) added. CP9 fragmented foliage rejected; keep measured canopy research but omit its visual variant.
+
+Two fixed real Blender Cycles 640×360/10sample one-thread views completed 12.30/12.40s clean exit, peak586.90MB. Connector static support remains 417/418 with no >0.30m change. Source-measured camera eyes remain1.65m. Original vegetation counts exactly retained, 17 municipal trees/15 qualified canopy envelopes/3483 unassigned source voxels.
+
+Actual fountain-side forward image visibly closes the preidentified near foreground hole. The local y286–320/x424–554 inspection region dark RGB-mean<110 pixels 30.12%→0%, exactly corroborating earlier mixed CP9 result with no floating foliage regression. Only 1.62% of fountain framing and 2.20% lower forward framing pixels changed; whole-view mean absolute RGB change0.00526/0.00217 is not photo accuracy. Sky and distant/near foliage remain visibly synthetic, sparse lateral/terrace gaps persist, material rendering overly pale. **Adopt adaptive ground component as the experimental progression baseline for CP11; do not select scene-wide main**. CP0002 remains the public selected build until quality substantially improves.
