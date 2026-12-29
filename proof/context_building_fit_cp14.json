@@ -1,0 +1,23 @@
+{
+  "source": "IGN BD TOPO Open Licence 2.0; OSM independent mapped footprint ODbL; floor and structural material declarations from anonymized cadastral fields",
+  "schema": "https://geoservices.ign.fr/sites/default/files/2025-01/DC_BDTOPO_3-4.pdf",
+  "material_code_reference": "https://datafoncier.cerema.fr/sites/datafoncier/files/inline-files/fiche_16_dmatgm.pdf",
+  "selected_context_buildings": 326,
+  "qualified_floor_count": 254,
+  "known_wall_material_count": 243,
+  "known_roof_material_count": 243,
+  "rejections": {
+    "independent_ground_disagreement": 50,
+    "ambiguous_multiple_piece": 77,
+    "weak_osm_coverage": 136,
+    "missing_or_low_precision_height": 14,
+    "explicit_height_disagreement": 3,
+    "invalid_polygon": 27
+  },
+  "source_ground_abs_difference_median_m": 1.143662067200001,
+  "explicit_osm_height_comparisons": 6,
+  "explicit_osm_eave_vs_height_median_abs_m": 3.599999999999998,
+  "local_independent_lidar_roof_comparisons": 0,
+  "local_lidar_low_quantile_vs_eave_median_abs_m": null,
+  "limits": "No roof apex data in selected matched records; preserve measured eave rather than invent mansard ridge. No source proves exact windows or exterior stone finishing. Material declarations are structural, not albedo. Local lidar roof q05 differs in semantics from eave, approximate cross-source corroboration only."
+}
