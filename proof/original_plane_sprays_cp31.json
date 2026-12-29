@@ -1,0 +1,54 @@
+{
+  "original_art": "Procedural geometry/modeled leaf forms only, generated specifically for this project; botanical morphology reference RHS London plane maple-like palmately lobed leaves to 20cm and Kew characteristic mottled bark.",
+  "assets": [
+    {
+      "path": "original_plane_spray_cp31_0.png",
+      "sha256": "f565e121f7b1f003ee602672efa704656328ee2552d1e6db0c42fee45736db5e",
+      "card_extent_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaf_count": 130,
+      "opac_fraction": 0.289718473800505,
+      "leaf_width_min_m": 0.12016312917840634,
+      "leaf_width_max_m": 0.1997737572548889
+    },
+    {
+      "path": "original_plane_spray_cp31_1.png",
+      "sha256": "fe5f36ebdec079f271b02e8ebcc851c5c02477f9df3a40464b71ef670fe5ce33",
+      "card_extent_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaf_count": 129,
+      "opac_fraction": 0.2992868134469697,
+      "leaf_width_min_m": 0.12010610577757894,
+      "leaf_width_max_m": 0.1998201690107705
+    },
+    {
+      "path": "original_plane_spray_cp31_2.png",
+      "sha256": "9ca50cdccc6bc193841e0ae7936f5733fc384041c2e16e369def980bca2c6bff",
+      "card_extent_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaf_count": 127,
+      "opac_fraction": 0.29045829387626265,
+      "leaf_width_min_m": 0.12106774040168497,
+      "leaf_width_max_m": 0.19950803024718203
+    },
+    {
+      "path": "original_plane_spray_cp31_3.png",
+      "sha256": "74260bcd25555a23d26676d3c7e7b192940837a85c980fd98474b655177f48ad",
+      "card_extent_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaf_count": 126,
+      "opac_fraction": 0.29723504577020204,
+      "leaf_width_min_m": 0.12003430008728275,
+      "leaf_width_max_m": 0.1992839512290489
+    }
+  ],
+  "limits": "Mid-distance layered transparent leaf spray approximation. No photographic leaf scan, no actual individual tree morphology."
+}

@@ -1,0 +1,1413 @@
+{
+  "municipal_catalog_source_modified": "2026-12-25T09:33:57+00:00",
+  "municipal_retrieval_date": "2026-12-29",
+  "municipal_unit_fields": "hauteurenm height m, circonferenceencm circumference cm; catalog modified date not individual measurement date",
+  "source_registry_commit": "dc1259b64ec000e2fb3054dab349acf26c7251f1",
+  "source_registry": "Municipal ODbL tree inventory + mutually matched OSM tree positions; additional IGN Licence Ouverte coarse aerial color support is a conservative contextual check, not a classifier or measured canopy.",
+  "botanical_references": [
+    "https://www.rhs.org.uk/plants/96764/platanus-%C3%97-hispanica/details",
+    "https://www.kew.org/plants/london-plane"
+  ],
+  "selected_tree_count": 23,
+  "rejected_tree_count": 9,
+  "records": [
+    {
+      "osm_id": "node/2165076889",
+      "municipal_id": 262929,
+      "osm_xy_m": [
+        -179.84,
+        355.72
+      ],
+      "municipal_xy_m": [
+        -178.5292689504954,
+        356.04317343215166
+      ],
+      "position_agreement_m": 1.3499840559740282,
+      "source_height_m": 33.0,
+      "source_circumference_cm": 215.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          4335.931246863512
+        ],
+        [
+          "lower_a_translate2m",
+          5374.333712907886
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 211.84368410395876,
+      "route_distance_m": 54.93609469192367,
+      "score": 5374.333712907886,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.6864864864864865,
+      "aerial_5m_rgb_median_not_albedo": [
+        68.0,
+        73.0,
+        63.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.384719119879881,
+      "modeled_trunk_radius_at_1.3m_m": 0.34218312764757497,
+      "inferred_crown_radius_m": 8.238620253416219
+    },
+    {
+      "osm_id": "node/2165076584",
+      "municipal_id": 263169,
+      "osm_xy_m": [
+        -329.46,
+        173.67
+      ],
+      "municipal_xy_m": [
+        -328.122747552245,
+        173.9970148877087
+      ],
+      "position_agreement_m": 1.37665640078045,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 185.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2982.790262153374
+        ],
+        [
+          "fountain_side",
+          4774.498498692329
+        ],
+        [
+          "lower_a_translate2m",
+          3386.811308652702
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 174.68177154589617,
+      "route_distance_m": 122.58622965080538,
+      "score": 4774.498498692329,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.9837837837837838,
+      "aerial_5m_rgb_median_not_albedo": [
+        76.0,
+        87.0,
+        70.0
+      ],
+      "nearest_other_osm_tree_distance_m": 4.959889111663691,
+      "modeled_trunk_radius_at_1.3m_m": 0.29443664472000636,
+      "inferred_crown_radius_m": 6.961500000000001
+    },
+    {
+      "osm_id": "node/2165076579",
+      "municipal_id": 263311,
+      "osm_xy_m": [
+        -333.79,
+        168.33
+      ],
+      "municipal_xy_m": [
+        -332.4322030240345,
+        168.73550752909412
+      ],
+      "position_agreement_m": 1.4170564505668575,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 220.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2966.4615285771297
+        ],
+        [
+          "fountain_side",
+          4513.783659958922
+        ],
+        [
+          "lower_a_translate2m",
+          3360.3820804651036
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 180.666913899762,
+      "route_distance_m": 129.11447401434125,
+      "score": 4513.783659958922,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Adulte",
+      "aerial_5m_green_fraction_diagnostic": 0.8918918918918919,
+      "aerial_5m_rgb_median_not_albedo": [
+        71.0,
+        80.0,
+        67.0
+      ],
+      "nearest_other_osm_tree_distance_m": 4.43301251972062,
+      "modeled_trunk_radius_at_1.3m_m": 0.3501408748021697,
+      "inferred_crown_radius_m": 6.961500000000001
+    },
+    {
+      "osm_id": "node/2165076876",
+      "municipal_id": 263073,
+      "osm_xy_m": [
+        -175.8,
+        352.16
+      ],
+      "municipal_xy_m": [
+        -174.46444106109547,
+        352.4750962532688
+      ],
+      "position_agreement_m": 1.3722256841029659,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 233.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          3411.062416832759
+        ],
+        [
+          "lower_a_translate2m",
+          4179.905988297613
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 216.50088876931184,
+      "route_distance_m": 54.76576394062264,
+      "score": 4179.905988297613,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.8756756756756757,
+      "aerial_5m_rgb_median_not_albedo": [
+        73.0,
+        79.0,
+        69.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.384719119879881,
+      "modeled_trunk_radius_at_1.3m_m": 0.3708310174041161,
+      "inferred_crown_radius_m": 7.489654775832926
+    },
+    {
+      "osm_id": "node/2165076865",
+      "municipal_id": 251377,
+      "osm_xy_m": [
+        -179.98,
+        346.93
+      ],
+      "municipal_xy_m": [
+        -178.64891513016008,
+        347.29984590907344
+      ],
+      "position_agreement_m": 1.3815111028055806,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 232.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          3390.1800128843365
+        ],
+        [
+          "lower_a_translate2m",
+          4142.478578039415
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 213.5429014717676,
+      "route_distance_m": 48.086962890163925,
+      "score": 4142.478578039415,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.6810810810810811,
+      "aerial_5m_rgb_median_not_albedo": [
+        76.0,
+        81.0,
+        72.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.570008976653457,
+      "modeled_trunk_radius_at_1.3m_m": 0.3692394679731972,
+      "inferred_crown_radius_m": 7.747376122072537
+    },
+    {
+      "osm_id": "node/2165076841",
+      "municipal_id": 262956,
+      "osm_xy_m": [
+        -184.02,
+        341.93
+      ],
+      "municipal_xy_m": [
+        -182.7091146194511,
+        342.32073450088524
+      ],
+      "position_agreement_m": 1.3678793554692212,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 227.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          3371.343926950753
+        ],
+        [
+          "lower_a_translate2m",
+          4108.556450500396
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 210.8326423111538,
+      "route_distance_m": 41.67659295095991,
+      "score": 4108.556450500396,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.7513513513513513,
+      "aerial_5m_rgb_median_not_albedo": [
+        74.0,
+        80.0,
+        73.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.45201797502538,
+      "modeled_trunk_radius_at_1.3m_m": 0.36128172081860244,
+      "inferred_crown_radius_m": 7.583261365262574
+    },
+    {
+      "osm_id": "node/2165076831",
+      "municipal_id": 262962,
+      "osm_xy_m": [
+        -187.84,
+        338.04
+      ],
+      "municipal_xy_m": [
+        -186.5192969317722,
+        338.3500063162392
+      ],
+      "position_agreement_m": 1.3565988760626784,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 237.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          3371.414261016257
+        ],
+        [
+          "lower_a_translate2m",
+          4103.825878160782
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 208.18618088278143,
+      "route_distance_m": 36.22545099788272,
+      "score": 4103.825878160782,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.7621621621621621,
+      "aerial_5m_rgb_median_not_albedo": [
+        73.0,
+        81.0,
+        72.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.26422833851268,
+      "modeled_trunk_radius_at_1.3m_m": 0.3771972151277919,
+      "inferred_crown_radius_m": 7.322063052658547
+    },
+    {
+      "osm_id": "node/2165076595",
+      "municipal_id": 263125,
+      "osm_xy_m": [
+        -309.13,
+        190.46
+      ],
+      "municipal_xy_m": [
+        -307.8181546762859,
+        190.79895374812617
+      ],
+      "position_agreement_m": 1.3549272293076247,
+      "source_height_m": 25.0,
+      "source_circumference_cm": 233.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2023.9348283383847
+        ],
+        [
+          "fountain_side",
+          3958.1100037828146
+        ],
+        [
+          "lower_a_translate2m",
+          2300.0364206850713
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 155.89382192408772,
+      "route_distance_m": 96.49569161366739,
+      "score": 3958.1100037828146,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.8972972972972973,
+      "aerial_5m_rgb_median_not_albedo": [
+        87.0,
+        99.0,
+        79.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.346073325348228,
+      "modeled_trunk_radius_at_1.3m_m": 0.3708310174041161,
+      "inferred_crown_radius_m": 6.196584990744537
+    },
+    {
+      "osm_id": "node/2165076824",
+      "municipal_id": 263236,
+      "osm_xy_m": [
+        -196.27,
+        336.03
+      ],
+      "municipal_xy_m": [
+        -194.95710901945196,
+        336.3520663492396
+      ],
+      "position_agreement_m": 1.3518170956593725,
+      "source_height_m": 28.0,
+      "source_circumference_cm": 194.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          3062.649874068608
+        ],
+        [
+          "lower_a_translate2m",
+          3757.775840515911
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 200.68918846869704,
+      "route_distance_m": 29.360941742389656,
+      "score": 3757.775840515911,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.8972972972972973,
+      "aerial_5m_rgb_median_not_albedo": [
+        75.0,
+        85.0,
+        72.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.450669683626014,
+      "modeled_trunk_radius_at_1.3m_m": 0.30876058959827696,
+      "inferred_crown_radius_m": 7.075960280198135
+    },
+    {
+      "osm_id": "node/2165076449",
+      "municipal_id": 263446,
+      "osm_xy_m": [
+        -345.89,
+        144.65
+      ],
+      "municipal_xy_m": [
+        -344.5432301070977,
+        145.03916393071933
+      ],
+      "position_agreement_m": 1.401869362458896,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 242.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2776.966072982212
+        ],
+        [
+          "fountain_side",
+          3549.487398345982
+        ],
+        [
+          "lower_a_translate2m",
+          3094.0279374613533
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 206.2483742854668,
+      "route_distance_m": 152.7709979020887,
+      "score": 3549.487398345982,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.7675675675675676,
+      "aerial_5m_rgb_median_not_albedo": [
+        70.0,
+        78.0,
+        71.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.0498019763154955,
+      "modeled_trunk_radius_at_1.3m_m": 0.3851549622823867,
+      "inferred_crown_radius_m": 7.023815476147917
+    },
+    {
+      "osm_id": "node/2165076909",
+      "municipal_id": 263055,
+      "osm_xy_m": [
+        -167.58,
+        361.95
+      ],
+      "municipal_xy_m": [
+        -166.21871776252001,
+        362.29240624146763
+      ],
+      "position_agreement_m": 1.4036849234335127,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 256.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          3441.819334515193
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 261.2000364961714,
+      "route_distance_m": 67.54018951705717,
+      "score": 3441.819334515193,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.9837837837837838,
+      "aerial_5m_rgb_median_not_albedo": [
+        78.0,
+        86.0,
+        70.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.583950214677786,
+      "modeled_trunk_radius_at_1.3m_m": 0.40743665431525206,
+      "inferred_crown_radius_m": 7.7667671167791035
+    },
+    {
+      "osm_id": "node/2165076390",
+      "municipal_id": 263165,
+      "osm_xy_m": [
+        -349.78,
+        139.64
+      ],
+      "municipal_xy_m": [
+        -348.41548079142876,
+        139.98960563556057
+      ],
+      "position_agreement_m": 1.4085938985298483,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 167.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2760.429593128191
+        ],
+        [
+          "fountain_side",
+          3390.749116419565
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 211.98780662880026,
+      "route_distance_m": 158.93180676000634,
+      "score": 3390.749116419565,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Adulte",
+      "aerial_5m_green_fraction_diagnostic": 0.43783783783783786,
+      "aerial_5m_rgb_median_not_albedo": [
+        74.0,
+        78.0,
+        69.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.241869895371325,
+      "modeled_trunk_radius_at_1.3m_m": 0.2657887549634652,
+      "inferred_crown_radius_m": 7.290964490834662
+    },
+    {
+      "osm_id": "node/2165076379",
+      "municipal_id": 263268,
+      "osm_xy_m": [
+        -357.34,
+        138.53
+      ],
+      "municipal_xy_m": [
+        -355.97817341275913,
+        138.92243067450818
+      ],
+      "position_agreement_m": 1.417241506593347,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 330.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2867.2977384441965
+        ],
+        [
+          "fountain_side",
+          3384.00758944697
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 214.88779666861572,
+      "route_distance_m": 165.57181795221067,
+      "score": 3384.00758944697,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.5945945945945946,
+      "aerial_5m_rgb_median_not_albedo": [
+        72.0,
+        77.0,
+        70.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.139902722814892,
+      "modeled_trunk_radius_at_1.3m_m": 0.5252113122032546,
+      "inferred_crown_radius_m": 7.149137423551622
+    },
+    {
+      "osm_id": "node/2165076585",
+      "municipal_id": 262986,
+      "osm_xy_m": [
+        -321.39,
+        175.01
+      ],
+      "municipal_xy_m": [
+        -320.05986879112334,
+        175.392696390802
+      ],
+      "position_agreement_m": 1.3840901561533285,
+      "source_height_m": 25.0,
+      "source_circumference_cm": 211.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          1989.3289076448132
+        ],
+        [
+          "fountain_side",
+          3330.112199475011
+        ],
+        [
+          "lower_a_translate2m",
+          2245.1098038617733
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 172.2689865021731,
+      "route_distance_m": 115.08653179238654,
+      "score": 3330.112199475011,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.2972972972972973,
+      "aerial_5m_rgb_median_not_albedo": [
+        76.0,
+        81.0,
+        72.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.437435057083452,
+      "modeled_trunk_radius_at_1.3m_m": 0.33581692992389917,
+      "inferred_crown_radius_m": 6.302481543437638
+    },
+    {
+      "osm_id": "node/2165076805",
+      "municipal_id": 263066,
+      "osm_xy_m": [
+        -196.35,
+        327.25
+      ],
+      "municipal_xy_m": [
+        -195.0140720950892,
+        327.6483046154786
+      ],
+      "position_agreement_m": 1.3940408651940166,
+      "source_height_m": 26.0,
+      "source_circumference_cm": 218.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2498.847157871212
+        ],
+        [
+          "lower_a_translate2m",
+          3023.76800373733
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 203.39944313202426,
+      "route_distance_m": 22.5714089059589,
+      "score": 3023.76800373733,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.372972972972973,
+      "aerial_5m_rgb_median_not_albedo": [
+        77.0,
+        83.0,
+        75.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.525332569176249,
+      "modeled_trunk_radius_at_1.3m_m": 0.34695777594033184,
+      "inferred_crown_radius_m": 6.660537260661551
+    },
+    {
+      "osm_id": "node/2165076575",
+      "municipal_id": 263019,
+      "osm_xy_m": [
+        -329.38,
+        165.0
+      ],
+      "municipal_xy_m": [
+        -328.054324404882,
+        165.38637931858716
+      ],
+      "position_agreement_m": 1.3808348059501463,
+      "source_height_m": 25.0,
+      "source_circumference_cm": 201.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          1967.921873056642
+        ],
+        [
+          "fountain_side",
+          3000.0000881575993
+        ],
+        [
+          "lower_a_translate2m",
+          2211.270605520043
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 183.23782862064786,
+      "route_distance_m": 127.35162346825422,
+      "score": 3000.0000881575993,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.43783783783783786,
+      "aerial_5m_rgb_median_not_albedo": [
+        74.0,
+        79.0,
+        70.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.526029315883178,
+      "modeled_trunk_radius_at_1.3m_m": 0.31990143561470963,
+      "inferred_crown_radius_m": 6.405170343410047
+    },
+    {
+      "osm_id": "node/2165076294",
+      "municipal_id": 263032,
+      "osm_xy_m": [
+        -370.77,
+        121.96
+      ],
+      "municipal_xy_m": [
+        -369.4689512593267,
+        122.30364847788917
+      ],
+      "position_agreement_m": 1.3456679018105286,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 259.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2931.6230627407185
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 234.51565825553925,
+      "route_distance_m": 186.36840638906583,
+      "score": 2931.6230627407185,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.8486486486486486,
+      "aerial_5m_rgb_median_not_albedo": [
+        68.0,
+        73.0,
+        64.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.264228338512664,
+      "modeled_trunk_radius_at_1.3m_m": 0.4122113026080089,
+      "inferred_crown_radius_m": 7.322063052658525
+    },
+    {
+      "osm_id": "node/2165076580",
+      "municipal_id": 263269,
+      "osm_xy_m": [
+        -325.42,
+        170.22
+      ],
+      "municipal_xy_m": [
+        -324.1199411670249,
+        170.53749592990562
+      ],
+      "position_agreement_m": 1.338266279446402,
+      "source_height_m": 24.0,
+      "source_circumference_cm": 206.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          1826.1133293734924
+        ],
+        [
+          "fountain_side",
+          2918.3381530208667
+        ],
+        [
+          "lower_a_translate2m",
+          2056.9835206843045
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 177.51410865284214,
+      "route_distance_m": 121.11163280213837,
+      "score": 2918.3381530208667,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.7081081081081081,
+      "aerial_5m_rgb_median_not_albedo": [
+        77.0,
+        83.0,
+        73.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.312635880615161,
+      "modeled_trunk_radius_at_1.3m_m": 0.32785918276930437,
+      "inferred_crown_radius_m": 5.91151483442996
+    },
+    {
+      "osm_id": "node/2165076278",
+      "municipal_id": 263120,
+      "osm_xy_m": [
+        -366.37,
+        119.07
+      ],
+      "municipal_xy_m": [
+        -365.0291570020993,
+        119.40817022935721
+      ],
+      "position_agreement_m": 1.382830086830233,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 225.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2840.942889600789
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 236.04458142500337,
+      "route_distance_m": 184.8264878203338,
+      "score": 2840.942889600789,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.7081081081081081,
+      "aerial_5m_rgb_median_not_albedo": [
+        69.0,
+        76.0,
+        68.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.264228338512664,
+      "modeled_trunk_radius_at_1.3m_m": 0.3580986219567645,
+      "inferred_crown_radius_m": 7.322063052658525
+    },
+    {
+      "osm_id": "node/2165076470",
+      "municipal_id": 264866,
+      "osm_xy_m": [
+        -341.93,
+        149.65
+      ],
+      "municipal_xy_m": [
+        -340.60884277564037,
+        149.9642600079348
+      ],
+      "position_agreement_m": 1.3580190588002945,
+      "source_height_m": 26.0,
+      "source_circumference_cm": 239.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2097.363478644152
+        ],
+        [
+          "fountain_side",
+          2793.325497393536
+        ],
+        [
+          "lower_a_translate2m",
+          2341.857045296853
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 200.54118537553273,
+      "route_distance_m": 146.57630436056164,
+      "score": 2793.325497393536,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.2648648648648649,
+      "aerial_5m_rgb_median_not_albedo": [
+        75.0,
+        79.0,
+        70.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.041428369023988,
+      "modeled_trunk_radius_at_1.3m_m": 0.38038031398962985,
+      "inferred_crown_radius_m": 6.077212743023462
+    },
+    {
+      "osm_id": "node/2165076268",
+      "municipal_id": 263348,
+      "osm_xy_m": [
+        -370.33,
+        114.07
+      ],
+      "municipal_xy_m": [
+        -369.02622923511063,
+        114.4514873926863
+      ],
+      "position_agreement_m": 1.3584369098926752,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 248.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2727.320651808041
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 241.94634546460762,
+      "route_distance_m": 191.0878337309835,
+      "score": 2727.320651808041,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.7297297297297297,
+      "aerial_5m_rgb_median_not_albedo": [
+        71.0,
+        77.0,
+        70.0
+      ],
+      "nearest_other_osm_tree_distance_m": 6.378212915856591,
+      "modeled_trunk_radius_at_1.3m_m": 0.39470425886790045,
+      "inferred_crown_radius_m": 8.262
+    },
+    {
+      "osm_id": "node/2165076215",
+      "municipal_id": 263030,
+      "osm_xy_m": [
+        -386.69,
+        93.83
+      ],
+      "municipal_xy_m": [
+        -385.32752385867053,
+        94.18284438341335
+      ],
+      "position_agreement_m": 1.4074233174842539,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 230.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2331.3355496720114
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 266.1661337214452,
+      "route_distance_m": 216.74838730657257,
+      "score": 2331.3355496720114,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.6648648648648648,
+      "aerial_5m_rgb_median_not_albedo": [
+        79.0,
+        86.0,
+        69.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.481724181313779,
+      "modeled_trunk_radius_at_1.3m_m": 0.36605636911135925,
+      "inferred_crown_radius_m": 7.6245799976455295
+    },
+    {
+      "osm_id": "node/2165076829",
+      "municipal_id": 251849,
+      "osm_xy_m": [
+        -149.17,
+        337.59
+      ],
+      "municipal_xy_m": [
+        -147.82765357605246,
+        337.9346961843367
+      ],
+      "position_agreement_m": 1.3858965983727018,
+      "source_height_m": 25.0,
+      "source_circumference_cm": 232.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          1847.7056440824447
+        ],
+        [
+          "lower_a_translate2m",
+          2150.6960315262227
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 245.68080358686052,
+      "route_distance_m": 68.61761362798914,
+      "score": 2150.6960315262227,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Adulte",
+      "aerial_5m_green_fraction_diagnostic": 0.8378378378378378,
+      "aerial_5m_rgb_median_not_albedo": [
+        82.0,
+        90.0,
+        76.0
+      ],
+      "nearest_other_osm_tree_distance_m": 6.480138887400512,
+      "modeled_trunk_radius_at_1.3m_m": 0.3692394679731972,
+      "inferred_crown_radius_m": 6.885000000000001
+    }
+  ],
+  "rejected": [
+    {
+      "osm_id": "node/2165076569",
+      "municipal_id": 263431,
+      "osm_xy_m": [
+        -333.49,
+        159.88
+      ],
+      "municipal_xy_m": [
+        -332.17666425760825,
+        160.22756879718156
+      ],
+      "position_agreement_m": 1.3585487996453969,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 228.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2818.6165500444995
+        ],
+        [
+          "fountain_side",
+          4103.846377362134
+        ],
+        [
+          "lower_a_translate2m",
+          3160.227452474536
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 188.941599184975,
+      "route_distance_m": 133.68314366441268,
+      "score": 4103.846377362134,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.22702702702702704,
+      "aerial_5m_rgb_median_not_albedo": [
+        76.0,
+        80.0,
+        69.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.599160651383369,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    },
+    {
+      "osm_id": "node/2165076527",
+      "municipal_id": 263175,
+      "osm_xy_m": [
+        -337.82,
+        154.66
+      ],
+      "municipal_xy_m": [
+        -336.4861147929697,
+        154.9670578999086
+      ],
+      "position_agreement_m": 1.3687710909536683,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 214.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2805.5508101309583
+        ],
+        [
+          "fountain_side",
+          3900.454169669938
+        ],
+        [
+          "lower_a_translate2m",
+          3138.9957526810476
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 194.83822666116959,
+      "route_distance_m": 140.27213693389004,
+      "score": 3900.454169669938,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.1891891891891892,
+      "aerial_5m_rgb_median_not_albedo": [
+        77.0,
+        81.0,
+        69.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.593004559268677,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    },
+    {
+      "osm_id": "node/2165076540",
+      "municipal_id": 262975,
+      "osm_xy_m": [
+        -342.23,
+        158.1
+      ],
+      "municipal_xy_m": [
+        -340.8639707212376,
+        158.4251960474357
+      ],
+      "position_agreement_m": 1.4042038526168459,
+      "source_height_m": 27.0,
+      "source_circumference_cm": 285.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2379.8644536343863
+        ],
+        [
+          "fountain_side",
+          3297.76274323224
+        ],
+        [
+          "lower_a_translate2m",
+          2684.2896399510532
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 192.32927470177825,
+      "route_distance_m": 141.83142987363556,
+      "score": 3297.76274323224,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.12972972972972974,
+      "aerial_5m_rgb_median_not_albedo": [
+        78.0,
+        82.0,
+        72.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.593004559268677,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    },
+    {
+      "osm_id": "node/2165076804",
+      "municipal_id": 262949,
+      "osm_xy_m": [
+        -204.49,
+        326.14
+      ],
+      "municipal_xy_m": [
+        -203.14003041760463,
+        326.4562645650986
+      ],
+      "position_agreement_m": 1.38652123984083,
+      "source_height_m": 24.0,
+      "source_circumference_cm": 203.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2228.360644252691
+        ],
+        [
+          "lower_a_translate2m",
+          2720.3537571911047
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 196.14538600042184,
+      "route_distance_m": 16.61197760653439,
+      "score": 2720.3537571911047,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.0,
+      "aerial_5m_rgb_median_not_albedo": [
+        93.0,
+        96.0,
+        83.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.525332569176249,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior",
+        "outside current clearance-qualified context scope"
+      ]
+    },
+    {
+      "osm_id": "node/2165076251",
+      "municipal_id": 263179,
+      "osm_xy_m": [
+        -382.14,
+        108.17
+      ],
+      "municipal_xy_m": [
+        -380.83648609983686,
+        108.4833477317891
+      ],
+      "position_agreement_m": 1.3406473395102274,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 310.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2621.4132297616998
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 251.1236865396652,
+      "route_distance_m": 203.90800008827512,
+      "score": 2621.4132297616998,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.016216216216216217,
+      "aerial_5m_rgb_median_not_albedo": [
+        78.0,
+        82.0,
+        71.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.416899482176126,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    },
+    {
+      "osm_id": "node/2165076257",
+      "municipal_id": 251598,
+      "osm_xy_m": [
+        -374.66,
+        109.06
+      ],
+      "municipal_xy_m": [
+        -373.33616018980445,
+        109.3629672897354
+      ],
+      "position_agreement_m": 1.3580651757954318,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 205.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2621.1735803055703
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 247.989295628857,
+      "route_distance_m": 197.64192369029402,
+      "score": 2621.1735803055703,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.24864864864864866,
+      "aerial_5m_rgb_median_not_albedo": [
+        77.0,
+        81.0,
+        73.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.037003077227541,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    },
+    {
+      "osm_id": "node/2165076795",
+      "municipal_id": 263022,
+      "osm_xy_m": [
+        -200.46,
+        322.36
+      ],
+      "municipal_xy_m": [
+        -199.13646658785177,
+        322.69262634179506
+      ],
+      "position_agreement_m": 1.364690798799754,
+      "source_height_m": 24.0,
+      "source_circumference_cm": 231.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "trocadero",
+          2119.876152913099
+        ],
+        [
+          "lower_a_translate2m",
+          2559.216897039306
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 201.2655829435306,
+      "route_distance_m": 16.239769087028318,
+      "score": 2559.216897039306,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.02702702702702703,
+      "aerial_5m_rgb_median_not_albedo": [
+        89.0,
+        93.0,
+        82.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.525332569176249,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior",
+        "outside current clearance-qualified context scope"
+      ]
+    },
+    {
+      "osm_id": "node/2165076229",
+      "municipal_id": 263007,
+      "osm_xy_m": [
+        -382.44,
+        99.27
+      ],
+      "municipal_xy_m": [
+        -381.08043712202164,
+        99.58385427540688
+      ],
+      "position_agreement_m": 1.3953192198805213,
+      "source_height_m": 30.0,
+      "source_circumference_cm": 249.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2429.1977749833186
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 259.66763000210614,
+      "route_distance_m": 209.95247676557662,
+      "score": 2429.1977749833186,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.08648648648648649,
+      "aerial_5m_rgb_median_not_albedo": [
+        81.0,
+        85.0,
+        71.0
+      ],
+      "nearest_other_osm_tree_distance_m": 6.609599080125822,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    },
+    {
+      "osm_id": "node/2165076240",
+      "municipal_id": 224751,
+      "osm_xy_m": [
+        -378.26,
+        104.39
+      ],
+      "municipal_xy_m": [
+        -376.89552970310257,
+        104.78227168461792
+      ],
+      "position_agreement_m": 1.4197380975617742,
+      "source_height_m": 28.0,
+      "source_circumference_cm": 232.0,
+      "source_genus": "Platanus",
+      "source_species": "x hispanica",
+      "old_height_m": 10,
+      "old_height_basis": "provisional 10m",
+      "visible_views": [
+        [
+          "fountain_side",
+          2200.925302134936
+        ]
+      ],
+      "nearest_visible_cam_distance_m": 253.51680142766827,
+      "route_distance_m": 203.42792261634094,
+      "score": 2200.925302134936,
+      "render_lod": "layered original crown",
+      "municipal_stage": "Mature",
+      "aerial_5m_green_fraction_diagnostic": 0.1837837837837838,
+      "aerial_5m_rgb_median_not_albedo": [
+        80.0,
+        84.0,
+        72.0
+      ],
+      "nearest_other_osm_tree_distance_m": 5.416899482176126,
+      "reasons": [
+        "coarse aerial vegetation corroboration low (possibly shadow/date), preserve prior"
+      ]
+    }
+  ],
+  "limits": "Measured position/municipal height/circumference, approximate inventory measurement datum/date, independent 5m color corroboration, original modeled generic London plane branching/crown radius/leaf sprays. No site-specific scanned crown, individual leaf distribution, measured bark, or current season claim. Existing measured/yew trees untouched."
+}
