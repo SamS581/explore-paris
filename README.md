@@ -2,6 +2,21 @@
 
 Goal: a lifelike guided but freely explorable day-to-night visit from the Trocadéro through the gardens and across the Seine to the Eiffel Tower, including future accurate observation-deck scenery. Visual quality, real scale, reference consistency and low-clutter presentation take priority over gameplay/UI.
 
+## Checkpoint 0002 — source-grounded physical refinement
+
+![Actual raw daylight renderer, same CP0001 camera and lighting](proof/trocadero_day_raw_cp2.png)
+
+The source-derived terrace now includes 389 modeled treads across 22 bounded physical stair flights, separate fountain levels, mapped retaining-wall candidates and physical stone materials, plus a 914.64 m connected mapped route candidate from the upper terrace. Actual Blender rays pass for 355/389 treads and 96/99 on the connector: remaining terrain overlaps must be repaired before claiming continuous walking. The tower silhouette and material are visibly stronger but the overall scene remains simplistic, sparse, overbright and non-photorealistic. See the [same-camera comparison, actual validation and limitations](proof/CP0002.md).
+
+Reproduce the new source verification and raw geometry output:
+
+```bash
+python src/validate_cp2.py
+blender -b -t 1 -P src/build_scene_cp2.py -- --render --camera trocadero --resolution 640 --samples 10
+```
+
+The original CP0001 code and proof remain for comparison. The CP0002 render uses generic daylight, not real-time photorealistic simulation; no copied protected nighttime lighting or photographic façade textures. Camera and source materials are described in the [source register](SOURCES.md).
+
 ## Checkpoint 0001 — actual geometric foundation
 
 ![Actual 640 x 360 raw Cycles proof from normal eye height at the Trocadéro](proof/trocadero_day_raw.png)

@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "pavement_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "scale_m": 1.5,
+    "asset_url": "https://polyhaven.com/a/pavement_01",
+    "manifest_url": "https://api.polyhaven.com/files/pavement_01",
+    "files": [
+      {
+        "path": "pavement_01_diff_1k.jpg",
+        "role": "diff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_01/pavement_01_diff_1k.jpg",
+        "size": 436555,
+        "source_md5": "873548d5e922973bd0cbe799f8e25853",
+        "sha256": "5555990f88822fe44eb44a67f5abda2c9425c143aad72962a826fcad53954318"
+      },
+      {
+        "path": "pavement_01_normal_1k.jpg",
+        "role": "normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_01/pavement_01_nor_gl_1k.jpg",
+        "size": 507750,
+        "source_md5": "cfcd1136976394bc8e81d448574c4879",
+        "sha256": "5c6210015db8aad8b9e417228f4ccba6d1c7bb7322058c1a9699609101dabc38"
+      },
+      {
+        "path": "pavement_01_rough_1k.jpg",
+        "role": "rough",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_01/pavement_01_rough_1k.jpg",
+        "size": 380501,
+        "source_md5": "867dd4eb91870f5cda6c2fa05a753719",
+        "sha256": "d3bc7c33ceb05076c4e253ff99438976ff5eb59ca4205d98cd96466acf9e8bcd"
+      }
+    ],
+    "retrieval_date": "2026-12-29",
+    "limits": "Scanned generic stone analogue; not a photograph of Trocad\u00e9ro or proof of its exact stone material."
+  },
+  {
+    "asset": "sandstone_blocks_08",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "scale_m": 3.0,
+    "asset_url": "https://polyhaven.com/a/sandstone_blocks_08",
+    "manifest_url": "https://api.polyhaven.com/files/sandstone_blocks_08",
+    "files": [
+      {
+        "path": "sandstone_blocks_08_diff_1k.jpg",
+        "role": "diff",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_08/sandstone_blocks_08_diff_1k.jpg",
+        "size": 242776,
+        "source_md5": "9b74a03abb0ff86619c4b6bf21f4fbf3",
+        "sha256": "0cac65461ba33003b8a27b03c2b87f3393a824a9a98036c4c8de6182a1449369"
+      },
+      {
+        "path": "sandstone_blocks_08_normal_1k.jpg",
+        "role": "normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_08/sandstone_blocks_08_nor_gl_1k.jpg",
+        "size": 167040,
+        "source_md5": "a51ab75cd9e554f030a053d02b7ecd11",
+        "sha256": "1203d5300dfc717db67220531fcdad75214d48b98d21114a155b3f01d54ab012"
+      },
+      {
+        "path": "sandstone_blocks_08_rough_1k.jpg",
+        "role": "rough",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_08/sandstone_blocks_08_rough_1k.jpg",
+        "size": 161690,
+        "source_md5": "bcd3565b78fb209dfab41984aabc2903",
+        "sha256": "f4f3e78f08a5ca3a80509ca0af9f88cd12017ccac42b0f3b6e9f61a29d521379"
+      }
+    ],
+    "retrieval_date": "2026-12-29",
+    "limits": "Scanned generic stone analogue; not a photograph of Trocad\u00e9ro or proof of its exact stone material."
+  }
+]

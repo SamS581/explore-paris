@@ -5,3 +5,5 @@
 - `ortho_ign_open.jpg`, `ortho_ign_meta.json`: unmodified open IGN WMS image, Licence Ouverte 2.0; exact query and checksum recorded. `src/acquire_ortho.py` demonstrates reproducible acquisition. Do not confuse aerial surface detail with ground level texture.
 
 The decimal-degree-to-metre coordinate transform uses WGS84 local tangent distances at the tower footprint midpoint (x east, y north, z above IGN tower base sample, 33.88m absolute). It is adequate for this bounded pilot, not a full city-scale projection or formal surveying tool.
+
+CP0002 adds `terrace_osm_odbl.json`, a separate ODbL-derived file with stairs, walls, pedestrian areas, water basins and an area-aware connector. `src/extract_terrace.py` uses the same original OSM snapshot as CP0001. `terrain_terrace_ign_open.json` adds a 5 m bare-earth grid and directly sampled feature positions under Licence Ouverte 2.0; `src/acquire_terrace_detail.py` documents the acquisition. The additional data are not a surveyed stair/retaining-wall structure or a certified pedestrian route. `src/terrace_cp2.py` fits defensible physical profiles, rejects inconsistent flights and marks inferred dimensions.

@@ -1,0 +1,221 @@
+{
+  "training": "2001 photograph separate deck-width annotations",
+  "validation": "2005 photograph widths not used to tune candidate, vertical landmarks used for pose calibration only; no matched actual render or pixel error claim",
+  "current_tower_height_m": 330,
+  "historic_photo_antenna_height_m": 324,
+  "prior_widths_m": [
+    73,
+    42,
+    17
+  ],
+  "candidate_widths_m": [
+    68.93,
+    40.17,
+    16.59
+  ],
+  "selected": true,
+  "selected_widths_m": [
+    68.93,
+    40.17,
+    16.59
+  ],
+  "records": [
+    {
+      "name": "svendsen_2001",
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_Place_du_Trocad%C3%A9ro.jpg",
+      "author": "Peter L. Svendsen",
+      "license": "CC BY-SA 3.0",
+      "file": "svendsen_2001_cc_by_sa_3.jpg",
+      "size_wh": [
+        2100,
+        3490
+      ],
+      "lonlat": [
+        2.288778,
+        48.861889
+      ],
+      "source_y": [
+        0.59,
+        0.477,
+        0.162,
+        0.085
+      ],
+      "widths": [
+        0.252,
+        0.14,
+        0.054
+      ],
+      "width_role": "training",
+      "sha256": "d4f28c42a80c053963fb5dd34a3c6418eea573fe5ff9a6b4d6e4d09265a90bc7",
+      "fit": {
+        "camera_xy_m": [
+          -419.9344744495742,
+          403.53680808586836
+        ],
+        "ground_elevation_m": 59.01,
+        "camera_z_rel_m": 26.779999999999994,
+        "pitch_deg": 11.825000000000003,
+        "focal_norm_height": 1.193142048869157,
+        "principal_y_norm": 0.4062355126194783,
+        "vertical_RMSE_px": 12.750507956052749,
+        "distance_m": 582.3975603583613,
+        "direction": [
+          0.7210443570388239,
+          -0.6928889053682914
+        ],
+        "right": [
+          -0.6928889053682914,
+          -0.7210443570388239
+        ]
+      },
+      "geotag_ground_elevation_m": 47.27,
+      "geotag_direct_ground_fit": {
+        "camera_xy_m": [
+          -419.9344744495742,
+          403.53680808586836
+        ],
+        "ground_elevation_m": 47.27,
+        "camera_z_rel_m": 15.040000000000001,
+        "pitch_deg": 11.875,
+        "focal_norm_height": 1.202852469215881,
+        "principal_y_norm": 0.4283201119676583,
+        "vertical_RMSE_px": 12.750507990389858,
+        "distance_m": 582.3975603583613,
+        "direction": [
+          0.7210443570388239,
+          -0.6928889053682914
+        ],
+        "right": [
+          -0.6928889053682914,
+          -0.7210443570388239
+        ]
+      },
+      "notes": "The top terrace 59.01m ground height is a visually motivated prior; exact source camera cropping/location/elevation unverified.",
+      "prior": {
+        "projected_horizontal_widths_norm": [
+          0.2677433874015705,
+          0.1467030344447534,
+          0.0553517371495762
+        ],
+        "absolute_width_residual_norm": [
+          0.015743387401570497,
+          0.006703034444753397,
+          0.0013517371495761973
+        ],
+        "mean_abs_width_residual_px": 16.65871129713006
+      },
+      "train_width_fit": {
+        "projected_horizontal_widths_norm": [
+          0.2518880833110873,
+          0.14009004894664462,
+          0.054016339957883054
+        ],
+        "absolute_width_residual_norm": [
+          0.00011191668891269435,
+          9.004894664460528e-05,
+          1.6339957883054756e-05
+        ],
+        "mean_abs_width_residual_px": 0.15281391540824807
+      }
+    },
+    {
+      "name": "schomburg_2005",
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_trocadero_i.jpg",
+      "author": "J.M. Schomburg",
+      "license": "CC BY-SA 3.0",
+      "file": "schomburg_2005_cc_by_sa_3.jpg",
+      "size_wh": [
+        1000,
+        1504
+      ],
+      "lonlat": [
+        2.288748,
+        48.861946
+      ],
+      "source_y": [
+        0.604,
+        0.494,
+        0.194,
+        0.127
+      ],
+      "widths": [
+        0.224,
+        0.125,
+        0.047
+      ],
+      "width_role": "reserved independent horizontal widths",
+      "sha256": "92dec7f69f577b1537d33806753e0a5416f5134dfba68ceea7f0736bd6b3c8e3",
+      "fit": {
+        "camera_xy_m": [
+          -422.13585039029743,
+          409.87560657100994
+        ],
+        "ground_elevation_m": 59.01,
+        "camera_z_rel_m": 26.779999999999994,
+        "pitch_deg": 18.650000000000006,
+        "focal_norm_height": 1.1392616039094685,
+        "principal_y_norm": 0.2860246717898993,
+        "vertical_RMSE_px": 6.857090277182835,
+        "distance_m": 588.3848137458111,
+        "direction": [
+          0.7174485821666106,
+          -0.6966114641226632
+        ],
+        "right": [
+          -0.6966114641226632,
+          -0.7174485821666106
+        ]
+      },
+      "geotag_ground_elevation_m": 56.0,
+      "geotag_direct_ground_fit": {
+        "camera_xy_m": [
+          -422.13585039029743,
+          409.87560657100994
+        ],
+        "ground_elevation_m": 56.0,
+        "camera_z_rel_m": 23.769999999999996,
+        "pitch_deg": 18.675,
+        "focal_norm_height": 1.1428137441088386,
+        "principal_y_norm": 0.29076893868955156,
+        "vertical_RMSE_px": 6.857091349568949,
+        "distance_m": 588.3848137458111,
+        "direction": [
+          0.7174485821666106,
+          -0.6966114641226632
+        ],
+        "right": [
+          -0.6966114641226632,
+          -0.7174485821666106
+        ]
+      },
+      "notes": "The top terrace 59.01m ground height is a visually motivated prior; exact source camera cropping/location/elevation unverified.",
+      "prior": {
+        "projected_horizontal_widths_norm": [
+          0.23483468515513017,
+          0.12717550784404422,
+          0.04639031560470439
+        ],
+        "absolute_width_residual_norm": [
+          0.01083468515513017,
+          0.0021755078440442166,
+          0.000609684395295608
+        ],
+        "mean_abs_width_residual_px": 4.539959131489998
+      },
+      "train_width_fit": {
+        "projected_horizontal_widths_norm": [
+          0.2209421904945602,
+          0.12144825968307074,
+          0.045271155803733615
+        ],
+        "absolute_width_residual_norm": [
+          0.003057809505439796,
+          0.0035517403169292583,
+          0.0017288441962663853
+        ],
+        "mean_abs_width_residual_px": 2.7794646728784795
+      }
+    }
+  ],
+  "limits": "Manual feature selection and assumed camera height introduce uncertainty; projected widths use approximate unoccluded geometric deck corners, not rendered image silhouettes. No surveyed modern platform widths."
+}

@@ -4,3 +4,6 @@ proof/*.blend
 proof/*.blend1
 proof/*.log
 __pycache__/
+references/
+materials/*_file_manifest.json
+proof/terrace_map_diagnostic.jpg
