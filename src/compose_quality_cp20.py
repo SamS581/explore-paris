@@ -36,7 +36,22 @@ manifest['verified_component_commits']={
  'CP17':'9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b'}
 manifest['selected_main_cp2']='0050e03ee1d8d55cc0f26aee6928177cdb2a8e83'
 if a.accepted_canopy:manifest['optional_components']['CP18']='source-distance-limited foreground inferred envelope'
-if a.accepted_normalized_scans:manifest['optional_components']['CP19']='exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology'
+if a.accepted_normalized_scans:
+ manifest['optional_components']['CP19']='exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology'
+ manifest['verified_component_commits']['CP19']='fb4cb107b24cb59897daceb9e55cb7871b657604'
+# Predeclared genuine 2m translation along mapped lower connector edge,
+# initial framing target unchanged. Require actual support and 24cm clearance.
+s=s.replace("checks=[]\nfor name,(xy,z,target,lens)in cameras.items():",'''# Combined quality verification: lower_a translated +2.0m on the same mapped connector.
+la,lb=connector[9],connector[10];dd=math.dist(la,lb);t2=.28+2./dd
+assert 0<t2<1
+xy2=interpolate(la,lb,t2);z2,k2=support(*xy2)
+assert z2 is not None and abs(math.dist(xy2,cameras['lower_a'][0])-2.)<1e-6
+cameras['lower_a_translate2m']=(xy2,z2,cameras['lower_a'][2],cameras['lower_a'][3])
+checks=[]
+for name,(xy,z,target,lens)in cameras.items():''')
+s=s.replace("'trocadero_actual','fountain_side'):", "'trocadero_actual','fountain_side','lower_a_translate2m'):")
+s=s.replace("  check['body_radius_24cm_probe_hits']=probe(x,y,z-1.65)", "  check['body_radius_24cm_probe_hits']=probe(x,y,z-1.65)\n  if check['name']=='lower_a_translate2m':assert abs(check['eye_clearance_above_support_m']-1.65)<.04 and not check['body_radius_24cm_probe_hits'],check")
+manifest['predeclared_views']={'trocadero':'fixed CP2 position/target/lens for broad matched scene comparison, current terrain clearance may differ','fountain_side':'same CP12/19 fixed normal eye','lower_a':'same CP12/19 fixed normal eye','lower_a_translate2m':'2m along mapped edge from lower_a with same target/lens, requires actual support and clearance'}
 s=s.replace("report={'type':","report={'quality_combination':"+repr(manifest)+",'context_source_geometry':context_audit,'mapped_yew_geometry':yew_audit,'source_surface_normal_smoothing':normal_audit,'type':",1) if a.accepted_normalized_scans else s.replace("report={'type':","report={'quality_combination':"+repr(manifest)+",'context_source_geometry':context_audit,'mapped_yew_geometry':yew_audit,'type':",1)
 # Replace inherited isolated candidate descriptors with accurate composition.
 import re

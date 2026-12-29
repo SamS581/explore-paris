@@ -6,14 +6,23 @@
     "CP15": "24 mapped yews with modeled foliage",
     "CP17": "shading-only shallow normals"
   },
-  "optional_components": {},
+  "optional_components": {
+    "CP19": "exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology"
+  },
   "limits": "Combined actual quality gate not yet conducted. CP2 remains selected. Unaccepted CP16 wall and CP13 untinted materials not included.",
   "verified_component_commits": {
     "CP10": "6b24f08c274e340751929c1ef0922c3e3830cc99",
     "CP12": "f9b1d13a3d6c2fbd914582a49aef2a87c5c89672",
     "CP14": "96acbfd88a9fac16beff47c79f140b4b4dd5ffc8",
     "CP15": "9c5a9f2e0349a31b07c743a87651fa9ed2a15f6a",
-    "CP17": "9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b"
+    "CP17": "9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b",
+    "CP19": "fb4cb107b24cb59897daceb9e55cb7871b657604"
   },
-  "selected_main_cp2": "0050e03ee1d8d55cc0f26aee6928177cdb2a8e83"
+  "selected_main_cp2": "0050e03ee1d8d55cc0f26aee6928177cdb2a8e83",
+  "predeclared_views": {
+    "trocadero": "fixed CP2 position/target/lens for broad matched scene comparison, current terrain clearance may differ",
+    "fountain_side": "same CP12/19 fixed normal eye",
+    "lower_a": "same CP12/19 fixed normal eye",
+    "lower_a_translate2m": "2m along mapped edge from lower_a with same target/lens, requires actual support and clearance"
+  }
 }

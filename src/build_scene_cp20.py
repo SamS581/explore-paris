@@ -1,4 +1,4 @@
-"""Build CP0017 Paris terrace/landmark physical scene in Blender 4.x.
+"""Build CP0019 Paris terrace/landmark physical scene in Blender 4.x.
   blender -b -t 1 -P src/build_scene_cp20.py -- [--render]
 No interactive engine assumed. Optional raw audit render, never a reference photo.
 """
@@ -11,9 +11,9 @@ from mathutils.geometry import tessellate_polygon
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'));import terrace_cp2 as TC
 import terrace_cut_cp3 as CUT
+import surface_sharp_normals_cp17 as SN
 import context_facade_cp14 as CF
 import mapped_yew_geometry_cp15 as YEW
-import surface_sharp_normals_cp17 as SN
 
 P=argparse.ArgumentParser(); P.add_argument('--render',action='store_true'); P.add_argument('--camera',default='trocadero');P.add_argument('--resolution',type=int,default=640);P.add_argument('--samples',type=int,default=10);P.add_argument('--render-additional',default='');A=P.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
 D=ROOT/'data';F=ROOT/'proof';F.mkdir(exist_ok=True)
@@ -33,7 +33,14 @@ def prior_ground(x,y):
  i,j=min(n-2,int(xx)),min(m-2,int(yy));a,b=xx-i,yy-j;z=DETAIL['z_m'];v=((1-a)*(1-b)*z[j*n+i]+a*(1-b)*z[j*n+i+1]+(1-a)*b*z[(j+1)*n+i]+a*b*z[(j+1)*n+i+1])-datum
  blend=min(1, min(xx,yy,n-1-xx,m-1-yy)/2);return base*(1-blend)+v*blend
 
-MEASURED=np.load(D/'lidar_joined_ground_cp8.npz');MV=MEASURED['vertices'].tolist();EXTRA=np.load(D/'adaptive_ground_gap_faces_cp9.npz');MF=MEASURED['faces'].tolist()+EXTRA['faces'].tolist()
+MEASURED=np.load(D/'lidar_joined_ground_cp8.npz');MV=MEASURED['vertices'].tolist();EXTRA=np.load(D/'adaptive_ground_gap_faces_cp9.npz');BASE_MF=MEASURED['faces'].tolist()+EXTRA['faces'].tolist()
+# Exact material-only subdivision of existing source planes, no reshaping.
+CLIP=np.load(D/'path_material_exact_cp13.npz');replaced=set(CLIP['replace_face_indices'].tolist());inside=set(CLIP['whole_inside_indices'].tolist());MF=[];MF_ASPHALT=[]
+for i,f0 in enumerate(BASE_MF):
+ if i in replaced:continue
+ MF.append(f0);MF_ASPHALT.append(i in inside)
+WELD=np.load(D/'path_material_exact_welded_cp20.npz');MV.extend(WELD['vertices_new'].tolist());MF.extend(WELD['new_faces'].tolist());MF_ASPHALT.extend(CLIP['new_inside_flags'].tolist())
+assert len(MF)==len(MF_ASPHALT)
 JOIN=json.load(open(F/'joined_ground_fit_cp8.json'))
 CROPS=JOIN['crop_rectangles_scene_xy_m'];CROP=CROPS[0] # original measured vegetation scope
 MBVH=BVHTree.FromPolygons([Vector(q)for q in MV],MF,all_triangles=True)
@@ -97,6 +104,7 @@ mats['window']=material('Generic recessed dark window',(.047,.071,.080),.31,.18)
 mats['stone_light']=material('Generic stone band',(.68,.62,.52),.78,0,(5,),(.21,.016))
 mats['paving']=material('Stone paving approximation',(.48,.43,.36),.79,0,(11,),(.28,.012))
 mats['road']=material('Asphalt approximation',(.105,.108,.108),.9,0,(40,),(.18,.009))
+mats['garden_asphalt']=material('Mapped garden asphalt, scanned generic analogue',(.09,.072,.05),.86)
 mats['grass']=material('Vegetated lawn, plausible diffuse color',(.045,.103,.022),.95,0,(17,),(.33,.025))
 mats['trunk']=material('Generic bark',(.15,.102,.056),.88,0,(28,),(.28,.03))
 for i,c in enumerate(((.045,.105,.022),(.036,.078,.016),(.056,.12,.024),(.073,.14,.032))):
@@ -111,21 +119,25 @@ bs=mats['basin'].node_tree.nodes.get('Principled BSDF');bs.inputs['IOR'].default
 mats['basin_bottom']=material('Fountain basin submerged mineral surface, inferred',(.23,.32,.26),.86,0,(7,),(.15,.011))
 mats['nozzles']=material('Inactive fountain nozzle visual metal analogue',(.10,.077,.041),.45,.68)
 # Two generic scanned CC0 stone materials. World UV repeats at provider physical width.
-def pbr_stone(key,asset,width):
- m=mats[key];m['pbr_scale_m']=width;n=m.node_tree.nodes;l=m.node_tree.links;bs=n.get('Principled BSDF');out=n.get('Material Output')
+def pbr_stone(key,asset,width,uvname='World UV',tint=None):
+ m=mats[key];m['pbr_scale_m']=width;m['pbr_uv_name']=uvname;n=m.node_tree.nodes;l=m.node_tree.links;bs=n.get('Principled BSDF');out=n.get('Material Output')
  for x in list(n):
   if x not in (bs,out):n.remove(x)
- uv=n.new('ShaderNodeUVMap');uv.uv_map='World UV';tex={}
+ uv=n.new('ShaderNodeUVMap');uv.uv_map=uvname;tex={}
  for role in ('diff','normal','rough'):
   p=ROOT/'materials'/f'{asset}_{role}_1k.jpg';assert p.is_file(),p
   t=n.new('ShaderNodeTexImage');t.image=bpy.data.images.load(str(p));t.image.pack();t.extension='REPEAT';l.new(uv.outputs['UV'],t.inputs['Vector']);tex[role]=t
   if role!='diff':t.image.colorspace_settings.name='Non-Color'
- l.new(tex['diff'].outputs['Color'],bs.inputs['Base Color']);l.new(tex['rough'].outputs['Color'],bs.inputs['Roughness']);b=n.new('ShaderNodeNormalMap');b.inputs['Strength'].default_value=.65;l.new(tex['normal'].outputs['Color'],b.inputs['Color']);l.new(b.outputs['Normal'],bs.inputs['Normal']);bs.inputs['Metallic'].default_value=0
+ if tint:
+  tm=n.new('ShaderNodeVectorMath');tm.operation='MULTIPLY';tm.inputs[1].default_value=tint;l.new(tex['diff'].outputs['Color'],tm.inputs[0]);l.new(tm.outputs['Vector'],bs.inputs['Base Color'])
+ else:l.new(tex['diff'].outputs['Color'],bs.inputs['Base Color'])
+ l.new(tex['rough'].outputs['Color'],bs.inputs['Roughness']);b=n.new('ShaderNodeNormalMap');b.uv_map=uvname;b.inputs['Strength'].default_value=.65;l.new(tex['normal'].outputs['Color'],b.inputs['Color']);l.new(b.outputs['Normal'],bs.inputs['Normal']);bs.inputs['Metallic'].default_value=0
 pbr_stone('paving','pavement_01',1.5);pbr_stone('limestone','sandstone_blocks_08',3.)
+NORM=json.load(open(F/'normalized_scan_material_cp19.json'))['materials'];pbr_stone('grass','leafy_grass',2.,'World UV 2m',NORM['grass']['multiplier']);pbr_stone('garden_asphalt','asphalt_03',2.,'World UV 2m',NORM['garden_asphalt']['multiplier'])
 
 
-def add_world_uv(mesh,scale):
- uv=mesh.uv_layers.new(name='World UV')
+def add_world_uv(mesh,scale,name='World UV'):
+ uv=mesh.uv_layers.new(name=name)
  for p in mesh.polygons:
   normal=p.normal;axis=max(range(3),key=lambda i:abs(normal[i]));u,v=(0,1) if axis==2 else ((1,2) if axis==0 else (0,2))
   for li in p.loop_indices:
@@ -138,7 +150,7 @@ class Batch:
  def obj(self):
   if not self.v:return None
   m=bpy.data.meshes.new(self.name);m.from_pydata(self.v,[],self.f);m.validate(verbose=False);m.update();o=bpy.data.objects.new(self.name,m);bpy.context.collection.objects.link(o);o.data.materials.append(self.mat)
-  if self.mat.get('pbr_scale_m'):add_world_uv(m,float(self.mat['pbr_scale_m']))
+  if self.mat.get('pbr_scale_m'):add_world_uv(m,float(self.mat['pbr_scale_m']),self.mat.get('pbr_uv_name','World UV'))
   if self.name.startswith('leaf'):
    for p in m.polygons:p.use_smooth=True
   return o
@@ -233,7 +245,7 @@ for j in range(mesh_ny-1):
   k=j*mesh_nx+i;faces.extend([(k,k+1,k+mesh_nx+1),(k,k+mesh_nx+1,k+mesh_nx)])
 v,faces,cut_audit=CUT.cut_faces(v,faces,CROP_RECTS+[CUT.rectangle(q)for q in STAIRS])
 # Actual source over the rectangle only. Rejected gaps stay open, never tiled with guessed wall faces.
-basevertex=len(v);v.extend(MV);faces.extend(tuple(basevertex+i for i in q)for q in MF)
+basevertex=len(v);source_face_start=len(faces);v.extend(MV);faces.extend(tuple(basevertex+i for i in q)for q in MF)
 terrain_mesh=bpy.data.meshes.new('IGN sampled terrain, exact footprint cuts');terrain_mesh.from_pydata(v,[],faces);terrain_mesh.update();terrain=bpy.data.objects.new('IGN terrain, 25 m grid, ground datum at tower',terrain_mesh);bpy.context.collection.objects.link(terrain)
 ortho=D/'ortho_ign_open.jpg'
 if ortho.exists():
@@ -243,11 +255,12 @@ if ortho.exists():
    x,y,_=v[terrain_mesh.loops[li].vertex_index];uv.data[li].uv=((x-B[0])/(B[2]-B[0]),(y-B[1])/(B[3]-B[1]))
  terrain.data.materials.append(m)
 else:terrain.data.materials.append(mats['grass'])
-terrain.data.materials.append(mats['paving']);terrain.data.materials.append(mats['grass']);add_world_uv(terrain_mesh,1.5)
+terrain.data.materials.append(mats['paving']);terrain.data.materials.append(mats['grass']);terrain.data.materials.append(mats['garden_asphalt']);add_world_uv(terrain_mesh,1.5);add_world_uv(terrain_mesh,2.,'World UV 2m')
 terrain_kind_counts=collections.Counter()
 for p in terrain_mesh.polygons:
  c=p.center;kind=terrace_terrain_kind((c.x,c.y))
- if kind:p.material_index=1 if kind=='paving' else 2;terrain_kind_counts[kind]+=1
+ if p.index>=source_face_start and MF_ASPHALT[p.index-source_face_start]:kind='garden_asphalt'
+ if kind:p.material_index={'paving':1,'grass':2,'garden_asphalt':3}[kind];terrain_kind_counts[kind]+=1
 normal_audit=SN.apply_source_smoothing(terrain_mesh)
 poly('water',river,[river_z]*len(river))
 for f in G['surfaces']:
@@ -724,6 +737,12 @@ assert fz is not None,'new fountain-side camera requires actual support'
 ft=TC.xy(183,-3);cameras['fountain_side']=(fq,fz,(*ft,7.8),27)
 # Reverse view of the palace from the second, translated lower camera position.
 xy,z,_,lens=cameras['lower_b'];cameras['palace_reverse']=(xy,z,(-431,447,25),24)
+# Combined quality verification: lower_a translated +2.0m on the same mapped connector.
+la,lb=connector[9],connector[10];dd=math.dist(la,lb);t2=.28+2./dd
+assert 0<t2<1
+xy2=interpolate(la,lb,t2);z2,k2=support(*xy2)
+assert z2 is not None and abs(math.dist(xy2,cameras['lower_a'][0])-2.)<1e-6
+cameras['lower_a_translate2m']=(xy2,z2,cameras['lower_a'][2],cameras['lower_a'][3])
 checks=[]
 for name,(xy,z,target,lens)in cameras.items():
  c=bpy.data.cameras.new(name);c.lens=lens;c.clip_end=3200;o=bpy.data.objects.new('AUDIT '+name,c);bpy.context.collection.objects.link(o);o.location=(*xy,z+1.65);o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler();checks.append({'name':name,'position_m':list(o.location),'target_m':target,'eye_height_m':1.65,'lens_mm':lens,'ground_basis':'fixed prior CP2 camera anchor for matched comparison' if name=='trocadero' else 'inferred bridge grade' if name=='bridge' else 'actual terrain or tread support ray'});
@@ -734,9 +753,10 @@ for check in checks:
  x,y,z=check['position_m'];hit,loc,normal,face=terrain.ray_cast(Vector((x,y,150)),Vector((0,0,-1)),distance=300)
  if hit:check['terrain_ray_ground_m']=loc.z;check['eye_clearance_above_terrain_m']=z-loc.z
  if check['name']=='trocadero_actual':assert hit and abs(z-loc.z-1.65)<.08,check
- if check['name'] in ('stair_mid','lower_a','lower_b','palace_reverse','trocadero','trocadero_actual','fountain_side'):
+ if check['name'] in ('stair_mid','lower_a','lower_b','palace_reverse','trocadero','trocadero_actual','fountain_side','lower_a_translate2m'):
   gz,kind=support(x,y);check['actual_support_object']=kind;check['actual_support_m']=gz;check['eye_clearance_above_support_m']=z-gz if gz is not None else None
   check['body_radius_24cm_probe_hits']=probe(x,y,z-1.65)
+  if check['name']=='lower_a_translate2m':assert abs(check['eye_clearance_above_support_m']-1.65)<.04 and not check['body_radius_24cm_probe_hits'],check
 # Static connector support sampling. It is not avatar navigation: any marked
 # obstruction or excessive relative grade is reported separately rather than hidden.
 samples=[];path_total=0
@@ -770,7 +790,7 @@ assert 329.9<height<330.2
 route_zero=[]
 for p in route:
  z=bridge_z(*p) if on_bridge(*p) else ground(*p);route_zero.append([*p,z])
-report={'quality_combination':{'accepted_components': {'CP10': 'source-supported adaptive ground closure', 'CP12': 'native daylight scoped appearance', 'CP14': 'source eave envelopes, generic modeled context facade', 'CP15': '24 mapped yews with modeled foliage', 'CP17': 'shading-only shallow normals'}, 'optional_components': {}, 'limits': 'Combined actual quality gate not yet conducted. CP2 remains selected. Unaccepted CP16 wall and CP13 untinted materials not included.', 'verified_component_commits': {'CP10': '6b24f08c274e340751929c1ef0922c3e3830cc99', 'CP12': 'f9b1d13a3d6c2fbd914582a49aef2a87c5c89672', 'CP14': '96acbfd88a9fac16beff47c79f140b4b4dd5ffc8', 'CP15': '9c5a9f2e0349a31b07c743a87651fa9ed2a15f6a', 'CP17': '9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b'}, 'selected_main_cp2': '0050e03ee1d8d55cc0f26aee6928177cdb2a8e83'},'context_source_geometry':context_audit,'mapped_yew_geometry':yew_audit,'type':'CP0020 optional independently selected component combination; actual integrated visual gate pending','source_surface_normal_smoothing':normal_audit,'measured_patch':{'source_mesh_vertices':len(MV),'source_mesh_triangles':len(MF),'adaptive_spatially_validated_gap_triangles':len(EXTRA['faces']),'crop_rectangles_scene_xy_m':CROPS,'omitted_inferred_stair_flights':OMITTED_STAIRS,'actual_source_wall_triangles':len(WMEAS['faces']),'unsupported_gaps':'explicit, no old terrain or huge inferred wall fill'},'terrace':{'exact_terrain_cut':cut_audit,'data_grid_samples':len(TC.IGN['z_m']),'data_feature_points':sum(len(v['elevation_m'])for v in TC.IGN['measurements'].values()),'mapped_stair_flights':len(TC.DATA['stairs']),'accepted_flights':len(STAIRS),'rejected_flights':TC.REJECTED,'source_counted_flights':sum(q['source_step_count']is not None for q in STAIRS),'modeled_treads':len(tread_audit_targets),'actual_tread_top_rays_passed':passed,'connector_tread_rays_total':connected_total,'connector_tread_rays_passed':connected_pass,'tread_failure_examples':failures[:8],'terrain_overlap_max_m':max(terrain_overlap) if terrain_overlap else 0,'wall_segment_candidates':len(TC.WALL_SEGMENTS),'wall_actual_geometry':wall_audit,'basin_main_level_abs_m':TC.main_level+datum,'basin_plane_count':len(BASINS),'actual_terrain_material_faces':dict(terrain_kind_counts),'connector_support':connector_support,'connector_length_m':TC.DATA['connector']['length_m'],'connector_join_offset_m':TC.DATA['connector']['join_offset_m'],'combined_route_length_m':TC.DATA['connector']['combined_length_m'],'grade_basis':'Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only.'},'foliage_actual_geometry':foliage_audit,'facade_actual_geometry':facade_audit,'tower_calibration':{'candidate_widths_m':[68.93,40.17,16.59],'prior_widths_m':[73,42,17],'width_fit_proof':'proof/tower_profile_calibration.json'},'pbr_scan_sources':['Poly Haven pavement_01,1.5m','Poly Haven sandstone_blocks_08,3.0m'],'isolated_native_daylight':{'source_sun':SOL,'sky_native_disc':True,'artificial_sun_count':0,'exposure_stops':-.70,'sky_strength':.35,'dust_density':.65,'ozone_density':1.2,'scene_geometry_materials':'See explicit quality_combination component manifest; unchanged outside selected additions'},'camera_checks':checks,'route_point_count':len(route),'route_length_m':G['route']['length_m'],'route_bridge_edges':sum(e['bridge'] for e in G['route']['edges']),'route_z_extent_m':[min(p[2]for p in route_zero),max(p[2]for p in route_zero)],'route_direct_bare_earth_samples':len(DETAIL.get('route_direct_ground_elevation_m',[])) if DETAIL else 0,'tower_approx_height_m':height,'tower_nominal_base_m':125,'official_floor_heights_m':[57,115,276],'terrain_sample_count':len(Z),'local_terrain_detail_sample_count':len(DETAIL['z_m']) if DETAIL else 0,'local_detail_step_m':DETAIL['step_m'] if DETAIL else None,'terrain_source_elevation_extent_m':[min(Z),max(Z)],'terrain_grid_step_m':step,'water_level_inferred_rel_m':river_z,'building_count':len(G['buildings']),'tree_points':len(G['trees']),'mesh_objects':len(objects)+1,'tri_or_quad_faces':sum(len(o.data.polygons)for o in objects)+len(terrain.data.polygons),'mesh_vertices':sum(len(o.data.vertices)for o in objects)+len(terrain.data.vertices),'orthophoto_loaded':ortho.exists(),'bridge_length_m_derived':L,'bridge_width_m_source':35,'notes':['All world geometry in metres, x east/y north/z above tower datum.','Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.','Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet.']}
+report={'quality_combination':{'accepted_components': {'CP10': 'source-supported adaptive ground closure', 'CP12': 'native daylight scoped appearance', 'CP14': 'source eave envelopes, generic modeled context facade', 'CP15': '24 mapped yews with modeled foliage', 'CP17': 'shading-only shallow normals'}, 'optional_components': {'CP19': 'exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology'}, 'limits': 'Combined actual quality gate not yet conducted. CP2 remains selected. Unaccepted CP16 wall and CP13 untinted materials not included.', 'verified_component_commits': {'CP10': '6b24f08c274e340751929c1ef0922c3e3830cc99', 'CP12': 'f9b1d13a3d6c2fbd914582a49aef2a87c5c89672', 'CP14': '96acbfd88a9fac16beff47c79f140b4b4dd5ffc8', 'CP15': '9c5a9f2e0349a31b07c743a87651fa9ed2a15f6a', 'CP17': '9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b', 'CP19': 'fb4cb107b24cb59897daceb9e55cb7871b657604'}, 'selected_main_cp2': '0050e03ee1d8d55cc0f26aee6928177cdb2a8e83', 'predeclared_views': {'trocadero': 'fixed CP2 position/target/lens for broad matched scene comparison, current terrain clearance may differ', 'fountain_side': 'same CP12/19 fixed normal eye', 'lower_a': 'same CP12/19 fixed normal eye', 'lower_a_translate2m': '2m along mapped edge from lower_a with same target/lens, requires actual support and clearance'}},'context_source_geometry':context_audit,'mapped_yew_geometry':yew_audit,'source_surface_normal_smoothing':normal_audit,'type':'CP0020 optional independently selected component combination; actual integrated visual gate pending','normalized_scans':NORM,'measured_patch':{'source_mesh_vertices':len(MV),'source_mesh_triangles':len(MF),'adaptive_spatially_validated_gap_triangles':len(EXTRA['faces']),'exact_material_boundary_replaced_faces':len(replaced),'exact_material_boundary_subdivided_faces':len(CLIP['new_faces']),'asphalt_source_faces':sum(MF_ASPHALT),'crop_rectangles_scene_xy_m':CROPS,'omitted_inferred_stair_flights':OMITTED_STAIRS,'actual_source_wall_triangles':len(WMEAS['faces']),'unsupported_gaps':'explicit, no old terrain or huge inferred wall fill'},'terrace':{'exact_terrain_cut':cut_audit,'data_grid_samples':len(TC.IGN['z_m']),'data_feature_points':sum(len(v['elevation_m'])for v in TC.IGN['measurements'].values()),'mapped_stair_flights':len(TC.DATA['stairs']),'accepted_flights':len(STAIRS),'rejected_flights':TC.REJECTED,'source_counted_flights':sum(q['source_step_count']is not None for q in STAIRS),'modeled_treads':len(tread_audit_targets),'actual_tread_top_rays_passed':passed,'connector_tread_rays_total':connected_total,'connector_tread_rays_passed':connected_pass,'tread_failure_examples':failures[:8],'terrain_overlap_max_m':max(terrain_overlap) if terrain_overlap else 0,'wall_segment_candidates':len(TC.WALL_SEGMENTS),'wall_actual_geometry':wall_audit,'basin_main_level_abs_m':TC.main_level+datum,'basin_plane_count':len(BASINS),'actual_terrain_material_faces':dict(terrain_kind_counts),'connector_support':connector_support,'connector_length_m':TC.DATA['connector']['length_m'],'connector_join_offset_m':TC.DATA['connector']['join_offset_m'],'combined_route_length_m':TC.DATA['connector']['combined_length_m'],'grade_basis':'Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only.'},'foliage_actual_geometry':foliage_audit,'facade_actual_geometry':facade_audit,'tower_calibration':{'candidate_widths_m':[68.93,40.17,16.59],'prior_widths_m':[73,42,17],'width_fit_proof':'proof/tower_profile_calibration.json'},'pbr_scan_sources':['Poly Haven pavement_01,1.5m','Poly Haven sandstone_blocks_08,3.0m','Poly Haven leafy_grass,2.0m','Poly Haven asphalt_03,2.0m'],'provider_credit':'Powered by Poly Haven','isolated_native_daylight':{'source_sun':SOL,'sky_native_disc':True,'artificial_sun_count':0,'exposure_stops':-.70,'sky_strength':.35,'dust_density':.65,'ozone_density':1.2,'scene_geometry_materials':'See explicit quality_combination component manifest; unchanged outside selected additions'},'camera_checks':checks,'route_point_count':len(route),'route_length_m':G['route']['length_m'],'route_bridge_edges':sum(e['bridge'] for e in G['route']['edges']),'route_z_extent_m':[min(p[2]for p in route_zero),max(p[2]for p in route_zero)],'route_direct_bare_earth_samples':len(DETAIL.get('route_direct_ground_elevation_m',[])) if DETAIL else 0,'tower_approx_height_m':height,'tower_nominal_base_m':125,'official_floor_heights_m':[57,115,276],'terrain_sample_count':len(Z),'local_terrain_detail_sample_count':len(DETAIL['z_m']) if DETAIL else 0,'local_detail_step_m':DETAIL['step_m'] if DETAIL else None,'terrain_source_elevation_extent_m':[min(Z),max(Z)],'terrain_grid_step_m':step,'water_level_inferred_rel_m':river_z,'building_count':len(G['buildings']),'tree_points':len(G['trees']),'mesh_objects':len(objects)+1,'tri_or_quad_faces':sum(len(o.data.polygons)for o in objects)+len(terrain.data.polygons),'mesh_vertices':sum(len(o.data.vertices)for o in objects)+len(terrain.data.vertices),'orthophoto_loaded':ortho.exists(),'bridge_length_m_derived':L,'bridge_width_m_source':35,'notes':['All world geometry in metres, x east/y north/z above tower datum.','Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.','Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet.']}
 (F/'scene_audit_cp20.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True)
 # Keep scene checkpoint local for reuse; reproducible code and source data in repository.
 bpy.ops.wm.save_as_mainfile(filepath=str(F/'paris_pilot_static_cp20.blend'),compress=True)
