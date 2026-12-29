@@ -1,0 +1,76 @@
+{
+  "recess_plane": {
+    "coefficient_s_cross_z_minus20": [
+      7.478639756774177,
+      -0.005869560535013302,
+      0.06135505663389054
+    ],
+    "train": {
+      "candidates": 360,
+      "inliers": 112,
+      "median_m": 0.07492834184329,
+      "p90_m": 0.13142589944045852
+    },
+    "reserved": {
+      "candidates": 87,
+      "inliers": 26,
+      "median_m": 0.044589970507459054,
+      "p90_m": 0.11200320236179007
+    },
+    "triangle_count": 58,
+    "supported_area_m2": 15.21172608885463,
+    "material": "unknown; no glazing attribution or unsupported face inferred"
+  },
+  "cap_plane": {
+    "coefficient_z_cross_s_minus7_5": [
+      25.892590709994337,
+      0.0011583245988796217,
+      -0.06336813586035624
+    ],
+    "train": {
+      "candidates": 975,
+      "inliers": 815,
+      "median_m": 0.053043412305303406,
+      "p90_m": 0.12242336345232589
+    },
+    "reserved": {
+      "candidates": 243,
+      "inliers": 211,
+      "median_m": 0.057678581811970275,
+      "p90_m": 0.12519569796716468
+    },
+    "triangle_count": 1325,
+    "supported_area_m2": 77.72327879909426,
+    "station_range": [
+      5.552943119070188,
+      9.485366944351558
+    ]
+  },
+  "lower_ledge": {
+    "coefficient_z_cross_s_minus7_2": [
+      16.43167511814018,
+      -0.0014090430344142124,
+      -0.3098954556665433
+    ],
+    "train": {
+      "candidates": 92,
+      "inliers": 84,
+      "median_m": 0.03802555104693006,
+      "p90_m": 0.09792482028771304
+    },
+    "reserved": {
+      "candidates": 23,
+      "inliers": 22,
+      "median_m": 0.03295863702699542,
+      "p90_m": 0.07958953244547261
+    },
+    "triangle_count": 69,
+    "supported_area_m2": 6.447551524266596,
+    "station_range": [
+      6.633124815674626,
+      7.662206489079884
+    ],
+    "limits": "source depth stripe, not confirmed architectural feature identity"
+  },
+  "limitations": "The separate source consensus shows real depth layers and cap, but does not independently establish an uninterrupted wall or window identity. No unobserved triangles or photo pixels created. Point holdouts are spatial mixing from same flight, not independent survey."
+}
