@@ -1,0 +1,593 @@
+{
+  "sources": {
+    "city_plan": 13355469,
+    "source_osm_basin": "way/79738429 and exact side basin polygons",
+    "ign_lidar": "CP8 IGN LiDAR HD 2023-03-03 classified ground; Open Licence 2.0",
+    "documentary": "proof/cascade_reference_sources_cp35.json; photos show differentiated lower water tiers, stone coping, no exact photo geometry or texture copied. City Paris official fountain https://www.paris.fr/lieux/jardins-du-trocadero-1789 and official 2019 PDF https://cdn.paris.fr/paris/2019/07/24/7e2c20470d877e562b6b2971dd950958.pdf describe water cascade."
+  },
+  "spatial_holdout": "Frozen 0.4m xy block hash mod5; held points independent of this fit, not an independent flight. Measured ground classes only.",
+  "municipal_rear_width_m": 16.64112838617783,
+  "route_clearances": {
+    "mapped_route_m": 26.3093218925683,
+    "mapped_connector_m": 26.3093218925683
+  },
+  "fascia": [
+    {
+      "name": "CP35 mapped upper cascade face 0",
+      "pool_outline": "way/79738429",
+      "rear_pvp_objectid": 13355469,
+      "front_xy_m": [
+        [
+          -381.6473949898179,
+          359.12530599231394
+        ],
+        [
+          -378.82,
+          362.05000000000007
+        ]
+      ],
+      "cap_xy_m": [
+        [
+          -382.3139761167237,
+          359.77914187145086
+        ],
+        [
+          -381.6473949898179,
+          359.12530599231394
+        ],
+        [
+          -378.82,
+          362.05000000000007
+        ],
+        [
+          -379.4809650005964,
+          362.6983271349876
+        ]
+      ],
+      "width_m": 4.067922991778707,
+      "crest_rel_z_m": 10.300000190734863,
+      "toe_rel_z_m": 9.699999809265137,
+      "crest_validation": {
+        "label": "crest 0",
+        "train": 59,
+        "held": 9,
+        "median_rel_z_m": 10.300000190734863,
+        "held_p90_m": 0.021999549865722657,
+        "held_max_m": 0.029999732971191406,
+        "held_spatial_blocks": 6,
+        "held_cross_extent_m": [
+          -10.641665563956135,
+          -7.133462959216213
+        ]
+      },
+      "base_validation": {
+        "label": "base 0",
+        "train": 54,
+        "held": 14,
+        "median_rel_z_m": 9.699999809265137,
+        "held_p90_m": 0.036999893188476574,
+        "held_max_m": 0.06000041961669922,
+        "held_spatial_blocks": 7,
+        "held_cross_extent_m": [
+          -10.770041797382142,
+          -7.035734447859709
+        ]
+      },
+      "front_edge_station_interval_m": [
+        69.05483665476719,
+        69.02529700745018
+      ],
+      "rear_edge_station_interval_m": [
+        68.12111734170043,
+        68.09944453217423
+      ],
+      "measured_crest_near_edge_points": 20,
+      "measured_toe_near_edge_points": 25,
+      "construction": "Inferred vertical stone fascia constrained by independent mapped edge and observed adjacent grade levels; narrow modeled coping, not a direct wall scan."
+    },
+    {
+      "name": "CP35 mapped upper cascade face 1",
+      "pool_outline": "way/79738429",
+      "rear_pvp_objectid": 13355469,
+      "front_xy_m": [
+        [
+          -378.2,
+          362.87
+        ],
+        [
+          -373.64000000000004,
+          367.25
+        ]
+      ],
+      "cap_xy_m": [
+        [
+          -378.77090327642935,
+          363.42998742025446
+        ],
+        [
+          -378.2,
+          362.87
+        ],
+        [
+          -373.64000000000004,
+          367.25
+        ],
+        [
+          -374.36936091610704,
+          367.9654152983667
+        ]
+      ],
+      "width_m": 6.322815828410631,
+      "crest_rel_z_m": 10.324999809265137,
+      "toe_rel_z_m": 7.840000152587891,
+      "crest_validation": {
+        "label": "crest 1",
+        "train": 28,
+        "held": 12,
+        "median_rel_z_m": 10.324999809265137,
+        "held_p90_m": 0.09300022125244141,
+        "held_max_m": 0.10500049591064453,
+        "held_spatial_blocks": 8,
+        "held_cross_extent_m": [
+          -4.948163902767754,
+          -0.13178042462101888
+        ]
+      },
+      "base_validation": {
+        "label": "base 1",
+        "train": 35,
+        "held": 12,
+        "median_rel_z_m": 7.840000152587891,
+        "held_p90_m": 0.09499988555908205,
+        "held_max_m": 0.10000038146972656,
+        "held_spatial_blocks": 7,
+        "held_cross_extent_m": [
+          -4.836300224720566,
+          0.113822435840728
+        ]
+      },
+      "front_edge_station_interval_m": [
+        68.8937102227589,
+        69.08199891467177
+      ],
+      "rear_edge_station_interval_m": [
+        68.09401249118713,
+        68.06034026566931
+      ],
+      "measured_crest_near_edge_points": 3,
+      "measured_toe_near_edge_points": 14,
+      "construction": "Inferred vertical stone fascia constrained by independent mapped edge and observed adjacent grade levels; narrow modeled coping, not a direct wall scan."
+    },
+    {
+      "name": "CP35 mapped upper cascade face 2",
+      "pool_outline": "way/79738429",
+      "rear_pvp_objectid": 13355469,
+      "front_xy_m": [
+        [
+          -372.91,
+          368.03
+        ],
+        [
+          -369.93729498022793,
+          370.94898143507737
+        ]
+      ],
+      "cap_xy_m": [
+        [
+          -373.6255414992424,
+          368.73186011324333
+        ],
+        [
+          -372.91,
+          368.03
+        ],
+        [
+          -369.93729498022793,
+          370.94898143507737
+        ],
+        [
+          -370.7245051010857,
+          371.7211398426004
+        ]
+      ],
+      "width_m": 4.166224640235453,
+      "crest_rel_z_m": 10.279999732971191,
+      "toe_rel_z_m": 9.6899995803833,
+      "crest_validation": {
+        "label": "crest 2",
+        "train": 36,
+        "held": 9,
+        "median_rel_z_m": 10.279999732971191,
+        "held_p90_m": 0.042000007629394535,
+        "held_max_m": 0.05000019073486328,
+        "held_spatial_blocks": 6,
+        "held_cross_extent_m": [
+          2.8664984295200155,
+          5.5390476423803765
+        ]
+      },
+      "base_validation": {
+        "label": "base 2",
+        "train": 51,
+        "held": 13,
+        "median_rel_z_m": 9.6899995803833,
+        "held_p90_m": 0.05400047302246096,
+        "held_max_m": 0.07000064849853516,
+        "held_spatial_blocks": 7,
+        "held_cross_extent_m": [
+          1.9320127835831136,
+          5.071613865897468
+        ]
+      },
+      "front_edge_station_interval_m": [
+        69.05695095565645,
+        69.13514819140866
+      ],
+      "rear_edge_station_interval_m": [
+        68.05464997506232,
+        68.03245676553769
+      ],
+      "measured_crest_near_edge_points": 15,
+      "measured_toe_near_edge_points": 26,
+      "construction": "Inferred vertical stone fascia constrained by independent mapped edge and observed adjacent grade levels; narrow modeled coping, not a direct wall scan."
+    }
+  ],
+  "side_fascia": [
+    {
+      "edge_index": 1,
+      "outline_xy_m": [
+        [
+          -385.17,
+          351.29
+        ],
+        [
+          -389.78,
+          346.58
+        ]
+      ],
+      "coping_inner_xy_m": [
+        [
+          -385.2557583153538,
+          351.3739375443272
+        ],
+        [
+          -389.8657583153538,
+          346.66393754432715
+        ]
+      ],
+      "width_m": 6.5906145388726785,
+      "crest_rel_z_m": 10.289999961853027,
+      "toe_rel_z_m": 9.710000038146973,
+      "validation": {
+        "label": "side_rim_1",
+        "train": 45,
+        "held": 8,
+        "median_rel_z_m": 10.289999961853027,
+        "held_p90_m": 0.023000240325927734,
+        "held_max_m": 0.029999732971191406,
+        "held_spatial_blocks": 7,
+        "held_cross_extent_m": [
+          -26.25835521197427,
+          -20.771298029580738
+        ]
+      }
+    },
+    {
+      "edge_index": 2,
+      "outline_xy_m": [
+        [
+          -389.78,
+          346.58
+        ],
+        [
+          -397.45,
+          353.94
+        ]
+      ],
+      "coping_inner_xy_m": [
+        [
+          -389.6969149814533,
+          346.66658452340397
+        ],
+        [
+          -397.3669149814533,
+          354.026584523404
+        ]
+      ],
+      "width_m": 10.630075258435399,
+      "crest_rel_z_m": 10.300000190734863,
+      "toe_rel_z_m": 9.710000038146973,
+      "validation": {
+        "label": "side_rim_2",
+        "train": 85,
+        "held": 23,
+        "median_rel_z_m": 10.300000190734863,
+        "held_p90_m": 0.039999961853027344,
+        "held_max_m": 0.05000019073486328,
+        "held_spatial_blocks": 12,
+        "held_cross_extent_m": [
+          -26.522691490574992,
+          -25.38200178140444
+        ]
+      }
+    },
+    {
+      "edge_index": 3,
+      "outline_xy_m": [
+        [
+          -397.45,
+          353.94
+        ],
+        [
+          -390.0,
+          361.5
+        ]
+      ],
+      "coping_inner_xy_m": [
+        [
+          -397.36452764201437,
+          353.85577128743483
+        ],
+        [
+          -389.9145276420144,
+          361.41577128743484
+        ]
+      ],
+      "width_m": 10.613957791512076,
+      "crest_rel_z_m": 10.295000076293945,
+      "toe_rel_z_m": 9.710000038146973,
+      "validation": {
+        "label": "side_rim_3",
+        "train": 92,
+        "held": 21,
+        "median_rel_z_m": 10.295000076293945,
+        "held_p90_m": 0.034999847412109375,
+        "held_max_m": 0.04500007629394531,
+        "held_spatial_blocks": 14,
+        "held_cross_extent_m": [
+          -26.34405788393821,
+          -14.371169999279223
+        ]
+      }
+    },
+    {
+      "edge_index": 4,
+      "outline_xy_m": [
+        [
+          -390.0,
+          361.5
+        ],
+        [
+          -385.27000000000004,
+          356.9
+        ]
+      ],
+      "coping_inner_xy_m": [
+        [
+          -390.0836623921438,
+          361.4139732359043
+        ],
+        [
+          -385.3536623921438,
+          356.8139732359043
+        ]
+      ],
+      "width_m": 6.597946650284487,
+      "crest_rel_z_m": 10.300000190734863,
+      "toe_rel_z_m": 9.710000038146973,
+      "validation": {
+        "label": "side_rim_4",
+        "train": 46,
+        "held": 9,
+        "median_rel_z_m": 10.300000190734863,
+        "held_p90_m": 0.05000019073486328,
+        "held_max_m": 0.05000019073486328,
+        "held_spatial_blocks": 6,
+        "held_cross_extent_m": [
+          -15.389313343719513,
+          -14.31569045748919
+        ]
+      }
+    }
+  ],
+  "side_rejected_edges": [
+    {
+      "edge_index": 0,
+      "reason": "insufficient upper rim samples",
+      "sample_count": 0
+    },
+    {
+      "edge_index": 5,
+      "reason": "insufficient upper rim samples",
+      "sample_count": 0
+    }
+  ],
+  "floor_candidates": [
+    {
+      "label": "head_0",
+      "train": 190,
+      "held": 49,
+      "median_rel_z_m": 9.710000038146973,
+      "held_p90_m": 0.09800014495849621,
+      "held_max_m": 0.18999958038330078,
+      "held_spatial_blocks": 26,
+      "held_cross_extent_m": [
+        -13.322251419855512,
+        -7.035734447859709
+      ],
+      "area_m2": 27.94934993378001,
+      "support_grid_points": 448,
+      "training_distance_le_85cm_fraction": 0.9977678571428571,
+      "training_distance_max_m": 1.0023949434417143,
+      "accepted": true,
+      "limits": "Dense same-flight class2 floor, not measured free water surface; source photos confirm pools but no contemporary water level."
+    },
+    {
+      "label": "head_1",
+      "train": 91,
+      "held": 25,
+      "median_rel_z_m": 7.840000152587891,
+      "held_p90_m": 0.07599983215332033,
+      "held_max_m": 0.10000038146972656,
+      "held_spatial_blocks": 14,
+      "held_cross_extent_m": [
+        -5.1768858628113055,
+        0.2540624132824361
+      ],
+      "area_m2": 25.37235910689493,
+      "support_grid_points": 392,
+      "training_distance_le_85cm_fraction": 0.7551020408163265,
+      "training_distance_max_m": 1.6260893497104154,
+      "accepted": false,
+      "limits": "Dense same-flight class2 floor, not measured free water surface; source photos confirm pools but no contemporary water level."
+    },
+    {
+      "label": "head_2",
+      "train": 193,
+      "held": 48,
+      "median_rel_z_m": 9.720000267028809,
+      "held_p90_m": 0.039999961853027344,
+      "held_max_m": 0.17999935150146484,
+      "held_spatial_blocks": 26,
+      "held_cross_extent_m": [
+        1.7963353597110931,
+        7.8783327719425715
+      ],
+      "area_m2": 27.212777355118973,
+      "support_grid_points": 447,
+      "training_distance_le_85cm_fraction": 1.0,
+      "training_distance_max_m": 0.6410380105554255,
+      "accepted": true,
+      "limits": "Dense same-flight class2 floor, not measured free water surface; source photos confirm pools but no contemporary water level."
+    },
+    {
+      "label": "way/79738437",
+      "train": 793,
+      "held": 204,
+      "median_rel_z_m": 9.710000038146973,
+      "held_p90_m": 0.05000019073486328,
+      "held_max_m": 0.18000030517578125,
+      "held_spatial_blocks": 102,
+      "held_cross_extent_m": [
+        -25.533101634875514,
+        -15.206526202314008
+      ],
+      "area_m2": 96.47214999999998,
+      "support_grid_points": 1564,
+      "training_distance_le_85cm_fraction": 1.0,
+      "training_distance_max_m": 0.7952761327846715,
+      "accepted": true,
+      "limits": "Dense same-flight class2 floor, not measured free water surface; source photos confirm pools but no contemporary water level."
+    },
+    {
+      "label": "way/79738438",
+      "train": 395,
+      "held": 103,
+      "median_rel_z_m": 9.699999809265137,
+      "held_p90_m": 0.06799983978271482,
+      "held_max_m": 0.15999984741210938,
+      "held_spatial_blocks": 59,
+      "held_cross_extent_m": [
+        9.884601759390257,
+        19.921966930613568
+      ],
+      "area_m2": 96.35409999999968,
+      "support_grid_points": 1550,
+      "training_distance_le_85cm_fraction": 0.7012903225806452,
+      "training_distance_max_m": 5.807592004208631,
+      "accepted": false,
+      "limits": "Dense same-flight class2 floor, not measured free water surface; source photos confirm pools but no contemporary water level."
+    }
+  ],
+  "accepted_water": [
+    {
+      "label": "head_0",
+      "ring_xy_m": [
+        [
+          -383.76,
+          356.94
+        ],
+        [
+          -378.82,
+          362.05000000000007
+        ],
+        [
+          -376.07,
+          359.29
+        ],
+        [
+          -376.11780416889087,
+          359.12874060360804
+        ],
+        [
+          -380.95214923665804,
+          354.20015946275976
+        ]
+      ],
+      "water_rel_z_m": 9.830000038146972,
+      "measured_floor_rel_z_m": 9.710000038146973,
+      "area_m2": 27.94934993378001,
+      "water_basis": "Modeled inactive water level 12cm above measured floor median; mapped polygon, not a measured actual water elevation."
+    },
+    {
+      "label": "head_2",
+      "ring_xy_m": [
+        [
+          -372.91,
+          368.03
+        ],
+        [
+          -367.93,
+          372.9200000000001
+        ],
+        [
+          -365.2200728266854,
+          370.23890183916745
+        ],
+        [
+          -370.1610265994025,
+          365.20163386581123
+        ]
+      ],
+      "water_rel_z_m": 9.840000267028808,
+      "measured_floor_rel_z_m": 9.720000267028809,
+      "area_m2": 27.212777355118973,
+      "water_basis": "Modeled inactive water level 12cm above measured floor median; mapped polygon, not a measured actual water elevation."
+    },
+    {
+      "label": "way/79738437",
+      "ring_xy_m": [
+        [
+          -388.03,
+          354.08000000000004
+        ],
+        [
+          -385.17,
+          351.29
+        ],
+        [
+          -389.78,
+          346.58
+        ],
+        [
+          -397.45,
+          353.94
+        ],
+        [
+          -390.0,
+          361.5
+        ],
+        [
+          -385.27000000000004,
+          356.9
+        ]
+      ],
+      "water_rel_z_m": 9.830000038146972,
+      "measured_floor_rel_z_m": 9.710000038146973,
+      "area_m2": 96.47214999999998,
+      "water_basis": "Modeled inactive water level 12cm above measured floor median; mapped polygon, not a measured actual water elevation."
+    }
+  ],
+  "accepted_water_area_m2": 151.63427728889897,
+  "limits": "Nonwalkable visual basin structures only. The two approximately 1m piers between the three front faces, temporary roof, artwork, jets and unqualified water footprints remain unmodeled/unchanged. Source elevations cannot establish exact coping profile or current water operation. Existing actual ground mesh unchanged."
+}

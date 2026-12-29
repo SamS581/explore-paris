@@ -1,0 +1,74 @@
+[
+  {
+    "file": "cascade_moonik_2013_cp35_preview.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fountains_of_Trocadero_in_Paris_002.JPG",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fountains_of_Trocadero_in_Paris_002.JPG/960px-Fountains_of_Trocadero_in_Paris_002.JPG",
+    "author": "Moonik",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "camera_latlon": [
+      48.860981,
+      2.289769
+    ],
+    "sha256": "d0718b757de674a866e766ee93663cdfba6dd162bf94100d953758101a3a5a3c",
+    "preview_size_wh": [
+      960,
+      613
+    ],
+    "usage": "Documentary reference only; no texture or sculpture reproduction. Source edits, EXIF GPS uncertainty and date differences retained."
+  },
+  {
+    "file": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(01).jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(01).jpg/960px-Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(01).jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "camera_latlon": [
+      48.859811,
+      2.292247
+    ],
+    "sha256": "457b318a64ac8642f3fd8e93234a2f8d909535dd258d9ade2957b70516837fac",
+    "preview_size_wh": [
+      960,
+      641
+    ],
+    "usage": "Documentary reference only; no texture or sculpture reproduction. Source edits, EXIF GPS uncertainty and date differences retained."
+  },
+  {
+    "file": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(02).jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(02).jpg/960px-Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(02).jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "camera_latlon": [
+      48.860672,
+      2.290666
+    ],
+    "sha256": "692d9c0cdd981291277a6c45c76bcc0310edfe01acac48a5d599aaf777fec718",
+    "preview_size_wh": [
+      960,
+      641
+    ],
+    "usage": "Documentary reference only; no texture or sculpture reproduction. Source edits, EXIF GPS uncertainty and date differences retained."
+  },
+  {
+    "file": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg/960px-Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "camera_latlon": [
+      48.860658,
+      2.290702
+    ],
+    "sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+    "preview_size_wh": [
+      960,
+      641
+    ],
+    "usage": "Documentary reference only; no texture or sculpture reproduction. Source edits, EXIF GPS uncertainty and date differences retained."
+  }
+]
