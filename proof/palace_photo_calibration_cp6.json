@@ -1,0 +1,185 @@
+{
+  "reference": "https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_in_July_2022.jpg",
+  "author": "DiscoA340",
+  "license": "CC BY-SA 4.0",
+  "source_sha256": "17419af3c64dfe316498e275665a2806e58959f010a58e11105c3502e6c40c13",
+  "source_size_wh": [
+    3750,
+    2753
+  ],
+  "annotation_display_wh": [
+    1200,
+    881
+  ],
+  "pose_model": "manual actual eave correspondences, fixed display principal center, no roll, approximate focal prior from EXIF; uncertain eave vs roof visible cornice identity",
+  "pose_station_cross_z_yaw_pitch_f": [
+    162.58819003893254,
+    53.78997279155222,
+    19.999999999999993,
+    -0.3412547096576068,
+    0.05410034026152493,
+    1149.9979176310094
+  ],
+  "train": [
+    {
+      "name": "left_pavilion_outer_eave",
+      "world_stz": [
+        -32.61862243584501,
+        -61.675284057192265,
+        50.02
+      ],
+      "marked_px": [
+        373,
+        345
+      ],
+      "predicted_px": [
+        376.6825518172855,
+        348.35459862525096
+      ],
+      "error_px": 4.981417451241008
+    },
+    {
+      "name": "left_pavilion_inner_eave",
+      "world_stz": [
+        -32.675115864895126,
+        -41.237048806379974,
+        50.02
+      ],
+      "marked_px": [
+        510,
+        344
+      ],
+      "predicted_px": [
+        471.8258936114547,
+        343.53455597508685
+      ],
+      "error_px": 38.17694378423057
+    },
+    {
+      "name": "right_pavilion_inner_eave",
+      "world_stz": [
+        -32.34010085863723,
+        35.8477202680658,
+        50.32
+      ],
+      "marked_px": [
+        884,
+        321
+      ],
+      "predicted_px": [
+        890.9023349956883,
+        320.006137840098
+      ],
+      "error_px": 6.973520659293163
+    },
+    {
+      "name": "right_pavilion_outer_eave",
+      "world_stz": [
+        -32.3254612703074,
+        56.215531706304446,
+        50.32
+      ],
+      "marked_px": [
+        1051,
+        315
+      ],
+      "predicted_px": [
+        1021.4463021225212,
+        313.2400562375317
+      ],
+      "error_px": 29.606054453107195
+    },
+    {
+      "name": "left_outer_base",
+      "world_stz": [
+        -32.61862243584501,
+        -61.675284057192265,
+        24.77
+      ],
+      "marked_px": [
+        374,
+        477
+      ],
+      "predicted_px": [
+        375.31232401941463,
+        478.0888436867647
+      ],
+      "error_px": 1.7052198996434058
+    },
+    {
+      "name": "right_inner_base",
+      "world_stz": [
+        -32.34010085863723,
+        35.8477202680658,
+        24.77
+      ],
+      "marked_px": [
+        885,
+        475
+      ],
+      "predicted_px": [
+        893.0212853307207,
+        473.8128947357525
+      ],
+      "error_px": 8.10865200050167
+    }
+  ],
+  "reserved": [
+    {
+      "name": "left_inner_base",
+      "world_stz": [
+        -32.675115864895126,
+        -41.237048806379974,
+        24.77
+      ],
+      "marked_px": [
+        506,
+        477
+      ],
+      "predicted_px": [
+        471.014741667816,
+        477.31339163859104
+      ],
+      "error_px": 34.986661956934235
+    },
+    {
+      "name": "right_outer_base",
+      "world_stz": [
+        -32.3254612703074,
+        56.215531706304446,
+        24.77
+      ],
+      "marked_px": [
+        1052,
+        475
+      ],
+      "predicted_px": [
+        1024.6306458200147,
+        472.7325870599531
+      ],
+      "error_px": 27.463115439989153
+    }
+  ],
+  "train_median_px": 7.541086329897416,
+  "held_median_px": 31.224888698461694,
+  "wall_projected_crest_base_px": [
+    [
+      446.72633547872135,
+      463.5639891535588
+    ],
+    [
+      744.5441427991238,
+      459.84701703692417
+    ],
+    [
+      446.1004774312279,
+      547.6142436170041
+    ],
+    [
+      745.1598006924318,
+      551.8830945602004
+    ]
+  ],
+  "calibration_selected": false,
+  "limits": "Approximate photograph registration only. A source photo license covers the photograph, not all depicted architecture/artwork commercial rights. No pixels reused. Manual source eave/ground landmarks are uncertain and this is not survey/camera EXIF pose."
+}

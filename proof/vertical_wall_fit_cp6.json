@@ -1,0 +1,352 @@
+{
+  "source": "IGN LiDAR HD 0.5m bounded classified/all-return crop, Licence Ouverte 2.0; OSM mapped wall line only defines ROI (ODbL).",
+  "roi": "cross -25.5..20.6m, station 6..10m, rel Z14..24.5m",
+  "consensus_plane_station_coefficients": [
+    8.807928803638635,
+    -0.0050123414380895456,
+    -0.0005134447882210411
+  ],
+  "station_basis": "s=a+b*cross+d*(z-20)",
+  "support_class_histogram": {
+    "1": 696,
+    "2": 10,
+    "65": 1
+  },
+  "train": {
+    "candidates": 566,
+    "inliers": 210,
+    "inlier_median_abs_station_m": 0.042026511148800516,
+    "inlier_p90_abs_station_m": 0.1023400904381008,
+    "support_cross_m": [
+      -25.01813376716385,
+      19.451065308547594
+    ],
+    "support_z_m": [
+      14.020000457763672,
+      24.5
+    ]
+  },
+  "reserved": {
+    "candidates": 141,
+    "inliers": 37,
+    "inlier_median_abs_station_m": 0.04246559177409637,
+    "inlier_p90_abs_station_m": 0.10680646029636091,
+    "support_cross_m": [
+      -24.325026762221174,
+      18.758036152293453
+    ],
+    "support_z_m": [
+      14.680000305175781,
+      24.40999984741211
+    ]
+  },
+  "source_crest_base_cap_sectors": [
+    {
+      "cross_m": [
+        -25.0,
+        -22.5
+      ],
+      "upper_ground_source_count": 92,
+      "lower_ground_source_count": 103,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.3100004196167,
+      "cap_source_count": 12,
+      "cap_source_median_rel_m": 25.829999923706055,
+      "wall_face_source_count": 26,
+      "wall_face_z_range_m": [
+        15.09000015258789,
+        24.450000762939453
+      ]
+    },
+    {
+      "cross_m": [
+        -22.5,
+        -20.0
+      ],
+      "upper_ground_source_count": 89,
+      "lower_ground_source_count": 117,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.3100004196167,
+      "cap_source_count": 4,
+      "cap_source_median_rel_m": 25.835000038146973,
+      "wall_face_source_count": 13,
+      "wall_face_z_range_m": [
+        14.520000457763672,
+        23.799999237060547
+      ]
+    },
+    {
+      "cross_m": [
+        -20.0,
+        -17.5
+      ],
+      "upper_ground_source_count": 84,
+      "lower_ground_source_count": 52,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.319999694824219,
+      "cap_source_count": 10,
+      "cap_source_median_rel_m": 25.835000038146973,
+      "wall_face_source_count": 17,
+      "wall_face_z_range_m": [
+        14.020000457763672,
+        24.270000457763672
+      ]
+    },
+    {
+      "cross_m": [
+        -17.5,
+        -15.0
+      ],
+      "upper_ground_source_count": 87,
+      "lower_ground_source_count": 106,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.3100004196167,
+      "cap_source_count": 5,
+      "cap_source_median_rel_m": 25.81999969482422,
+      "wall_face_source_count": 9,
+      "wall_face_z_range_m": [
+        15.380000114440918,
+        24.270000457763672
+      ]
+    },
+    {
+      "cross_m": [
+        -15.0,
+        -12.5
+      ],
+      "upper_ground_source_count": 85,
+      "lower_ground_source_count": 66,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.380000114440918,
+      "cap_source_count": 11,
+      "cap_source_median_rel_m": 25.829999923706055,
+      "wall_face_source_count": 13,
+      "wall_face_z_range_m": [
+        14.680000305175781,
+        24.5
+      ]
+    },
+    {
+      "cross_m": [
+        -12.5,
+        -10.0
+      ],
+      "upper_ground_source_count": 88,
+      "lower_ground_source_count": 116,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.380000114440918,
+      "cap_source_count": 8,
+      "cap_source_median_rel_m": 25.809999465942383,
+      "wall_face_source_count": 15,
+      "wall_face_z_range_m": [
+        14.770000457763672,
+        24.399999618530273
+      ]
+    },
+    {
+      "cross_m": [
+        -10.0,
+        -7.5
+      ],
+      "upper_ground_source_count": 90,
+      "lower_ground_source_count": 107,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.369999885559082,
+      "cap_source_count": 7,
+      "cap_source_median_rel_m": 25.860000610351562,
+      "wall_face_source_count": 14,
+      "wall_face_z_range_m": [
+        15.399999618530273,
+        24.43000030517578
+      ]
+    },
+    {
+      "cross_m": [
+        -7.5,
+        -5.0
+      ],
+      "upper_ground_source_count": 92,
+      "lower_ground_source_count": 113,
+      "upper_ground_median_rel_m": 24.760000228881836,
+      "lower_ground_median_rel_m": 13.369999885559082,
+      "cap_source_count": 8,
+      "cap_source_median_rel_m": 25.88499927520752,
+      "wall_face_source_count": 17,
+      "wall_face_z_range_m": [
+        14.789999961853027,
+        24.110000610351562
+      ]
+    },
+    {
+      "cross_m": [
+        -5.0,
+        -2.5
+      ],
+      "upper_ground_source_count": 86,
+      "lower_ground_source_count": 100,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.369999885559082,
+      "cap_source_count": 5,
+      "cap_source_median_rel_m": 25.780000686645508,
+      "wall_face_source_count": 11,
+      "wall_face_z_range_m": [
+        15.1899995803833,
+        24.40999984741211
+      ]
+    },
+    {
+      "cross_m": [
+        -2.5,
+        0.0
+      ],
+      "upper_ground_source_count": 89,
+      "lower_ground_source_count": 105,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.380000114440918,
+      "cap_source_count": 10,
+      "cap_source_median_rel_m": 25.859999656677246,
+      "wall_face_source_count": 23,
+      "wall_face_z_range_m": [
+        14.420000076293945,
+        23.950000762939453
+      ]
+    },
+    {
+      "cross_m": [
+        0.0,
+        2.5
+      ],
+      "upper_ground_source_count": 87,
+      "lower_ground_source_count": 102,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.369999885559082,
+      "cap_source_count": 4,
+      "cap_source_median_rel_m": 25.795000076293945,
+      "wall_face_source_count": 10,
+      "wall_face_z_range_m": [
+        15.390000343322754,
+        24.40999984741211
+      ]
+    },
+    {
+      "cross_m": [
+        2.5,
+        5.0
+      ],
+      "upper_ground_source_count": 91,
+      "lower_ground_source_count": 104,
+      "upper_ground_median_rel_m": 24.770000457763672,
+      "lower_ground_median_rel_m": 13.369999885559082,
+      "cap_source_count": 11,
+      "cap_source_median_rel_m": 25.829999923706055,
+      "wall_face_source_count": 15,
+      "wall_face_z_range_m": [
+        14.020000457763672,
+        24.239999771118164
+      ]
+    },
+    {
+      "cross_m": [
+        5.0,
+        7.5
+      ],
+      "upper_ground_source_count": 86,
+      "lower_ground_source_count": 98,
+      "upper_ground_median_rel_m": 24.780000686645508,
+      "lower_ground_median_rel_m": 13.369999885559082,
+      "cap_source_count": 4,
+      "cap_source_median_rel_m": 25.80500030517578,
+      "wall_face_source_count": 6,
+      "wall_face_z_range_m": [
+        14.960000038146973,
+        23.899999618530273
+      ]
+    },
+    {
+      "cross_m": [
+        7.5,
+        10.0
+      ],
+      "upper_ground_source_count": 85,
+      "lower_ground_source_count": 56,
+      "upper_ground_median_rel_m": 24.780000686645508,
+      "lower_ground_median_rel_m": 13.359999656677246,
+      "cap_source_count": 11,
+      "cap_source_median_rel_m": 25.809999465942383,
+      "wall_face_source_count": 26,
+      "wall_face_z_range_m": [
+        14.819999694824219,
+        23.920000076293945
+      ]
+    },
+    {
+      "cross_m": [
+        10.0,
+        12.5
+      ],
+      "upper_ground_source_count": 90,
+      "lower_ground_source_count": 110,
+      "upper_ground_median_rel_m": 24.780000686645508,
+      "lower_ground_median_rel_m": 13.319999694824219,
+      "cap_source_count": 2,
+      "cap_source_median_rel_m": 25.789999961853027,
+      "wall_face_source_count": 0,
+      "wall_face_z_range_m": null
+    },
+    {
+      "cross_m": [
+        12.5,
+        15.0
+      ],
+      "upper_ground_source_count": 85,
+      "lower_ground_source_count": 116,
+      "upper_ground_median_rel_m": 24.780000686645508,
+      "lower_ground_median_rel_m": 13.319999694824219,
+      "cap_source_count": 15,
+      "cap_source_median_rel_m": 25.84000015258789,
+      "wall_face_source_count": 30,
+      "wall_face_z_range_m": [
+        14.550000190734863,
+        24.399999618530273
+      ]
+    },
+    {
+      "cross_m": [
+        15.0,
+        17.5
+      ],
+      "upper_ground_source_count": 79,
+      "lower_ground_source_count": 117,
+      "upper_ground_median_rel_m": 24.790000915527344,
+      "lower_ground_median_rel_m": 13.319999694824219,
+      "cap_source_count": 1,
+      "cap_source_median_rel_m": 25.829999923706055,
+      "wall_face_source_count": 1,
+      "wall_face_z_range_m": [
+        14.579999923706055,
+        14.579999923706055
+      ]
+    },
+    {
+      "cross_m": [
+        17.5,
+        20.0
+      ],
+      "upper_ground_source_count": 86,
+      "lower_ground_source_count": 115,
+      "upper_ground_median_rel_m": 24.790000915527344,
+      "lower_ground_median_rel_m": 13.350000381469727,
+      "cap_source_count": 13,
+      "cap_source_median_rel_m": 25.81999969482422,
+      "wall_face_source_count": 29,
+      "wall_face_z_range_m": [
+        14.300000190734863,
+        24.280000686645508
+      ]
+    }
+  ],
+  "mesh_triangles": 238,
+  "mesh_vertices": 210,
+  "mesh_supported_vertical_area_m2": 83.71692789947755,
+  "limits": "Unclassified returns are not automatically wall; dominant near-vertical plane consensus from independent 20% reserved points, static photograph corroboration still required. Mesh only supported triangle patches, no unsupported wall completion or photo texture."
+}
