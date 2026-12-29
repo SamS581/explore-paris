@@ -1,0 +1,17 @@
+{
+  "source": "IGN BD ORTHO open imagery, spatially bounded central source cluster",
+  "license": "Licence Ouverte 2.0",
+  "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=CRS%3A84&BBOX=2.289267709282977%2C48.86154246775635%2C2.289594777452791%2C48.86178525824791&WIDTH=480&HEIGHT=540&FORMAT=image%2Fjpeg",
+  "bounds_xy_m": [
+    -384,
+    365,
+    -360,
+    392
+  ],
+  "sha256": "748d42ccce0bb9e8eda8376f24d0f64ce8edabe00fd139ab6d36ca73f6efbada",
+  "size_px": [
+    480,
+    540
+  ],
+  "limits": "Actual acquisition epoch unverified; requested pixel sampling not native source resolution or precise ground geometry"
+}
