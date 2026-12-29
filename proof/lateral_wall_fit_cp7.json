@@ -1,0 +1,353 @@
+{
+  "northwestern": {
+    "station_plane_coefficients": [
+      20.612035161732702,
+      -0.005741580249704655,
+      0.020267436107637902
+    ],
+    "source_roi_station_m": 20.45,
+    "train_candidates": 122,
+    "held_candidates": 30,
+    "train_inliers": 79,
+    "held_inliers": 19,
+    "held_median_abs_station_m": 0.06263719476919505,
+    "sectors": [
+      {
+        "center_cross_m": -51.5,
+        "front_train": 4,
+        "front_reserved": 0,
+        "upper_ground_count": 47,
+        "lower_ground_count": 5,
+        "qualified": false
+      },
+      {
+        "center_cross_m": -48.5,
+        "front_train": 10,
+        "front_reserved": 1,
+        "upper_ground_count": 43,
+        "lower_ground_count": 44,
+        "qualified": true,
+        "lower_ground_center_m": 13.990176051254217,
+        "upper_ground_center_m": 19.889113426404105,
+        "lower_ground_held_m": 0.005129236897238876,
+        "upper_ground_held_m": 0.005148056004106394,
+        "cap_source_count": 25,
+        "cap_center_m": 20.974441129723168,
+        "cap_held_m": 0.032332805683605415,
+        "vertical_face_z_span_m": 4.5099992752075195,
+        "front_train_range_m": [
+          14.289999961853027,
+          18.799999237060547
+        ],
+        "inside_reserved_count": 1
+      },
+      {
+        "center_cross_m": -45.5,
+        "front_train": 14,
+        "front_reserved": 4,
+        "upper_ground_count": 6,
+        "lower_ground_count": 44,
+        "qualified": false
+      },
+      {
+        "center_cross_m": -42.5,
+        "front_train": 15,
+        "front_reserved": 4,
+        "upper_ground_count": 12,
+        "lower_ground_count": 41,
+        "qualified": true,
+        "lower_ground_center_m": 12.791375256818183,
+        "upper_ground_center_m": 18.99848762511876,
+        "lower_ground_held_m": 0.0072468093848678805,
+        "upper_ground_held_m": 0.030068018622872117,
+        "cap_source_count": 25,
+        "cap_center_m": 20.13836618825823,
+        "cap_held_m": 0.030436393211843438,
+        "vertical_face_z_span_m": 5.7699995040893555,
+        "front_train_range_m": [
+          12.869999885559082,
+          18.639999389648438
+        ],
+        "inside_reserved_count": 4
+      },
+      {
+        "center_cross_m": -39.5,
+        "front_train": 9,
+        "front_reserved": 6,
+        "upper_ground_count": 33,
+        "lower_ground_count": 40,
+        "qualified": true,
+        "lower_ground_center_m": 12.31057963226363,
+        "upper_ground_center_m": 18.06846029016286,
+        "lower_ground_held_m": 0.04177048882602019,
+        "upper_ground_held_m": 0.009974276810137184,
+        "cap_source_count": 25,
+        "cap_center_m": 19.18823056053343,
+        "cap_held_m": 0.018786691267191458,
+        "vertical_face_z_span_m": 4.640000343322754,
+        "front_train_range_m": [
+          12.6899995803833,
+          17.329999923706055
+        ],
+        "inside_reserved_count": 6
+      },
+      {
+        "center_cross_m": -36.5,
+        "front_train": 12,
+        "front_reserved": 2,
+        "upper_ground_count": 21,
+        "lower_ground_count": 41,
+        "qualified": true,
+        "lower_ground_center_m": 12.464684195240292,
+        "upper_ground_center_m": 17.127623006053472,
+        "lower_ground_held_m": 0.05619672555833066,
+        "upper_ground_held_m": 0.008720012448058867,
+        "cap_source_count": 27,
+        "cap_center_m": 18.243399213038714,
+        "cap_held_m": 0.04748573791440336,
+        "vertical_face_z_span_m": 4.300000190734863,
+        "front_train_range_m": [
+          12.960000038146973,
+          17.260000228881836
+        ],
+        "inside_reserved_count": 2
+      },
+      {
+        "center_cross_m": -33.5,
+        "front_train": 10,
+        "front_reserved": 1,
+        "upper_ground_count": 13,
+        "lower_ground_count": 50,
+        "qualified": true,
+        "lower_ground_center_m": 12.736472965073498,
+        "upper_ground_center_m": 16.187439070958312,
+        "lower_ground_held_m": 0.013557061268065773,
+        "upper_ground_held_m": 0.009354518325233485,
+        "cap_source_count": 28,
+        "cap_center_m": 17.299612959645245,
+        "cap_held_m": 0.0805055615577821,
+        "vertical_face_z_span_m": 2.7300004959106445,
+        "front_train_range_m": [
+          13.039999961853027,
+          15.770000457763672
+        ],
+        "inside_reserved_count": 1
+      },
+      {
+        "center_cross_m": -30.5,
+        "front_train": 4,
+        "front_reserved": 1,
+        "upper_ground_count": 35,
+        "lower_ground_count": 48,
+        "qualified": false,
+        "lower_ground_center_m": 12.846780277718953,
+        "upper_ground_center_m": 15.26942373663536,
+        "lower_ground_held_m": 0.03124211367295615,
+        "upper_ground_held_m": 0.009974800091551828,
+        "cap_source_count": 28,
+        "cap_center_m": 16.37733779673181,
+        "cap_held_m": 0.04409380043487943
+      }
+    ],
+    "drawn_adjacent_qualified_segments": 3
+  },
+  "southeastern": {
+    "station_plane_coefficients": [
+      20.685688949622186,
+      -0.0049443238854080486,
+      0.0017170498210807644
+    ],
+    "source_roi_station_m": 19.4,
+    "train_candidates": 180,
+    "held_candidates": 44,
+    "train_inliers": 111,
+    "held_inliers": 25,
+    "held_median_abs_station_m": 0.0477986638467236,
+    "sectors": [
+      {
+        "center_cross_m": 20.5,
+        "front_train": 1,
+        "front_reserved": 1,
+        "upper_ground_count": 48,
+        "lower_ground_count": 30,
+        "qualified": false
+      },
+      {
+        "center_cross_m": 23.5,
+        "front_train": 5,
+        "front_reserved": 1,
+        "upper_ground_count": 46,
+        "lower_ground_count": 35,
+        "qualified": false,
+        "lower_ground_center_m": 12.994052893916905,
+        "upper_ground_center_m": 14.75789078389495,
+        "lower_ground_held_m": 0.02026038117195661,
+        "upper_ground_held_m": 0.008716722381034714
+      },
+      {
+        "center_cross_m": 26.5,
+        "front_train": 10,
+        "front_reserved": 2,
+        "upper_ground_count": 30,
+        "lower_ground_count": 36,
+        "qualified": true,
+        "lower_ground_center_m": 12.813029160986126,
+        "upper_ground_center_m": 15.697872917876502,
+        "lower_ground_held_m": 0.022376840466892034,
+        "upper_ground_held_m": 0.007877088019175638,
+        "cap_source_count": 28,
+        "cap_center_m": 16.804508700915793,
+        "cap_held_m": 0.1282076860712209,
+        "vertical_face_z_span_m": 1.7000007629394531,
+        "front_train_range_m": [
+          13.359999656677246,
+          15.0600004196167
+        ],
+        "inside_reserved_count": 2
+      },
+      {
+        "center_cross_m": 29.5,
+        "front_train": 11,
+        "front_reserved": 2,
+        "upper_ground_count": 37,
+        "lower_ground_count": 27,
+        "qualified": true,
+        "lower_ground_center_m": 12.646034529568082,
+        "upper_ground_center_m": 16.63313163688987,
+        "lower_ground_held_m": 0.06710756111717586,
+        "upper_ground_held_m": 0.013810698897803064,
+        "cap_source_count": 25,
+        "cap_center_m": 17.80840291983372,
+        "cap_held_m": 0.06016355714952226,
+        "vertical_face_z_span_m": 3.390000343322754,
+        "front_train_range_m": [
+          12.960000038146973,
+          16.350000381469727
+        ],
+        "inside_reserved_count": 2
+      },
+      {
+        "center_cross_m": 32.5,
+        "front_train": 12,
+        "front_reserved": 4,
+        "upper_ground_count": 28,
+        "lower_ground_count": 17,
+        "qualified": true,
+        "lower_ground_center_m": 12.29444691740626,
+        "upper_ground_center_m": 17.57405361915319,
+        "lower_ground_held_m": 0.013690531894416935,
+        "upper_ground_held_m": 0.008870093260430423,
+        "cap_source_count": 27,
+        "cap_center_m": 18.74249873074643,
+        "cap_held_m": 0.04822379769158758,
+        "vertical_face_z_span_m": 4.949999809265137,
+        "front_train_range_m": [
+          12.779999732971191,
+          17.729999542236328
+        ],
+        "inside_reserved_count": 4
+      },
+      {
+        "center_cross_m": 35.5,
+        "front_train": 14,
+        "front_reserved": 4,
+        "upper_ground_count": 24,
+        "lower_ground_count": 33,
+        "qualified": true,
+        "lower_ground_center_m": 12.470492833615467,
+        "upper_ground_center_m": 18.508031332255726,
+        "lower_ground_held_m": 0.049247131720608905,
+        "upper_ground_held_m": 0.016854277699486886,
+        "cap_source_count": 26,
+        "cap_center_m": 19.677261840516238,
+        "cap_held_m": 0.007237811508321812,
+        "vertical_face_z_span_m": 4.930000305175781,
+        "front_train_range_m": [
+          12.75,
+          17.68000030517578
+        ],
+        "inside_reserved_count": 4
+      },
+      {
+        "center_cross_m": 38.5,
+        "front_train": 15,
+        "front_reserved": 3,
+        "upper_ground_count": 32,
+        "lower_ground_count": 46,
+        "qualified": true,
+        "lower_ground_center_m": 13.339824458758965,
+        "upper_ground_center_m": 19.456985622013672,
+        "lower_ground_held_m": 0.01430693726083021,
+        "upper_ground_held_m": 0.007227941232514468,
+        "cap_source_count": 29,
+        "cap_center_m": 20.62232511462257,
+        "cap_held_m": 0.041157000478953876,
+        "vertical_face_z_span_m": 5.19999885559082,
+        "front_train_range_m": [
+          13.770000457763672,
+          18.969999313354492
+        ],
+        "inside_reserved_count": 3
+      },
+      {
+        "center_cross_m": 41.5,
+        "front_train": 16,
+        "front_reserved": 3,
+        "upper_ground_count": 44,
+        "lower_ground_count": 43,
+        "qualified": true,
+        "lower_ground_center_m": 14.08671528327641,
+        "upper_ground_center_m": 19.91497209778974,
+        "lower_ground_held_m": 0.03259296771794151,
+        "upper_ground_held_m": 0.007408446838827132,
+        "cap_source_count": 27,
+        "cap_center_m": 21.02322479898974,
+        "cap_held_m": 0.06919364313634091,
+        "vertical_face_z_span_m": 5.289999008178711,
+        "front_train_range_m": [
+          14.270000457763672,
+          19.559999465942383
+        ],
+        "inside_reserved_count": 3
+      },
+      {
+        "center_cross_m": 44.5,
+        "front_train": 12,
+        "front_reserved": 2,
+        "upper_ground_count": 48,
+        "lower_ground_count": 44,
+        "qualified": true,
+        "lower_ground_center_m": 14.142495114204005,
+        "upper_ground_center_m": 19.919762120694898,
+        "lower_ground_held_m": 0.014720650250648504,
+        "upper_ground_held_m": 0.010243572833076087,
+        "cap_source_count": 29,
+        "cap_center_m": 21.010588380491658,
+        "cap_held_m": 0.04674890078775462,
+        "vertical_face_z_span_m": 4.679999351501465,
+        "front_train_range_m": [
+          14.720000267028809,
+          19.399999618530273
+        ],
+        "inside_reserved_count": 2
+      },
+      {
+        "center_cross_m": 47.5,
+        "front_train": 12,
+        "front_reserved": 2,
+        "upper_ground_count": 42,
+        "lower_ground_count": 46,
+        "qualified": false,
+        "lower_ground_center_m": 14.153269595489887,
+        "upper_ground_center_m": 19.917048228124823,
+        "lower_ground_held_m": 0.006744532278993631,
+        "upper_ground_held_m": 0.006714927362684975,
+        "cap_source_count": 27,
+        "cap_center_m": 21.015511465689972,
+        "cap_held_m": 0.015702948073467837
+      }
+    ],
+    "drawn_adjacent_qualified_segments": 6
+  },
+  "limitations": "Constrained completion in adjacent independently qualified sectors only; cap and side ground gradients separately reserved, actual face point support required. No geometry interpolated through failed/unobserved sectors. Same-flight point holdouts are not independent survey accuracy. Street photo used qualitatively only, no photographic texture or protected ornament copied."
+}

@@ -1,0 +1,290 @@
+{
+  "sectors": [
+    {
+      "cross_m": -24.75,
+      "cap_returns_near_front": 11,
+      "qualified": true,
+      "training_count": 9,
+      "reserved_count": 2,
+      "cap_center_m": 25.809999465942383,
+      "cap_held_m": 0.024999618530273438,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.450000762939453
+    },
+    {
+      "cross_m": -23.25,
+      "cap_returns_near_front": 11,
+      "qualified": true,
+      "training_count": 9,
+      "reserved_count": 2,
+      "cap_center_m": 25.81999969482422,
+      "cap_held_m": 0.0950002670288086,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.450000762939453
+    },
+    {
+      "cross_m": -21.75,
+      "cap_returns_near_front": 0,
+      "qualified": false
+    },
+    {
+      "cross_m": -20.25,
+      "cap_returns_near_front": 11,
+      "qualified": true,
+      "training_count": 9,
+      "reserved_count": 2,
+      "cap_center_m": 25.760000228881836,
+      "cap_held_m": 0.05500030517578125,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.270000457763672
+    },
+    {
+      "cross_m": -18.75,
+      "cap_returns_near_front": 16,
+      "qualified": true,
+      "training_count": 13,
+      "reserved_count": 3,
+      "cap_center_m": 25.809999465942383,
+      "cap_held_m": 0.09000015258789062,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.270000457763672
+    },
+    {
+      "cross_m": -17.25,
+      "cap_returns_near_front": 0,
+      "qualified": false
+    },
+    {
+      "cross_m": -15.75,
+      "cap_returns_near_front": 10,
+      "qualified": true,
+      "training_count": 8,
+      "reserved_count": 2,
+      "cap_center_m": 25.760000228881836,
+      "cap_held_m": 0.05000019073486328,
+      "upper_ground_m": 24.780000686645508,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.5
+    },
+    {
+      "cross_m": -14.25,
+      "cap_returns_near_front": 15,
+      "qualified": true,
+      "training_count": 12,
+      "reserved_count": 3,
+      "cap_center_m": 25.814998626708984,
+      "cap_held_m": 0.05499839782714844,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.5
+    },
+    {
+      "cross_m": -12.75,
+      "cap_returns_near_front": 2,
+      "qualified": false
+    },
+    {
+      "cross_m": -11.25,
+      "cap_returns_near_front": 6,
+      "qualified": true,
+      "training_count": 5,
+      "reserved_count": 1,
+      "cap_center_m": 25.809999465942383,
+      "cap_held_m": 0.12999916076660156,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.43000030517578
+    },
+    {
+      "cross_m": -9.75,
+      "cap_returns_near_front": 16,
+      "qualified": true,
+      "training_count": 13,
+      "reserved_count": 3,
+      "cap_center_m": 25.860000610351562,
+      "cap_held_m": 0.13000106811523438,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.43000030517578
+    },
+    {
+      "cross_m": -8.25,
+      "cap_returns_near_front": 3,
+      "qualified": false
+    },
+    {
+      "cross_m": -6.75,
+      "cap_returns_near_front": 4,
+      "qualified": false
+    },
+    {
+      "cross_m": -5.25,
+      "cap_returns_near_front": 11,
+      "qualified": true,
+      "training_count": 9,
+      "reserved_count": 2,
+      "cap_center_m": 25.889999389648438,
+      "cap_held_m": 0.08500003814697266,
+      "upper_ground_m": 24.760000228881836,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.40999984741211
+    },
+    {
+      "cross_m": -3.75,
+      "cap_returns_near_front": 7,
+      "qualified": true,
+      "training_count": 6,
+      "reserved_count": 1,
+      "cap_center_m": 25.780000686645508,
+      "cap_held_m": 0.05000114440917969,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.0,
+      "drawn_bottom_m": 24.40999984741211
+    },
+    {
+      "cross_m": -2.25,
+      "cap_returns_near_front": 1,
+      "qualified": false
+    },
+    {
+      "cross_m": -0.75,
+      "cap_returns_near_front": 17,
+      "qualified": true,
+      "training_count": 14,
+      "reserved_count": 3,
+      "cap_center_m": 25.795000076293945,
+      "cap_held_m": 0.09499931335449219,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 23.950000762939453
+    },
+    {
+      "cross_m": 0.75,
+      "cap_returns_near_front": 10,
+      "qualified": true,
+      "training_count": 8,
+      "reserved_count": 2,
+      "cap_center_m": 25.780000686645508,
+      "cap_held_m": 0.06499958038330078,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 23.950000762939453
+    },
+    {
+      "cross_m": 2.25,
+      "cap_returns_near_front": 0,
+      "qualified": false
+    },
+    {
+      "cross_m": 3.75,
+      "cap_returns_near_front": 12,
+      "qualified": true,
+      "training_count": 10,
+      "reserved_count": 2,
+      "cap_center_m": 25.799999237060547,
+      "cap_held_m": 0.049999237060546875,
+      "upper_ground_m": 24.770000457763672,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.239999771118164
+    },
+    {
+      "cross_m": 5.25,
+      "cap_returns_near_front": 11,
+      "qualified": true,
+      "training_count": 9,
+      "reserved_count": 2,
+      "cap_center_m": 25.829999923706055,
+      "cap_held_m": 0.09000015258789062,
+      "upper_ground_m": 24.780000686645508,
+      "upper_ground_reserved_m": 0.019998550415039062,
+      "drawn_bottom_m": 24.239999771118164
+    },
+    {
+      "cross_m": 6.75,
+      "cap_returns_near_front": 0,
+      "qualified": false
+    },
+    {
+      "cross_m": 8.25,
+      "cap_returns_near_front": 13,
+      "qualified": true,
+      "training_count": 11,
+      "reserved_count": 2,
+      "cap_center_m": 25.799999237060547,
+      "cap_held_m": 0.04000091552734375,
+      "upper_ground_m": 24.780000686645508,
+      "upper_ground_reserved_m": 0.005000114440917969,
+      "drawn_bottom_m": 23.920000076293945
+    },
+    {
+      "cross_m": 9.75,
+      "cap_returns_near_front": 14,
+      "qualified": true,
+      "training_count": 12,
+      "reserved_count": 2,
+      "cap_center_m": 25.809999465942383,
+      "cap_held_m": 0.08500003814697266,
+      "upper_ground_m": 24.780000686645508,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 23.920000076293945
+    },
+    {
+      "cross_m": 11.25,
+      "cap_returns_near_front": 0,
+      "qualified": false
+    },
+    {
+      "cross_m": 12.75,
+      "cap_returns_near_front": 9,
+      "qualified": true,
+      "training_count": 8,
+      "reserved_count": 1,
+      "cap_center_m": 25.84000015258789,
+      "cap_held_m": 0.06999969482421875,
+      "upper_ground_m": 24.780000686645508,
+      "upper_ground_reserved_m": 0.0149993896484375,
+      "drawn_bottom_m": 24.399999618530273
+    },
+    {
+      "cross_m": 14.25,
+      "cap_returns_near_front": 14,
+      "qualified": true,
+      "training_count": 12,
+      "reserved_count": 2,
+      "cap_center_m": 25.84000015258789,
+      "cap_held_m": 0.07999992370605469,
+      "upper_ground_m": 24.780000686645508,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.399999618530273
+    },
+    {
+      "cross_m": 15.75,
+      "cap_returns_near_front": 2,
+      "qualified": false
+    },
+    {
+      "cross_m": 17.25,
+      "cap_returns_near_front": 3,
+      "qualified": false
+    },
+    {
+      "cross_m": 18.75,
+      "cap_returns_near_front": 21,
+      "qualified": true,
+      "training_count": 17,
+      "reserved_count": 4,
+      "cap_center_m": 25.860000610351562,
+      "cap_held_m": 0.06999969482421875,
+      "upper_ground_m": 24.790000915527344,
+      "upper_ground_reserved_m": 0.010000228881835938,
+      "drawn_bottom_m": 24.280000686645508
+    }
+  ],
+  "drawn_adjacent_qualified_segments": 9,
+  "qualified_sectors": 19,
+  "limits": "Photo-corroborated plain fascia inferred between real cap returns near measured front plane and neighboring measured pier top or measured upper bare-earth grade. This is not a directly observed vertical scan. Unqualified local sectors remain absent; no relief or inscriptions."
+}

@@ -1,0 +1,36 @@
+{
+  "source": "IGN LiDAR HD 0.5m classified ground, bounded 2023 crop; OSM mapped basin outline only defines search and exterior fallback",
+  "crop_bbox": [
+    -466.5826721191406,
+    363.26300048828125,
+    -348.5473327636719,
+    476.7266540527344
+  ],
+  "floor_patches": [
+    {
+      "name": "upper_low_floor",
+      "training_floor_returns": 50,
+      "reserved_floor_returns": 12,
+      "actual_floor_rel_z_m": 7.840000152587891,
+      "held_median_abs_floor_z_m": 0.02500009536743164,
+      "held_supported_fraction": 0.75,
+      "inferred_water_z_m": 7.960000152587891,
+      "supported_candidate_area_m2": 4.450872622895986,
+      "source_surface_triangles": 82
+    },
+    {
+      "name": "lower_low_floor",
+      "training_floor_returns": 133,
+      "reserved_floor_returns": 33,
+      "actual_floor_rel_z_m": 5.489999771118164,
+      "held_median_abs_floor_z_m": 0.06000041961669922,
+      "held_supported_fraction": 0.6666666666666666,
+      "inferred_water_z_m": 5.609999771118164,
+      "supported_candidate_area_m2": 11.75807645637542,
+      "source_surface_triangles": 216
+    }
+  ],
+  "high_apron_rel_m_median": 9.729999542236328,
+  "fallback_exterior_area_m2": 528.7324852320908,
+  "limits": "LiDAR captures actual low floor-like elevation strata, not necessarily liquid surface. The shallow water level is an explicitly inferred visualization. Ground classification and mapped polygon may include adjacent dry paving; no water is drawn over high apron or unsupported measured-crop areas. Prior inferred exterior still needs independent source."
+}
