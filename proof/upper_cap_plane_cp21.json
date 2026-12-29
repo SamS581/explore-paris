@@ -1,0 +1,356 @@
+{
+  "station_band_m": [
+    7,
+    7.85
+  ],
+  "cross_bounds_m": [
+    -25,
+    19.25
+  ],
+  "train_points": 347,
+  "entire_sector_holdout_points": 91,
+  "train_abs_median_m": 0.04691871623506927,
+  "held_abs_median_m": 0.04592337592838547,
+  "held_abs_p90_m": 0.13018298995197597,
+  "held_inlier_count": 88,
+  "plane_z_cross_station_minus7_5": [
+    25.876417524060187,
+    0.0006610986940108602,
+    0.03783212969201351
+  ],
+  "sector_count": 30,
+  "minimum_sector_source_count": 9,
+  "sectors": [
+    {
+      "sector": 0,
+      "cross_interval_m": [
+        -25.0,
+        -23.5
+      ],
+      "total_source": 13,
+      "withheld": false,
+      "abs_error_median_m": 0.03946770768028074,
+      "inlier_count": 12
+    },
+    {
+      "sector": 1,
+      "cross_interval_m": [
+        -23.5,
+        -22.0
+      ],
+      "total_source": 17,
+      "withheld": false,
+      "abs_error_median_m": 0.03249741548928142,
+      "inlier_count": 15
+    },
+    {
+      "sector": 2,
+      "cross_interval_m": [
+        -22.0,
+        -20.5
+      ],
+      "total_source": 16,
+      "withheld": true,
+      "abs_error_median_m": 0.028705885159048705,
+      "inlier_count": 16
+    },
+    {
+      "sector": 3,
+      "cross_interval_m": [
+        -20.5,
+        -19.0
+      ],
+      "total_source": 15,
+      "withheld": false,
+      "abs_error_median_m": 0.047682370786986894,
+      "inlier_count": 15
+    },
+    {
+      "sector": 4,
+      "cross_interval_m": [
+        -19.0,
+        -17.5
+      ],
+      "total_source": 16,
+      "withheld": false,
+      "abs_error_median_m": 0.06113252618553666,
+      "inlier_count": 15
+    },
+    {
+      "sector": 5,
+      "cross_interval_m": [
+        -17.5,
+        -16.0
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.039204112692161175,
+      "inlier_count": 14
+    },
+    {
+      "sector": 6,
+      "cross_interval_m": [
+        -16.0,
+        -14.5
+      ],
+      "total_source": 13,
+      "withheld": false,
+      "abs_error_median_m": 0.034991042252784155,
+      "inlier_count": 13
+    },
+    {
+      "sector": 7,
+      "cross_interval_m": [
+        -14.5,
+        -13.0
+      ],
+      "total_source": 16,
+      "withheld": true,
+      "abs_error_median_m": 0.05059730567755594,
+      "inlier_count": 15
+    },
+    {
+      "sector": 8,
+      "cross_interval_m": [
+        -13.0,
+        -11.5
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.04527464714204221,
+      "inlier_count": 14
+    },
+    {
+      "sector": 9,
+      "cross_interval_m": [
+        -11.5,
+        -10.0
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.06228490608108039,
+      "inlier_count": 13
+    },
+    {
+      "sector": 10,
+      "cross_interval_m": [
+        -10.0,
+        -8.5
+      ],
+      "total_source": 16,
+      "withheld": false,
+      "abs_error_median_m": 0.03781148310197757,
+      "inlier_count": 16
+    },
+    {
+      "sector": 11,
+      "cross_interval_m": [
+        -8.5,
+        -7.0
+      ],
+      "total_source": 15,
+      "withheld": false,
+      "abs_error_median_m": 0.03697898344660544,
+      "inlier_count": 15
+    },
+    {
+      "sector": 12,
+      "cross_interval_m": [
+        -7.0,
+        -5.5
+      ],
+      "total_source": 15,
+      "withheld": true,
+      "abs_error_median_m": 0.05325343250190073,
+      "inlier_count": 15
+    },
+    {
+      "sector": 13,
+      "cross_interval_m": [
+        -5.5,
+        -4.0
+      ],
+      "total_source": 15,
+      "withheld": false,
+      "abs_error_median_m": 0.07898712571901356,
+      "inlier_count": 15
+    },
+    {
+      "sector": 14,
+      "cross_interval_m": [
+        -4.0,
+        -2.5
+      ],
+      "total_source": 15,
+      "withheld": false,
+      "abs_error_median_m": 0.037693771903651196,
+      "inlier_count": 15
+    },
+    {
+      "sector": 15,
+      "cross_interval_m": [
+        -2.5,
+        -1.0
+      ],
+      "total_source": 13,
+      "withheld": false,
+      "abs_error_median_m": 0.05046728871181827,
+      "inlier_count": 13
+    },
+    {
+      "sector": 16,
+      "cross_interval_m": [
+        -1.0,
+        0.5
+      ],
+      "total_source": 18,
+      "withheld": false,
+      "abs_error_median_m": 0.10795617066693808,
+      "inlier_count": 18
+    },
+    {
+      "sector": 17,
+      "cross_interval_m": [
+        0.5,
+        2.0
+      ],
+      "total_source": 16,
+      "withheld": true,
+      "abs_error_median_m": 0.03709553666386789,
+      "inlier_count": 16
+    },
+    {
+      "sector": 18,
+      "cross_interval_m": [
+        2.0,
+        3.5
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.024446263240374577,
+      "inlier_count": 14
+    },
+    {
+      "sector": 19,
+      "cross_interval_m": [
+        3.5,
+        5.0
+      ],
+      "total_source": 13,
+      "withheld": false,
+      "abs_error_median_m": 0.09015845040725523,
+      "inlier_count": 13
+    },
+    {
+      "sector": 20,
+      "cross_interval_m": [
+        5.0,
+        6.5
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.01683773333976113,
+      "inlier_count": 13
+    },
+    {
+      "sector": 21,
+      "cross_interval_m": [
+        6.5,
+        8.0
+      ],
+      "total_source": 17,
+      "withheld": false,
+      "abs_error_median_m": 0.04571124445447694,
+      "inlier_count": 17
+    },
+    {
+      "sector": 22,
+      "cross_interval_m": [
+        8.0,
+        9.5
+      ],
+      "total_source": 12,
+      "withheld": true,
+      "abs_error_median_m": 0.07058341353927311,
+      "inlier_count": 11
+    },
+    {
+      "sector": 23,
+      "cross_interval_m": [
+        9.5,
+        11.0
+      ],
+      "total_source": 15,
+      "withheld": false,
+      "abs_error_median_m": 0.03673100003587848,
+      "inlier_count": 15
+    },
+    {
+      "sector": 24,
+      "cross_interval_m": [
+        11.0,
+        12.5
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.031119147273898307,
+      "inlier_count": 14
+    },
+    {
+      "sector": 25,
+      "cross_interval_m": [
+        12.5,
+        14.0
+      ],
+      "total_source": 15,
+      "withheld": false,
+      "abs_error_median_m": 0.047755684473525406,
+      "inlier_count": 15
+    },
+    {
+      "sector": 26,
+      "cross_interval_m": [
+        14.0,
+        15.5
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.04397336903320159,
+      "inlier_count": 14
+    },
+    {
+      "sector": 27,
+      "cross_interval_m": [
+        15.5,
+        17.0
+      ],
+      "total_source": 16,
+      "withheld": true,
+      "abs_error_median_m": 0.04515099183995197,
+      "inlier_count": 15
+    },
+    {
+      "sector": 28,
+      "cross_interval_m": [
+        17.0,
+        18.5
+      ],
+      "total_source": 14,
+      "withheld": false,
+      "abs_error_median_m": 0.06112244146840595,
+      "inlier_count": 14
+    },
+    {
+      "sector": 29,
+      "cross_interval_m": [
+        18.5,
+        20.0
+      ],
+      "total_source": 9,
+      "withheld": false,
+      "abs_error_median_m": 0.06375165663422067,
+      "inlier_count": 9
+    }
+  ],
+  "limits": "Same-flight whole-sector withheld validation. This supports narrow horizontal cap top only, not exact rear/front wall faces, thickness, or open stair positions. No modeled opaque fill yet."
+}

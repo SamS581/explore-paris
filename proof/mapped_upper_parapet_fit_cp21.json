@@ -1,0 +1,64 @@
+{
+  "source_rear_wall_ids": [
+    4493727,
+    4388269,
+    4444538,
+    4656486,
+    4582569,
+    4342326,
+    4569551,
+    4619536,
+    4369438,
+    4621089
+  ],
+  "source_front_wall_ids": [
+    4445871,
+    4460997
+  ],
+  "cross_bounds_m": [
+    -24.54161627586183,
+    18.841719561884307
+  ],
+  "length_m": 43.38333583774614,
+  "width_range_m": [
+    0.5861190956407203,
+    0.6013572515543197
+  ],
+  "top_projected_area_m2": 25.7624607269012,
+  "upper_ground_train": 545,
+  "upper_ground_held": 158,
+  "upper_ground_held_median_m": 0.01164206560933323,
+  "upper_ground_held_p90_m": 0.03133523580383724,
+  "upper_ground_plane_cross_station_minus6": [
+    24.761181221689977,
+    0.00020606778026094412,
+    -0.0036855641477991654
+  ],
+  "independent_upper_grade_labels": [
+    {
+      "source_id": 1249500,
+      "station_cross": [
+        6.610922538358535,
+        -2.869561866108739
+      ],
+      "source_rel_z": 24.799999999999997,
+      "pred_rel_z": 24.75833830324145,
+      "abs_error_m": 0.041661696758545474
+    }
+  ],
+  "cap_held_points": 91,
+  "cap_held_median_m": 0.04592337592838547,
+  "cap_held_p90_m": 0.13018298995197597,
+  "parapet_nominal_height_range_m": [
+    1.094263893908881,
+    1.107051225022765
+  ],
+  "mapped_stair_overlaps": [],
+  "connector_plan_min_clearance_m": 6.277313034453498,
+  "original_cap_area_m2": 77.72327879909426,
+  "original_cap_area_replaced_inside_strip_m2": 24.228620493074875,
+  "original_cap_area_retained_m2": 53.49465830601947,
+  "clipped_source_plane_float_roundoff_m": 2.1564315630939745e-06,
+  "new_parapet_faces": 586,
+  "limits": "Exact surveyed paired wall plan overlap only; cap and upper ground planes validated held sectors. Vertical parapet geometry inferred, photo corroborated broad continuous band, no exact stone carving/protected relief. Existing outside cap triangles kept, no broad ground/unknown stair fill. Separate lower elevation labels are different level and excluded by actual s-position; no claim exact surveyed face heights."
+}

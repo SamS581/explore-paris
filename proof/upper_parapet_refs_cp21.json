@@ -1,0 +1,21 @@
+{
+  "reference_use": "Documentary visual analysis only; no reference images or texture derivatives distributed, no human identities, copyright-protected reliefs not reproduced.",
+  "references": [
+    {
+      "file": "vigier_esplanade_cc0.jpg",
+      "author": "Nicolas Vigier",
+      "license": "CC0 1.0, Flickr review confirmed",
+      "source": "https://commons.wikimedia.org/wiki/File:Esplanade_du_Trocad%C3%A9ro,_Paris.jpg",
+      "observation": "2017 upper plaza crowd occludes most parapet; corroborates paved forecourt and camera context, NOT positive proof of uninterrupted parapet alone.",
+      "source_sha256": "e1e214f86dc5e3baa3b205f228cc88f2abfc12fc0e1618473cdd03dd096a4058"
+    },
+    {
+      "file": "ibex73_trocadero_ccby_sa4.jpg",
+      "author": "Ibex73",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trocad%C3%A9ro,_Paris,_France.jpg",
+      "observation": "2016 elevated reverse view depicts broad continuous central upper stone band with flank stair flights, physically independent visual context. Exact plan comes from municipal survey, no pixels reused.",
+      "source_sha256": "98d9c43cf6b2bd4f19636f291ae01eef89ffa9a42ce334d3a087f53284fe4c2c"
+    }
+  ]
+}

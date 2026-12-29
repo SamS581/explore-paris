@@ -1,0 +1,699 @@
+{
+  "camera": "CP20 fixed Trocadero exact camera (not current walking eye)",
+  "pixel_regions": "44 predeclared diagnostic rays in bottom and near-bottom image, including visually dark foreground blocks and neighboring surfaces",
+  "records": [
+    {
+      "pixel_xy": [
+        12,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 9.754247703421337,
+          "xyz_m": [
+            -413.9077311686458,
+            412.74449219771105,
+            25.836132307375
+          ]
+        }
+      ],
+      "behind_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.102810922590828,
+          "xyz_m": [
+            -413.57306755073967,
+            412.65306486352864,
+            25.802403637491476
+          ]
+        }
+      ]
+    },
+    {
+      "pixel_xy": [
+        45,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.861346358740189,
+          "xyz_m": [
+            -413.9386151763461,
+            412.27663579743466,
+            25.802102133172696
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        75,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 9.347667465321598,
+          "xyz_m": [
+            -414.5632926374104,
+            412.04356345405625,
+            25.83357551806962
+          ]
+        }
+      ],
+      "behind_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.661233082806444,
+          "xyz_m": [
+            -414.2711269187788,
+            411.93422601030625,
+            25.801827876907943
+          ]
+        }
+      ]
+    },
+    {
+      "pixel_xy": [
+        130,
+        330
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        225,
+        330
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        282,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 8.648842759897349,
+          "xyz_m": [
+            -416.7424692395159,
+            409.71349897301934,
+            25.825070096550952
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        315,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 8.64177544028977,
+          "xyz_m": [
+            -417.09349789937244,
+            409.3381621408265,
+            25.8236998077037
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        350,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 8.667762952451017,
+          "xyz_m": [
+            -417.46690207715216,
+            408.938897108581,
+            25.822241922345153
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        400,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 8.764580841717454,
+          "xyz_m": [
+            -418.00232164331135,
+            408.36640968981817,
+            25.820152547355864
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        510,
+        330
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        620,
+        330
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 9.96231947101813,
+          "xyz_m": [
+            -420.386189007324,
+            405.81750329538363,
+            25.810849908540376
+          ]
+        }
+      ],
+      "behind_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.10655850430308,
+          "xyz_m": [
+            -420.34439228447394,
+            405.6801677901509,
+            25.796818098804913
+          ]
+        }
+      ]
+    },
+    {
+      "pixel_xy": [
+        12,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.11202342137086,
+          "xyz_m": [
+            -413.5830542367826,
+            412.6426678740943,
+            25.648472968154778
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        45,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.872233818971216,
+          "xyz_m": [
+            -413.94752959408453,
+            412.26734296030025,
+            25.648125016107347
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        75,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.673546974221862,
+          "xyz_m": [
+            -414.27906539881957,
+            411.92593813048427,
+            25.647808510314174
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        130,
+        340
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        225,
+        340
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        282,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.894853178581974,
+          "xyz_m": [
+            -416.5717263432486,
+            409.5650314067043,
+            25.645619897364714
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        315,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 6.342723302561582,
+          "xyz_m": [
+            -418.7470000279609,
+            410.9340131826446,
+            25.969293843638496
+          ]
+        }
+      ],
+      "behind_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.87779373612778,
+          "xyz_m": [
+            -416.938036565661,
+            409.1878054928576,
+            25.645269154248872
+          ]
+        }
+      ]
+    },
+    {
+      "pixel_xy": [
+        350,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_wall_secondary_cp6_cap",
+          "depth_m": 6.359084508715959,
+          "xyz_m": [
+            -419.0214171782619,
+            410.64433930738176,
+            25.968392102511384
+          ]
+        }
+      ],
+      "behind_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.893721603210196,
+          "xyz_m": [
+            -417.3267950191362,
+            408.78746241230675,
+            25.644896916885727
+          ]
+        }
+      ]
+    },
+    {
+      "pixel_xy": [
+        400,
+        340
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        510,
+        340
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        620,
+        340
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.116020399570887,
+          "xyz_m": [
+            -420.3344092665511,
+            405.69033463671906,
+            25.642027089047808
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        12,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.123514209867624,
+          "xyz_m": [
+            -413.5929823570229,
+            412.6323318566408,
+            25.49544500799992
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        45,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.88543974826475,
+          "xyz_m": [
+            -413.95639171818925,
+            412.2581046366781,
+            25.495051157469536
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        75,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.688213904410736,
+          "xyz_m": [
+            -414.2869572972751,
+            411.91769888246307,
+            25.494692901897277
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        130,
+        350
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        225,
+        350
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        282,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.91568353620507,
+          "xyz_m": [
+            -416.5728946923674,
+            409.5637168902023,
+            25.492215736790875
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        315,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.89878457512545,
+          "xyz_m": [
+            -416.9381284046795,
+            409.18760011167427,
+            25.491818792146994
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        350,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.914603871713776,
+          "xyz_m": [
+            -417.32574332457693,
+            408.78843460465765,
+            25.491397459961153
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        400,
+        350
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        510,
+        350
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        620,
+        350
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.127782779491739,
+          "xyz_m": [
+            -420.32448512592293,
+            405.70044152181805,
+            25.488148997204387
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        12,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.134315033887116,
+          "xyz_m": [
+            -413.600882834946,
+            412.62410652855954,
+            25.373667238247958
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        45,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.897639806370094,
+          "xyz_m": [
+            -413.9634440745512,
+            412.2507529059191,
+            25.373237088058954
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        75,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 9.701606218375568,
+          "xyz_m": [
+            -414.2932375521721,
+            411.91114221197057,
+            25.372845788051794
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        130,
+        358
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        225,
+        358
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        282,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.93410783951142,
+          "xyz_m": [
+            -416.57382430468397,
+            409.5626707146355,
+            25.37014023463396
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        315,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.917340205120558,
+          "xyz_m": [
+            -416.93820148791576,
+            409.18743667437076,
+            25.369706761225842
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        350,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 8.933071538478504,
+          "xyz_m": [
+            -417.3249064133157,
+            408.7892082501227,
+            25.36924657218455
+          ]
+        }
+      ],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        400,
+        358
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        510,
+        358
+      ],
+      "closest_source": [],
+      "behind_source": []
+    },
+    {
+      "pixel_xy": [
+        620,
+        358
+      ],
+      "closest_source": [
+        {
+          "source": "measured_cap_connection_cp7",
+          "depth_m": 10.138816047507374,
+          "xyz_m": [
+            -420.3165878558751,
+            405.708484213267,
+            25.365698410170367
+          ]
+        }
+      ],
+      "behind_source": []
+    }
+  ],
+  "limits": "Source-only intersection, does not include all actual renderer meshes/materials. Nearest known source is not guaranteed visible framebuffer object. No invented ground closure."
+}
