@@ -1,0 +1,1496 @@
+{
+  "qualified_segments_before_duplicate_selection": 30,
+  "retained_distinct_segments": 23,
+  "length_m_sum": 69,
+  "source_side_held_medians_m": 0.0141742397581478,
+  "independent_numeric_survey_label_count": 4,
+  "independent_label_abs_errors_m": [
+    0.05155568014671985,
+    0.04246591848957415,
+    0.018115700482828956,
+    0.02848498643149
+  ],
+  "records": [
+    {
+      "source_wall": 4616782,
+      "start_xy": [
+        -301.62854212821117,
+        372.35077531315414
+      ],
+      "end_xy": [
+        -299.48497357469387,
+        370.2519390031071
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.03325363672991531,
+          0.1462854369252682,
+          9.717306657919774
+        ],
+        [
+          -0.08292071573859933,
+          -0.10026432417399533,
+          11.006278285836181
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.717306657919774,
+          11.006278285836181
+        ],
+        [
+          9.81706756810952,
+          10.757516138620383
+        ]
+      ],
+      "height_jump_m": [
+        1.288971627916407,
+        0.9404485705108634
+      ],
+      "side_metrics": [
+        {
+          "train_points": 29,
+          "held_points": 7,
+          "held_abs_median_m": 0.01078762760483265,
+          "held_abs_p90_m": 0.01836943097849293
+        },
+        {
+          "train_points": 30,
+          "held_points": 10,
+          "held_abs_median_m": 0.007138907805015471,
+          "held_abs_p90_m": 0.014591499026762732
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4641891,
+      "start_xy": [
+        -308.2036419917237,
+        365.9563680605715
+      ],
+      "end_xy": [
+        -310.3422571152383,
+        368.06025145883166
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.041117256282293776,
+          0.02630462678877965,
+          9.190550186980303
+        ],
+        [
+          0.02316712905936789,
+          -0.06730513012844419,
+          8.430225009986497
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.190550186980303,
+          8.430225009986497
+        ],
+        [
+          9.313901955827184,
+          8.4997263971646
+        ]
+      ],
+      "height_jump_m": [
+        -0.7603251769938062,
+        -0.8141755586625834
+      ],
+      "side_metrics": [
+        {
+          "train_points": 19,
+          "held_points": 12,
+          "held_abs_median_m": 0.006358114262828174,
+          "held_abs_p90_m": 0.022612135961788484
+        },
+        {
+          "train_points": 37,
+          "held_points": 7,
+          "held_abs_median_m": 0.012155948062114064,
+          "held_abs_p90_m": 0.03488180011407103
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -295.7573975709554,
+        363.0845469352437
+      ],
+      "end_xy": [
+        -297.9049804200948,
+        365.1792755348676
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          -0.03765827035599658,
+          -0.012417935729685858,
+          9.934192267381338
+        ],
+        [
+          0.03329301560522151,
+          -0.026861032437283328,
+          8.805858468203946
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.934192267381338,
+          8.805858468203946
+        ],
+        [
+          9.821217456313349,
+          8.90573751501961
+        ]
+      ],
+      "height_jump_m": [
+        -1.1283337991773923,
+        -0.9154799412937393
+      ],
+      "side_metrics": [
+        {
+          "train_points": 31,
+          "held_points": 9,
+          "held_abs_median_m": 0.010455991585924806,
+          "held_abs_p90_m": 0.03064713581605183
+        },
+        {
+          "train_points": 27,
+          "held_points": 14,
+          "held_abs_median_m": 0.01059923467538848,
+          "held_abs_p90_m": 0.027305132239804665
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 1,
+          "median_m": 0.05155568014671985,
+          "all_abs_errors_m": [
+            0.05155568014671985
+          ]
+        }
+      ]
+    },
+    {
+      "source_wall": 4338303,
+      "start_xy": [
+        -351.43740905680204,
+        358.5863361881431
+      ],
+      "end_xy": [
+        -349.2859622151669,
+        356.49557640098004
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.019388297001371253,
+          0.010471478907979836,
+          3.052192617950063
+        ],
+        [
+          0.002446309435532419,
+          -0.001238304653413902,
+          3.8226575877204074
+        ]
+      ],
+      "end_grade_m": [
+        [
+          3.052192617950063,
+          3.8226575877204074
+        ],
+        [
+          3.1103575089541766,
+          3.8299965160270046
+        ]
+      ],
+      "height_jump_m": [
+        0.7704649697703445,
+        0.719639007072828
+      ],
+      "side_metrics": [
+        {
+          "train_points": 36,
+          "held_points": 10,
+          "held_abs_median_m": 0.0054948440750726135,
+          "held_abs_p90_m": 0.03531021956493472
+        },
+        {
+          "train_points": 19,
+          "held_points": 7,
+          "held_abs_median_m": 0.015713928303176417,
+          "held_abs_p90_m": 0.09242129976167068
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -293.609814721816,
+        360.9898183356198
+      ],
+      "end_xy": [
+        -295.7573975709554,
+        363.08454693524374
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.007524686954898989,
+          0.015270812950245904,
+          9.95153967909089
+        ],
+        [
+          0.06698784892101459,
+          -0.024305318190783076,
+          8.612122063999326
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.95153967909089,
+          8.612122063999326
+        ],
+        [
+          9.974113739955587,
+          8.81308561076237
+        ]
+      ],
+      "height_jump_m": [
+        -1.3394176150915644,
+        -1.1610281291932179
+      ],
+      "side_metrics": [
+        {
+          "train_points": 33,
+          "held_points": 8,
+          "held_abs_median_m": 0.009931791881172991,
+          "held_abs_p90_m": 0.02387379093324586
+        },
+        {
+          "train_points": 31,
+          "held_points": 8,
+          "held_abs_median_m": 0.01282462025496578,
+          "held_abs_p90_m": 0.020042538260571518
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 1,
+          "median_m": 0.04246591848957415,
+          "all_abs_errors_m": [
+            0.04246591848957415
+          ]
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4683898,
+      "start_xy": [
+        -368.6473989438686,
+        340.79992535841865
+      ],
+      "end_xy": [
+        -366.49707067939,
+        338.7080151416588
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          -0.008764854483689298,
+          -0.08193954608205001,
+          3.778042859597355
+        ],
+        [
+          0.006167427803712273,
+          -0.020968227936875472,
+          3.0855518630596146
+        ]
+      ],
+      "end_grade_m": [
+        [
+          3.778042859597355,
+          3.0855518630596146
+        ],
+        [
+          3.751748296146287,
+          3.1040541464707516
+        ]
+      ],
+      "height_jump_m": [
+        -0.6924909965377406,
+        -0.6476941496755355
+      ],
+      "side_metrics": [
+        {
+          "train_points": 20,
+          "held_points": 6,
+          "held_abs_median_m": 0.009845770473223547,
+          "held_abs_p90_m": 0.03895215909570582
+        },
+        {
+          "train_points": 34,
+          "held_points": 8,
+          "held_abs_median_m": 0.013633755269027548,
+          "held_abs_p90_m": 0.021707110279458996
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4488645,
+      "start_xy": [
+        -282.4464704087959,
+        308.5716191869993
+      ],
+      "end_xy": [
+        -284.5387456714422,
+        306.4216461115125
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.009124710019030601,
+          -0.005609953233540743,
+          5.092366120696391
+        ],
+        [
+          -0.00793089789962591,
+          -0.015761478185022604,
+          3.740446426814401
+        ]
+      ],
+      "end_grade_m": [
+        [
+          5.092366120696391,
+          3.740446426814401
+        ],
+        [
+          5.119740250753483,
+          3.7166537331155234
+        ]
+      ],
+      "height_jump_m": [
+        -1.3519196938819897,
+        -1.4030865176379597
+      ],
+      "side_metrics": [
+        {
+          "train_points": 25,
+          "held_points": 18,
+          "held_abs_median_m": 0.010767676009659777,
+          "held_abs_p90_m": 0.021964081815450336
+        },
+        {
+          "train_points": 35,
+          "held_points": 10,
+          "held_abs_median_m": 0.012888082613264906,
+          "held_abs_p90_m": 0.020446700920630743
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 1,
+          "median_m": 0.018115700482828956,
+          "all_abs_errors_m": [
+            0.018115700482828956
+          ]
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4616782,
+      "start_xy": [
+        -303.77211068172846,
+        374.4496116232012
+      ],
+      "end_xy": [
+        -301.62854212821117,
+        372.35077531315414
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.0007481364356098742,
+          0.12608655115424927,
+          9.669755239415782
+        ],
+        [
+          -0.08046206346869693,
+          -0.08434947698621986,
+          11.232231156956656
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.669755239415782,
+          11.232231156956656
+        ],
+        [
+          9.671999648722611,
+          10.990844966550565
+        ]
+      ],
+      "height_jump_m": [
+        1.5624759175408744,
+        1.3188453178279538
+      ],
+      "side_metrics": [
+        {
+          "train_points": 28,
+          "held_points": 12,
+          "held_abs_median_m": 0.016453070886259802,
+          "held_abs_p90_m": 0.04324847128297993
+        },
+        {
+          "train_points": 26,
+          "held_points": 13,
+          "held_abs_median_m": 0.007402476232643451,
+          "held_abs_p90_m": 0.020354248367638307
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 1,
+          "median_m": 0.02848498643149,
+          "all_abs_errors_m": [
+            0.02848498643149
+          ]
+        }
+      ]
+    },
+    {
+      "source_wall": 4641891,
+      "start_xy": [
+        -310.3422571152383,
+        368.06025145883166
+      ],
+      "end_xy": [
+        -312.48087223875285,
+        370.1641348570918
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.0432001260948852,
+          -0.019225676177721418,
+          9.264135013005777
+        ],
+        [
+          0.14525400172197533,
+          -0.011990990502736665,
+          8.407102274362806
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.264135013005777,
+          8.407102274362806
+        ],
+        [
+          9.393735391290432,
+          8.842864279528733
+        ]
+      ],
+      "height_jump_m": [
+        -0.857032738642971,
+        -0.5508711117616993
+      ],
+      "side_metrics": [
+        {
+          "train_points": 18,
+          "held_points": 12,
+          "held_abs_median_m": 0.005016618934478245,
+          "held_abs_p90_m": 0.021132044568610023
+        },
+        {
+          "train_points": 33,
+          "held_points": 10,
+          "held_abs_median_m": 0.019090800795202867,
+          "held_abs_p90_m": 0.1010876179482858
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4473525,
+      "start_xy": [
+        -299.8347366646547,
+        369.89464506222066
+      ],
+      "end_xy": [
+        -297.6911680532063,
+        367.79580881133944
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.04414379053126285,
+          0.02949794467984379,
+          9.667419460053122
+        ],
+        [
+          -0.07085485761538117,
+          -0.11272869254372786,
+          10.815766418016235
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.667419460053122,
+          10.815766418016235
+        ],
+        [
+          9.79985083164691,
+          10.60320184517009
+        ]
+      ],
+      "height_jump_m": [
+        1.1483469579631134,
+        0.8033510135231801
+      ],
+      "side_metrics": [
+        {
+          "train_points": 31,
+          "held_points": 11,
+          "held_abs_median_m": 0.00961267674481725,
+          "held_abs_p90_m": 0.02068632098527523
+        },
+        {
+          "train_points": 22,
+          "held_points": 9,
+          "held_abs_median_m": 0.014714724247268052,
+          "held_abs_p90_m": 0.020310017805565295
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4360620,
+      "start_xy": [
+        -289.3074467114619,
+        356.04645054702905
+      ],
+      "end_xy": [
+        -291.4550208196315,
+        358.1411881081377
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.07056800711492926,
+          0.13886259405603862,
+          9.755503836829087
+        ],
+        [
+          0.06562466579028645,
+          -0.037303960297651706,
+          8.248704480139043
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.755503836829087,
+          8.248704480139043
+        ],
+        [
+          9.967207858173875,
+          8.445578477509903
+        ]
+      ],
+      "height_jump_m": [
+        -1.5067993566900437,
+        -1.5216293806639722
+      ],
+      "side_metrics": [
+        {
+          "train_points": 16,
+          "held_points": 10,
+          "held_abs_median_m": 0.018075256887052582,
+          "held_abs_p90_m": 0.06024633363180597
+        },
+        {
+          "train_points": 36,
+          "held_points": 6,
+          "held_abs_median_m": 0.0077493870015361566,
+          "held_abs_p90_m": 0.012906567915248246
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4488645,
+      "start_xy": [
+        -284.5387456714422,
+        306.4216461115125
+      ],
+      "end_xy": [
+        -286.6310209340885,
+        304.2716730360256
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          -0.04554239864984892,
+          0.03256222456274438,
+          5.172831065352608
+        ],
+        [
+          0.003756134568258448,
+          -0.004069030822499098,
+          3.7137232659349295
+        ]
+      ],
+      "end_grade_m": [
+        [
+          5.172831065352608,
+          3.7137232659349295
+        ],
+        [
+          5.036203869403061,
+          3.7249916696397047
+        ]
+      ],
+      "height_jump_m": [
+        -1.4591077994176787,
+        -1.3112121997633563
+      ],
+      "side_metrics": [
+        {
+          "train_points": 31,
+          "held_points": 9,
+          "held_abs_median_m": 0.01680107700375455,
+          "held_abs_p90_m": 0.09006810244260102
+        },
+        {
+          "train_points": 29,
+          "held_points": 9,
+          "held_abs_median_m": 0.01117149100816972,
+          "held_abs_p90_m": 0.020767835687491586
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4360620,
+      "start_xy": [
+        -297.8977431441403,
+        364.4254007914638
+      ],
+      "end_xy": [
+        -300.04531725230987,
+        366.5201383525725
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          -0.043221452508478406,
+          -0.06004557037148128,
+          9.780740499711495
+        ],
+        [
+          0.058773664543886925,
+          -0.03387843088955034,
+          8.892808959208372
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.780740499711495,
+          8.892808959208372
+        ],
+        [
+          9.65107614218606,
+          9.069129952840033
+        ]
+      ],
+      "height_jump_m": [
+        -0.8879315405031232,
+        -0.5819461893460272
+      ],
+      "side_metrics": [
+        {
+          "train_points": 18,
+          "held_points": 9,
+          "held_abs_median_m": 0.021918575433858223,
+          "held_abs_p90_m": 0.06250458445216082
+        },
+        {
+          "train_points": 32,
+          "held_points": 10,
+          "held_abs_median_m": 0.0063253615955822795,
+          "held_abs_p90_m": 0.010863011197897164
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4261004,
+      "start_xy": [
+        -314.64398975428986,
+        275.54462283649656
+      ],
+      "end_xy": [
+        -316.7496076622031,
+        273.40771543890656
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.006076880245096852,
+          -0.01764905361728042,
+          4.989250713785921
+        ],
+        [
+          -0.00016562301848477396,
+          0.014934097915873412,
+          3.6446659049503314
+        ]
+      ],
+      "end_grade_m": [
+        [
+          4.989250713785921,
+          3.6446659049503314
+        ],
+        [
+          5.007481354521212,
+          3.644169035894877
+        ]
+      ],
+      "height_jump_m": [
+        -1.3445848088355898,
+        -1.3633123186263347
+      ],
+      "side_metrics": [
+        {
+          "train_points": 31,
+          "held_points": 8,
+          "held_abs_median_m": 0.012919204560023267,
+          "held_abs_p90_m": 0.02800917385520254
+        },
+        {
+          "train_points": 27,
+          "held_points": 12,
+          "held_abs_median_m": 0.016350220626333067,
+          "held_abs_p90_m": 0.02453623329533219
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -285.0194833252584,
+        352.6109039371242
+      ],
+      "end_xy": [
+        -287.1670661743978,
+        354.7056325367481
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.1017800659519171,
+          0.12080692414510796,
+          9.204662080683237
+        ],
+        [
+          0.04845130793995276,
+          -0.032268468508363846,
+          7.986460177405539
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.204662080683237,
+          7.986460177405539
+        ],
+        [
+          9.510002278538987,
+          8.131814101225398
+        ]
+      ],
+      "height_jump_m": [
+        -1.2182019032776976,
+        -1.3781881773135893
+      ],
+      "side_metrics": [
+        {
+          "train_points": 20,
+          "held_points": 9,
+          "held_abs_median_m": 0.01279235058936834,
+          "held_abs_p90_m": 0.043127713757701615
+        },
+        {
+          "train_points": 33,
+          "held_points": 9,
+          "held_abs_median_m": 0.01765864916386839,
+          "held_abs_p90_m": 0.03323178464767622
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -280.7243176269796,
+        348.4214467378764
+      ],
+      "end_xy": [
+        -282.871900476119,
+        350.51617533750033
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.06667187641515929,
+          0.06376270535447937,
+          8.745870730004983
+        ],
+        [
+          0.042091577054493005,
+          -0.017690499387579273,
+          7.6619720181651285
+        ]
+      ],
+      "end_grade_m": [
+        [
+          8.745870730004983,
+          7.6619720181651285
+        ],
+        [
+          8.94588635925046,
+          7.788246749328607
+        ]
+      ],
+      "height_jump_m": [
+        -1.0838987118398542,
+        -1.157639609921853
+      ],
+      "side_metrics": [
+        {
+          "train_points": 18,
+          "held_points": 12,
+          "held_abs_median_m": 0.015633456412142976,
+          "held_abs_p90_m": 0.050726375777843384
+        },
+        {
+          "train_points": 28,
+          "held_points": 10,
+          "held_abs_median_m": 0.017203793753771457,
+          "held_abs_p90_m": 0.04063504122843664
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -291.4622318726766,
+        358.8950897359959
+      ],
+      "end_xy": [
+        -293.609814721816,
+        360.9898183356198
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.07071012346933848,
+          0.0032265782595004566,
+          9.717205850127524
+        ],
+        [
+          0.049657612881649604,
+          -0.03747353784827556,
+          8.509048588180702
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.717205850127524,
+          8.509048588180702
+        ],
+        [
+          9.92933622053554,
+          8.658021426825652
+        ]
+      ],
+      "height_jump_m": [
+        -1.2081572619468215,
+        -1.2713147937098874
+      ],
+      "side_metrics": [
+        {
+          "train_points": 27,
+          "held_points": 8,
+          "held_abs_median_m": 0.019157093765624467,
+          "held_abs_p90_m": 0.05312961150460733
+        },
+        {
+          "train_points": 29,
+          "held_points": 10,
+          "held_abs_median_m": 0.01559628601612495,
+          "held_abs_p90_m": 0.03053415122541576
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4338303,
+      "start_xy": [
+        -353.5888558984372,
+        360.67709597530614
+      ],
+      "end_xy": [
+        -351.43740905680204,
+        358.5863361881431
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          -0.013961602441446567,
+          0.005112482250632322,
+          3.0967106392857415
+        ],
+        [
+          -0.0606795786850599,
+          0.04977028219179136,
+          3.915962265220306
+        ]
+      ],
+      "end_grade_m": [
+        [
+          3.0967106392857415,
+          3.915962265220306
+        ],
+        [
+          3.0548258319614017,
+          3.7339235291651263
+        ]
+      ],
+      "height_jump_m": [
+        0.8192516259345646,
+        0.6790976972037246
+      ],
+      "side_metrics": [
+        {
+          "train_points": 29,
+          "held_points": 12,
+          "held_abs_median_m": 0.015272761611136998,
+          "held_abs_p90_m": 0.02351780634325507
+        },
+        {
+          "train_points": 28,
+          "held_points": 11,
+          "held_abs_median_m": 0.02262410951487759,
+          "held_abs_p90_m": 0.0663208484987341
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4261004,
+      "start_xy": [
+        -312.53837184637655,
+        277.6815302340866
+      ],
+      "end_xy": [
+        -314.6439897542898,
+        275.5446228364966
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.033632148025548536,
+          0.03369228177480599,
+          4.97194602656301
+        ],
+        [
+          -0.0020937266951925933,
+          0.024663090755885797,
+          3.6413656463639343
+        ]
+      ],
+      "end_grade_m": [
+        [
+          4.97194602656301,
+          3.6413656463639343
+        ],
+        [
+          5.072842470639656,
+          3.6350844662783564
+        ]
+      ],
+      "height_jump_m": [
+        -1.330580380199076,
+        -1.4377580043612994
+      ],
+      "side_metrics": [
+        {
+          "train_points": 31,
+          "held_points": 8,
+          "held_abs_median_m": 0.02795357395365672,
+          "held_abs_p90_m": 0.1461577248193939
+        },
+        {
+          "train_points": 28,
+          "held_points": 12,
+          "held_abs_median_m": 0.011834099744434168,
+          "held_abs_p90_m": 0.029023112763844908
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -287.1670661743978,
+        354.7056325367481
+      ],
+      "end_xy": [
+        -289.3146490235372,
+        356.80036113637203
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.06679667502035273,
+          0.13681038596874817,
+          9.49728261428256
+        ],
+        [
+          0.0669116516734543,
+          -0.019714861872710543,
+          8.091624246542006
+        ]
+      ],
+      "end_grade_m": [
+        [
+          9.49728261428256,
+          8.091624246542006
+        ],
+        [
+          9.697672639343617,
+          8.292359201562368
+        ]
+      ],
+      "height_jump_m": [
+        -1.4056583677405534,
+        -1.405313437781249
+      ],
+      "side_metrics": [
+        {
+          "train_points": 20,
+          "held_points": 7,
+          "held_abs_median_m": 0.03205041481836801,
+          "held_abs_p90_m": 0.06678285410940568
+        },
+        {
+          "train_points": 38,
+          "held_points": 8,
+          "held_abs_median_m": 0.019038129622614086,
+          "held_abs_p90_m": 0.16351216567157553
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -274.2815690795614,
+        342.1372609390047
+      ],
+      "end_xy": [
+        -276.4291519287008,
+        344.2319895386286
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.06269587816795288,
+          0.08620854624966601,
+          8.155296412649504
+        ],
+        [
+          0.050921070229092646,
+          -0.10486122786562113,
+          7.247241848560381
+        ]
+      ],
+      "end_grade_m": [
+        [
+          8.155296412649504,
+          7.247241848560381
+        ],
+        [
+          8.343384047153362,
+          7.4000050592476585
+        ]
+      ],
+      "height_jump_m": [
+        -0.9080545640891229,
+        -0.943378987905704
+      ],
+      "side_metrics": [
+        {
+          "train_points": 18,
+          "held_points": 5,
+          "held_abs_median_m": 0.02226362468942611,
+          "held_abs_p90_m": 0.03409288557465153
+        },
+        {
+          "train_points": 31,
+          "held_points": 8,
+          "held_abs_median_m": 0.033553889732663045,
+          "held_abs_p90_m": 0.05919888454815467
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4683898,
+      "start_xy": [
+        -370.7977272083472,
+        342.8918355751785
+      ],
+      "end_xy": [
+        -368.6473989438686,
+        340.79992535841865
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          -0.0936216116054044,
+          0.028052662505499537,
+          4.024008367865432
+        ],
+        [
+          -0.00020699424803544234,
+          -0.023475960862516576,
+          3.086340372149766
+        ]
+      ],
+      "end_grade_m": [
+        [
+          4.024008367865432,
+          3.086340372149766
+        ],
+        [
+          3.7431435330492184,
+          3.08571938940566
+        ]
+      ],
+      "height_jump_m": [
+        -0.9376679957156657,
+        -0.6574241436435586
+      ],
+      "side_metrics": [
+        {
+          "train_points": 21,
+          "held_points": 18,
+          "held_abs_median_m": 0.05217882178862121,
+          "held_abs_p90_m": 0.10909648184805674
+        },
+        {
+          "train_points": 28,
+          "held_points": 7,
+          "held_abs_median_m": 0.008720203736856558,
+          "held_abs_p90_m": 0.03489427858681191
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    },
+    {
+      "source_wall": 4613111,
+      "start_xy": [
+        -276.42915192870083,
+        344.2319895386286
+      ],
+      "end_xy": [
+        -278.5767347778402,
+        346.32671813825255
+      ],
+      "length_m": 3,
+      "side_plane_coefficients": [
+        [
+          0.06029438519884489,
+          0.06044786584869577,
+          8.342416521842964
+        ],
+        [
+          0.07443864691593573,
+          -0.030791720694717917,
+          7.28983133366427
+        ]
+      ],
+      "end_grade_m": [
+        [
+          8.342416521842964,
+          7.28983133366427
+        ],
+        [
+          8.523299677439498,
+          7.513147274412077
+        ]
+      ],
+      "height_jump_m": [
+        -1.0525851881786936,
+        -1.010152403027421
+      ],
+      "side_metrics": [
+        {
+          "train_points": 28,
+          "held_points": 5,
+          "held_abs_median_m": 0.06507501051274467,
+          "held_abs_p90_m": 0.084783013490663
+        },
+        {
+          "train_points": 27,
+          "held_points": 13,
+          "held_abs_median_m": 0.022533133270805195,
+          "held_abs_p90_m": 0.0267410259429127
+        }
+      ],
+      "independent_survey_labels": [
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        },
+        {
+          "label_count": 0,
+          "median_m": null,
+          "all_abs_errors_m": []
+        }
+      ]
+    }
+  ],
+  "limits": "Selected supported plan line and two-sided grade discontinuity only; no observed wall face. Parallel edges are deduplicated; source location of remaining face is approximate width choice, vertical surface modeled. Overlap against CP12 existing wall required before build."
+}

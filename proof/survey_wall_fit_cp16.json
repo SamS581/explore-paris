@@ -1,0 +1,10 @@
+{
+  "plan_wall_records": 431,
+  "qualified_segments": 0,
+  "qualified_length_m": 0,
+  "rejections": {
+    "not_enough_points": 315
+  },
+  "records": [],
+  "limit": "Only local 3m observed strip; source line type unspecified. Candidate may overlap previously measured walls, not yet selected. No extended inferred wall across unsupported grade."
+}

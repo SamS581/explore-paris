@@ -1,0 +1,39 @@
+{
+  "valid_label_records": 289,
+  "marker_records": 289,
+  "label_to_marker_nearest_m": {
+    "n": 289,
+    "median": 0.0,
+    "p95_abs": 0.0005000524952195258
+  },
+  "unambiguous_within_.65m": 235,
+  "label_anchor_direct_vs_lidar": {
+    "count": 289,
+    "source_flat_support_count": 102,
+    "signed_error_m": {
+      "n": 102,
+      "median": 0.01999983787536408,
+      "p95_abs": 1.0922497253418015
+    },
+    "absolute_error_m": {
+      "n": 102,
+      "median": 0.03500006675720613,
+      "p95_abs": 1.0922497253418015
+    }
+  },
+  "closest_distinct_marker_vs_lidar": {
+    "count": 235,
+    "source_flat_support_count": 90,
+    "signed_error_m": {
+      "n": 90,
+      "median": 0.01999983787536408,
+      "p95_abs": 1.0977498416900673
+    },
+    "absolute_error_m": {
+      "n": 90,
+      "median": 0.030000457763669885,
+      "p95_abs": 1.0977498416900673
+    }
+  },
+  "limits": "Coordinates of text anchors may not equal survey points, labels on curb/wall/other heights may not represent bare earth. No Z coordinates are transferred before association independently validated. Both source layers ODbL, no date correspondence claim."
+}
