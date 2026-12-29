@@ -1,0 +1,43 @@
+{
+  "basis": "Actual accepted measured ground TIN triangles only (no source fallback or guessed treads), sample spacing 0.5m on mapped connector plane",
+  "full_connector_samples": 418,
+  "within_crop_samples": 413,
+  "measured_supported_centers": 412,
+  "unsupported_centers": 1,
+  "adjacent_support_jumps_gt_.30m": 0,
+  "maximum_adjacent_support_change_m": 0.27730076566237827,
+  "camera_measurements": {
+    "fixed_trocadero": {
+      "xy_m": [
+        -423.273,
+        415.303
+      ],
+      "measured_support_rel_m": 24.823789685820472
+    },
+    "lower_a": {
+      "xy_m": [
+        -389.28000000000003,
+        394.33840000000004
+      ],
+      "measured_support_rel_m": 11.98776838513049
+    },
+    "lower_b": {
+      "xy_m": [
+        -377.95,
+        405.68159999999995
+      ],
+      "measured_support_rel_m": 11.942171394451751
+    }
+  },
+  "unsupported_examples": [
+    [
+      203.90285336842797,
+      [
+        -348.8179104477612,
+        391.6071641791045
+      ]
+    ]
+  ],
+  "large_adjacent_change_examples": [],
+  "limits": "Actual terrain surface support only; no avatar or path navigation validation. Measured ground includes slopes and stair approximations, not guaranteed individual physical tread centers. No unsupported mesh regions filled."
+}
