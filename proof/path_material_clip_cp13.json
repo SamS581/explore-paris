@@ -1,0 +1,32 @@
+{
+  "source_mapped_paths": [
+    {
+      "source": "way/25831359",
+      "surface": "asphalt",
+      "width_m": 5,
+      "width_basis": "inferred default"
+    },
+    {
+      "source": "way/472119301",
+      "surface": "asphalt",
+      "width_m": 5,
+      "width_basis": "inferred default"
+    }
+  ],
+  "original_ground_faces": 298319,
+  "whole_inside_original_faces": 13945,
+  "candidate_boundary_faces": 2556,
+  "accepted_exact_split_faces": 2556,
+  "failed_split_examples": [],
+  "failed_split_count": 0,
+  "split_generated_faces": 7680,
+  "split_original_projected_area_m2": 224.59268170641735,
+  "split_generated_projected_area_m2": 224.59268170641704,
+  "area_conservation_abs_m2": 3.126388037344441e-13,
+  "exact_path_boundary_area_m2": 107.66198310099507,
+  "split_asphalt_area_m2": 107.66198310099507,
+  "path_area_conservation_abs_m2": 0.0,
+  "max_vertex_z_roundoff_m": 8.888058232514595e-06,
+  "whole_source_path_area_m2": 1503.018963638634,
+  "limits": "Exact clipping of source-mapped centerline buffer (width as OSM or inferred default), not exact surveyed asphalt edge. Subdivision preserves existing planar source terrain and applies material only; no gap or shape reconstruction."
+}
