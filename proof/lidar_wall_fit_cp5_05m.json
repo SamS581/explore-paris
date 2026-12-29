@@ -1,0 +1,28 @@
+{
+  "method": "classified ground/building returns within 0.4m OSM retaining line, multiple supported vertical bins, actual XYZ triangles max edge .95m",
+  "source_candidate_segments": 2,
+  "triangles": 10,
+  "vertices": 27,
+  "vertical_projected_area_m2": 0.10495393048229777,
+  "segments": [
+    {
+      "source": "way/549724587",
+      "mapped_segment_length_m": 10.93421236303743,
+      "actual_support_points": 13,
+      "vertical_projected_area_m2": 0.04112470761169178,
+      "accepted_triangles": 6,
+      "actual_lateral_span_m": 0.5032615122890451,
+      "actual_z_span_m": 6.630000114440918
+    },
+    {
+      "source": "way/549724587",
+      "mapped_segment_length_m": 20.747327538745786,
+      "actual_support_points": 14,
+      "vertical_projected_area_m2": 0.063829222870606,
+      "accepted_triangles": 4,
+      "actual_lateral_span_m": 0.5163304129788986,
+      "actual_z_span_m": 6.559999465942383
+    }
+  ],
+  "limits": "Patch fragments only. No reconstruction of occluded or broad missing wall faces, no interpolation beyond point support."
+}

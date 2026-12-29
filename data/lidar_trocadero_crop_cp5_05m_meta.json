@@ -1,0 +1,147 @@
+{
+  "source": "IGN LiDAR HD COPC / Open Licence 2.0",
+  "license_catalog": "https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd",
+  "source_url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_KE_2025-06-06/LHD_FXX_0647_6863_PTS_LAMB93_IGN69.copc.laz",
+  "source_tile_record": "metadata.10704",
+  "tile_acquisition": "2023-03-03",
+  "datum": "LAMB93 / IGN69. Source Z converted to scene datum33.88m",
+  "tile_bytes": 113288904,
+  "tile_points": 17121872,
+  "source_minimum": [
+    647000.0,
+    6862000.0,
+    26.21
+  ],
+  "source_maximum": [
+    648000.0,
+    6863000.0,
+    104.42
+  ],
+  "bbox_epsg2154": [
+    647775.0,
+    6862623.5,
+    647892.0,
+    6862736.0
+  ],
+  "query_resolution_m": 0.5,
+  "strict_transferred_bytes": 10528456,
+  "range_requests": 11,
+  "verified_cache_reused_bytes": 6334152,
+  "byte_cap": 48000000,
+  "point_count": 182025,
+  "class_histogram": {
+    "1": 25597,
+    "2": 130359,
+    "3": 796,
+    "4": 2203,
+    "5": 14648,
+    "6": 7781,
+    "65": 93,
+    "67": 548
+  },
+  "source_z_range_m": [
+    37.88,
+    96.86
+  ],
+  "coordinate_affine": {
+    "origin_local_lambert": [
+      647833.5,
+      6862679.75
+    ],
+    "coefficients": [
+      [
+        -407.5628413519667,
+        420.0076787196362
+      ],
+      [
+        1.0001381683180575,
+        0.009005758270998365
+      ],
+      [
+        -0.00900644182357302,
+        1.0000622646567268
+      ]
+    ],
+    "control_lambert_xy": [
+      [
+        647775.0,
+        6862623.5
+      ],
+      [
+        647775.0,
+        6862736.0
+      ],
+      [
+        647892.0,
+        6862623.5
+      ],
+      [
+        647892.0,
+        6862736.0
+      ],
+      [
+        647833.5,
+        6862679.75
+      ],
+      [
+        647833.5,
+        6862623.5
+      ],
+      [
+        647833.5,
+        6862736.0
+      ],
+      [
+        647775.0,
+        6862679.75
+      ],
+      [
+        647892.0,
+        6862679.75
+      ]
+    ],
+    "control_scene_xy": [
+      [
+        -465.5637437381509,
+        363.2272827026635
+      ],
+      [
+        -466.5781044985895,
+        475.7342777238325
+      ],
+      [
+        -348.5487141002248,
+        364.2809466676576
+      ],
+      [
+        -349.56080275009003,
+        476.787961194252
+      ],
+      [
+        -407.5628416727783,
+        420.00792530977566
+      ],
+      [
+        -407.0562342388217,
+        363.75441005624714
+      ],
+      [
+        -408.0694589446905,
+        476.2614148415863
+      ],
+      [
+        -466.0709191938852,
+        419.480793074502
+      ],
+      [
+        -349.05475351168684,
+        420.5344667918137
+      ]
+    ],
+    "held_max_residual_m": 0.00023379374173893946
+  },
+  "point_archive": "lidar_trocadero_crop_cp5_05m_open.npz",
+  "archive_sha256": "7450c88acf275f833fd6ea1873814d9d79e24b871b4b7b6d0fdc453207234f8f",
+  "archive_bytes": 1563913,
+  "limits": "Airborne classification and sampling resolution do not guarantee exact wall, stair, fa\u00e7ade or canopy underside surfaces. Source geometry is measured points, not photo textures."
+}

@@ -1,0 +1,9 @@
+{
+  "method": "classified ground/building returns within 0.4m OSM retaining line, multiple supported vertical bins, actual XYZ triangles max edge .95m",
+  "source_candidate_segments": 0,
+  "triangles": 0,
+  "vertices": 0,
+  "vertical_projected_area_m2": 0,
+  "segments": [],
+  "limits": "Patch fragments only. No reconstruction of occluded or broad missing wall faces, no interpolation beyond point support."
+}

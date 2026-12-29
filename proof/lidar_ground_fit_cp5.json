@@ -1,0 +1,131 @@
+{
+  "source_crop_sha256": "02d08ef6cd4d50d1664695c92dc1b4cf93f254197c8cfe0a191d22aed5e9f5ef",
+  "source_ground_points": 38460,
+  "held_ground_points": 7692,
+  "trained_raw_points": 30768,
+  "registered_training_vertices": 29235,
+  "triangles_all": 58441,
+  "triangles_valid": 56483,
+  "valid_projected_area_m2": 11556.173414624645,
+  "rejected_projected_area_m2": 1603.0360935122008,
+  "supported_held_count": 7342,
+  "supported_held_fraction": 0.9544981799271971,
+  "prior_rge_field_same_support": {
+    "count": 7342,
+    "median_abs_m": 0.13187883460379268,
+    "mean_abs_m": 0.33144259171184925,
+    "p90_abs_m": 0.7330208445547906,
+    "p95_abs_m": 1.3993576756992008
+  },
+  "new_measured_tin_same_support": {
+    "count": 7342,
+    "median_abs_m": 0.013861902508603308,
+    "mean_abs_m": 0.02175309403256867,
+    "p90_abs_m": 0.04443474116094973,
+    "p95_abs_m": 0.062257269840145124
+  },
+  "rules": "reject long edges >2m, height span >1.2m, slope>2, degenerate triangles, and long/abrupt spans >.9m horizontal and .8m height",
+  "stair_comparison": [
+    {
+      "source": "way/1213647861",
+      "modeled_treads": 7,
+      "measured_supported_centers": 7,
+      "median_abs_m": 0.19639526148576536,
+      "max_abs_m": 0.39763048678693735
+    },
+    {
+      "source": "way/14853073",
+      "modeled_treads": 29,
+      "measured_supported_centers": 29,
+      "median_abs_m": 0.23276067557597813,
+      "max_abs_m": 0.6231581775208959
+    },
+    {
+      "source": "way/14853075",
+      "modeled_treads": 38,
+      "measured_supported_centers": 38,
+      "median_abs_m": 0.37643556774124853,
+      "max_abs_m": 0.5496507829303461
+    },
+    {
+      "source": "way/14856298",
+      "modeled_treads": 10,
+      "measured_supported_centers": 10,
+      "median_abs_m": 0.21402531618453402,
+      "max_abs_m": 0.46364854390103716
+    },
+    {
+      "source": "way/42448202",
+      "modeled_treads": 43,
+      "measured_supported_centers": 43,
+      "median_abs_m": 0.2849336699226832,
+      "max_abs_m": 0.5128090464993882
+    },
+    {
+      "source": "way/51183811",
+      "modeled_treads": 8,
+      "measured_supported_centers": 8,
+      "median_abs_m": 0.2559854872801042,
+      "max_abs_m": 0.3721927849430191
+    },
+    {
+      "source": "way/595908338",
+      "modeled_treads": 12,
+      "measured_supported_centers": 12,
+      "median_abs_m": 0.16751142969492427,
+      "max_abs_m": 0.3047665388718741
+    },
+    {
+      "source": "way/595908341",
+      "modeled_treads": 9,
+      "measured_supported_centers": 9,
+      "median_abs_m": 0.19844020876393031,
+      "max_abs_m": 0.3303781235346648
+    },
+    {
+      "source": "way/595908348",
+      "modeled_treads": 9,
+      "measured_supported_centers": 9,
+      "median_abs_m": 0.058425094438220526,
+      "max_abs_m": 0.08539728935785718
+    },
+    {
+      "source": "way/595908364",
+      "modeled_treads": 5,
+      "measured_supported_centers": 5,
+      "median_abs_m": 0.07640843767885741,
+      "max_abs_m": 0.17121241336258208
+    },
+    {
+      "source": "way/595908366",
+      "modeled_treads": 9,
+      "measured_supported_centers": 9,
+      "median_abs_m": 0.29415691372309993,
+      "max_abs_m": 0.5894533718325157
+    },
+    {
+      "source": "way/595908373",
+      "modeled_treads": 4,
+      "measured_supported_centers": 4,
+      "median_abs_m": 0.09970736453993467,
+      "max_abs_m": 0.1533009215043002
+    },
+    {
+      "source": "way/79749361",
+      "modeled_treads": 53,
+      "measured_supported_centers": 53,
+      "median_abs_m": 0.27569515281187407,
+      "max_abs_m": 0.4933791295461383
+    },
+    {
+      "source": "way/79749380",
+      "modeled_treads": 53,
+      "measured_supported_centers": 53,
+      "median_abs_m": 0.3598483424633656,
+      "max_abs_m": 0.812480244971379
+    }
+  ],
+  "mesh_file": "lidar_ground_mesh_cp5.npz",
+  "mesh_sha256": "055c9ba221a1dd13fa935fe8d5a73d309d8469c7f341cd62cd535a9f6af273e5",
+  "limits": "20% source points held out from local TIN, not independent survey or photograph. Steep valid triangles may be physical slopes, not walkable. Airborne ground classification can omit wall/underside detail. Rejected holes remain explicit; no full-route replacement."
+}

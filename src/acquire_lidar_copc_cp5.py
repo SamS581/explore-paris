@@ -2,7 +2,7 @@
 Do not download the whole 113MB tile. Only HTTP 206 verified ranges accepted.
 Requires isolated laspy 2.5.4/lazrs 0.6.2 and NumPy, gdaltransform.
 """
-import io,sys,pathlib,json,hashlib,math,subprocess,urllib.request,urllib.parse,time
+import io,sys,pathlib,json,hashlib,math,subprocess,urllib.request,urllib.parse,time,os
 import numpy as np
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'.deps'))
@@ -11,7 +11,8 @@ from acquire_terrain import to_geo,to_xy
 URL='https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_KE_2025-06-06/LHD_FXX_0647_6863_PTS_LAMB93_IGN69.copc.laz'
 TOTAL=113288904;CAP=48_000_000;BLOCK=1048576
 BBOX=[647775.0,6862623.5,647892.0,6862736.0]
-RES=1.0
+RES=float(os.environ.get("PARIS_COPC_RESOLUTION","1.0"));assert RES in (1.0,.5)
+SUFFIX="" if RES==1.0 else "_05m"
 CACHE=ROOT/".copc_cache_cp5";CACHE.mkdir(exist_ok=True)
 class CappedRange:
  def __init__(self):self.pos=0;self.bytes=0;self.ranges=0;self.cache={};self.reused_bytes=0
@@ -73,9 +74,9 @@ with CopcReader(stream,close_fd=False,http_num_threads=1)as reader:
  assert 1000<len(p)<450000 and np.all(xyz[:,0]>=BBOX[0]-.005)and np.all(xyz[:,0]<=BBOX[2]+.005) and np.all(xyz[:,1]>=BBOX[1]-.005)and np.all(xyz[:,1]<=BBOX[3]+.005)
  origins,w,err,controls,local_controls=affine()
  xx=np.column_stack([np.ones(len(p)),xyz[:,:2]-origins])@w;local=np.column_stack([xx,xyz[:,2]-33.88]).astype(np.float32)
- q=ROOT/'data'/'lidar_trocadero_crop_cp5_open.npz';np.savez_compressed(q,local_xyz_m=local,classification=cls,lambert_origin_m=origins,lambert_to_local_affine=w)
+ q=ROOT/'data'/f'lidar_trocadero_crop_cp5{SUFFIX}_open.npz';np.savez_compressed(q,local_xyz_m=local,classification=cls,lambert_origin_m=origins,lambert_to_local_affine=w)
  # Preserve public source properties/statistics, no proprietary imagery.
  meta={'source':'IGN LiDAR HD COPC / Open Licence 2.0','license_catalog':'https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd','source_url':URL,'source_tile_record':'metadata.10704','tile_acquisition':'2023-03-03','datum':'LAMB93 / IGN69. Source Z converted to scene datum33.88m','tile_bytes':TOTAL,'tile_points':int(h.point_count),'source_minimum':h.mins.tolist(),'source_maximum':h.maxs.tolist(),'bbox_epsg2154':BBOX,'query_resolution_m':RES,'strict_transferred_bytes':stream.bytes,'range_requests':stream.ranges,'verified_cache_reused_bytes':stream.reused_bytes,'byte_cap':CAP,'point_count':len(p),'class_histogram':{str(int(k)):int(v)for k,v in zip(*np.unique(cls,return_counts=True))},'source_z_range_m':[float(xyz[:,2].min()),float(xyz[:,2].max())],'coordinate_affine':{'origin_local_lambert':origins.tolist(),'coefficients':w.tolist(),'control_lambert_xy':controls.tolist(),'control_scene_xy':local_controls.tolist(),'held_max_residual_m':float(max(err[5:]))},'point_archive':q.name,'archive_sha256':hashlib.sha256(q.read_bytes()).hexdigest(),'archive_bytes':q.stat().st_size,'limits':'Airborne classification and sampling resolution do not guarantee exact wall, stair, façade or canopy underside surfaces. Source geometry is measured points, not photo textures.'}
- (ROOT/'data'/'lidar_trocadero_crop_cp5_meta.json').write_text(json.dumps(meta,indent=2)+'\n')
+ (ROOT/'data'/f'lidar_trocadero_crop_cp5{SUFFIX}_meta.json').write_text(json.dumps(meta,indent=2)+'\n')
  print('verified archive',meta['class_histogram'],'affine held residual m',meta['coordinate_affine']['held_max_residual_m'],'bytes',q.stat().st_size,flush=True)
 stream.close()
