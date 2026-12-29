@@ -1,0 +1,1267 @@
+{
+  "sources": "City tree inventory ODbL; IGN LiDAR HD March 2023 class5 Licence Ouverte2.0; old/new overlap deduplicated",
+  "crop_rectangles_xy_m": [
+    [
+      -466.5826721191406,
+      363.2577819824219,
+      -348.5473327636719,
+      476.8059387207031
+    ],
+    [
+      -400.7070617675781,
+      265.3028869628906,
+      -273.6577453613281,
+      381.4350280761719
+    ]
+  ],
+  "source_high_veg_points": 24277,
+  "within_crop_tree_count": 40,
+  "qualified_measured_canopies": 23,
+  "qualified_reserved_points": 2795,
+  "qualified_reserved_within_1_05m_occupancy": 2788,
+  "unassigned_high_veg_points": 10246,
+  "unassigned_source_voxel_count": 4381,
+  "limits": "Nearest municipal assignment provisional across source epoch. Train point occupancy and reserved nearest-neighbor corroboration preserve measured overall envelope, not actual per-leaf color/shape or concealed branch identity. Leaf scale and seasonal fullness visual inference; no exact tree reconstruction claim.",
+  "tree_summary": [
+    {
+      "idbase": 108257,
+      "xy_m": [
+        -278.6069308304506,
+        380.2987150954116
+      ],
+      "genus": "Prunus",
+      "species": null,
+      "inventory_height_m": 5,
+      "inventory_trunk_circumference_cm": 74,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.595000267028809,
+      "ground_nearest_distance_m": 0.18334361183477746,
+      "assigned_high_vegetation_points": 137,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -280.4513275146484,
+          378.67078704833983,
+          12.582000160217286
+        ],
+        [
+          -276.6981399536133,
+          381.29112548828124,
+          14.725499868392944
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 5.465999565124511,
+      "measured_horizontal_radii_m": [
+        1.8765937805175668,
+        1.3101692199707031
+      ],
+      "crown_offset_xy_m": [
+        0.03219709631974865,
+        -0.31775882710104497
+      ],
+      "source_train_points": 110,
+      "source_reserved_points": 27,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108273,
+      "xy_m": [
+        -351.99507503976974,
+        451.7403858272597
+      ],
+      "genus": "Prunus",
+      "species": "serrulata",
+      "inventory_height_m": 4,
+      "inventory_trunk_circumference_cm": 40,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 17.557498931884766,
+      "ground_nearest_distance_m": 0.23372359432362683,
+      "assigned_high_vegetation_points": 35,
+      "canopy_qualified": false,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -353.01832580566406,
+          450.2051071166992,
+          20.497999286651613
+        ],
+        [
+          -350.3770004272461,
+          452.5275634765625,
+          28.458999729156496
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 10.97310089111328,
+      "measured_horizontal_radii_m": [
+        1.320662689208973,
+        1.1612281799316406
+      ],
+      "crown_offset_xy_m": [
+        0.29741192331465527,
+        -0.37405053062883553
+      ],
+      "source_train_points": 28,
+      "source_reserved_points": 7,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108277,
+      "xy_m": [
+        -360.27737133615136,
+        466.1289492594044
+      ],
+      "genus": "Sequoia",
+      "species": "sempervirens",
+      "inventory_height_m": 18,
+      "inventory_trunk_circumference_cm": 191,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.649999618530273,
+      "ground_nearest_distance_m": 1.1082708600275968,
+      "assigned_high_vegetation_points": 2442,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -364.0114486694336,
+          462.2948928833008,
+          22.540000915527344
+        ],
+        [
+          -354.8667358398437,
+          472.3030670166016,
+          36.657000350952146
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 19.616799316406265,
+      "measured_horizontal_radii_m": [
+        4.572356414794939,
+        5.004087066650385
+      ],
+      "crown_offset_xy_m": [
+        0.8382790815126668,
+        1.1700306905468096
+      ],
+      "source_train_points": 1954,
+      "source_reserved_points": 488,
+      "reserved_near_source_occupancy": 0.9959016393442623
+    },
+    {
+      "idbase": 108278,
+      "xy_m": [
+        -369.1267635951846,
+        470.39495186242306
+      ],
+      "genus": "Liriodendron",
+      "species": "tulipifera",
+      "inventory_height_m": 15,
+      "inventory_trunk_circumference_cm": 159,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 21.03499984741211,
+      "ground_nearest_distance_m": 0.07452404370445669,
+      "assigned_high_vegetation_points": 1833,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -373.37241516113284,
+          465.47423400878904,
+          25.402999687194825
+        ],
+        [
+          -365.5199371337891,
+          473.8167999267578,
+          36.03400077819824
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 15.818600616455079,
+      "measured_horizontal_radii_m": [
+        3.926239013671875,
+        4.171282958984392
+      ],
+      "crown_offset_xy_m": [
+        -0.3194125522763329,
+        -0.7494348946495961
+      ],
+      "source_train_points": 1467,
+      "source_reserved_points": 366,
+      "reserved_near_source_occupancy": 0.994535519125683
+    },
+    {
+      "idbase": 108554,
+      "xy_m": [
+        -398.4363982273269,
+        274.99611200183455
+      ],
+      "genus": "Aesculus",
+      "species": "hippocastanum",
+      "inventory_height_m": 20,
+      "inventory_trunk_circumference_cm": 294,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 10.667499542236328,
+      "ground_nearest_distance_m": 0.2091085296954066,
+      "assigned_high_vegetation_points": 1082,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -399.3861083984375,
+          270.9641418457031,
+          19.010000228881836
+        ],
+        [
+          -392.8015441894531,
+          278.9398422241211,
+          27.77250051498413
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 17.340500640869138,
+      "measured_horizontal_radii_m": [
+        3.2922821044921875,
+        3.9878501892089844
+      ],
+      "crown_offset_xy_m": [
+        2.3425719333815778,
+        -0.04411996692243747
+      ],
+      "source_train_points": 866,
+      "source_reserved_points": 216,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108596,
+      "xy_m": [
+        -460.9846437620568,
+        365.09771899449106
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 4,
+      "inventory_trunk_circumference_cm": 77,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.595001220703125,
+      "ground_nearest_distance_m": 0.29118828859788604,
+      "assigned_high_vegetation_points": 74,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -462.18486328125,
+          363.8059585571289,
+          22.405999851226806
+        ],
+        [
+          -460.0764953613281,
+          366.0928070068359,
+          23.970499324798585
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 5.401398696899413,
+      "measured_horizontal_radii_m": [
+        1.0541839599609375,
+        1.1434242248535043
+      ],
+      "crown_offset_xy_m": [
+        -0.14603555923224576,
+        -0.1483362125086387
+      ],
+      "source_train_points": 60,
+      "source_reserved_points": 14,
+      "reserved_near_source_occupancy": 0.9285714285714286
+    },
+    {
+      "idbase": 108935,
+      "xy_m": [
+        -373.4570349294781,
+        268.2709475071835
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 14,
+      "inventory_trunk_circumference_cm": 175,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.130000114440918,
+      "ground_nearest_distance_m": 0.2501334826207151,
+      "assigned_high_vegetation_points": 1539,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -376.8170562744141,
+          265.90943450927733,
+          15.100000381469727
+        ],
+        [
+          -368.2359252929688,
+          272.2546752929687,
+          22.760000228881836
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 13.863799743652343,
+      "measured_horizontal_radii_m": [
+        4.290565490722656,
+        3.1726203918456974
+      ],
+      "crown_offset_xy_m": [
+        0.930544145786655,
+        0.8111073939394942
+      ],
+      "source_train_points": 1232,
+      "source_reserved_points": 307,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108936,
+      "xy_m": [
+        -385.9425245464942,
+        279.94628193550005
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 13,
+      "inventory_trunk_circumference_cm": 168,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 10.319999694824219,
+      "ground_nearest_distance_m": 0.2621626074038696,
+      "assigned_high_vegetation_points": 1346,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -390.1273986816406,
+          276.5093139648437,
+          16.020000457763672
+        ],
+        [
+          -381.1352844238281,
+          284.25599975585936,
+          23.35400047302246
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 13.609600601196288,
+      "measured_horizontal_radii_m": [
+        4.496057128906244,
+        3.873342895507818
+      ],
+      "crown_offset_xy_m": [
+        0.3111829937598145,
+        0.4363749248514637
+      ],
+      "source_train_points": 1077,
+      "source_reserved_points": 269,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108937,
+      "xy_m": [
+        -395.31151426601855,
+        288.5181941687295
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 12,
+      "inventory_trunk_circumference_cm": 146,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 11.200000762939453,
+      "ground_nearest_distance_m": 0.11441706175586022,
+      "assigned_high_vegetation_points": 1625,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -398.4496673583984,
+          284.3656280517578,
+          17.020000457763672
+        ],
+        [
+          -391.14197235107423,
+          292.3067687988281,
+          22.960999107360838
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 12.059999465942383,
+      "measured_horizontal_radii_m": [
+        3.6538475036620923,
+        3.970570373535139
+      ],
+      "crown_offset_xy_m": [
+        0.5156944112821975,
+        -0.18199574343651648
+      ],
+      "source_train_points": 1300,
+      "source_reserved_points": 325,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108946,
+      "xy_m": [
+        -363.695339110091,
+        447.92060032722804
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 10,
+      "inventory_trunk_circumference_cm": 140,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.229999542236328,
+      "ground_nearest_distance_m": 0.23213712212416904,
+      "assigned_high_vegetation_points": 1329,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -367.4427200317383,
+          443.9741149902344,
+          22.44150056838989
+        ],
+        [
+          -359.99940032958983,
+          450.6048828125,
+          28.34850034713745
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 10.547401084899903,
+      "measured_horizontal_radii_m": [
+        3.721659851074236,
+        3.3153839111328125
+      ],
+      "crown_offset_xy_m": [
+        -0.025721070573013094,
+        -0.6311014258608338
+      ],
+      "source_train_points": 1064,
+      "source_reserved_points": 265,
+      "reserved_near_source_occupancy": 0.9962264150943396
+    },
+    {
+      "idbase": 108947,
+      "xy_m": [
+        -355.8447606579513,
+        440.60316888748434
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 5,
+      "inventory_trunk_circumference_cm": 55,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 17.30500030517578,
+      "ground_nearest_distance_m": 0.06767854579722324,
+      "assigned_high_vegetation_points": 179,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -357.7468566894531,
+          439.4400009155273,
+          21.523000526428223
+        ],
+        [
+          -354.4751312255859,
+          442.4267913818359,
+          24.372499847412108
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 7.367599563598631,
+      "measured_horizontal_radii_m": [
+        1.6358627319335994,
+        1.4933952331543026
+      ],
+      "crown_offset_xy_m": [
+        -0.2662332995682277,
+        0.3302272611972512
+      ],
+      "source_train_points": 144,
+      "source_reserved_points": 35,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108948,
+      "xy_m": [
+        -349.05848780405154,
+        433.847235610398
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 13,
+      "inventory_trunk_circumference_cm": 297,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 16.649999618530273,
+      "ground_nearest_distance_m": 0.4605298006839464,
+      "assigned_high_vegetation_points": 834,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -353.61729431152344,
+          428.64367828369143,
+          21.127000331878662
+        ],
+        [
+          -349.37726440429685,
+          436.8881271362305,
+          29.966499233245848
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 13.440000534057617,
+      "measured_horizontal_radii_m": [
+        2.1200149536132926,
+        4.122224426269526
+      ],
+      "crown_offset_xy_m": [
+        -2.438791553858607,
+        -1.081332900437019
+      ],
+      "source_train_points": 668,
+      "source_reserved_points": 166,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108956,
+      "xy_m": [
+        -291.36776305386354,
+        377.86374617910127
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 7,
+      "inventory_trunk_circumference_cm": 70,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 10.305000305175781,
+      "ground_nearest_distance_m": 0.15105252932719432,
+      "assigned_high_vegetation_points": 313,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -293.98680114746094,
+          375.52540588378906,
+          13.820000171661377
+        ],
+        [
+          -289.5248718261719,
+          379.89642333984375,
+          16.015000343322754
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 5.9850006103515625,
+      "measured_horizontal_radii_m": [
+        2.2309646606445312,
+        2.1855087280273438
+      ],
+      "crown_offset_xy_m": [
+        -0.388073432952865,
+        -0.15283156728486347
+      ],
+      "source_train_points": 251,
+      "source_reserved_points": 62,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108957,
+      "xy_m": [
+        -285.0909634789402,
+        371.577226530835
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 7,
+      "inventory_trunk_circumference_cm": 73,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.579999923706055,
+      "ground_nearest_distance_m": 0.2600306666849953,
+      "assigned_high_vegetation_points": 281,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -287.56224365234374,
+          369.1475402832031,
+          13.243999862670899
+        ],
+        [
+          -283.30921630859376,
+          373.23943481445315,
+          16.57399978637695
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 7.262800216674801,
+      "measured_horizontal_radii_m": [
+        2.1265136718749886,
+        2.045947265625017
+      ],
+      "crown_offset_xy_m": [
+        -0.3447665015285679,
+        -0.3837389820068893
+      ],
+      "source_train_points": 225,
+      "source_reserved_points": 56,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 108958,
+      "xy_m": [
+        -277.9512213636708,
+        364.53634167144025
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 5,
+      "inventory_trunk_circumference_cm": 30,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 8.850000381469727,
+      "ground_nearest_distance_m": 0.07731743641059013,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2030792,
+      "xy_m": [
+        -460.3476169181823,
+        366.995733235604
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 5,
+      "inventory_trunk_circumference_cm": 67,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.665000915527344,
+      "ground_nearest_distance_m": 0.3106388224208597,
+      "assigned_high_vegetation_points": 120,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -461.5906524658203,
+          366.25653076171875,
+          21.40749979019165
+        ],
+        [
+          -458.7144470214844,
+          369.002685546875,
+          24.765000343322754
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 6.125,
+      "measured_horizontal_radii_m": [
+        1.4381027221679688,
+        1.373077392578125
+      ],
+      "crown_offset_xy_m": [
+        0.19506717452998146,
+        0.633874918692868
+      ],
+      "source_train_points": 96,
+      "source_reserved_points": 24,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030809,
+      "xy_m": [
+        -459.14195722665465,
+        365.28635310095524
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 4,
+      "inventory_trunk_circumference_cm": 65,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.592498779296875,
+      "ground_nearest_distance_m": 0.23852736225303808,
+      "assigned_high_vegetation_points": 88,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -459.8069763183594,
+          363.9601593017578,
+          22.265000343322754
+        ],
+        [
+          -457.4349365234375,
+          366.49755859375,
+          24.34000015258789
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 5.895501708984373,
+      "measured_horizontal_radii_m": [
+        1.1860198974609375,
+        1.2686996459960938
+      ],
+      "crown_offset_xy_m": [
+        0.5210008057562163,
+        -0.057494153201332665
+      ],
+      "source_train_points": 71,
+      "source_reserved_points": 17,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030964,
+      "xy_m": [
+        -379.9629021865318,
+        274.1172516620492
+      ],
+      "genus": "Paulownia",
+      "species": "tomentosa",
+      "inventory_height_m": 7,
+      "inventory_trunk_circumference_cm": 73,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.569999694824219,
+      "ground_nearest_distance_m": 0.03411381869806563,
+      "assigned_high_vegetation_points": 337,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -382.43106231689455,
+          271.8468841552734,
+          14.038000440597534
+        ],
+        [
+          -377.24643859863284,
+          276.6574462890625,
+          20.463999843597406
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 11.496199913024903,
+      "measured_horizontal_radii_m": [
+        2.5923118591308594,
+        2.4052810668945312
+      ],
+      "crown_offset_xy_m": [
+        0.12415172876808356,
+        0.13491356011871858
+      ],
+      "source_train_points": 270,
+      "source_reserved_points": 67,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030967,
+      "xy_m": [
+        -391.5892660140378,
+        269.1298972034293
+      ],
+      "genus": "Prunus",
+      "species": null,
+      "inventory_height_m": 4,
+      "inventory_trunk_circumference_cm": 38,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.925000190734863,
+      "ground_nearest_distance_m": 0.211984741030708,
+      "assigned_high_vegetation_points": 27,
+      "canopy_qualified": false,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -393.29035034179685,
+          268.63487243652344,
+          12.641500329971313
+        ],
+        [
+          -390.45110778808595,
+          269.7175720214844,
+          21.89849967956543
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 13.465599250793453,
+      "measured_horizontal_radii_m": [
+        1.4196212768554517,
+        0.5413497924804744
+      ],
+      "crown_offset_xy_m": [
+        -0.2814630509036533,
+        0.04632502557456064
+      ],
+      "source_train_points": 22,
+      "source_reserved_points": 5,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030972,
+      "xy_m": [
+        -378.5155526742076,
+        448.3533264160565
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 68,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.510000228881836,
+      "ground_nearest_distance_m": 0.4132345070939495,
+      "assigned_high_vegetation_points": 83,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -378.99974060058594,
+          446.7642486572266,
+          21.453000259399413
+        ],
+        [
+          -377.044091796875,
+          449.56171875,
+          22.744999885559082
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 4.266800384521485,
+      "measured_horizontal_radii_m": [
+        0.9778244018554574,
+        1.3987350463867188
+      ],
+      "crown_offset_xy_m": [
+        0.49363647547710343,
+        -0.19034271244322554
+      ],
+      "source_train_points": 67,
+      "source_reserved_points": 16,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030973,
+      "xy_m": [
+        -379.7665706199934,
+        448.2130493454289
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 55,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.520000457763672,
+      "ground_nearest_distance_m": 0.08129794647417786,
+      "assigned_high_vegetation_points": 90,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -381.1949768066406,
+          446.55343170166014,
+          21.00550012588501
+        ],
+        [
+          -379.13733367919923,
+          449.3197021484375,
+          22.62450008392334
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 4.15639865875244,
+      "measured_horizontal_radii_m": [
+        1.0288215637206974,
+        1.3831352233886776
+      ],
+      "crown_offset_xy_m": [
+        -0.3995846229265112,
+        -0.27648242038003445
+      ],
+      "source_train_points": 72,
+      "source_reserved_points": 18,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030974,
+      "xy_m": [
+        -379.26245219039095,
+        450.4349034352229
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 68,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.56999969482422,
+      "ground_nearest_distance_m": 0.09209926564666177,
+      "assigned_high_vegetation_points": 68,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -380.8503143310547,
+          449.6129150390625,
+          21.565000152587892
+        ],
+        [
+          -377.47532653808594,
+          450.93882446289064,
+          22.69600009918213
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 4.158399810791014,
+      "measured_horizontal_radii_m": [
+        1.6874938964843693,
+        0.6629547119140682
+      ],
+      "crown_offset_xy_m": [
+        0.09963175582061012,
+        -0.1590336842463671
+      ],
+      "source_train_points": 55,
+      "source_reserved_points": 13,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030975,
+      "xy_m": [
+        -373.5979458903862,
+        456.07667844416426
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 59,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.670000076293945,
+      "ground_nearest_distance_m": 0.08191859345409451,
+      "assigned_high_vegetation_points": 53,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -374.3964813232422,
+          455.6013549804687,
+          21.624000358581544
+        ],
+        [
+          -372.4015625,
+          456.8291961669922,
+          23.429000282287596
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 4.789200286865235,
+      "measured_horizontal_radii_m": [
+        0.9974594116210938,
+        0.6139205932617244
+      ],
+      "crown_offset_xy_m": [
+        0.1989239787650945,
+        0.13859712956616477
+      ],
+      "source_train_points": 43,
+      "source_reserved_points": 10,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2030976,
+      "xy_m": [
+        -374.325686791948,
+        454.58491735555924
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 70,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.575000762939453,
+      "ground_nearest_distance_m": 0.06128966044068387,
+      "assigned_high_vegetation_points": 57,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -375.30443572998047,
+          453.5466537475586,
+          21.37000036239624
+        ],
+        [
+          -373.6859359741211,
+          455.51831817626953,
+          22.43250036239624
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 3.8799999237060554,
+      "measured_horizontal_radii_m": [
+        0.8092498779296875,
+        0.9858322143554688
+      ],
+      "crown_offset_xy_m": [
+        -0.16949906010279392,
+        -0.052431393645179014
+      ],
+      "source_train_points": 46,
+      "source_reserved_points": 11,
+      "reserved_near_source_occupancy": 0.9090909090909091
+    },
+    {
+      "idbase": 2030977,
+      "xy_m": [
+        -372.75321602121295,
+        454.68307938800683
+      ],
+      "genus": "Trachycarpus",
+      "species": "fortunei",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 55,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 18.579999923706055,
+      "ground_nearest_distance_m": 0.264587397308811,
+      "assigned_high_vegetation_points": 78,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -373.1517791748047,
+          453.23272399902345,
+          21.45600070953369
+        ],
+        [
+          -371.12482299804685,
+          455.7989044189453,
+          22.806999588012694
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 4.445200653076171,
+      "measured_horizontal_radii_m": [
+        1.0134780883789176,
+        1.2830902099609318
+      ],
+      "crown_offset_xy_m": [
+        0.6149149347871798,
+        -0.16726517902247906
+      ],
+      "source_train_points": 63,
+      "source_reserved_points": 15,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2048911,
+      "xy_m": [
+        -366.1985010595786,
+        295.4881822955532
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 7.782500267028809,
+      "ground_nearest_distance_m": 0.22539941482774115,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048914,
+      "xy_m": [
+        -382.3181616368712,
+        311.3194265546946
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.069999694824219,
+      "ground_nearest_distance_m": 0.19955297427075455,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048917,
+      "xy_m": [
+        -302.57084320279694,
+        367.92666881228814
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.184999465942383,
+      "ground_nearest_distance_m": 0.17957277975716313,
+      "assigned_high_vegetation_points": 19,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048933,
+      "xy_m": [
+        -352.4327882650465,
+        416.45339811646716
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 12.90250015258789,
+      "ground_nearest_distance_m": 0.09477329894666416,
+      "assigned_high_vegetation_points": 43,
+      "canopy_qualified": true,
+      "canopy_measured_05_95_bbox_m": [
+        [
+          -352.89032592773435,
+          416.07349853515626,
+          14.749000072479248
+        ],
+        [
+          -350.6582489013672,
+          418.23334350585935,
+          16.263000297546387
+        ]
+      ],
+      "canopy_top_above_near_ground_m": 3.383500061035157,
+      "measured_horizontal_radii_m": [
+        1.1160385131835824,
+        1.0799224853515454
+      ],
+      "crown_offset_xy_m": [
+        0.6585008504957273,
+        0.7000229040406794
+      ],
+      "source_train_points": 35,
+      "source_reserved_points": 8,
+      "reserved_near_source_occupancy": 1.0
+    },
+    {
+      "idbase": 2048941,
+      "xy_m": [
+        -310.556340740803,
+        375.91805953586487
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.807500839233398,
+      "ground_nearest_distance_m": 0.12809371081100374,
+      "assigned_high_vegetation_points": 22,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048942,
+      "xy_m": [
+        -355.95263417171907,
+        285.2778744287337
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 6.984999656677246,
+      "ground_nearest_distance_m": 0.11522879730894252,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048946,
+      "xy_m": [
+        -338.939357756699,
+        269.60361258964986
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 5.734999656677246,
+      "ground_nearest_distance_m": 0.38022228178615575,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048948,
+      "xy_m": [
+        -348.11890567128165,
+        277.5842190523639
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 6.390000343322754,
+      "ground_nearest_distance_m": 0.3001734127255442,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048955,
+      "xy_m": [
+        -389.4032081354582,
+        318.72173079530546
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 9.524999618530273,
+      "ground_nearest_distance_m": 0.2518811893641538,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048960,
+      "xy_m": [
+        -292.32496035142486,
+        357.7162544388138
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 8.4399995803833,
+      "ground_nearest_distance_m": 0.04595536122494078,
+      "assigned_high_vegetation_points": 4,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048974,
+      "xy_m": [
+        -362.36371366412135,
+        424.87428011942325
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 13.5600004196167,
+      "ground_nearest_distance_m": 0.08506861923723279,
+      "assigned_high_vegetation_points": 16,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048980,
+      "xy_m": [
+        -275.3106432260504,
+        342.04182397281903
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 7.164999961853027,
+      "ground_nearest_distance_m": 0.209145613439303,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048983,
+      "xy_m": [
+        -398.28889210792306,
+        327.1519655616082
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 10.180000305175781,
+      "ground_nearest_distance_m": 0.05096012357870675,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2048992,
+      "xy_m": [
+        -284.4912183930173,
+        350.0225175624002
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 7.820000171661377,
+      "ground_nearest_distance_m": 0.11048714620411106,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    },
+    {
+      "idbase": 2049009,
+      "xy_m": [
+        -374.1849866383355,
+        303.4794810311173
+      ],
+      "genus": "Prunus",
+      "species": "x yedoensis",
+      "inventory_height_m": 3,
+      "inventory_trunk_circumference_cm": 25,
+      "within_crop": true,
+      "ground_z_from_nearest_classified_points_m": 8.404999732971191,
+      "ground_nearest_distance_m": 0.23439852619803703,
+      "assigned_high_vegetation_points": 0,
+      "canopy_qualified": false
+    }
+  ]
+}
