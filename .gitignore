@@ -7,3 +7,7 @@ __pycache__/
 references/
 materials/*_file_manifest.json
 proof/terrace_map_diagnostic.jpg
+.deps/
+data/bdtopo_cp5_open.json
+proof/cp4_grade_diagnostic.png
+data/*.aux.xml
