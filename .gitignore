@@ -11,3 +11,6 @@ proof/terrace_map_diagnostic.jpg
 data/bdtopo_cp5_open.json
 proof/cp4_grade_diagnostic.png
 data/*.aux.xml
+
+.copc_cache_cp5/
+proof/bdtopo_alignment_cp5.json
