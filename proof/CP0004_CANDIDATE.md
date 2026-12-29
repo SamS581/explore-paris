@@ -18,3 +18,5 @@ blender -b -t 1 -P src/build_scene_cp4.py -- --render --camera trocadero --resol
 ```
 
 Select only if actual lower-view grade banks become visually coherent and static clearance checks do not regress. Actual source/rights policies from CP2/CP3 unchanged and no photo pixels used.
+
+The complete 2m source grid also passed a lightweight actual planar area-conservation test: before/after 12,144 m², numerical area difference 8.15e-10 m²; selected inferred apron 1,527.50 m². See `src/validate_terrace_cells_cp4.py` and `proof/terrace_grade_source_mesh_cp4.json`. This validates geometric clipping on real source coordinates, not the actual Blender result or visually convincing terrain.

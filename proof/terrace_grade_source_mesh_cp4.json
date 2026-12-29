@@ -1,0 +1,126 @@
+{
+  "basis": "Actual measured 2m source grid tested outside Blender; no stair rectangle cut in this separate area-conservation test; no actual visual render claim",
+  "original_planar_area_m2": 12144.000000000131,
+  "regraded_planar_area_m2": 12143.999999999316,
+  "area_difference_m2": 8.149072527885437e-10,
+  "mesh_vertices": 21956,
+  "mesh_triangles": 10264,
+  "selected_plane_count": 4,
+  "wall_candidate_segments": 52,
+  "stair_endpoint_adjustments": [
+    {
+      "source": "way/14853073",
+      "riser_m": 0.1546451678361046,
+      "snaps": [
+        {
+          "end": "start",
+          "plane": "way/79749376",
+          "source_endpoint_rel_m": 20.519999999999996,
+          "new_virtual_endpoint_rel_m": 20.035290132752962
+        }
+      ]
+    },
+    {
+      "source": "way/14853075",
+      "riser_m": 0.11250541623265232,
+      "snaps": [
+        {
+          "end": "end",
+          "plane": "way/79749365",
+          "source_endpoint_rel_m": 19.89,
+          "new_virtual_endpoint_rel_m": 19.90479418315921
+        }
+      ]
+    },
+    {
+      "source": "way/51183811",
+      "riser_m": 0.121726440514216,
+      "snaps": [
+        {
+          "end": "start",
+          "plane": "lower_apron_candidate",
+          "source_endpoint_rel_m": 12.439999999999998,
+          "new_virtual_endpoint_rel_m": 12.190048171225286
+        },
+        {
+          "end": "end",
+          "plane": "way/79749370",
+          "source_endpoint_rel_m": 12.899999999999999,
+          "new_virtual_endpoint_rel_m": 13.163859695339013
+        }
+      ]
+    },
+    {
+      "source": "way/79749361",
+      "riser_m": 0.12422061940094584,
+      "snaps": [
+        {
+          "end": "start",
+          "plane": "way/79749370",
+          "source_endpoint_rel_m": 13.309999999999995,
+          "new_virtual_endpoint_rel_m": 13.243529746079865
+        },
+        {
+          "end": "end",
+          "plane": "way/79749376",
+          "source_endpoint_rel_m": 19.36,
+          "new_virtual_endpoint_rel_m": 19.827222574329994
+        }
+      ]
+    },
+    {
+      "source": "way/79749380",
+      "riser_m": 0.1191812340767964,
+      "snaps": [
+        {
+          "end": "start",
+          "plane": "way/79749370",
+          "source_endpoint_rel_m": 13.339999999999996,
+          "new_virtual_endpoint_rel_m": 13.323343281535486
+        },
+        {
+          "end": "end",
+          "plane": "way/79749365",
+          "source_endpoint_rel_m": 18.949999999999996,
+          "new_virtual_endpoint_rel_m": 19.639948687605695
+        }
+      ]
+    },
+    {
+      "source": "way/595908338",
+      "riser_m": 0.08556809544697093,
+      "snaps": [
+        {
+          "end": "end",
+          "plane": "way/79749365",
+          "source_endpoint_rel_m": 19.599999999999994,
+          "new_virtual_endpoint_rel_m": 19.656817145363647
+        }
+      ]
+    },
+    {
+      "source": "way/1213647888",
+      "riser_m": 0.08310759995009735,
+      "snaps": [
+        {
+          "end": "end",
+          "plane": "way/79749376",
+          "source_endpoint_rel_m": 19.739999999999995,
+          "new_virtual_endpoint_rel_m": 19.677291199401168
+        }
+      ]
+    }
+  ],
+  "regraded_input_triangles": 2077,
+  "coverage_by_cell_m2": {
+    "way/79749376": 161.0261999999202,
+    "way/549724587": 215.37948815444543,
+    "way/1501601915": 774.2533313469758,
+    "lower_apron_candidate": 1527.500000000029,
+    "way/79749370": 527.4524499999243,
+    "way/549724589": 219.23068305387278,
+    "way/79749365": 154.00520000011602
+  },
+  "generated_vertices": 18807,
+  "tagged_output_face_count": 5190
+}
