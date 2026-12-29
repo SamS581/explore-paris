@@ -1,0 +1,26 @@
+{
+  "unassigned_source_voxels_replaced": 273,
+  "raw_source_points": 628,
+  "training_points": 503,
+  "held_points": 125,
+  "new_held_occupancy_fraction": 0.88,
+  "old_original_all_data_held_nearest_voxel_coverage_fraction_optimistic": 0.944,
+  "old_training_only_baseline_held_nearest_voxel_coverage_fraction": 0.52,
+  "new_mesh_vertices": 19448,
+  "new_mesh_triangles": 38904,
+  "max_vertex_distance_to_train_m": 0.5998253742167374,
+  "p95_vertex_distance_to_train_m": 0.5399777280208063,
+  "bounds_m": [
+    [
+      -378.75,
+      372.15,
+      10.5
+    ],
+    [
+      -366.3,
+      385.5,
+      16.65
+    ]
+  ],
+  "limit": "Local envelope inferred around unassigned class5 source returns, not a measured continuous canopy or exact leaf/trunk, genus unknown. Occupancy is source held-point support, not photorealism. No fill of unobserved volume beyond distance radius."
+}
