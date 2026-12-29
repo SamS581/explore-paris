@@ -676,6 +676,11 @@ for name,edge,t,target_lens in [('stair_mid',5,.43,27),('lower_a',9,.28,27),('lo
  # leave frame, reflecting normal walking gaze rather than forced postcard.
  target=(0,0,53) if name!='stair_mid' else (connector[6][0],connector[6][1],z-1.2)
  cameras[name]=(xy,z,target,target_lens)
+# New normal walking eye on existing mapped 114m fountain-side route edge.
+# Position declared before rendering; both matched lower views unchanged.
+fq=interpolate(route[6],route[7],.50);fz,fkind=support(*fq)
+assert fz is not None,'new fountain-side camera requires actual support'
+ft=TC.xy(183,-3);cameras['fountain_side']=(fq,fz,(*ft,7.8),27)
 # Reverse view of the palace from the second, translated lower camera position.
 xy,z,_,lens=cameras['lower_b'];cameras['palace_reverse']=(xy,z,(-431,447,25),24)
 checks=[]
@@ -688,7 +693,7 @@ for check in checks:
  x,y,z=check['position_m'];hit,loc,normal,face=terrain.ray_cast(Vector((x,y,150)),Vector((0,0,-1)),distance=300)
  if hit:check['terrain_ray_ground_m']=loc.z;check['eye_clearance_above_terrain_m']=z-loc.z
  if check['name']=='trocadero_actual':assert hit and abs(z-loc.z-1.65)<.08,check
- if check['name'] in ('stair_mid','lower_a','lower_b','palace_reverse','trocadero','trocadero_actual'):
+ if check['name'] in ('stair_mid','lower_a','lower_b','palace_reverse','trocadero','trocadero_actual','fountain_side'):
   gz,kind=support(x,y);check['actual_support_object']=kind;check['actual_support_m']=gz;check['eye_clearance_above_support_m']=z-gz if gz is not None else None
   check['body_radius_24cm_probe_hits']=probe(x,y,z-1.65)
 # Static connector support sampling. It is not avatar navigation: any marked
