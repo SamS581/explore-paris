@@ -1,0 +1,25 @@
+{
+  "basin_source": "way/79738438",
+  "mapped_inner_area_m2": 84.00495850758351,
+  "raw_interior_class2_count": 821,
+  "training_points": 665,
+  "whole_block_held_points": 156,
+  "held_median_m": 0.02504722377345292,
+  "held_p90_m": 0.0652909845863574,
+  "floor_plane_origin_xy": [
+    -365.0879211425781,
+    380.1393737792969
+  ],
+  "floor_plane_coefficients": [
+    9.706187916784852,
+    0.00042979905149321255,
+    -0.0008058337130295736
+  ],
+  "existing_projection_area_m2": 77.3903182788341,
+  "existing_uncovered_area_m2": 6.614640228749392,
+  "qualified_gap_floor_area_m2": 2.73014390379835,
+  "max_training_distance_m": 0.6759059737548485,
+  "new_faces": 26,
+  "remaining_hole_area_m2": 3.8844963249510425,
+  "limits": "One mapped basin with direct floor source. Additional planar mineral floor visual only where nearby floor points support local gaps. No measured water level or functioning water/steps claim. Existing source triangles and any unknown raised surfaces remain untouched. No other basin extrapolation."
+}
