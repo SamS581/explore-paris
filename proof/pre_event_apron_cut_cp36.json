@@ -1,0 +1,18 @@
+{
+  "baseline_source_face_count": 303443,
+  "removed_faces": 1684,
+  "outside_fragment_faces": 427,
+  "unaffected_faces": 301759,
+  "area_original_affected_m2": 228.71487965760753,
+  "area_inside_removed_m2": 217.89097235514163,
+  "area_outside_preserved_m2": 10.823907302465914,
+  "area_conservation_abs_m2": 1.5987211554602254e-14,
+  "source_union_inside_m2": 217.8909723551416,
+  "apron_area_m2": 236.63307377776553,
+  "new_area_where_source_mesh_has_holes_m2": 18.742101422624028,
+  "prior_cp29_qualified_faces_intersected": 232,
+  "bounded_source_boundary_transitions": 225,
+  "uncertain_height_transition_segments_left_explicit": 3,
+  "max_transition_height_m": 0.24,
+  "limits": "Only exact candidate polygon clips source triangles. Outside source geometry/semantic identity and heights preserved. Bounded side seam joins where source triangle crosses boundary; no arbitrary walls or changes to measured source data. Planar new apron uses independent municipal source and archival photo evidence; not an exact contemporary scan."
+}

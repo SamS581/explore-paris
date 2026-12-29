@@ -1,0 +1,201 @@
+{
+  "old_aerial_evidence": {
+    "2016-2020": "rectangular open paved center between two water pools and stone landing, no horizontal tier stripes",
+    "2017": "independent lower-resolution open center and separate side pools",
+    "2021-2023": "red patterned surface occupies nearly entire central rectangle; different temporary/unknown epoch treatment",
+    "2024": "horizontal dark stripe/seat-like structures over center and neighboring pools; exact purpose not asserted"
+  },
+  "source_pvp_detail_id": 13355469,
+  "pvp_train_ids": [
+    1246654,
+    1246655,
+    1246656,
+    1246889
+  ],
+  "pvp_train_station_cross_z_m": [
+    [
+      57.44934496019043,
+      5.667550897530724,
+      10.299999999999997
+    ],
+    [
+      68.03245676553769,
+      5.6839842861855026,
+      10.32
+    ],
+    [
+      68.12677690039193,
+      -10.954082611607998,
+      10.299999999999997
+    ],
+    [
+      57.512640209179835,
+      -10.95487738623478,
+      10.29
+    ]
+  ],
+  "pvp_held_ids": [
+    1250023,
+    1246648
+  ],
+  "pvp_held_station_cross_z_m": [
+    [
+      61.54489390136341,
+      -2.4966029018841027,
+      10.309999999999995
+    ],
+    [
+      53.409068539812054,
+      0.9000986996395923,
+      10.279999999999994
+    ]
+  ],
+  "held_pvp_residual_m": [
+    0.009116947688433186,
+    0.012467194014904592
+  ],
+  "plane_coefficients_z_m_at_60m_s_minus2p5m_c": [
+    10.298695719039838,
+    0.0014138485129275744,
+    0.0009088129174553256
+  ],
+  "polygon_xy_m": [
+    [
+      -392.5056446997187,
+      369.76887195555935
+    ],
+    [
+      -380.8618410975624,
+      381.63964866613327
+    ],
+    [
+      -378.2942931190815,
+      379.12119303939113
+    ],
+    [
+      -370.7245051010857,
+      371.7211398426004
+    ],
+    [
+      -382.3139761167237,
+      359.77914187145086
+    ],
+    [
+      -389.8838253795359,
+      367.19718267280547
+    ]
+  ],
+  "polygon_sc_m": [
+    [
+      53.85,
+      -10.961955525419114
+    ],
+    [
+      53.85,
+      5.666138232973438
+    ],
+    [
+      57.446515169670555,
+      5.666138232973438
+    ],
+    [
+      68.03245676553769,
+      5.6839842861855026
+    ],
+    [
+      68.12111734170043,
+      -10.95690791548109
+    ],
+    [
+      57.52253622374441,
+      -10.961955525419114
+    ]
+  ],
+  "projected_area_m2": 236.6330737777655,
+  "no_basin_overlap": true,
+  "connector_clearance_m": 14.930145716702855,
+  "source_lidar_all_points": 1130,
+  "source_lidar_near_plane": 750,
+  "raised_ambiguous_layer": 379,
+  "lower_outliers": 1,
+  "held_all_lidar_residual_quantiles_m": [
+    -0.05631528817232105,
+    0.008867294631919265,
+    0.19077260192362536,
+    0.21907033195253758
+  ],
+  "held_near_plane_abs_residual_median_p90": [
+    0.026532761878633515,
+    0.061663246732129015
+  ],
+  "near_plane_support_grid_fraction_1p15m": 0.553286200576067,
+  "support_grid_points": 3819,
+  "support_grid_max_near_plane_distance_m": 4.776077592816477,
+  "station_intervals": [
+    {
+      "station_m": [
+        53.85,
+        57.5
+      ],
+      "all_returns": 561,
+      "near_municipal_plane": 517,
+      "raised_ambiguous": 44,
+      "lower_outliers": 0,
+      "all_residual_quantiles_m": [
+        -0.05807029052607149,
+        -0.027942653782645266,
+        0.08468792240904932
+      ],
+      "held_near_plane": 97
+    },
+    {
+      "station_m": [
+        57.5,
+        61
+      ],
+      "all_returns": 192,
+      "near_municipal_plane": 44,
+      "raised_ambiguous": 148,
+      "lower_outliers": 0,
+      "all_residual_quantiles_m": [
+        -0.009223119010613876,
+        0.15368697739662185,
+        0.21084000247029397
+      ],
+      "held_near_plane": 11
+    },
+    {
+      "station_m": [
+        61,
+        65
+      ],
+      "all_returns": 159,
+      "near_municipal_plane": 48,
+      "raised_ambiguous": 111,
+      "lower_outliers": 0,
+      "all_residual_quantiles_m": [
+        -0.023517262787869343,
+        0.1639961434381476,
+        0.2260278469744236
+      ],
+      "held_near_plane": 12
+    },
+    {
+      "station_m": [
+        65,
+        68.14
+      ],
+      "all_returns": 218,
+      "near_municipal_plane": 141,
+      "raised_ambiguous": 76,
+      "lower_outliers": 1,
+      "all_residual_quantiles_m": [
+        -0.029610132617842844,
+        0.019930394651243688,
+        0.18184645713866968
+      ],
+      "held_near_plane": 30
+    }
+  ],
+  "limits": "Reconstruction of documented ordinary/pre-event paved apron, not a claim of current exact conditions. Exact municipal plane evaluated on held municipal center/landing; all IGN ground returns preserved in source, many elevated due ambiguous epoch layer. Dense measured-source near-plane extent not claimed, exact source plan and old aerial prove surface semantics. No source aerial pixels used as texture; scanned generic pavement material."
+}
