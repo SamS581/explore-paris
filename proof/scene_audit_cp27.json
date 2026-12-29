@@ -1,0 +1,4008 @@
+{
+  "quality_combination": {
+    "accepted_components": {
+      "CP10": "source-supported adaptive ground closure",
+      "CP12": "native daylight scoped appearance",
+      "CP14": "source eave envelopes, generic modeled context facade",
+      "CP15": "24 mapped yews with modeled foliage",
+      "CP17": "shading-only shallow normals",
+      "CP21": "43.383m official paired-plan parapet, source held cap/upper grade, inferred faces, no stair overlap",
+      "CP22": "source-inconsistent 273 visual leaf blobs omitted, original occupancy retained diagnostic"
+    },
+    "optional_components": {
+      "CP19": "exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology"
+    },
+    "limits": "Optional tested-subcomponent integration; CP2 main retained. CP18 rejected foliage envelope, CP16 wall, untinted CP13, CP23 small floor note and untested CP24 tree registry excluded. Integrated CP27 quality gate pending.",
+    "verified_component_commits": {
+      "CP10": "6b24f08c274e340751929c1ef0922c3e3830cc99",
+      "CP12": "f9b1d13a3d6c2fbd914582a49aef2a87c5c89672",
+      "CP14": "96acbfd88a9fac16beff47c79f140b4b4dd5ffc8",
+      "CP15": "9c5a9f2e0349a31b07c743a87651fa9ed2a15f6a",
+      "CP17": "9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b",
+      "CP19": "fb4cb107b24cb59897daceb9e55cb7871b657604",
+      "CP20": "9d5c82a73d1df8c6c4ea4bf05cef9c103673310f",
+      "CP21": "006b2478e9d7a1e4881e6b94356701ea79e486b9",
+      "CP22": "ca00cef72d9c4d885c03cf7d19dd6b3a53b4f0e6"
+    },
+    "selected_main_cp2": "0050e03ee1d8d55cc0f26aee6928177cdb2a8e83",
+    "predeclared_views": {
+      "trocadero": "fixed CP2 position/target/lens for broad matched scene comparison, current terrain clearance may differ",
+      "fountain_side": "same CP12/19 fixed normal eye",
+      "lower_a": "same CP12/19 fixed normal eye",
+      "lower_a_translate2m": "2m along mapped edge from lower_a with same target/lens, requires actual support and clearance"
+    }
+  },
+  "context_source_geometry": {
+    "source_eave_buildings": 326,
+    "declared_floor_buildings": 251,
+    "frustum_detail_buildings": 96,
+    "original_modeled_context_windows": 10685,
+    "wall_material_families": {
+      "wall": 84,
+      "city_concrete": 15,
+      "city_millstone": 13,
+      "city_brick": 14,
+      "city_stone": 120,
+      "city_stone_brick": 80
+    },
+    "roof_material_families": {
+      "roof": 169,
+      "city_roof_concrete": 19,
+      "city_slate_zinc": 99,
+      "city_slate": 34,
+      "city_tile": 5
+    },
+    "invalid_eave_candidates": 0,
+    "source_limit": "Source eave height and declared floors/structural material; generic model windows and finishes, not surveyed."
+  },
+  "mapped_yew_geometry": {
+    "mapped_yew_count": 24,
+    "mapped_yew_modeled_needles": 21600,
+    "source_supported_ground_bases": 2,
+    "ground_basis": [
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "actual source ground or spatially validated same-level gap",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "actual source ground or spatially validated same-level gap",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "explicit earlier IGN side-grade fallback surface (unmeasured)"
+    ]
+  },
+  "source_surface_normal_smoothing": {
+    "eligible_shallow_faces": 353883,
+    "total_faces": 366007,
+    "smooth_shared_edges": 498719,
+    "preserved_sharp_edges": 57790,
+    "maximum_smoothing_face_slope_deg": 26.5651,
+    "maximum_smoothing_dihedral_deg": 20,
+    "geometry_unchanged": true,
+    "limit": "Render shading normal interpolation only. No physical geometry change or source terrain correction; no smoothing across material or grade breaks."
+  },
+  "type": "CP0027 accepted-only CP20 baseline plus CP21 real parapet and CP22 source semantic correction; combined actual gate pending",
+  "normalized_scans": {
+    "grass": {
+      "scan": "leafy_grass",
+      "median_source_linear": [
+        0.3005437944157765,
+        0.2232279573168085,
+        0.09530746663096469
+      ],
+      "target_cp12_procedural_nominal_linear": [
+        0.045,
+        0.103,
+        0.022
+      ],
+      "multiplier": [
+        0.1497285947543018,
+        0.4614117390942248,
+        0.23083186215813611
+      ],
+      "computed_corrected_median_linear": [
+        0.04499999999999999,
+        0.103,
+        0.022
+      ],
+      "fraction_clipped": 0.0
+    },
+    "garden_asphalt": {
+      "scan": "asphalt_03",
+      "median_source_linear": [
+        0.0822827071298148,
+        0.05612849004960009,
+        0.03954623527673283
+      ],
+      "target_cp12_procedural_nominal_linear": [
+        0.105,
+        0.108,
+        0.108
+      ],
+      "multiplier": [
+        1.2760883016931475,
+        1.924156518455452,
+        2.730980566019699
+      ],
+      "computed_corrected_median_linear": [
+        0.105,
+        0.108,
+        0.10800000000000001
+      ],
+      "fraction_clipped": 1.239776611328125e-05
+    }
+  },
+  "measured_patch": {
+    "source_mesh_vertices": 154118,
+    "source_mesh_triangles": 303443,
+    "adaptive_spatially_validated_gap_triangles": 399,
+    "exact_material_boundary_replaced_faces": 2556,
+    "exact_material_boundary_subdivided_faces": 7680,
+    "asphalt_source_faces": 17793,
+    "crop_rectangles_scene_xy_m": [
+      [
+        -466.5826721191406,
+        363.2577819824219,
+        -348.5473327636719,
+        476.8059387207031
+      ],
+      [
+        -400.7070617675781,
+        265.3028869628906,
+        -273.6577453613281,
+        381.4350280761719
+      ]
+    ],
+    "omitted_inferred_stair_flights": [
+      "way/14853073",
+      "way/14853075",
+      "way/14856298",
+      "way/42448202",
+      "way/51183811",
+      "way/79749361",
+      "way/79749380",
+      "way/595908338",
+      "way/595908341",
+      "way/595908348",
+      "way/595908364",
+      "way/595908366",
+      "way/595908373",
+      "way/1213647861",
+      "way/1213647885",
+      "way/1213647888",
+      "way/1213647949"
+    ],
+    "actual_source_wall_triangles": 238,
+    "unsupported_gaps": "explicit, no old terrain or huge inferred wall fill"
+  },
+  "terrace": {
+    "exact_terrain_cut": {
+      "cut_triangles": 63056,
+      "removed_planar_area_m2": 27249.08993841459,
+      "generated_boundary_vertices": 7860
+    },
+    "data_grid_samples": 3248,
+    "data_feature_points": 1027,
+    "mapped_stair_flights": 32,
+    "accepted_flights": 5,
+    "rejected_flights": [
+      {
+        "source": "way/79738440",
+        "start_xy_m": [
+          -252.84,
+          205.5
+        ],
+        "end_xy_m": [
+          -253.41,
+          204.71
+        ],
+        "source_step_count": 4,
+        "modeled_step_count": 4,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": -1.9000000000000021,
+        "ground_end_m": -4.890000000000004,
+        "source_midpoint_rel_m": -4.890000000000004,
+        "riser_m": 0.7475000000000005,
+        "tread_depth_m": 0.24354157755914846,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/79870892",
+        "start_xy_m": [
+          -543.74,
+          427.58
+        ],
+        "end_xy_m": [
+          -540.13,
+          431.32
+        ],
+        "source_step_count": 36,
+        "modeled_step_count": 36,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 26.22,
+        "ground_end_m": 25.949999999999996,
+        "source_midpoint_rel_m": 26.22,
+        "riser_m": 0.0075000000000000865,
+        "tread_depth_m": 0.14439021417886122,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/595908328",
+        "start_xy_m": [
+          -406.17,
+          332.58
+        ],
+        "end_xy_m": [
+          -408.19,
+          330.54
+        ],
+        "source_step_count": 8,
+        "modeled_step_count": 8,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 11.11,
+        "ground_end_m": 11.11,
+        "source_midpoint_rel_m": 11.11,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.35886104553154907,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1115318514",
+        "start_xy_m": [
+          -441.9,
+          529.79
+        ],
+        "end_xy_m": [
+          -445.95,
+          525.82
+        ],
+        "source_step_count": 22,
+        "modeled_step_count": 22,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 24.79,
+        "ground_end_m": 25.159999999999997,
+        "source_midpoint_rel_m": 25.159999999999997,
+        "riser_m": 0.0168181818181817,
+        "tread_depth_m": 0.25778538706668913,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647866",
+        "start_xy_m": [
+          -340.12,
+          228.1
+        ],
+        "end_xy_m": [
+          -338.23,
+          226.23
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 2,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": 5.109999999999999,
+        "ground_end_m": 4.829999999999998,
+        "source_midpoint_rel_m": 4.829999999999998,
+        "riser_m": 0.14000000000000057,
+        "tread_depth_m": 1.3293795545291012,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": null,
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647870",
+        "start_xy_m": [
+          -344.61,
+          268.64
+        ],
+        "end_xy_m": [
+          -342.46,
+          270.92
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": 6.5,
+        "ground_end_m": 6.5,
+        "source_midpoint_rel_m": 6.5,
+        "riser_m": 0.0,
+        "tread_depth_m": 3.1338315206788447,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": null,
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647943",
+        "start_xy_m": [
+          -235.47,
+          329.61
+        ],
+        "end_xy_m": [
+          -238.2,
+          332.26
+        ],
+        "source_step_count": 7,
+        "modeled_step_count": 7,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 4.140000000000001,
+        "ground_end_m": 4.140000000000001,
+        "source_midpoint_rel_m": 4.140000000000001,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.5435221490708623,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647945",
+        "start_xy_m": [
+          -247.0,
+          329.56
+        ],
+        "end_xy_m": [
+          -246.03,
+          330.55
+        ],
+        "source_step_count": 4,
+        "modeled_step_count": 4,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 5.089999999999996,
+        "ground_end_m": 5.089999999999996,
+        "source_midpoint_rel_m": 5.089999999999996,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.3465003607501744,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647964",
+        "start_xy_m": [
+          -259.59,
+          197.38
+        ],
+        "end_xy_m": [
+          -263.55,
+          192.87
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": -2.360000000000003,
+        "ground_end_m": -2.3800000000000026,
+        "source_midpoint_rel_m": -2.3800000000000026,
+        "riser_m": 0.019999999999999574,
+        "tread_depth_m": 6.001808060909663,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647966",
+        "start_xy_m": [
+          -254.39,
+          203.46
+        ],
+        "end_xy_m": [
+          -258.5,
+          198.68
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": -2.5000000000000036,
+        "ground_end_m": -2.360000000000003,
+        "source_midpoint_rel_m": -2.5000000000000036,
+        "riser_m": 0.14000000000000057,
+        "tread_depth_m": 6.3040066624330375,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      }
+    ],
+    "source_counted_flights": 5,
+    "modeled_treads": 49,
+    "actual_tread_top_rays_passed": 49,
+    "connector_tread_rays_total": 0,
+    "connector_tread_rays_passed": 0,
+    "tread_failure_examples": [],
+    "terrain_overlap_max_m": 0,
+    "wall_segment_candidates": 248,
+    "wall_actual_geometry": {
+      "mapped_segments_drawn": 85,
+      "graded_stair_side_caps": 0,
+      "crossing_rejected": 0,
+      "source_cap_triangles": 1520,
+      "source_ledge_triangles": 69,
+      "pvp_upper_parapet": {
+        "source_rear_wall_ids": [
+          4493727,
+          4388269,
+          4444538,
+          4656486,
+          4582569,
+          4342326,
+          4569551,
+          4619536,
+          4369438,
+          4621089
+        ],
+        "source_front_wall_ids": [
+          4445871,
+          4460997
+        ],
+        "cross_bounds_m": [
+          -24.54161627586183,
+          18.841719561884307
+        ],
+        "length_m": 43.38333583774614,
+        "width_range_m": [
+          0.5861190956407203,
+          0.6013572515543197
+        ],
+        "top_projected_area_m2": 25.7624607269012,
+        "upper_ground_train": 545,
+        "upper_ground_held": 158,
+        "upper_ground_held_median_m": 0.01164206560933323,
+        "upper_ground_held_p90_m": 0.03133523580383724,
+        "upper_ground_plane_cross_station_minus6": [
+          24.761181221689977,
+          0.00020606778026094412,
+          -0.0036855641477991654
+        ],
+        "independent_upper_grade_labels": [
+          {
+            "source_id": 1249500,
+            "station_cross": [
+              6.610922538358535,
+              -2.869561866108739
+            ],
+            "source_rel_z": 24.799999999999997,
+            "pred_rel_z": 24.75833830324145,
+            "abs_error_m": 0.041661696758545474
+          }
+        ],
+        "cap_held_points": 91,
+        "cap_held_median_m": 0.04592337592838547,
+        "cap_held_p90_m": 0.13018298995197597,
+        "parapet_nominal_height_range_m": [
+          1.094263893908881,
+          1.107051225022765
+        ],
+        "mapped_stair_overlaps": [],
+        "connector_plan_min_clearance_m": 6.277313034453498,
+        "original_cap_area_m2": 77.72327879909426,
+        "original_cap_area_replaced_inside_strip_m2": 24.228620493074875,
+        "original_cap_area_retained_m2": 53.49465830601947,
+        "clipped_source_plane_float_roundoff_m": 2.1564315630939745e-06,
+        "new_parapet_faces": 586,
+        "limits": "Exact surveyed paired wall plan overlap only; cap and upper ground planes validated held sectors. Vertical parapet geometry inferred, photo corroborated broad continuous band, no exact stone carving/protected relief. Existing outside cap triangles kept, no broad ground/unknown stair fill. Separate lower elevation labels are different level and excluded by actual s-position; no claim exact surveyed face heights."
+      },
+      "source_main_face_triangles": 238,
+      "source_pier_faces_drawn": 17,
+      "photo_supported_inferred_recess_bays": 9,
+      "source_lateral_qualified_segments": 9,
+      "source_cap_fascia_qualified_segments": 9,
+      "source_head_water_triangles": 2341,
+      "inferred_main_water_area_m2": 2453.28440306066,
+      "prior_source_narrow_side_grade_triangles": 3881
+    },
+    "basin_main_level_abs_m": 37.3,
+    "basin_plane_count": 9,
+    "actual_terrain_material_faces": {
+      "paving": 99742,
+      "grass": 35251,
+      "garden_asphalt": 17793
+    },
+    "connector_support": {
+      "samples": 418,
+      "supported": 417,
+      "max_adjacent_change_m": 0.27729034423828125,
+      "changes_gt_.30m": 0,
+      "probe_limit": "Support samples in terrain/tread meshes only, no continuous character collision or certified stair grade."
+    },
+    "connector_length_m": 206.36,
+    "connector_join_offset_m": 0.0046,
+    "combined_route_length_m": 914.64,
+    "grade_basis": "Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only."
+  },
+  "foliage_actual_geometry": {
+    "detailed_mapped_trees": 19,
+    "leaf_meshes": 40128,
+    "secondary_branches": 836,
+    "municipal_source_trees": 17,
+    "qualified_measured_canopies": 15,
+    "unassigned_observed_voxels": 3483,
+    "uncertain_source_cluster_visual_omitted": 273,
+    "uncertain_cluster_source_voxel_count": 273,
+    "uncertain_cluster_semantic_limits": "Omit only uncertain visual leaf blobs in this bounded region in experimental coherent view. Preserve original raw classified LiDAR and all source indices; not a deletion or claim class5 data invalid. No new surface/unsupported opaque fill."
+  },
+  "facade_actual_geometry": {
+    "palace_mapped_wings": 4,
+    "actual_recessed_bay_count": 129,
+    "generic_context_buildings": 5,
+    "inner_edge_derived": 19,
+    "actual_source_roof_pieces": 4
+  },
+  "tower_calibration": {
+    "candidate_widths_m": [
+      68.93,
+      40.17,
+      16.59
+    ],
+    "prior_widths_m": [
+      73,
+      42,
+      17
+    ],
+    "width_fit_proof": "proof/tower_profile_calibration.json"
+  },
+  "pbr_scan_sources": [
+    "Poly Haven pavement_01,1.5m",
+    "Poly Haven sandstone_blocks_08,3.0m",
+    "Poly Haven leafy_grass,2.0m",
+    "Poly Haven asphalt_03,2.0m"
+  ],
+  "provider_credit": "Powered by Poly Haven",
+  "isolated_native_daylight": {
+    "source_sun": {
+      "elevation_deg": 31.162924700965466,
+      "azimuth_clockwise_north_deg": 262.4842408114586,
+      "scene_vector_toward_sun_east_north_up": [
+        -0.848347910346676,
+        -0.1119245119843982,
+        0.5174734066862591
+      ],
+      "world_azimuth_rad_from_east_ccw": 3.2727673972168576,
+      "blender_nishita_sun_rotation_rad": 1.701971070421961
+    },
+    "sky_native_disc": true,
+    "artificial_sun_count": 0,
+    "exposure_stops": -0.7,
+    "sky_strength": 0.35,
+    "dust_density": 0.65,
+    "ozone_density": 1.2,
+    "scene_geometry_materials": "CP20 accepted experimental components plus CP21 source parapet and CP22 visual correction only"
+  },
+  "camera_checks": [
+    {
+      "name": "trocadero",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.780000686645508
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "fixed prior CP2 camera anchor for matched comparison",
+      "terrain_ray_ground_m": 24.823776245117188,
+      "eye_clearance_above_terrain_m": 1.9562244415283203,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 24.823776245117188,
+      "eye_clearance_above_support_m": 1.9562244415283203,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "trocadero_actual",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.47377586364746
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 24.823776245117188,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 24.823776245117188,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "bridge",
+      "position_m": [
+        -177.5675048828125,
+        172.92250061035156,
+        1.7699998617172241
+      ],
+      "target_m": [
+        0,
+        0,
+        116
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 22,
+      "ground_basis": "inferred bridge grade",
+      "terrain_ray_ground_m": -7.989990234375,
+      "eye_clearance_above_terrain_m": 9.759990096092224
+    },
+    {
+      "name": "tower_approach",
+      "position_m": [
+        -62.0,
+        58.0,
+        3.1405439376831055
+      ],
+      "target_m": [
+        0,
+        0,
+        135
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 17,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 1.5612030029296875,
+      "eye_clearance_above_terrain_m": 1.579340934753418
+    },
+    {
+      "name": "stair_mid",
+      "position_m": [
+        -395.9122009277344,
+        423.5159912109375,
+        16.891225814819336
+      ],
+      "target_m": [
+        -400.21,
+        419.07,
+        14.041226196289063
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 15.241226196289062,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 15.241226196289062,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_a",
+      "position_m": [
+        -389.2799987792969,
+        394.3384094238281,
+        13.637777328491211
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.987777709960938,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.987777709960938,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_b",
+      "position_m": [
+        -377.95001220703125,
+        405.6816101074219,
+        13.592168807983398
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.942153930664062,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.942169189453125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "fountain_side",
+      "position_m": [
+        -302.0950012207031,
+        346.19500732421875,
+        8.723882675170898
+      ],
+      "target_m": [
+        -294.73026032788573,
+        285.0157631823169,
+        7.8
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 7.073883056640625,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 7.073883056640625,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "palace_reverse",
+      "position_m": [
+        -377.95001220703125,
+        405.6816101074219,
+        13.592168807983398
+      ],
+      "target_m": [
+        -431,
+        447,
+        25
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 24,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.942153930664062,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.942169189453125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_a_translate2m",
+      "position_m": [
+        -387.8666076660156,
+        395.7534484863281,
+        13.590307235717773
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.9403076171875,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.9403076171875,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    }
+  ],
+  "route_point_count": 59,
+  "route_length_m": 802.62,
+  "route_bridge_edges": 2,
+  "route_z_extent_m": [
+    -1.59776283514879,
+    13.386436462402344
+  ],
+  "route_direct_bare_earth_samples": 59,
+  "tower_approx_height_m": 330.0,
+  "tower_nominal_base_m": 125,
+  "official_floor_heights_m": [
+    57,
+    115,
+    276
+  ],
+  "terrain_sample_count": 2530,
+  "local_terrain_detail_sample_count": 289,
+  "local_detail_step_m": 5,
+  "terrain_source_elevation_extent_m": [
+    26.34,
+    68.84
+  ],
+  "terrain_grid_step_m": 25,
+  "water_level_inferred_rel_m": -7.3900000000000015,
+  "building_count": 670,
+  "tree_points": 4278,
+  "mesh_objects": 41,
+  "tri_or_quad_faces": 997484,
+  "mesh_vertices": 1182266,
+  "orthophoto_loaded": true,
+  "bridge_length_m_derived": 33.025387204391706,
+  "bridge_width_m_source": 35,
+  "notes": [
+    "All world geometry in metres, x east/y north/z above tower datum.",
+    "Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.",
+    "Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet."
+  ],
+  "isolated_bounded_landing_cp27": {
+    "baseline_cp25": "d3e185af2fafc35e822f01372e69046ed9a1889b",
+    "fit": {
+      "source_training_count": 942,
+      "strict_training_retained": 942,
+      "spatial_block_reserved_points": 298,
+      "spatial_block_spline_fit_error": {
+        "count": 298,
+        "median_m": 0.010971224699289905,
+        "mean_m": 0.012959359990109,
+        "p90_m": 0.027922304696147118
+      },
+      "original_reserved_points": 307,
+      "original_reserved_surface_support": 307,
+      "old_surface_same_reserved": {
+        "count": 307,
+        "median_m": 0.010422142112677335,
+        "mean_m": 0.014468192845600976,
+        "p90_m": 0.03185021763330735
+      },
+      "candidate_surface_same_reserved": {
+        "count": 307,
+        "median_m": 0.010478685934939946,
+        "mean_m": 0.013108977436869023,
+        "p90_m": 0.02675477659268498
+      },
+      "strict_block_and_original_old": {
+        "count": 64,
+        "median_m": 0.012961743394562575,
+        "mean_m": 0.016408740976928654,
+        "p90_m": 0.03369081650508772
+      },
+      "strict_block_and_original_new": {
+        "count": 64,
+        "median_m": 0.011523556413676417,
+        "mean_m": 0.014697321792335738,
+        "p90_m": 0.029572824401593326
+      },
+      "candidate_vertices_displaced": 954,
+      "source_anomaly_vertices_unchanged": 0,
+      "max_displacement_m": 0.06449127576236435,
+      "median_displacement_m": 0.008100652096807437,
+      "roi_station_cross_m": [
+        43.0,
+        48.8,
+        -13.8,
+        8.45
+      ],
+      "edge_blend_m": 0.5,
+      "source_vertex_and_material_topology_unchanged": true,
+      "limits": "Original source point holdouts are from same LiDAR flight, not distinct survey. New grade is a robust low-curvature modeled fit, zero outside bounded non-stair area. No topology or arbitrary hole change. No actual visual gate yet.",
+      "source_triangle_slope_diagnostic": {
+        "count": 1744,
+        "old_deg_median_p90": [
+          4.89151355620202,
+          10.792248590816738
+        ],
+        "new_deg_median_p90": [
+          3.576988514136189,
+          5.355692164312267
+        ],
+        "limits": "Absolute triangle slope, not a direct measure of visual/realism error."
+      },
+      "reserved_surface_records": [
+        {
+          "point_xy_m": [
+            -383.1219482421875,
+            387.1830139160156
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.64767504086835,
+          "new_surface_m": 11.654614337807514,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -383.9897155761719,
+            388.02532958984375
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.730628566607992,
+          "new_surface_m": 11.752790557724728,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.8662109375,
+            388.7275390625
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.680543443648377,
+          "new_surface_m": 11.68781119949407,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -385.41448974609375,
+            388.5225830078125
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.667099187031628,
+          "new_surface_m": 11.683649209501551,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.7042236328125,
+            386.28863525390625
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.67928039745499,
+          "new_surface_m": 11.693586489619825,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.4621276855469,
+            386.0127868652344
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.740890145622748,
+          "new_surface_m": 11.717613266768547,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.1319885253906,
+            384.8955993652344
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.69838319722514,
+          "new_surface_m": 11.685957690284138,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.8748474121094,
+            388.50042724609375
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.764928357559429,
+          "new_surface_m": 11.750980291394942,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.7096862792969,
+            387.93182373046875
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.7255271072016,
+          "new_surface_m": 11.733558474704438,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.5345153808594,
+            387.3633117675781
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.706694144972417,
+          "new_surface_m": 11.704197091836974,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.6288146972656,
+            384.53106689453125
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.704215234697202,
+          "new_surface_m": 11.69245842933635,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.2707214355469,
+            384.7253112792969
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.707459031924083,
+          "new_surface_m": 11.720204409729243,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.04364013671875,
+            388.3398742675781
+          ],
+          "held_z_m": 11.800000190734863,
+          "old_surface_m": 11.79226498602928,
+          "new_surface_m": 11.785004067285433,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.1997985839844,
+            386.7982482910156
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.728166458743988,
+          "new_surface_m": 11.732280402881965,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.0146484375,
+            386.2298278808594
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.720551997867588,
+          "new_surface_m": 11.71226113806836,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.4889831542969,
+            384.5043029785156
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.692890138996688,
+          "new_surface_m": 11.670517394434562,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.08819580078125,
+            387.71038818359375
+          ],
+          "held_z_m": 11.789999961853027,
+          "old_surface_m": 11.817340535504627,
+          "new_surface_m": 11.81727104342858,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.31689453125,
+            386.4481506347656
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.749534443466722,
+          "new_surface_m": 11.748910710655123,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.79132080078125,
+            384.7326354980469
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.684066630192975,
+          "new_surface_m": 11.672171087040873,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.0612487792969,
+            382.5188903808594
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.703751253431244,
+          "new_surface_m": 11.704991409203998,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.98834228515625,
+            386.59210205078125
+          ],
+          "held_z_m": 11.8100004196167,
+          "old_surface_m": 11.835405505375647,
+          "new_surface_m": 11.824820063808035,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.8233642578125,
+            386.04351806640625
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.765563207918214,
+          "new_surface_m": 11.752022844096471,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.12255859375,
+            383.74951171875
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.628914535380039,
+          "new_surface_m": 11.635976139019593,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.7423095703125,
+            382.6227722167969
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.6912398266648,
+          "new_surface_m": 11.693976417268063,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.5572509765625,
+            382.0643615722656
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.68442480589523,
+          "new_surface_m": 11.704698191234554,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.2486877441406,
+            382.2081298828125
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.670535195721314,
+          "new_surface_m": 11.686227701512687,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.71331787109375,
+            380.5127258300781
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.628754166739052,
+          "new_surface_m": 11.644128770786075,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -391.1053161621094,
+            382.9205322265625
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.646965730238461,
+          "new_surface_m": 11.641877918680294,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.1797790527344,
+            380.10845947265625
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.637438226082564,
+          "new_surface_m": 11.648499577495928,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -391.2073974609375,
+            379.8191833496094
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.686959187930137,
+          "new_surface_m": 11.687478580196554,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.610107421875,
+            382.306884765625
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.678843033750926,
+          "new_surface_m": 11.692375690747905,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.4982604980469,
+            383.18902587890625
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.755932425770869,
+          "new_surface_m": 11.747235034020903,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.33624267578125,
+            380.7501220703125
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.647626179704762,
+          "new_surface_m": 11.6486189016269,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.56561279296875,
+            378.47674560546875
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.682848085940117,
+          "new_surface_m": 11.694193044804253,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -394.512451171875,
+            382.5198059082031
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.760770200970551,
+          "new_surface_m": 11.761063408332351,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.96722412109375,
+            380.844482421875
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.674879856394389,
+          "new_surface_m": 11.690907418685688,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.80218505859375,
+            380.285888671875
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.649577705299432,
+          "new_surface_m": 11.653307392076275,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.0313415527344,
+            377.99249267578125
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.697242346842245,
+          "new_surface_m": 11.693760427753778,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.8144836425781,
+            381.626953125
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.727359246003092,
+          "new_surface_m": 11.738809654899153,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.3130187988281,
+            377.059814453125
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.663928339197843,
+          "new_surface_m": 11.664985130818236,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -395.4765319824219,
+            381.8410339355469
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.788240750750761,
+          "new_surface_m": 11.796203403280655,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.7373046875,
+            380.80853271484375
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.749437528604892,
+          "new_surface_m": 11.747891749080532,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.3670654296875,
+            379.68170166015625
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.710991009843289,
+          "new_surface_m": 11.706851834989005,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.8132629394531,
+            379.24761962890625
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.702324616748935,
+          "new_surface_m": 11.71406715260806,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.2679748535156,
+            377.5622863769531
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.66434019211446,
+          "new_surface_m": 11.668672035554192,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -394.4869689941406,
+            375.2489929199219
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.642631677624099,
+          "new_surface_m": 11.640133311810011,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.9100341796875,
+            377.77655029296875
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.672919056499001,
+          "new_surface_m": 11.64836369925993,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.5199890136719,
+            376.6698913574219
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.739455011376869,
+          "new_surface_m": 11.711738238954474,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.7707824707031,
+            376.7286376953125
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.65544452671559,
+          "new_surface_m": 11.653044758501013,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.1654052734375,
+            375.0338439941406
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.744440458514253,
+          "new_surface_m": 11.729883605990784,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -396.94073486328125,
+            375.60693359375
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.704393541209537,
+          "new_surface_m": 11.702140273302247,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.9762268066406,
+            373.99639892578125
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.737386910689619,
+          "new_surface_m": 11.728579474215774,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.0175476074219,
+            375.2272033691406
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.666496608651476,
+          "new_surface_m": 11.67243483161734,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.4118957519531,
+            373.5024108886719
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.720086120274873,
+          "new_surface_m": 11.729899033595165,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.1874084472656,
+            374.09552001953125
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.70741486195031,
+          "new_surface_m": 11.728572688175074,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.116455078125,
+            375.0772705078125
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.710047737408237,
+          "new_surface_m": 11.705937249697314,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.9413757324219,
+            374.5187683105469
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.691644889290707,
+          "new_surface_m": 11.682446327971345,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.7464904785156,
+            373.98046875
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.72123998469825,
+          "new_surface_m": 11.711768062622149,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -400.1138916015625,
+            374.76824951171875
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.739319846168588,
+          "new_surface_m": 11.754972423893191,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.5669860839844,
+            387.7100830078125
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.742752404768021,
+          "new_surface_m": 11.747673366290595,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -386.68695068359375,
+            384.3205261230469
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.698363112036386,
+          "new_surface_m": 11.684226185523839,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.9776306152344,
+            386.6372375488281
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.703549642821582,
+          "new_surface_m": 11.7183676612058,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.6275939941406,
+            387.75054931640625
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.67656805380934,
+          "new_surface_m": 11.681041031891697,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.4526062011719,
+            388.31219482421875
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.673929816171164,
+          "new_surface_m": 11.682318709007811,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.1018371582031,
+            381.49737548828125
+          ],
+          "held_z_m": 11.600000381469727,
+          "old_surface_m": 11.60757165555376,
+          "new_surface_m": 11.607706411584966,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.9171142578125,
+            382.089111328125
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.634747893154127,
+          "new_surface_m": 11.63463323323763,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.0240478515625,
+            388.4570617675781
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.704028018370428,
+          "new_surface_m": 11.694844530349366,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.4872131347656,
+            385.4434814453125
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.68810481057037,
+          "new_surface_m": 11.683242694676265,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.9826354980469,
+            387.16827392578125
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.667661872525585,
+          "new_surface_m": 11.667762181835318,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.6432189941406,
+            388.3514709472656
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.737125799051313,
+          "new_surface_m": 11.717689870671759,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.4684143066406,
+            388.9331359863281
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.728703096880547,
+          "new_surface_m": 11.736532606868426,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -386.1485595703125,
+            390.0661926269531
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.755274054412487,
+          "new_surface_m": 11.76531388512818,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.5535583496094,
+            380.5441589355469
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.620897767853018,
+          "new_surface_m": 11.634195106735996,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -387.81494140625,
+            386.2906494140625
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.656903224861294,
+          "new_surface_m": 11.661020634151804,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -387.4853210449219,
+            387.4537658691406
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.70380570998257,
+          "new_surface_m": 11.706204438869307,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.12591552734375,
+            388.6371765136719
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.745242403623875,
+          "new_surface_m": 11.741436455013597,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.5712890625,
+            379.1548156738281
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.62042818371617,
+          "new_surface_m": 11.62107150795928,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.85235595703125,
+            381.5116271972656
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.696660246851646,
+          "new_surface_m": 11.696165857484477,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.6774597167969,
+            382.0832824707031
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.686105487149202,
+          "new_surface_m": 11.707882434173726,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.2593994140625,
+            386.7767028808594
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.711590769814181,
+          "new_surface_m": 11.707848949300242,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.0744934082031,
+            387.34844970703125
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.742125756328246,
+          "new_surface_m": 11.72380728498138,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.7350769042969,
+            388.53167724609375
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.755408014057185,
+          "new_surface_m": 11.749509719842404,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.3265075683594,
+            378.60791015625
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.626549985884902,
+          "new_surface_m": 11.633079302903624,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.1798400878906,
+            389.0477600097656
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.788826888054537,
+          "new_surface_m": 11.779828311278798,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.140869140625,
+            377.96051025390625
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.641179685324284,
+          "new_surface_m": 11.646834075460825,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.8477478027344,
+            385.4422302246094
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.710000881950922,
+          "new_surface_m": 11.711181729217497,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.7094421386719,
+            381.14483642578125
+          ],
+          "held_z_m": 11.609999656677246,
+          "old_surface_m": 11.660304993645228,
+          "new_surface_m": 11.659660427955252,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -391.21478271484375,
+            382.8595275878906
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.639940741228198,
+          "new_surface_m": 11.641229594289356,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.8750915527344,
+            384.01275634765625
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.710262528490293,
+          "new_surface_m": 11.689470634669334,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.5256652832031,
+            385.1960754394531
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.706778562055172,
+          "new_surface_m": 11.720389776355654,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -393.1083068847656,
+            378.76190185546875
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.720828166996453,
+          "new_surface_m": 11.710216306248826,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.9897766113281,
+            385.6419677734375
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.743571536292666,
+          "new_surface_m": 11.743404521195533,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.5931091308594,
+            375.9281311035156
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.685839108040538,
+          "new_surface_m": 11.682197097540584,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.2236022949219,
+            377.10162353515625
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.714457495499149,
+          "new_surface_m": 11.71358174610954,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.0386047363281,
+            377.6633605957031
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.739209073400193,
+          "new_surface_m": 11.719709874043383,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.6587219238281,
+            378.7969665527344
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.660706862496928,
+          "new_surface_m": 11.686597611643313,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.7550048828125,
+            381.7355041503906
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.661365532775372,
+          "new_surface_m": 11.667693551486652,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.8706359863281,
+            384.6038818359375
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.744571549604716,
+          "new_surface_m": 11.736643129888835,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.5527038574219,
+            374.74932861328125
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.685174543398045,
+          "new_surface_m": 11.677130279535012,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.2027587890625,
+            375.87261962890625
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.71501919623155,
+          "new_surface_m": 11.713588423447847,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.3843688964844,
+            381.64984130859375
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.685418947225989,
+          "new_surface_m": 11.69915156403406,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -393.19964599609375,
+            382.2415771484375
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.705675944653496,
+          "new_surface_m": 11.71196354697917,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.2604675292969,
+            374.48291015625
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.723009469724637,
+          "new_surface_m": 11.708504499012175,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.781494140625,
+            379.0768737792969
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.644711528182928,
+          "new_surface_m": 11.646420958168747,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -394.6065979003906,
+            379.6485290527344
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.664951238532156,
+          "new_surface_m": 11.662496380638284,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -393.5476379394531,
+            383.1185607910156
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.757384397049723,
+          "new_surface_m": 11.74671159632742,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.2179260253906,
+            384.2716979980469
+          ],
+          "held_z_m": 11.789999961853027,
+          "old_surface_m": 11.78515779771477,
+          "new_surface_m": 11.794403688786463,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -398.2392272949219,
+            372.0747375488281
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.697936129791627,
+          "new_surface_m": 11.705160709796447,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.5556335449219,
+            377.2706604003906
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.682690902970156,
+          "new_surface_m": 11.657259764206616,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.2062072753906,
+            378.4539794921875
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.708771443261474,
+          "new_surface_m": 11.697044570735368,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.693603515625,
+            372.55072021484375
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.747321804627362,
+          "new_surface_m": 11.76078146560545,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.099365234375,
+            374.31634521484375
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.720381441493188,
+          "new_surface_m": 11.724926623923352,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.32879638671875,
+            378.7138977050781
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.753055369201391,
+          "new_surface_m": 11.746878430089453,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.5995788574219,
+            375.4129943847656
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.745238721329859,
+          "new_surface_m": 11.751255497062427,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.6954650878906,
+            378.3115234375
+          ],
+          "held_z_m": 11.819999694824219,
+          "old_surface_m": 11.7892525232098,
+          "new_surface_m": 11.78992002896967,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -400.88812255859375,
+            375.2213439941406
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.774813283323697,
+          "new_surface_m": 11.790390521331384,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -401.0555419921875,
+            374.9298095703125
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.76729087591285,
+          "new_surface_m": 11.790694016969526,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -398.6554870605469,
+            372.7611083984375
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.745090486323663,
+          "new_surface_m": 11.765655394044606,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.1926574707031,
+            374.6565246582031
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.705165138134273,
+          "new_surface_m": 11.692995276955756,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.88604736328125,
+            372.8670349121094
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.659655094944146,
+          "new_surface_m": 11.655932274160433,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -399.2410583496094,
+            376.6963806152344
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.76385146043538,
+          "new_surface_m": 11.76559579438274,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.915771484375,
+            373.9469299316406
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.728149308326087,
+          "new_surface_m": 11.723015707381267,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.2808837890625,
+            374.50372314453125
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.768539993063024,
+          "new_surface_m": 11.747821605819455,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.58624267578125,
+            375.091064453125
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.671118040448581,
+          "new_surface_m": 11.701351477181968,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.640869140625,
+            378.912109375
+          ],
+          "held_z_m": 11.84000015258789,
+          "old_surface_m": 11.870305560960311,
+          "new_surface_m": 11.861913482238963,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.22467041015625,
+            379.3459167480469
+          ],
+          "held_z_m": 11.84000015258789,
+          "old_surface_m": 11.857879147593916,
+          "new_surface_m": 11.847954792166316,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.2205810546875,
+            375.6324462890625
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.706799923710353,
+          "new_surface_m": 11.705635520686048,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.02239990234375,
+            375.8632507324219
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.640657018727818,
+          "new_surface_m": 11.641465690897665,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.9151306152344,
+            378.3655700683594
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.666514466155274,
+          "new_surface_m": 11.643873625615834,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.3597717285156,
+            379.9818115234375
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.709660128451558,
+          "new_surface_m": 11.716513584710547,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.9886779785156,
+            378.7839660644531
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.646559286167719,
+          "new_surface_m": 11.665366900869243,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.2286376953125,
+            377.7096862792969
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.622336780261362,
+          "new_surface_m": 11.63384530643746,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.4031982421875,
+            379.34735107421875
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.671398765487277,
+          "new_surface_m": 11.675910221616801,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.41864013671875,
+            381.0384521484375
+          ],
+          "held_z_m": 11.609999656677246,
+          "old_surface_m": 11.601327485072272,
+          "new_surface_m": 11.630667581076919,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -393.45318603515625,
+            382.6293640136719
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.739366894334104,
+          "new_surface_m": 11.726919308250462,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.03619384765625,
+            382.97314453125
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.734958447796357,
+          "new_surface_m": 11.725191163497286,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.4259338378906,
+            382.9586486816406
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.704001984070574,
+          "new_surface_m": 11.710362787199346,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.0297546386719,
+            380.10980224609375
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.629723208060412,
+          "new_surface_m": 11.640478800375858,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -392.3413391113281,
+            384.6696472167969
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.751602840999901,
+          "new_surface_m": 11.756410849468358,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.1745910644531,
+            380.6676025390625
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.613294616081395,
+          "new_surface_m": 11.61770534251815,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.3253173828125,
+            384.0287170410156
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.71111038064894,
+          "new_surface_m": 11.709184331583721,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.6905212402344,
+            382.4231872558594
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.702190806422001,
+          "new_surface_m": 11.706816134546948,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.0057678222656,
+            383.0004577636719
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.641408952629394,
+          "new_surface_m": 11.654811012354642,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.1011657714844,
+            384.6808166503906
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.723861530250739,
+          "new_surface_m": 11.720085080015554,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.36334228515625,
+            386.0286560058594
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.780954607553957,
+          "new_surface_m": 11.782024761861992,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.0679931640625,
+            386.5513916015625
+          ],
+          "held_z_m": 11.8100004196167,
+          "old_surface_m": 11.839295140244602,
+          "new_surface_m": 11.830722424951162,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.8662414550781,
+            384.1908874511719
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.66999121199177,
+          "new_surface_m": 11.663852434932899,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.23126220703125,
+            384.7376708984375
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.659412970042599,
+          "new_surface_m": 11.645565797351141,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.6063537597656,
+            385.29437255859375
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.692515523773261,
+          "new_surface_m": 11.693996787806585,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.971435546875,
+            385.8511657714844
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.732250336293692,
+          "new_surface_m": 11.724592201188916,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.0920104980469,
+            387.0202331542969
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.773051120160822,
+          "new_surface_m": 11.76934872281067,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -387.0459289550781,
+            383.08709716796875
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.663889055303455,
+          "new_surface_m": 11.647136657050918,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.13592529296875,
+            386.3687438964844
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.724954789495277,
+          "new_surface_m": 11.718823446074762,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.6664123535156,
+            384.26068115234375
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.693087037083291,
+          "new_surface_m": 11.680309799480789,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.03631591796875,
+            386.43865966796875
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.674402550212168,
+          "new_surface_m": 11.676008137764864,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -389.1315002441406,
+            388.09906005859375
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.780487029065647,
+          "new_surface_m": 11.776317184554726,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.4403991699219,
+            387.9952392578125
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.769762412731495,
+          "new_surface_m": 11.748187068886322,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.4673156738281,
+            384.3915100097656
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.65937761562227,
+          "new_surface_m": 11.653359902099519,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.64813232421875,
+            387.7623596191406
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.716117085987095,
+          "new_surface_m": 11.726001221770078,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.3680419921875,
+            388.8460388183594
+          ],
+          "held_z_m": 11.800000190734863,
+          "old_surface_m": 11.793819315204239,
+          "new_surface_m": 11.779983775838607,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.21051025390625,
+            385.864013671875
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.69725183761184,
+          "new_surface_m": 11.692173651515066,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -384.2859802246094,
+            385.3822937011719
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.633063805764285,
+          "new_surface_m": 11.62983213918197,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.3507995605469,
+            387.0029296875
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.745577118380265,
+          "new_surface_m": 11.738392637372863,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.4362487792969,
+            388.6933898925781
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.721845993729543,
+          "new_surface_m": 11.725159114190227,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -383.8355407714844,
+            386.45648193359375
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.65172348089936,
+          "new_surface_m": 11.657917541617211,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.19036865234375,
+            386.9833679199219
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.708694819257529,
+          "new_surface_m": 11.703067431485492,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.55535888671875,
+            387.5301513671875
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.747825252529585,
+          "new_surface_m": 11.751830859412662,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.9960021972656,
+            389.7875061035156
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.737948422706397,
+          "new_surface_m": 11.754234285823305,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -383.9039306640625,
+            387.3860168457031
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.705817827970272,
+          "new_surface_m": 11.711821536107353,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -382.5514831542969,
+            387.1481628417969
+          ],
+          "held_z_m": 11.609999656677246,
+          "old_surface_m": 11.607838054514469,
+          "new_surface_m": 11.607843561529727,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -399.0367736816406,
+            378.448486328125
+          ],
+          "held_z_m": 11.829999923706055,
+          "old_surface_m": 11.827239139942945,
+          "new_surface_m": 11.822098323888618,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -400.326416015625,
+            376.15655517578125
+          ],
+          "held_z_m": 11.800000190734863,
+          "old_surface_m": 11.799777104167104,
+          "new_surface_m": 11.786787044629808,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -400.6513366699219,
+            375.5835266113281
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.779999732971191,
+          "new_surface_m": 11.78806022300679,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.9940185546875,
+            379.2779846191406
+          ],
+          "held_z_m": 11.819999694824219,
+          "old_surface_m": 11.819163973869705,
+          "new_surface_m": 11.80907903949068,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -400.5931396484375,
+            374.6739196777344
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.775259669959775,
+          "new_surface_m": 11.775079651728749,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -399.0679626464844,
+            376.35791015625
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.753780933720993,
+          "new_surface_m": 11.756484408280308,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.3926086425781,
+            375.7548828125
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.75262717421368,
+          "new_surface_m": 11.754224945921456,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.7273254394531,
+            375.16180419921875
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.737689946483735,
+          "new_surface_m": 11.749694310691481,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.0895690917969,
+            378.8060607910156
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.74627511798689,
+          "new_surface_m": 11.742152056727173,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.4143981933594,
+            378.2230529785156
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.742672331851082,
+          "new_surface_m": 11.741500550227766,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -396.912353515625,
+            378.0075378417969
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.703290228521887,
+          "new_surface_m": 11.716879721298511,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -392.15643310546875,
+            385.24139404296875
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.79240063650789,
+          "new_surface_m": 11.788419740109134,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.49591064453125,
+            382.92901611328125
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.752588162767921,
+          "new_surface_m": 11.739000513764285,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.1854553222656,
+            381.75262451171875
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.718232744082835,
+          "new_surface_m": 11.725064264432124,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -396.8341369628906,
+            377.0981140136719
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.679480785663072,
+          "new_surface_m": 11.6628200884961,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.06787109375,
+            373.0174255371094
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.756230026375771,
+          "new_surface_m": 11.756353253906799,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.8175354003906,
+            383.1251525878906
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.733216773407339,
+          "new_surface_m": 11.722737637299737,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.4772644042969,
+            381.96905517578125
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.702495466531976,
+          "new_surface_m": 11.711879524450536,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.31048583984375,
+            373.32427978515625
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.771389641044289,
+          "new_surface_m": 11.762915788601228,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.1923522949219,
+            381.4315185546875
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.670613113277689,
+          "new_surface_m": 11.677308094615462,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.5258483886719,
+            377.3199462890625
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.684224151389518,
+          "new_surface_m": 11.670511014310895,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -396.7951354980469,
+            374.9881591796875
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.769617579514367,
+          "new_surface_m": 11.742415208225848,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.428955078125,
+            372.04302978515625
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.711490587927434,
+          "new_surface_m": 11.717085765541055,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.13555908203125,
+            387.43890380859375
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.759424758375353,
+          "new_surface_m": 11.749014780771462,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.8345031738281,
+            382.81396484375
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.66731907427159,
+          "new_surface_m": 11.676692818645341,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.50433349609375,
+            381.6677551269531
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.658556089361198,
+          "new_surface_m": 11.6482296271722,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.1487121582031,
+            378.78253173828125
+          ],
+          "held_z_m": 11.609999656677246,
+          "old_surface_m": 11.6359628155356,
+          "new_surface_m": 11.654922764973168,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.4180908203125,
+            376.4607849121094
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.73499007202379,
+          "new_surface_m": 11.717829119224737,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.0321960449219,
+            373.54583740234375
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.721120566816694,
+          "new_surface_m": 11.708094251152513,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.4569091796875,
+            387.60504150390625
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.749313822794027,
+          "new_surface_m": 11.738545736776231,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.16619873046875,
+            386.39849853515625
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.726014549514204,
+          "new_surface_m": 11.720310075533366,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.9164733886719,
+            376.2952575683594
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.718959854268594,
+          "new_surface_m": 11.717328432381477,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.78314208984375,
+            389.45037841796875
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.76011934396249,
+          "new_surface_m": 11.757572516725292,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.1379699707031,
+            388.8670959472656
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.753058632136513,
+          "new_surface_m": 11.74776042322135,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.8812255859375,
+            382.47247314453125
+          ],
+          "held_z_m": 11.600000381469727,
+          "old_surface_m": 11.616327124715879,
+          "new_surface_m": 11.63543354369525,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.18463134765625,
+            378.3511657714844
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.716825502329622,
+          "new_surface_m": 11.713415661225522,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.7594299316406,
+            386.79119873046875
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.69185419550447,
+          "new_surface_m": 11.682576310921233,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -389.80853271484375,
+            383.312255859375
+          ],
+          "held_z_m": 11.600000381469727,
+          "old_surface_m": 11.645539026440149,
+          "new_surface_m": 11.648920626633029,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.1122131347656,
+            379.220947265625
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.702975185612269,
+          "new_surface_m": 11.704188491015138,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.2190856933594,
+            386.7660827636719
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.663716361055075,
+          "new_surface_m": 11.661984441267338,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -388.6279296875,
+            384.383056640625
+          ],
+          "held_z_m": 11.609999656677246,
+          "old_surface_m": 11.687483171737178,
+          "new_surface_m": 11.668291666410004,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.64605712890625,
+            380.79437255859375
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.697138145863367,
+          "new_surface_m": 11.701050327764305,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.5574035644531,
+            387.7311706542969
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.689336673818069,
+          "new_surface_m": 11.685751634489032,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.542236328125,
+            386.0220642089844
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.7393296659255,
+          "new_surface_m": 11.713633591216066,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.29278564453125,
+            387.2234802246094
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.7387783866146,
+          "new_surface_m": 11.732037720998955,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.9869689941406,
+            384.31781005859375
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.7188627817459,
+          "new_surface_m": 11.699878403472098,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.67645263671875,
+            383.1314392089844
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.684450813390862,
+          "new_surface_m": 11.672077203812963,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.6809997558594,
+            381.39215087890625
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.624684265259974,
+          "new_surface_m": 11.636125037409602,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.5941162109375,
+            387.3898010253906
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.744470045466855,
+          "new_surface_m": 11.747646015611865,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.96832275390625,
+            383.35784912109375
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.666426984189718,
+          "new_surface_m": 11.653122458523844,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -383.9944763183594,
+            387.4451904296875
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.712187234234051,
+          "new_surface_m": 11.722132206725377,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.6938781738281,
+            386.2487487792969
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.678439842890722,
+          "new_surface_m": 11.690869449944701,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.7284240722656,
+            384.5091552734375
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.671355478852856,
+          "new_surface_m": 11.661347525223036,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.3977966308594,
+            383.3129577636719
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.638830952542083,
+          "new_surface_m": 11.636796769357394,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.0256652832031,
+            386.46478271484375
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.673566209941166,
+          "new_surface_m": 11.666740420062185,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.5615539550781,
+            387.0810546875
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.720963417551316,
+          "new_surface_m": 11.720118946071397,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.8258361816406,
+            386.39056396484375
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.664638771739028,
+          "new_surface_m": 11.665821235729055,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -389.5729064941406,
+            386.0247802734375
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.723254613856032,
+          "new_surface_m": 11.720629422626592,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.4920654296875,
+            382.6240234375
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.673685533750948,
+          "new_surface_m": 11.688120543874783,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.20721435546875,
+            380.95733642578125
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.63942017863196,
+          "new_surface_m": 11.640000348795605,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.6311340332031,
+            384.6660461425781
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.74168791084314,
+          "new_surface_m": 11.730498549976254,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.6744079589844,
+            379.47491455078125
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.692572480007042,
+          "new_surface_m": 11.693508331330086,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.6835021972656,
+            383.7674560546875
+          ],
+          "held_z_m": 11.789999961853027,
+          "old_surface_m": 11.806078144954444,
+          "new_surface_m": 11.801546066688942,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -393.1378479003906,
+            382.0421142578125
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.6890772276625,
+          "new_surface_m": 11.70541939727406,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.03643798828125,
+            382.9741516113281
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.752524268856089,
+          "new_surface_m": 11.759138717481179,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.8514404296875,
+            382.4257507324219
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.734447538367558,
+          "new_surface_m": 11.731289056899262,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.6963806152344,
+            381.8670654296875
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.71070361535818,
+          "new_surface_m": 11.714361241800662,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -393.12786865234375,
+            376.49139404296875
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.642406473025734,
+          "new_surface_m": 11.637830228675472,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -394.4212951660156,
+            376.8398132324219
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.703771047117376,
+          "new_surface_m": 11.711669363191147,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.2359313964844,
+            376.25140380859375
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.65999153756349,
+          "new_surface_m": 11.677333366666154,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.35064697265625,
+            375.6122741699219
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.76339755904629,
+          "new_surface_m": 11.7305399551821,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -398.3125305175781,
+            377.99493408203125
+          ],
+          "held_z_m": 11.800000190734863,
+          "old_surface_m": 11.794840474410279,
+          "new_surface_m": 11.759866690203772,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.7566223144531,
+            376.23968505859375
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.70038904563482,
+          "new_surface_m": 11.677596132130613,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -400.2988586425781,
+            375.3166809082031
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.757417184950354,
+          "new_surface_m": 11.776177897296963,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -400.8479309082031,
+            375.20172119140625
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.772361825662436,
+          "new_surface_m": 11.788868176005828,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.0728454589844,
+            384.9671325683594
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.703736954102798,
+          "new_surface_m": 11.724737769941669,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.6933288574219,
+            386.1407165527344
+          ],
+          "held_z_m": 11.699999809265137,
+          "old_surface_m": 11.698748617959364,
+          "new_surface_m": 11.697378369297178,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.2019348144531,
+            380.3482971191406
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.649778482768442,
+          "new_surface_m": 11.662045924383797,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -391.501220703125,
+            378.0162658691406
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.61219685712793,
+          "new_surface_m": 11.612407090285723,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.78228759765625,
+            380.3730773925781
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.681409406781533,
+          "new_surface_m": 11.690446209533947,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.3636169433594,
+            384.99652099609375
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.67548387422709,
+          "new_surface_m": 11.662320220506901,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.6163024902344,
+            379.6854553222656
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.699890901173447,
+          "new_surface_m": 11.69857322442478,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.3720397949219,
+            383.687255859375
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.62901528609501,
+          "new_surface_m": 11.64432156138197,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.8636169433594,
+            378.22503662109375
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.685134762924063,
+          "new_surface_m": 11.707465329072896,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.4236145019531,
+            378.2099914550781
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.651118669209033,
+          "new_surface_m": 11.676902119728855,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -395.3258056640625,
+            377.3217468261719
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.677754956681282,
+          "new_surface_m": 11.681819814920978,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -399.1676330566406,
+            372.98651123046875
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.748556855717462,
+          "new_surface_m": 11.753084844696593,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -399.655517578125,
+            377.1827392578125
+          ],
+          "held_z_m": 11.779999732971191,
+          "old_surface_m": 11.78808481888505,
+          "new_surface_m": 11.790014980002953,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -401.0830993652344,
+            374.6595153808594
+          ],
+          "held_z_m": 11.800000190734863,
+          "old_surface_m": 11.785598991797299,
+          "new_surface_m": 11.78672532128417,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -399.30584716796875,
+            373.8954162597656
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.67663509422581,
+          "new_surface_m": 11.691135094136337,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -397.8524169921875,
+            372.43829345703125
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.68856191114577,
+          "new_surface_m": 11.699538726855277,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.95587158203125,
+            378.3492126464844
+          ],
+          "held_z_m": 11.800000190734863,
+          "old_surface_m": 11.815194280035149,
+          "new_surface_m": 11.810190159825254,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.169677734375,
+            377.7052001953125
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.706413259781538,
+          "new_surface_m": 11.718371963795066,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -395.55548095703125,
+            376.16949462890625
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.741293044808064,
+          "new_surface_m": 11.72774635653791,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.19952392578125,
+            379.9822692871094
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.665991822360995,
+          "new_surface_m": 11.654604404466694,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.8909606933594,
+            382.4423828125
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.614592643506992,
+          "new_surface_m": 11.634966583313235,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.0706481933594,
+            384.6981201171875
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.666576430322815,
+          "new_surface_m": 11.684890028537614,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -388.3930358886719,
+            386.0653991699219
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.69899600133825,
+          "new_surface_m": 11.673231556924215,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.7379455566406,
+            386.6023864746094
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.716428931213768,
+          "new_surface_m": 11.716640639153653,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -385.2457275390625,
+            388.66412353515625
+          ],
+          "held_z_m": 11.680000305175781,
+          "old_surface_m": 11.675150451103358,
+          "new_surface_m": 11.68456821330151,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -400.90814208984375,
+            374.11102294921875
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.750409741576279,
+          "new_surface_m": 11.755594992707211,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -395.42535400390625,
+            381.7114562988281
+          ],
+          "held_z_m": 11.760000228881836,
+          "old_surface_m": 11.778620885285838,
+          "new_surface_m": 11.781508786118183,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.16998291015625,
+            384.5021667480469
+          ],
+          "held_z_m": 11.84000015258789,
+          "old_surface_m": 11.810957374017901,
+          "new_surface_m": 11.81481996578701,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -391.8115234375,
+            385.8145751953125
+          ],
+          "held_z_m": 11.819999694824219,
+          "old_surface_m": 11.783246621564693,
+          "new_surface_m": 11.787086481398186,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.1611633300781,
+            383.5221252441406
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.752826406474638,
+          "new_surface_m": 11.74427997128676,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -391.4681396484375,
+            385.4476318359375
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.746161525441726,
+          "new_surface_m": 11.752429991255832,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.8193359375,
+            381.1048278808594
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.632177556447783,
+          "new_surface_m": 11.638900629812593,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.1442565917969,
+            380.5318298339844
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.631979835686797,
+          "new_surface_m": 11.630421292266487,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.97711181640625,
+            371.8470764160156
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.670121430430381,
+          "new_surface_m": 11.671173658806904,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.5316467285156,
+            384.77496337890625
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.675823765611872,
+          "new_surface_m": 11.65956570596168,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.468994140625,
+            385.6146545410156
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.686473388576536,
+          "new_surface_m": 11.65474377135484,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -394.42596435546875,
+            375.1395263671875
+          ],
+          "held_z_m": 11.609999656677246,
+          "old_surface_m": 11.631499955687298,
+          "new_surface_m": 11.631591692068554,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.9326477050781,
+            383.79022216796875
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.694270844294312,
+          "new_surface_m": 11.680244328551883,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.5887451171875,
+            379.9847717285156
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.653485095351149,
+          "new_surface_m": 11.663969072305973,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -386.86712646484375,
+            385.4490661621094
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.7331698309588,
+          "new_surface_m": 11.716410153654074,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -390.5209045410156,
+            379.115234375
+          ],
+          "held_z_m": 11.619999885559082,
+          "old_surface_m": 11.615398732929743,
+          "new_surface_m": 11.615706313471943,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -384.9379577636719,
+            387.8067626953125
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.723913983310561,
+          "new_surface_m": 11.726470761403059,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -384.9291076660156,
+            386.8266906738281
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.730955469741167,
+          "new_surface_m": 11.733654826094906,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.9374084472656,
+            383.18109130859375
+          ],
+          "held_z_m": 11.630000114440918,
+          "old_surface_m": 11.639650409275415,
+          "new_surface_m": 11.647903727173654,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.390625,
+            377.9282531738281
+          ],
+          "held_z_m": 11.670000076293945,
+          "old_surface_m": 11.638798184718844,
+          "new_surface_m": 11.656961126571913,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -396.6404113769531,
+            380.0202941894531
+          ],
+          "held_z_m": 11.75,
+          "old_surface_m": 11.763231096077233,
+          "new_surface_m": 11.759196087918875,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -388.9284973144531,
+            384.4403381347656
+          ],
+          "held_z_m": 11.640000343322754,
+          "old_surface_m": 11.647175533476203,
+          "new_surface_m": 11.645879146846346,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -390.2675476074219,
+            382.07794189453125
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.643914532609443,
+          "new_surface_m": 11.691156877663364,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.31378173828125,
+            379.38916015625
+          ],
+          "held_z_m": 11.729999542236328,
+          "old_surface_m": 11.699405327937098,
+          "new_surface_m": 11.706797431021066,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -392.7185974121094,
+            379.91558837890625
+          ],
+          "held_z_m": 11.6899995803833,
+          "old_surface_m": 11.642947608904405,
+          "new_surface_m": 11.671556416554642,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.6109619140625,
+            376.7020568847656
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.74897875213399,
+          "new_surface_m": 11.747344674207458,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.6381530761719,
+            384.3839416503906
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.661213391581956,
+          "new_surface_m": 11.643244072110782,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.3350524902344,
+            386.3149719238281
+          ],
+          "held_z_m": 11.65999984741211,
+          "old_surface_m": 11.640000343322754,
+          "new_surface_m": 11.652010450739386,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -399.2936706542969,
+            376.9859619140625
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.774092626642073,
+          "new_surface_m": 11.771736145342865,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.58172607421875,
+            376.81134033203125
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.716879464553337,
+          "new_surface_m": 11.696062893340935,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -398.7431640625,
+            373.6104431152344
+          ],
+          "held_z_m": 11.710000038146973,
+          "old_surface_m": 11.743169153000323,
+          "new_surface_m": 11.739081368123829,
+          "block_strict": true
+        },
+        {
+          "point_xy_m": [
+            -387.75750732421875,
+            388.801513671875
+          ],
+          "held_z_m": 11.739999771118164,
+          "old_surface_m": 11.762563366877341,
+          "new_surface_m": 11.75765292396744,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -389.592041015625,
+            382.5941162109375
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.710523241290083,
+          "new_surface_m": 11.705030675530818,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -388.53680419921875,
+            388.7044982910156
+          ],
+          "held_z_m": 11.770000457763672,
+          "old_surface_m": 11.789843845369585,
+          "new_surface_m": 11.775574018919395,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -393.6188049316406,
+            379.91748046875
+          ],
+          "held_z_m": 11.649999618530273,
+          "old_surface_m": 11.634185011042595,
+          "new_surface_m": 11.632552803457845,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -387.1742858886719,
+            390.6770324707031
+          ],
+          "held_z_m": 11.819999694824219,
+          "old_surface_m": 11.816328262533773,
+          "new_surface_m": 11.815902916561722,
+          "block_strict": false
+        },
+        {
+          "point_xy_m": [
+            -397.9855651855469,
+            373.8973083496094
+          ],
+          "held_z_m": 11.720000267028809,
+          "old_surface_m": 11.738180364988402,
+          "new_surface_m": 11.744341204781785,
+          "block_strict": false
+        }
+      ]
+    },
+    "limits": "Exact CP25 topology, only bounded low-curvature grade variant; no CP26 stair change, no visual claim pending actual."
+  }
+}
