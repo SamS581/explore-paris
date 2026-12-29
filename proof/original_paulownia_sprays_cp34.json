@@ -1,0 +1,48 @@
+{
+  "botanical_reference": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A185784-1/general-information",
+  "original_assets": [
+    {
+      "path": "original_paulownia_spray_cp34_0.png",
+      "sha256": "5629d2b008d0f5578a42cb0b77f6674a422e4f1501d218a287fae23415f93c15",
+      "card_extent_m": [
+        1.4,
+        1.25
+      ],
+      "original_leaf_count": 42,
+      "leaf_length_range_m": [
+        0.14061929813287494,
+        0.2885580913686594
+      ],
+      "opacity_fraction": 0.451851408643326
+    },
+    {
+      "path": "original_paulownia_spray_cp34_1.png",
+      "sha256": "d623a8c4a8416625130a9460ba1826ec23a97e4176d52425b0c2a234cffbfcf1",
+      "card_extent_m": [
+        1.4,
+        1.25
+      ],
+      "original_leaf_count": 42,
+      "leaf_length_range_m": [
+        0.14204607057852037,
+        0.28942263079248637
+      ],
+      "opacity_fraction": 0.47355802106126915
+    },
+    {
+      "path": "original_paulownia_spray_cp34_2.png",
+      "sha256": "7ef870da7718329ae224eec7a013bdcf22b26f62febaa007a4780162c8f60857",
+      "card_extent_m": [
+        1.4,
+        1.25
+      ],
+      "original_leaf_count": 42,
+      "leaf_length_range_m": [
+        0.14150513888407149,
+        0.2891390450573129
+      ],
+      "opacity_fraction": 0.47249811952954046
+    }
+  ],
+  "limits": "Original modeled broad heart-shaped leaf sprays, source factual morphology not source art; no exact individual shape or material measurement."
+}
