@@ -1,0 +1,39 @@
+{
+  "base_cp34": "7d9b9c911b29ddab4989cebcbe3eaddb08ed0f63",
+  "component_cp36": "2d06b04f37b04f929dabbeea412f2b9c138f98fd",
+  "component_cp39": "3ab3621cb653bd90507e230c09e50b2e915ea657",
+  "views": [
+    {
+      "camera": "lower_a_translate2m",
+      "cp41_cp34_mean_abs_rgb8": 0.8358955439814815,
+      "cp41_cp34_gt5_fraction": 0.05936197916666667,
+      "cp41_cp36_mean_abs_rgb8": 0.34835503472222223,
+      "cp41_cp36_gt5_fraction": 0.02245659722222222,
+      "cp41_cp39_mean_abs_rgb8": 0.48766782407407405,
+      "cp41_cp39_gt5_fraction": 0.0369140625
+    },
+    {
+      "camera": "trocadero",
+      "cp41_cp34_mean_abs_rgb8": 0.00021412037037037038,
+      "cp41_cp34_gt5_fraction": 1.736111111111111e-05,
+      "cp41_cp36_mean_abs_rgb8": 4.484953703703704e-05,
+      "cp41_cp36_gt5_fraction": 0.0,
+      "cp41_cp39_mean_abs_rgb8": 0.00016927083333333334,
+      "cp41_cp39_gt5_fraction": 1.736111111111111e-05
+    }
+  ],
+  "seam_roi_dark_pixels_gt20_vs_cp34": 0,
+  "physical": {
+    "component_support_rays": {
+      "CP36": 924,
+      "CP39": 315
+    },
+    "actual_corrected_boundary_knots": 10,
+    "max_boundary_residual_m": 8.058457660986562e-05,
+    "connector_support": 417,
+    "connector_total": 418,
+    "eye_clearance_m": 1.6499996185302734,
+    "body_probe_hits": 0
+  },
+  "visual_selection": "Accepted optional CP41 combined prototype, preserves already independently qualified terrace geometry and fixed seam. Matched translated left/right repaired portions coherent; broad view no obvious regression. Central cap and near wall/fountain tears, architecture and foliage still far from lifelike. CP2 main unchanged, previous optional preserved; no new runtime claim."
+}
