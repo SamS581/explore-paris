@@ -1,0 +1,30 @@
+{
+  "base": "7d9b9c911b29ddab4989cebcbe3eaddb08ed0f63",
+  "views": [
+    {
+      "camera": "lower_a_translate2m",
+      "baseline": "lower_a_translate2m_day_raw_cp34.png",
+      "candidate": "lower_a_translate2m_day_raw_cp36.png",
+      "mean_abs_rgb8_change": 0.4875954861111111,
+      "changed_pixel_fraction_gt_5": 0.03690538194444445,
+      "comparison": "Matched actual render, not held photo-error metric."
+    },
+    {
+      "camera": "trocadero",
+      "baseline": "trocadero_day_raw_cp34.png",
+      "candidate": "trocadero_day_raw_cp36.png",
+      "mean_abs_rgb8_change": 0.00016927083333333334,
+      "changed_pixel_fraction_gt_5": 1.736111111111111e-05,
+      "comparison": "Matched actual render, not held photo-error metric."
+    }
+  ],
+  "selection": "Scoped accepted ordinary/pre-event apron component: translated view visibly removes large right-side torn low terrace fragments and broad view introduces no obvious new silhouette or edge defect at 640x360. Severe neighboring geometry remains, including the immediate near centre ridge and left-side faceting, and broad/tower quality not lifelike. CP2 main unchanged, CP34 prior optional remains. Integrate only after independently qualified CP37, no CP35 mixing.",
+  "physical": {
+    "restored_support_and_paving_rays": 924,
+    "max_error_m": 1.1276983293839749e-06,
+    "connector_supported": 417,
+    "connector_samples": 418,
+    "eye_clearance_m": 1.6499996185302734,
+    "body_radius_24cm_hits": 0
+  }
+}
