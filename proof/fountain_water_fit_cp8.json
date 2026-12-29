@@ -1,0 +1,169 @@
+{
+  "head_low_floor_patches": [
+    {
+      "name": "upper_floor",
+      "new_train": 366,
+      "new_reserved": 91,
+      "observed_floor_rel_z_m": 7.840000152587891,
+      "held_median_z_error_m": 0.019999980926513672,
+      "held_xy_support_fraction": 0.7582417582417582,
+      "projected_area_m2": 33.58707726281136,
+      "water_level_rel_z_inferred": 7.960000152587891
+    },
+    {
+      "name": "lower_floor",
+      "new_train": 814,
+      "new_reserved": 203,
+      "observed_floor_rel_z_m": 5.380000114440918,
+      "held_median_z_error_m": 0.03000020980834961,
+      "held_xy_support_fraction": 0.8719211822660099,
+      "projected_area_m2": 90.17348201945424,
+      "water_level_rel_z_inferred": 5.500000114440918
+    }
+  ],
+  "main_inferred_surface": {
+    "ring_xy_m": [
+      [
+        -371.0083374842691,
+        342.91685016793735
+      ],
+      [
+        -353.5098735242578,
+        360.7564123543737
+      ],
+      [
+        -353.3125699362701,
+        360.56288127510715
+      ],
+      [
+        -353.48,
+        360.39
+      ],
+      [
+        -326.9663453262366,
+        334.72040504149476
+      ],
+      [
+        -287.83118099093053,
+        296.3335177662488
+      ],
+      [
+        -285.61943484042956,
+        290.7340269807793
+      ],
+      [
+        -285.19623413872495,
+        289.9045624480987
+      ],
+      [
+        -285.05,
+        288.6
+      ],
+      [
+        -285.67,
+        285.65
+      ],
+      [
+        -285.7845169664907,
+        285.368523717878
+      ],
+      [
+        -288.8199757380837,
+        280.5449886621198
+      ],
+      [
+        -293.80313691436805,
+        277.2731162386785
+      ],
+      [
+        -296.26,
+        276.69
+      ],
+      [
+        -299.5,
+        276.64
+      ],
+      [
+        -302.24,
+        277.37
+      ],
+      [
+        -304.35,
+        278.51
+      ],
+      [
+        -306.26,
+        279.91
+      ],
+      [
+        -309.37,
+        283.07
+      ],
+      [
+        -370.45,
+        342.66
+      ],
+      [
+        -370.5920293725544,
+        342.5085020026086
+      ]
+    ],
+    "station_cross_left_right": [
+      [
+        88.0,
+        -15.078117766918874,
+        9.910804177885886
+      ],
+      [
+        96.0,
+        -15.078117766918874,
+        9.910804177885886
+      ],
+      [
+        180.0,
+        -15.078117766918874,
+        9.910804177885886
+      ],
+      [
+        185.5,
+        -13.086263123561519,
+        7.462106954705035
+      ],
+      [
+        188.5,
+        -10.563066034488001,
+        6.457044643548418
+      ],
+      [
+        190.35,
+        -2.0530106954697915,
+        -2.0530106954697915
+      ]
+    ],
+    "width_at_proximal_train_m": 24.48892194480476,
+    "proximal_training_floor_count": 1122,
+    "proximal_reserved_floor_count": 280,
+    "proximal_observed_floor_median_m": 3.0999999046325684,
+    "tail_source_sections": [
+      [
+        185.5,
+        -12.836263123561519,
+        7.212106954705035
+      ],
+      [
+        188.5,
+        -10.313066034488001,
+        6.207044643548418
+      ]
+    ],
+    "total_reserved_end_points": 335,
+    "held_end_xy_within_inferred_water_perimeter_fraction": 0.9880597014925373,
+    "area_m2": 2453.28440306066,
+    "source_inferred_area_outside_osm_removed_m2": 43.020292436460664,
+    "source_inferred_outline_iou_with_osm": 0.970562964639074,
+    "inferred_water_surface_rel_m": 3.4199999999999946,
+    "official_source": "https://cdn.paris.fr/paris/2019/07/24/7e2c20470d877e562b6b2971dd950958.pdf (Ville de Paris describes the 100m fountain)",
+    "limitations": "Central 96\u2013180m length obscured by likely temporary elevated roof. Continuous width and level interpretation based on observed extents at ends, mapped basin and historic source; no measured central floor or water-surface claim. No source roof used."
+  },
+  "limits": "Water levels inferred, not directly measured; floor sample holds are same-flight. Exact operation, fountain machinery and protected ornaments not modeled."
+}

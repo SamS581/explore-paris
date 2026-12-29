@@ -1,0 +1,42 @@
+{
+  "old_class2_points": 130359,
+  "new_class2_points": 112630,
+  "suspected_temporary_stage_class2_excluded": 2039,
+  "stage_exclusion_roi": "station97..183.7,cross-18.7..13.95,rel z6..7.1; likely temporary stage, not verified identity",
+  "removed_new_matching_old": 6576,
+  "unique_new_points": 104015,
+  "old_held_original_split": {
+    "held_count": 26071,
+    "supported_count": 25633,
+    "support_fraction": 0.9831997238310767,
+    "median_error_m": 0.01243035518557889,
+    "p95_error_m": 0.046522867335176306
+  },
+  "new_unique_held": {
+    "held_count": 20803,
+    "supported_count": 20274,
+    "support_fraction": 0.9745709753400952,
+    "median_error_m": 0.011239650050124173,
+    "p95_error_m": 0.0424704939361097
+  },
+  "train_vertices": 151548,
+  "retained_triangles": 297920,
+  "retained_projected_area_m2": 21369.42358516762,
+  "rejected_projected_area_m2": 12100.000300830929,
+  "crop_rectangles_scene_xy_m": [
+    [
+      -466.5826721191406,
+      363.2577819824219,
+      -348.5473327636719,
+      476.8059387207031
+    ],
+    [
+      -400.7070617675781,
+      265.3028869628906,
+      -273.6577453613281,
+      381.4350280761719
+    ]
+  ],
+  "archive_sha256": "c77188fc1516180ce8ede85edf30023960ecdb4a13d3c671e2a1e9185f9a43ef",
+  "limits": "Same-flight holdouts, not independent survey. No class6 roof, no bridge across absent terrain. Main basin temporary roof obscures actual floor; no ground inserted beneath it from this source."
+}

@@ -1,0 +1,35 @@
+{
+  "prior_source_validation_outer_strips": {
+    "left_outer": {
+      "source_points": 2709,
+      "median_abs_prior_m": 0.3642863178849254,
+      "p95_abs_prior_m": 0.7283173237860182,
+      "median_signed_prior_m": 0.04809367986470647
+    },
+    "right_outer": {
+      "source_points": 4077,
+      "median_abs_prior_m": 0.199691073581576,
+      "p95_abs_prior_m": 0.7442153790889621,
+      "median_signed_prior_m": -0.041921530243016036
+    }
+  },
+  "fallback_strips": [
+    {
+      "strip": "left",
+      "crop_area_m2": 450.01622534573073,
+      "actual_source_overlap_area_m2": 33.52443113249231,
+      "missing_area_m2": 416.4917942132395,
+      "accepted_fallback_area_m2": 358.0439542667339,
+      "accepted_triangles": 1756
+    },
+    {
+      "strip": "right",
+      "crop_area_m2": 488.8032532354721,
+      "actual_source_overlap_area_m2": 26.880572925520514,
+      "missing_area_m2": 461.9226803099516,
+      "accepted_fallback_area_m2": 429.27167204836445,
+      "accepted_triangles": 2125
+    }
+  ],
+  "limits": "Only prior IGN elevation grid interpolation within narrow former temporary obstruction side strips, subtracting actual LiDAR triangle support exactly and blending within 0.8m of actual training vertices. Inferred water-level clearance applied only away from measured edge. This is not measured grade, and unqualified/seam holes remain. No center floor or temporary roof."
+}
