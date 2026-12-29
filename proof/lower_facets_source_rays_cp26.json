@@ -1,0 +1,2720 @@
+{
+  "camera": {
+    "name": "lower_a_translate2m",
+    "position_m": [
+      -387.8666076660156,
+      395.7534484863281,
+      13.590307235717773
+    ],
+    "target_m": [
+      0,
+      0,
+      53
+    ],
+    "eye_height_m": 1.65,
+    "lens_mm": 27,
+    "ground_basis": "actual terrain or tread support ray",
+    "terrain_ray_ground_m": 11.9403076171875,
+    "eye_clearance_above_terrain_m": 1.6499996185302734,
+    "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+    "actual_support_m": 11.9403076171875,
+    "eye_clearance_above_support_m": 1.6499996185302734,
+    "body_radius_24cm_probe_hits": []
+  },
+  "ray_count": 84,
+  "source_ground_hits": 82,
+  "source_slopes_over_.5": 4,
+  "records": [
+    {
+      "pixel_xy": [
+        35,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -355.3159824391057,
+          386.92585174150986,
+          10.516622673902557
+        ],
+        "station_cross_m": [
+          68.38550100904568,
+          27.328410689204727
+        ],
+        "source_depth_m": 33.8661660619771,
+        "slope": 0.45094215356858947,
+        "source_triangle_vertex_ids": [
+          106139,
+          106999,
+          107298
+        ],
+        "source_triangle_height_span_m": 0.630000114440918,
+        "source_ground_returns_within_.8m": 8,
+        "source_local_height_quantiles_m": [
+          10.270000457763672,
+          10.277499914169312,
+          10.295000076293945,
+          10.307500123977661,
+          10.399999618530273
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -355.3481278816576,
+          383.75884577046344,
+          10.279999732971191
+        ],
+        "station_cross_m": [
+          70.58024471768668,
+          25.044979016589743
+        ],
+        "source_depth_m": 34.817813796386915,
+        "slope": 0.0,
+        "source_triangle_vertex_ids": [
+          106706,
+          107292,
+          106707
+        ],
+        "source_triangle_height_span_m": 0.0,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          10.25,
+          10.279999732971191,
+          10.289999961853027,
+          10.289999961853027,
+          10.319999694824219
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -358.1369338853536,
+          381.3925675953599,
+          10.307691936746714
+        ],
+        "station_cross_m": [
+          70.24630295017616,
+          21.402837582744244
+        ],
+        "source_depth_m": 33.17927012865412,
+        "slope": 0.04328379005931079,
+        "source_triangle_vertex_ids": [
+          103552,
+          103273,
+          103026
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 26,
+        "source_local_height_quantiles_m": [
+          10.260000228881836,
+          10.279999732971191,
+          10.295000076293945,
+          10.300000190734863,
+          10.319999694824219
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -358.79030662291717,
+          377.7736872121365,
+          10.082915054167184
+        ],
+        "station_cross_m": [
+          72.31397775795155,
+          18.361799593576514
+        ],
+        "source_depth_m": 34.365751813993725,
+        "slope": 0.7279272688434716,
+        "source_triangle_vertex_ids": [
+          102725,
+          102429,
+          103020
+        ],
+        "source_triangle_height_span_m": 0.4500007629394531,
+        "source_ground_returns_within_.8m": 18,
+        "source_local_height_quantiles_m": [
+          9.729999542236328,
+          9.805000066757202,
+          10.255000114440918,
+          10.305000305175781,
+          10.359999656677246
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -332.4964034242679,
+          352.494871093412,
+          6.230485433532627
+        ],
+        "station_cross_m": [
+          108.78662656028135,
+          18.72755788280172
+        ],
+        "source_depth_m": 70.64935252917535,
+        "slope": 0.47999638829633345,
+        "source_triangle_vertex_ids": [
+          121569,
+          121570,
+          121329
+        ],
+        "source_triangle_height_span_m": 0.35500001907348633,
+        "source_ground_returns_within_.8m": 0,
+        "source_local_height_quantiles_m": null
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -361.6260085099879,
+          370.0081162204393,
+          9.70661408864122
+        ],
+        "station_cross_m": [
+          75.72740568249083,
+          10.832270536364447
+        ],
+        "source_depth_m": 36.96585248589549,
+        "slope": 0.09658365184748345,
+        "source_triangle_vertex_ids": [
+          99493,
+          99763,
+          99494
+        ],
+        "source_triangle_height_span_m": 0.029999732971191406,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          9.699999809265137,
+          9.710000038146973,
+          9.720000267028809,
+          9.729999542236328,
+          9.75
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -364.8089511142515,
+          367.34282672252607,
+          9.740892237991716
+        ],
+        "station_cross_m": [
+          75.32147259242828,
+          6.700671565491888
+        ],
+        "source_depth_m": 36.79180548015621,
+        "slope": 0.18366642647645204,
+        "source_triangle_vertex_ids": [
+          95926,
+          95343,
+          95925
+        ],
+        "source_triangle_height_span_m": 0.039999961853027344,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          9.710000038146973,
+          9.729999542236328,
+          9.739999771118164,
+          9.75,
+          9.800000190734863
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        265
+      ],
+      "source_terrain": null
+    },
+    {
+      "pixel_xy": [
+        475,
+        265
+      ],
+      "source_terrain": null
+    },
+    {
+      "pixel_xy": [
+        530,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -359.033743571538,
+          320.46580203114837,
+          5.7761376403639195
+        ],
+        "station_cross_m": [
+          112.26996934038031,
+          -22.720699139219107
+        ],
+        "source_depth_m": 80.99768519603327,
+        "slope": 0.5466560889645662,
+        "source_triangle_vertex_ids": [
+          102965,
+          102966,
+          102368
+        ],
+        "source_triangle_height_span_m": 0.3299999237060547,
+        "source_ground_returns_within_.8m": 0,
+        "source_local_height_quantiles_m": null
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -368.29465693169664,
+          326.2120807617006,
+          6.894738839432726
+        ],
+        "station_cross_m": [
+          101.63478901329349,
+          -25.10338143526824
+        ],
+        "source_depth_m": 72.55269613672404,
+        "slope": 0.41172442635056655,
+        "source_triangle_vertex_ids": [
+          90755,
+          91093,
+          91455
+        ],
+        "source_triangle_height_span_m": 0.15999984741210938,
+        "source_ground_returns_within_.8m": 0,
+        "source_local_height_quantiles_m": null
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        265
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.0489812118608,
+          353.50169723893595,
+          9.749579531928841
+        ],
+        "station_cross_m": [
+          74.84776680172946,
+          -13.152059364689599
+        ],
+        "source_depth_m": 43.33257676449867,
+        "slope": 0.5247028332559753,
+        "source_triangle_vertex_ids": [
+          76816,
+          77163,
+          77164
+        ],
+        "source_triangle_height_span_m": 0.06000041961669922,
+        "source_ground_returns_within_.8m": 0,
+        "source_local_height_quantiles_m": null
+      }
+    },
+    {
+      "pixel_xy": [
+        35,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -360.58149383970186,
+          388.3258150699129,
+          10.265958842252964
+        ],
+        "station_cross_m": [
+          63.64613585422576,
+          24.640674548888857
+        ],
+        "source_depth_m": 28.47276711042816,
+        "slope": 0.09227934693403593,
+        "source_triangle_vertex_ids": [
+          100959,
+          100677,
+          100398
+        ],
+        "source_triangle_height_span_m": 0.029999732971191406,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          10.25,
+          10.260000228881836,
+          10.270000457763672,
+          10.270000457763672,
+          10.3100004196167
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -374.84783134116293,
+          390.9388747174116,
+          11.880517897726895
+        ],
+        "station_cross_m": [
+          51.63162215250371,
+          16.51614828958527
+        ],
+        "source_depth_m": 13.98542230871816,
+        "slope": 0.2861868193183937,
+        "source_triangle_vertex_ids": [
+          83279,
+          82323,
+          81997
+        ],
+        "source_triangle_height_span_m": 0.2200002670288086,
+        "source_ground_returns_within_.8m": 9,
+        "source_local_height_quantiles_m": [
+          11.75,
+          11.760000228881836,
+          11.760000228881836,
+          11.829999923706055,
+          12.050000190734863
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -375.8714824683863,
+          389.9488898381612,
+          11.881808588561505
+        ],
+        "station_cross_m": [
+          51.594074585911144,
+          15.09258871174772
+        ],
+        "source_depth_m": 13.434838935921244,
+        "slope": 0.502796240707166,
+        "source_triangle_vertex_ids": [
+          81362,
+          81050,
+          81997
+        ],
+        "source_triangle_height_span_m": 0.2200002670288086,
+        "source_ground_returns_within_.8m": 9,
+        "source_local_height_quantiles_m": [
+          11.65999984741211,
+          11.6899995803833,
+          11.760000228881836,
+          11.829999923706055,
+          12.050000190734863
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -376.8384779450051,
+          388.92628078068657,
+          11.874522970370528
+        ],
+        "station_cross_m": [
+          51.61981846552625,
+          13.68541182560557
+        ],
+        "source_depth_m": 13.08333977505757,
+        "slope": 0.39103771368341966,
+        "source_triangle_vertex_ids": [
+          79481,
+          79801,
+          80118
+        ],
+        "source_triangle_height_span_m": 0.19999980926513672,
+        "source_ground_returns_within_.8m": 12,
+        "source_local_height_quantiles_m": [
+          11.699999809265137,
+          11.72499966621399,
+          11.744999885559082,
+          11.802499771118164,
+          11.90999984741211
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -376.7468623908909,
+          387.0608986857843,
+          11.68430159551063
+        ],
+        "station_cross_m": [
+          52.99145437722625,
+          12.417871413834611
+        ],
+        "source_depth_m": 14.24226156616621,
+        "slope": 0.06725909970432187,
+        "source_triangle_vertex_ids": [
+          80427,
+          80116,
+          80743
+        ],
+        "source_triangle_height_span_m": 0.029999732971191406,
+        "source_ground_returns_within_.8m": 14,
+        "source_local_height_quantiles_m": [
+          11.640000343322754,
+          11.674999952316284,
+          11.694999694824219,
+          11.710000038146973,
+          11.739999771118164
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -378.0988895087648,
+          386.169264656831,
+          11.72647244642831
+        ],
+        "station_cross_m": [
+          52.650609504257616,
+          10.834579481932948
+        ],
+        "source_depth_m": 13.81082103999786,
+        "slope": 0.20831363780798118,
+        "source_triangle_vertex_ids": [
+          78498,
+          78169,
+          78840
+        ],
+        "source_triangle_height_span_m": 0.1400003433227539,
+        "source_ground_returns_within_.8m": 14,
+        "source_local_height_quantiles_m": [
+          11.670000076293945,
+          11.69249963760376,
+          11.71999979019165,
+          11.800000429153442,
+          11.960000038146973
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.3485969111549,
+          386.4939447908297,
+          11.972576238496396
+        ],
+        "station_cross_m": [
+          50.81718912579035,
+          9.491013219479427
+        ],
+        "source_depth_m": 12.03644249670647,
+        "slope": 0.010115715286003281,
+        "source_triangle_vertex_ids": [
+          75117,
+          75457,
+          75817
+        ],
+        "source_triangle_height_span_m": 0.005000114440917969,
+        "source_ground_returns_within_.8m": 17,
+        "source_local_height_quantiles_m": [
+          11.880000114440918,
+          11.90999984741211,
+          11.970000267028809,
+          11.979999542236328,
+          12.010000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -375.33672368174155,
+          376.26457064557945,
+          10.499451669026037
+        ],
+        "station_cross_m": [
+          61.55826709440558,
+          5.697833452667311
+        ],
+        "source_depth_m": 23.374510482256994,
+        "slope": 0.027627619251525907,
+        "source_triangle_vertex_ids": [
+          82631,
+          79788,
+          77187
+        ],
+        "source_triangle_height_span_m": 0.11999988555908203,
+        "source_ground_returns_within_.8m": 1,
+        "source_local_height_quantiles_m": [
+          10.510000228881836,
+          10.510000228881836,
+          10.510000228881836,
+          10.510000228881836,
+          10.510000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        475,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -377.2268783644698,
+          374.5785376846992,
+          10.515646155173837
+        ],
+        "station_cross_m": [
+          61.38953052335725,
+          3.1705978405003066
+        ],
+        "source_depth_m": 23.896322474960993,
+        "slope": 0.07414508968530213,
+        "source_triangle_vertex_ids": [
+          79469,
+          82631,
+          77187
+        ],
+        "source_triangle_height_span_m": 0.14999961853027344,
+        "source_ground_returns_within_.8m": 0,
+        "source_local_height_quantiles_m": null
+      }
+    },
+    {
+      "pixel_xy": [
+        530,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.02542251960875,
+          372.7227679884346,
+          10.506591427309287
+        ],
+        "station_cross_m": [
+          61.40505255541494,
+          0.5863375381934439
+        ],
+        "source_depth_m": 24.861377720796693,
+        "slope": 0.05442673971833936,
+        "source_triangle_vertex_ids": [
+          79469,
+          77186,
+          78487
+        ],
+        "source_triangle_height_span_m": 0.09000015258789062,
+        "source_ground_returns_within_.8m": 4,
+        "source_local_height_quantiles_m": [
+          10.449999809265137,
+          10.47249960899353,
+          10.494999885559082,
+          10.517500162124634,
+          10.539999961853027
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.93712146690905,
+          371.21905220754536,
+          10.542578103354954
+        ],
+        "station_cross_m": [
+          61.09326816266176,
+          -1.8258283987271362
+        ],
+        "source_depth_m": 25.675728472863483,
+        "slope": 0.3138665427087705,
+        "source_triangle_vertex_ids": [
+          74770,
+          75100,
+          74046
+        ],
+        "source_triangle_height_span_m": 0.13000011444091797,
+        "source_ground_returns_within_.8m": 10,
+        "source_local_height_quantiles_m": [
+          10.430000305175781,
+          10.444999694824219,
+          10.46500015258789,
+          10.512500286102295,
+          10.579999923706055
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        280
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.36753395617103,
+          369.5338332078058,
+          10.515014215894661
+        ],
+        "station_cross_m": [
+          61.25217103114065,
+          -4.030548980775812
+        ],
+        "source_depth_m": 26.966005714191308,
+        "slope": 0.13386809542280145,
+        "source_triangle_vertex_ids": [
+          73333,
+          71964,
+          73697
+        ],
+        "source_triangle_height_span_m": 0.12000083923339844,
+        "source_ground_returns_within_.8m": 7,
+        "source_local_height_quantiles_m": [
+          10.4399995803833,
+          10.449999809265137,
+          10.470000267028809,
+          10.474999904632568,
+          10.600000381469727
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        35,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -375.5013683674541,
+          392.3746825518274,
+          11.745759645042607
+        ],
+        "station_cross_m": [
+          50.15964004191351,
+          17.08353127153467
+        ],
+        "source_depth_m": 12.95058137556373,
+        "slope": 0.0204376095770503,
+        "source_triangle_vertex_ids": [
+          81668,
+          82325,
+          81365
+        ],
+        "source_triangle_height_span_m": 0.010000228881835938,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.710000038146973,
+          11.739999771118164,
+          11.739999771118164,
+          11.75,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -376.2187457041865,
+          391.4346825174524,
+          11.717561149439463
+        ],
+        "station_cross_m": [
+          50.30573914623686,
+          15.910123686934103
+        ],
+        "source_depth_m": 12.563104937849372,
+        "slope": 0.020550143027578974,
+        "source_triangle_vertex_ids": [
+          80750,
+          80749,
+          81051
+        ],
+        "source_triangle_height_span_m": 0.010000228881835938,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.6899995803833,
+          11.71750020980835,
+          11.729999542236328,
+          11.742499828338623,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -377.12802687561737,
+          390.54772680407,
+          11.718061598691332
+        ],
+        "station_cross_m": [
+          50.277694102137076,
+          14.64020394076044
+        ],
+        "source_depth_m": 12.079816196880127,
+        "slope": 0.1317089442637727,
+        "source_triangle_vertex_ids": [
+          79484,
+          79804,
+          79485
+        ],
+        "source_triangle_height_span_m": 0.025000572204589844,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.6899995803833,
+          11.699999809265137,
+          11.720000267028809,
+          11.720000267028809,
+          11.739999771118164
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.1918769494797,
+          390.3771129683598,
+          11.938502335069172
+        ],
+        "station_cross_m": [
+          48.92378608819298,
+          13.0731942732423
+        ],
+        "source_depth_m": 10.338490994143495,
+        "slope": 0.17135214558946307,
+        "source_triangle_vertex_ids": [
+          77211,
+          77212,
+          75461
+        ],
+        "source_triangle_height_span_m": 0.19999980926513672,
+        "source_ground_returns_within_.8m": 11,
+        "source_local_height_quantiles_m": [
+          11.760000228881836,
+          11.820000171661377,
+          11.90999984741211,
+          11.9399995803833,
+          12.0
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.6764902161598,
+          389.3472914150156,
+          11.87246127855816
+        ],
+        "station_cross_m": [
+          49.29895260597367,
+          11.99865598452898
+        ],
+        "source_depth_m": 10.538874085844789,
+        "slope": 0.20759115531263456,
+        "source_triangle_vertex_ids": [
+          76166,
+          76864,
+          75121
+        ],
+        "source_triangle_height_span_m": 0.17499923706054688,
+        "source_ground_returns_within_.8m": 11,
+        "source_local_height_quantiles_m": [
+          11.770000457763672,
+          11.789999961853027,
+          11.800000190734863,
+          11.894999980926514,
+          11.949999809265137
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.0730418620903,
+          388.1056696448653,
+          11.770939053194551
+        ],
+        "station_cross_m": [
+          49.88529907108298,
+          10.834578817475553
+        ],
+        "source_depth_m": 11.069701429199345,
+        "slope": 0.3301356581080973,
+        "source_triangle_vertex_ids": [
+          75458,
+          76165,
+          75818
+        ],
+        "source_triangle_height_span_m": 0.18000030517578125,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          11.65999984741211,
+          11.710000038146973,
+          11.75,
+          11.800000190734863,
+          11.979999542236328
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.32345421548894,
+          387.69796029679566,
+          11.868273035206709
+        ],
+        "station_cross_m": [
+          49.278129156458434,
+          9.667915772372066
+        ],
+        "source_depth_m": 10.519940533889255,
+        "slope": 0.4020526190637531,
+        "source_triangle_vertex_ids": [
+          74423,
+          74070,
+          73725
+        ],
+        "source_triangle_height_span_m": 0.1900005340576172,
+        "source_ground_returns_within_.8m": 18,
+        "source_local_height_quantiles_m": [
+          11.699999809265137,
+          11.792499780654907,
+          11.904999732971191,
+          11.957499980926514,
+          12.010000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -377.4188321084241,
+          379.5185381020082,
+          10.43927187347209
+        ],
+        "station_cross_m": [
+          57.79326533771174,
+          6.562842978656665
+        ],
+        "source_depth_m": 19.56162961368066,
+        "slope": 0.37504976460993456,
+        "source_triangle_vertex_ids": [
+          79471,
+          79147,
+          78488
+        ],
+        "source_triangle_height_span_m": 0.11499977111816406,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          10.25,
+          10.319999694824219,
+          10.420000076293945,
+          10.510000228881836,
+          10.609999656677246
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        475,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.016686624628,
+          378.16838519574543,
+          10.464963703850698
+        ],
+        "station_cross_m": [
+          57.598001890703856,
+          4.480074601830857
+        ],
+        "source_depth_m": 19.932970816332848,
+        "slope": 0.41439453987082836,
+        "source_triangle_vertex_ids": [
+          78160,
+          77189,
+          77188
+        ],
+        "source_triangle_height_span_m": 0.3299999237060547,
+        "source_ground_returns_within_.8m": 5,
+        "source_local_height_quantiles_m": [
+          10.319999694824219,
+          10.329999923706055,
+          10.350000381469727,
+          10.399999618530273,
+          10.420000076293945
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        530,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.75745287554764,
+          377.27862629183153,
+          10.562122990609193
+        ],
+        "station_cross_m": [
+          56.978323550585884,
+          2.6259071869991892
+        ],
+        "source_depth_m": 20.025709395060687,
+        "slope": 0.38740490196943606,
+        "source_triangle_vertex_ids": [
+          75103,
+          74407,
+          74406
+        ],
+        "source_triangle_height_span_m": 0.3000001907348633,
+        "source_ground_returns_within_.8m": 8,
+        "source_local_height_quantiles_m": [
+          10.300000190734863,
+          10.380000114440918,
+          10.429999828338623,
+          10.489999771118164,
+          10.579999923706055
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.0176742906399,
+          375.11742580750445,
+          10.451897815629117
+        ],
+        "station_cross_m": [
+          57.59203111732339,
+          0.20056008379069112
+        ],
+        "source_depth_m": 21.677293819077406,
+        "slope": 0.09366209449461392,
+        "source_triangle_vertex_ids": [
+          73703,
+          73338,
+          73001
+        ],
+        "source_triangle_height_span_m": 0.04500007629394531,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          10.359999656677246,
+          10.380000114440918,
+          10.430000305175781,
+          10.460000038146973,
+          10.5
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        295
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.2430848055691,
+          373.8168165374157,
+          10.440040932793835
+        ],
+        "station_cross_m": [
+          57.62796213330299,
+          -1.5860356638899162
+        ],
+        "source_depth_m": 22.63883748522554,
+        "slope": 0.10433886160155197,
+        "source_triangle_vertex_ids": [
+          71972,
+          71314,
+          71313
+        ],
+        "source_triangle_height_span_m": 0.029999732971191406,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          10.369999885559082,
+          10.399999618530273,
+          10.430000305175781,
+          10.4399995803833,
+          10.470000267028809
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        35,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -378.44100863309524,
+          393.16830355413833,
+          11.927331476891084
+        ],
+        "station_cross_m": [
+          47.505302092560996,
+          15.591616650212561
+        ],
+        "source_depth_m": 9.914150484245315,
+        "slope": 0.08125061783655299,
+        "source_triangle_vertex_ids": [
+          78506,
+          78176,
+          77528
+        ],
+        "source_triangle_height_span_m": 0.06000041961669922,
+        "source_ground_returns_within_.8m": 7,
+        "source_local_height_quantiles_m": [
+          11.829999923706055,
+          11.925000190734863,
+          11.9399995803833,
+          11.949999809265137,
+          11.960000038146973
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -378.9436046373786,
+          392.43645929811817,
+          11.893677244471446
+        ],
+        "station_cross_m": [
+          47.658972493938236,
+          14.71721161458441
+        ],
+        "source_depth_m": 9.669589114898493,
+        "slope": 0.1748013814194845,
+        "source_triangle_vertex_ids": [
+          77527,
+          77528,
+          76869
+        ],
+        "source_triangle_height_span_m": 0.07999992370605469,
+        "source_ground_returns_within_.8m": 19,
+        "source_local_height_quantiles_m": [
+          11.819999694824219,
+          11.845000267028809,
+          11.880000114440918,
+          11.934999942779541,
+          11.960000038146973
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.2979483909928,
+          391.59230439745596,
+          11.823788550944112
+        ],
+        "station_cross_m": [
+          47.997125404119515,
+          13.866441609604585
+        ],
+        "source_depth_m": 9.68801476895264,
+        "slope": 0.08343314287420801,
+        "source_triangle_vertex_ids": [
+          77526,
+          77213,
+          76866
+        ],
+        "source_triangle_height_span_m": 0.06499958038330078,
+        "source_ground_returns_within_.8m": 13,
+        "source_local_height_quantiles_m": [
+          11.770000457763672,
+          11.800000190734863,
+          11.84000015258789,
+          11.869999885559082,
+          12.0
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.09835705445334,
+          390.93349355752594,
+          11.84146166071215
+        ],
+        "station_cross_m": [
+          47.88704613005311,
+          12.835632071051034
+        ],
+        "source_depth_m": 9.307853883948694,
+        "slope": 0.28014318527032944,
+        "source_triangle_vertex_ids": [
+          76167,
+          75462,
+          75461
+        ],
+        "source_triangle_height_span_m": 0.11999988555908203,
+        "source_ground_returns_within_.8m": 17,
+        "source_local_height_quantiles_m": [
+          11.75,
+          11.779999732971191,
+          11.800000190734863,
+          11.8100004196167,
+          12.0
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.5432429828582,
+          390.02189843054714,
+          11.774568621243073
+        ],
+        "station_cross_m": [
+          48.207786028621555,
+          11.873314513126186
+        ],
+        "source_depth_m": 9.475190923698309,
+        "slope": 0.10706365098940782,
+        "source_triangle_vertex_ids": [
+          76864,
+          77211,
+          75121
+        ],
+        "source_triangle_height_span_m": 0.18999958038330078,
+        "source_ground_returns_within_.8m": 8,
+        "source_local_height_quantiles_m": [
+          11.75,
+          11.757500171661377,
+          11.775000095367432,
+          11.800000190734863,
+          11.84000015258789
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.1447290739965,
+          389.15674877899295,
+          11.735796430581473
+        ],
+        "station_cross_m": [
+          48.38420586299205,
+          10.834495241328717
+        ],
+        "source_depth_m": 9.598922291641307,
+        "slope": 0.028415389787195038,
+        "source_triangle_vertex_ids": [
+          73728,
+          74425,
+          75121
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 12,
+        "source_local_height_quantiles_m": [
+          11.670000076293945,
+          11.687499761581421,
+          11.734999656677246,
+          11.75,
+          11.84000015258789
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.7886755024904,
+          388.27379644435365,
+          11.70037349375759
+        ],
+        "station_cross_m": [
+          48.542779620555315,
+          9.753233852289366
+        ],
+        "source_depth_m": 9.821318832133862,
+        "slope": 0.192133195116422,
+        "source_triangle_vertex_ids": [
+          73361,
+          73726,
+          73727
+        ],
+        "source_triangle_height_span_m": 0.07999992370605469,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          11.640000343322754,
+          11.670000076293945,
+          11.699999809265137,
+          11.720000267028809,
+          11.829999923706055
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.35119951658766,
+          387.19111993796065,
+          11.62563352162441
+        ],
+        "station_cross_m": [
+          48.89933736707583,
+          8.586405562725012
+        ],
+        "source_depth_m": 10.372711315168006,
+        "slope": 0.16532655525878262,
+        "source_triangle_vertex_ids": [
+          72327,
+          72683,
+          72684
+        ],
+        "source_triangle_height_span_m": 0.07000064849853516,
+        "source_ground_returns_within_.8m": 26,
+        "source_local_height_quantiles_m": [
+          11.5,
+          11.600000381469727,
+          11.640000343322754,
+          11.667500019073486,
+          11.90999984741211
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        475,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.8930032806585,
+          385.88627725012935,
+          11.516787922813565
+        ],
+        "station_cross_m": [
+          49.42625888988489,
+          7.275482427087873
+        ],
+        "source_depth_m": 11.24265498570059,
+        "slope": 0.16200319918589748,
+        "source_triangle_vertex_ids": [
+          71670,
+          71991,
+          71992
+        ],
+        "source_triangle_height_span_m": 0.08500003814697266,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.3100004196167,
+          11.425000190734863,
+          11.515000343322754,
+          11.572499752044678,
+          11.619999885559082
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        530,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.9214747903516,
+          385.5253345334649,
+          11.607797686931193
+        ],
+        "station_cross_m": [
+          48.94478400427188,
+          6.297619847024841
+        ],
+        "source_depth_m": 11.140409891491004,
+        "slope": 0.12940355709347684,
+        "source_triangle_vertex_ids": [
+          71333,
+          70365,
+          71023
+        ],
+        "source_triangle_height_span_m": 0.05999946594238281,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.489999771118164,
+          11.5600004196167,
+          11.609999656677246,
+          11.630000114440918,
+          11.680000305175781
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.7352740162272,
+          384.74405741531376,
+          11.610090984592118
+        ],
+        "station_cross_m": [
+          48.91090209434387,
+          5.17000504951557
+        ],
+        "source_depth_m": 11.616075007594008,
+        "slope": 0.06481515691613106,
+        "source_triangle_vertex_ids": [
+          69693,
+          70045,
+          69364
+        ],
+        "source_triangle_height_span_m": 0.029999732971191406,
+        "source_ground_returns_within_.8m": 22,
+        "source_local_height_quantiles_m": [
+          11.5,
+          11.574999809265137,
+          11.614999771118164,
+          11.647499799728394,
+          11.699999809265137
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        310
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -385.457372556902,
+          384.3784202005423,
+          11.658205689331446
+        ],
+        "station_cross_m": [
+          48.65143383035448,
+          4.4033283932563485
+        ],
+        "source_depth_m": 11.786801885963913,
+        "slope": 0.09965402994518478,
+        "source_triangle_vertex_ids": [
+          68686,
+          68687,
+          68349
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 26,
+        "source_local_height_quantiles_m": [
+          11.569999694824219,
+          11.600000381469727,
+          11.625,
+          11.65749979019165,
+          11.6899995803833
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        35,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.20287702848987,
+          393.3684351737045,
+          11.826222396197133
+        ],
+        "station_cross_m": [
+          46.8212631977453,
+          15.200992908703322
+        ],
+        "source_depth_m": 9.15753855476576,
+        "slope": 0.26094535985834255,
+        "source_triangle_vertex_ids": [
+          76870,
+          77529,
+          77214
+        ],
+        "source_triangle_height_span_m": 0.11999988555908203,
+        "source_ground_returns_within_.8m": 16,
+        "source_local_height_quantiles_m": [
+          11.6899995803833,
+          11.737499713897705,
+          11.78499984741211,
+          11.84000015258789,
+          11.960000038146973
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.65753250939065,
+          392.69401759660406,
+          11.789107689455918
+        ],
+        "station_cross_m": [
+          46.968945316650135,
+          14.401155008644245
+        ],
+        "source_depth_m": 8.943900273458404,
+        "slope": 0.168912015610034,
+        "source_triangle_vertex_ids": [
+          76170,
+          76868,
+          76515
+        ],
+        "source_triangle_height_span_m": 0.07999992370605469,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          11.729999542236328,
+          11.789999961853027,
+          11.800000190734863,
+          11.819999694824219,
+          11.880000114440918
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.3232649981111,
+          392.08378908799375,
+          11.795958436764058
+        ],
+        "station_cross_m": [
+          46.92099148457138,
+          13.499335176722354
+        ],
+        "source_depth_m": 8.578351025547976,
+        "slope": 0.12996678089538471,
+        "source_triangle_vertex_ids": [
+          75823,
+          74800,
+          75465
+        ],
+        "source_triangle_height_span_m": 0.07000064849853516,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.720000267028809,
+          11.767500400543213,
+          11.789999961853027,
+          11.802500247955322,
+          11.84000015258789
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.8049638949569,
+          391.3670034675049,
+          11.756270683581215
+        ],
+        "station_cross_m": [
+          47.079035514261115,
+          12.650313658949386
+        ],
+        "source_depth_m": 8.513013727644525,
+        "slope": 0.11687312366953435,
+        "source_triangle_vertex_ids": [
+          74428,
+          75124,
+          74799
+        ],
+        "source_triangle_height_span_m": 0.06999969482421875,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.699999809265137,
+          11.755000114440918,
+          11.779999732971191,
+          11.800000190734863,
+          11.8100004196167
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.48429500264723,
+          390.75549329779403,
+          11.765075266565194
+        ],
+        "station_cross_m": [
+          47.0222711257017,
+          11.73805643331233
+        ],
+        "source_depth_m": 8.309328657647637,
+        "slope": 0.0397662191337978,
+        "source_triangle_vertex_ids": [
+          73730,
+          74075,
+          73367
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.710000038146973,
+          11.760000228881836,
+          11.779999732971191,
+          11.789999961853027,
+          11.800000190734863
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.0624311770925,
+          390.0568785144682,
+          11.743665051614826
+        ],
+        "station_cross_m": [
+          47.098744587659525,
+          10.834476961821437
+        ],
+        "source_depth_m": 8.33963197719015,
+        "slope": 0.035577144678383764,
+        "source_triangle_vertex_ids": [
+          73365,
+          73028,
+          72335
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.720000267028809,
+          11.747499942779541,
+          11.770000457763672,
+          11.779999732971191,
+          11.789999961853027
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.8185749251057,
+          389.5437675830976,
+          11.780640445964771
+        ],
+        "station_cross_m": [
+          46.91823979099594,
+          9.938678874118121
+        ],
+        "source_depth_m": 8.20473432617902,
+        "slope": 0.132336155128692,
+        "source_triangle_vertex_ids": [
+          71672,
+          72334,
+          71343
+        ],
+        "source_triangle_height_span_m": 0.09000015258789062,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.727499723434448,
+          11.75,
+          11.770000457763672,
+          11.819999694824219
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.36502218807055,
+          388.77161023849555,
+          11.742264277228413
+        ],
+        "station_cross_m": [
+          47.06883402411327,
+          9.004787577993966
+        ],
+        "source_depth_m": 8.510323137846516,
+        "slope": 0.08924120573581608,
+        "source_triangle_vertex_ids": [
+          71341,
+          71342,
+          71030
+        ],
+        "source_triangle_height_span_m": 0.04000091552734375,
+        "source_ground_returns_within_.8m": 20,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.727499723434448,
+          11.744999885559082,
+          11.762500286102295,
+          11.779999732971191
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        475,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.0143587126149,
+          388.1228958004209,
+          11.740266263073991
+        ],
+        "station_cross_m": [
+          47.059534979718364,
+          8.08697394111162
+        ],
+        "source_depth_m": 8.74573083806285,
+        "slope": 0.10757937753423523,
+        "source_triangle_vertex_ids": [
+          70694,
+          70368,
+          70053
+        ],
+        "source_triangle_height_span_m": 0.06000041961669922,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.65999984741211,
+          11.710000038146973,
+          11.729999542236328,
+          11.75,
+          11.779999732971191
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        530,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.68385664096365,
+          387.5212889079269,
+          11.749114000599604
+        ],
+        "station_cross_m": [
+          47.0028557278805,
+          7.188672326078745
+        ],
+        "source_depth_m": 9.016005098755077,
+        "slope": 0.028539442925477294,
+        "source_triangle_vertex_ids": [
+          69698,
+          70052,
+          69034
+        ],
+        "source_triangle_height_span_m": 0.010000228881835938,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.670000076293945,
+          11.710000038146973,
+          11.729999542236328,
+          11.739999771118164,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -385.33287886832204,
+          386.87599789752943,
+          11.74762129862247
+        ],
+        "station_cross_m": [
+          46.99138380857107,
+          6.273522756460558
+        ],
+        "source_depth_m": 9.414053433011377,
+        "slope": 0.0825357173924647,
+        "source_triangle_vertex_ids": [
+          68691,
+          68690,
+          69367
+        ],
+        "source_triangle_height_span_m": 0.039999961853027344,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.65999984741211,
+          11.710000038146973,
+          11.729999542236328,
+          11.742499828338623,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        325
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -385.8509164821909,
+          386.28258341935026,
+          11.733720780743015
+        ],
+        "station_cross_m": [
+          47.03709516957991,
+          5.487129608111527
+        ],
+        "source_depth_m": 9.859371649869264,
+        "slope": 0.0762749093490956,
+        "source_triangle_vertex_ids": [
+          67687,
+          68026,
+          68352
+        ],
+        "source_triangle_height_span_m": 0.04500007629394531,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.699999809265137,
+          11.729999542236328,
+          11.739999771118164,
+          11.760000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        35,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -379.7776033471622,
+          393.51843291765795,
+          11.723943463148103
+        ],
+        "station_cross_m": [
+          46.305931001853324,
+          14.905624676757272
+        ],
+        "source_depth_m": 8.597127380363037,
+        "slope": 0.3807447784637326,
+        "source_triangle_vertex_ids": [
+          76172,
+          76516,
+          76517
+        ],
+        "source_triangle_height_span_m": 0.07000064849853516,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.6899995803833,
+          11.720000267028809,
+          11.729999542236328,
+          11.779999732971191,
+          11.880000114440918
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.4218462813365,
+          392.97178562596883,
+          11.739508724761592
+        ],
+        "station_cross_m": [
+          46.22879586336385,
+          14.064243437273777
+        ],
+        "source_depth_m": 8.160121045160361,
+        "slope": 0.1705965497417676,
+        "source_triangle_vertex_ids": [
+          75825,
+          75826,
+          75127
+        ],
+        "source_triangle_height_span_m": 0.07999992370605469,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.710000038146973,
+          11.729999542236328,
+          11.765000104904175,
+          11.8100004196167
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.99667824383215,
+          392.4055484686402,
+          11.738983343401955
+        ],
+        "station_cross_m": [
+          46.21493091744411,
+          13.25748196898165
+        ],
+        "source_depth_m": 7.863317680755164,
+        "slope": 0.3889214581737395,
+        "source_triangle_vertex_ids": [
+          74429,
+          75125,
+          74078
+        ],
+        "source_triangle_height_span_m": 0.11999988555908203,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          11.640000343322754,
+          11.720000267028809,
+          11.729999542236328,
+          11.729999542236328,
+          11.789999961853027
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.4980880735202,
+          391.79312854566047,
+          11.71676167640587
+        ],
+        "station_cross_m": [
+          46.285821375101946,
+          12.469164442610879
+        ],
+        "source_depth_m": 7.729964346312707,
+        "slope": 0.3767472372522653,
+        "source_triangle_vertex_ids": [
+          74077,
+          73733,
+          74076
+        ],
+        "source_triangle_height_span_m": 0.05000019073486328,
+        "source_ground_returns_within_.8m": 20,
+        "source_local_height_quantiles_m": [
+          11.640000343322754,
+          11.710000038146973,
+          11.724999904632568,
+          11.752500057220459,
+          11.800000190734863
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.06705268985246,
+          391.20921444236257,
+          11.71193394620848
+        ],
+        "station_cross_m": [
+          46.28852338191554,
+          11.653892025668242
+        ],
+        "source_depth_m": 7.603498351588996,
+        "slope": 0.03708843674840148,
+        "source_triangle_vertex_ids": [
+          73030,
+          73029,
+          73368
+        ],
+        "source_triangle_height_span_m": 0.01999950408935547,
+        "source_ground_returns_within_.8m": 20,
+        "source_local_height_quantiles_m": [
+          11.6899995803833,
+          11.710000038146973,
+          11.720000267028809,
+          11.770000457763672,
+          11.789999961853027
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.6262739364147,
+          390.6098342608162,
+          11.702512253019886
+        ],
+        "station_cross_m": [
+          46.30901127259929,
+          10.834401177047916
+        ],
+        "source_depth_m": 7.581664381597292,
+        "slope": 0.18984040838807426,
+        "source_triangle_vertex_ids": [
+          72690,
+          72337,
+          72001
+        ],
+        "source_triangle_height_span_m": 0.039999961853027344,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.710000038146973,
+          11.720000267028809,
+          11.760000228881836,
+          11.789999961853027
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.24944786858634,
+          390.07611528536825,
+          11.716659616658054
+        ],
+        "station_cross_m": [
+          46.23786423139366,
+          10.017002991939084
+        ],
+        "source_depth_m": 7.553862076456438,
+        "slope": 0.0849629608726808,
+        "source_triangle_vertex_ids": [
+          72000,
+          71673,
+          71343
+        ],
+        "source_triangle_height_span_m": 0.05000019073486328,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.694999694824219,
+          11.710000038146973,
+          11.744999885559082,
+          11.819999694824219
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.7953829286312,
+          389.44501867547586,
+          11.699021984572388
+        ],
+        "station_cross_m": [
+          46.29004650772157,
+          9.18417345905669
+        ],
+        "source_depth_m": 7.742616963400702,
+        "slope": 0.15869818938669422,
+        "source_triangle_vertex_ids": [
+          71342,
+          70697,
+          71030
+        ],
+        "source_triangle_height_span_m": 0.0800008773803711,
+        "source_ground_returns_within_.8m": 26,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.680000305175781,
+          11.699999809265137,
+          11.710000038146973,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        475,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.3797756048568,
+          388.8574650394765,
+          11.696302709831706
+        ],
+        "station_cross_m": [
+          46.284283019203215,
+          8.355499302706782
+        ],
+        "source_depth_m": 7.956119573388392,
+        "slope": 0.08109414419954925,
+        "source_triangle_vertex_ids": [
+          69701,
+          70370,
+          70055
+        ],
+        "source_triangle_height_span_m": 0.049999237060546875,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.680000305175781,
+          11.694999694824219,
+          11.732499599456787,
+          11.779999732971191
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        530,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.959334272552,
+          388.25140294351456,
+          11.689314368582371
+        ],
+        "station_cross_m": [
+          46.29493105161012,
+          7.516996987344278
+        ],
+        "source_depth_m": 8.267206286992602,
+        "slope": 0.14685515452072842,
+        "source_triangle_vertex_ids": [
+          69036,
+          69369,
+          69370
+        ],
+        "source_triangle_height_span_m": 0.05500030517578125,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.677500247955322,
+          11.6899995803833,
+          11.722500085830688,
+          11.760000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -385.5559764117236,
+          387.6855130566382,
+          11.692778299093455
+        ],
+        "station_cross_m": [
+          46.26525267030192,
+          6.695210883794726
+        ],
+        "source_depth_m": 8.604139408231593,
+        "slope": 0.0981095124382812,
+        "source_triangle_vertex_ids": [
+          68692,
+          68354,
+          69034
+        ],
+        "source_triangle_height_span_m": 0.06000041961669922,
+        "source_ground_returns_within_.8m": 26,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.670000076293945,
+          11.684999942779541,
+          11.71750020980835,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        340
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -386.0327707591128,
+          387.1784412159785,
+          11.685472964386165
+        ],
+        "station_cross_m": [
+          46.27994621808038,
+          5.999338193609262
+        ],
+        "source_depth_m": 8.973410783470635,
+        "slope": 0.16567068617284003,
+        "source_triangle_vertex_ids": [
+          68027,
+          68028,
+          67351
+        ],
+        "source_triangle_height_span_m": 0.039999961853027344,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.630000114440918,
+          11.670000076293945,
+          11.680000305175781,
+          11.720000267028809,
+          11.760000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        35,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -380.7348409847852,
+          393.77569559161554,
+          11.751980792047647
+        ],
+        "station_cross_m": [
+          45.44241227784682,
+          14.418979640222389
+        ],
+        "source_depth_m": 7.625814489059472,
+        "slope": 0.06647647099401222,
+        "source_triangle_vertex_ids": [
+          75468,
+          74802,
+          74432
+        ],
+        "source_triangle_height_span_m": 0.04000091552734375,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          11.699999809265137,
+          11.729999542236328,
+          11.729999542236328,
+          11.75,
+          11.779999732971191
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        90,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.1846416876014,
+          393.250457928484,
+          11.734678506843052
+        ],
+        "station_cross_m": [
+          45.4890971533261,
+          13.729040659277475
+        ],
+        "source_depth_m": 7.372719243858855,
+        "slope": 0.09430223060746301,
+        "source_triangle_vertex_ids": [
+          74432,
+          74080,
+          74431
+        ],
+        "source_triangle_height_span_m": 0.06000041961669922,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.724999904632568,
+          11.729999542236328,
+          11.755000114440918,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        145,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -381.70424951420335,
+          392.745144650848,
+          11.735486099866293
+        ],
+        "station_cross_m": [
+          45.47199477656336,
+          13.004443315416523
+        ],
+        "source_depth_m": 7.10386594776203,
+        "slope": 0.03449285100672533,
+        "source_triangle_vertex_ids": [
+          73371,
+          74079,
+          73372
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.640000343322754,
+          11.71500015258789,
+          11.729999542236328,
+          11.739999771118164,
+          11.770000457763672
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        200,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.25627689114816,
+          392.26073526516495,
+          11.7470926164317
+        ],
+        "station_cross_m": [
+          45.41711019429182,
+          12.272067482620788
+        ],
+        "source_depth_m": 6.8609253881282735,
+        "slope": 0.08014178542383774,
+        "source_triangle_vertex_ids": [
+          73371,
+          72691,
+          73370
+        ],
+        "source_triangle_height_span_m": 0.024999618530273438,
+        "source_ground_returns_within_.8m": 23,
+        "source_local_height_quantiles_m": [
+          11.699999809265137,
+          11.724999904632568,
+          11.729999542236328,
+          11.75,
+          11.779999732971191
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        255,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -382.75013023707095,
+          391.7421247203495,
+          11.739999771118164
+        ],
+        "station_cross_m": [
+          45.427705307308315,
+          11.556011780839803
+        ],
+        "source_depth_m": 6.759637368229043,
+        "slope": 0.0,
+        "source_triangle_vertex_ids": [
+          71676,
+          72339,
+          72340
+        ],
+        "source_triangle_height_span_m": 0.0,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.699999809265137,
+          11.720000267028809,
+          11.734999656677246,
+          11.75,
+          11.779999732971191
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        310,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.17886935590496,
+          391.1518442929022,
+          11.70513203496497
+        ],
+        "station_cross_m": [
+          45.53497214417749,
+          10.834387196478886
+        ],
+        "source_depth_m": 6.833998621200285,
+        "slope": 0.05060158704124456,
+        "source_triangle_vertex_ids": [
+          71674,
+          72002,
+          71675
+        ],
+        "source_triangle_height_span_m": 0.029999732971191406,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.6899995803833,
+          11.710000038146973,
+          11.729999542236328,
+          11.739999771118164,
+          11.75
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        365,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -383.741521099277,
+          390.68324160792946,
+          11.722113547589473
+        ],
+        "station_cross_m": [
+          45.461434215062674,
+          10.105856048438703
+        ],
+        "source_depth_m": 6.79805006080501,
+        "slope": 0.10446068377380148,
+        "source_triangle_vertex_ids": [
+          70699,
+          71034,
+          71035
+        ],
+        "source_triangle_height_span_m": 0.01999950408935547,
+        "source_ground_returns_within_.8m": 27,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.699999809265137,
+          11.720000267028809,
+          11.729999542236328,
+          11.760000228881836
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        420,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.2074525413974,
+          390.0888283710505,
+          11.693871106338289
+        ],
+        "station_cross_m": [
+          45.545043490851846,
+          9.355237174485143
+        ],
+        "source_depth_m": 7.00526996405157,
+        "slope": 0.08903660047285741,
+        "source_triangle_vertex_ids": [
+          70372,
+          69704,
+          70056
+        ],
+        "source_triangle_height_span_m": 0.04500007629394531,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.680000305175781,
+          11.680000305175781,
+          11.710000038146973,
+          11.720000267028809,
+          11.729999542236328
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        475,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -384.7561711905029,
+          389.61139873880586,
+          11.706243705093968
+        ],
+        "station_cross_m": [
+          45.48763344117184,
+          8.63016111239428
+        ],
+        "source_depth_m": 7.137876824144888,
+        "slope": 0.05185455805762803,
+        "source_triangle_vertex_ids": [
+          69037,
+          69703,
+          69373
+        ],
+        "source_triangle_height_span_m": 0.020000457763671875,
+        "source_ground_returns_within_.8m": 24,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.680000305175781,
+          11.710000038146973,
+          11.722500085830688,
+          11.75
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        530,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -385.2677977605756,
+          389.06298022374915,
+          11.696611111447526
+        ],
+        "station_cross_m": [
+          45.50641326723695,
+          7.88037985563048
+        ],
+        "source_depth_m": 7.423089889545028,
+        "slope": 0.07193581538179744,
+        "source_triangle_vertex_ids": [
+          68693,
+          69037,
+          68357
+        ],
+        "source_triangle_height_span_m": 0.030000686645507812,
+        "source_ground_returns_within_.8m": 25,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.680000305175781,
+          11.699999809265137,
+          11.720000267028809,
+          11.729999542236328
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        585,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -385.79258267333915,
+          388.5364146059429,
+          11.694102107394965
+        ],
+        "station_cross_m": [
+          45.50049690156451,
+          7.136985242294379
+        ],
+        "source_depth_m": 7.744853232279638,
+        "slope": 0.07352534902632671,
+        "source_triangle_vertex_ids": [
+          68355,
+          67692,
+          67691
+        ],
+        "source_triangle_height_span_m": 0.030000686645507812,
+        "source_ground_returns_within_.8m": 22,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.680000305175781,
+          11.6899995803833,
+          11.720000267028809,
+          11.75
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        630,
+        355
+      ],
+      "source_terrain": {
+        "xyz_m": [
+          -386.23605418609634,
+          388.1653570692228,
+          11.707135301014286
+        ],
+        "station_cross_m": [
+          45.443735721570825,
+          6.561547281581262
+        ],
+        "source_depth_m": 7.986499392154173,
+        "slope": 0.12629595352288042,
+        "source_triangle_vertex_ids": [
+          67690,
+          66999,
+          66998
+        ],
+        "source_triangle_height_span_m": 0.039999961853027344,
+        "source_ground_returns_within_.8m": 21,
+        "source_local_height_quantiles_m": [
+          11.649999618530273,
+          11.680000305175781,
+          11.6899995803833,
+          11.710000038146973,
+          11.75
+        ]
+      }
+    }
+  ],
+  "limits": "Measured ground source geometry only; nearest source triangle does not guarantee visible surface due other render meshes. Slopes alone not errors. Diagnostic, no changes."
+}

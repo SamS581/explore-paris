@@ -1,0 +1,37 @@
+{
+  "footprint_m2": 100.19218374648064,
+  "original_terrain_area_removed_m2": 99.50849364082387,
+  "original_affected_area_m2": 111.0225269193761,
+  "area_fragments_preserved_m2": 11.514033278552233,
+  "area_conservation_abs_m2": 0.0,
+  "removed_faces": 1636,
+  "new_clipped_original_faces": 466,
+  "unchanged_source_faces": 301807,
+  "footprint_basin_overlap_m2": 0,
+  "mapped_connector_overlap_m": 0.0,
+  "landing_fits": [
+    {
+      "edge_index": 0,
+      "train": 88,
+      "held": 33,
+      "held_median_m": 0.014519127248179942,
+      "held_p90_m": 0.030492198152779437,
+      "landing_minus_tread_edge_m": [
+        0.054155608162387736,
+        0.05142268304650344
+      ]
+    },
+    {
+      "edge_index": -1,
+      "train": 93,
+      "held": 32,
+      "held_median_m": 0.012716761023901846,
+      "held_p90_m": 0.0460228507136959,
+      "landing_minus_tread_edge_m": [
+        -0.10963110093133821,
+        -0.12880467902376758
+      ]
+    }
+  ],
+  "limits": "No original surface removed outside exact mapped stair footprint. Landing transition source-fit faces only; neighboring grade unknown. Connector overlap does not certify physically traversable route."
+}
