@@ -1,0 +1,712 @@
+{
+  "source": "IGN CP8 class5 sample crop, City of Paris ODbL tree inventory and OSM tree point mutual match; IGN open aerial context check; original measured CP5 trees excluded.",
+  "qualified_count": 5,
+  "rejected_count": 18,
+  "qualified": [
+    {
+      "municipal_id": 108257,
+      "municipal_xy_m": [
+        -278.6069308304506,
+        380.2987150954116
+      ],
+      "osm_id": "node/3098031346",
+      "osm_xy_m": [
+        -278.36,
+        380.63
+      ],
+      "position_agreement_m": 0.41318824164680124,
+      "source_genus": "Prunus",
+      "source_species": null,
+      "source_height_m": 5,
+      "source_circumference_cm": 74,
+      "source_ground_z_m": 9.609999656677246,
+      "ground_nearest_m": 0.09561368017261823,
+      "unambiguous_class5_points": 137,
+      "train_points": 101,
+      "spatial_held_points": 36,
+      "canopy_05_95_bounds_m": [
+        [
+          -280.3804626464844,
+          378.5711975097656,
+          12.670000076293945
+        ],
+        [
+          -276.63226318359375,
+          381.2234802246094,
+          14.6899995803833
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 5.170000076293945,
+      "held_points_within_.65m_envelope_fraction": 1.0,
+      "held_envelope_distance_p90_m": 0.3919205665588379,
+      "coarse_aerial_green_fraction_diagnostic": 0.7272727272727273
+    },
+    {
+      "municipal_id": 108936,
+      "municipal_xy_m": [
+        -385.9425245464942,
+        279.94628193550005
+      ],
+      "osm_id": "node/3098030908",
+      "osm_xy_m": [
+        -385.89,
+        280.19
+      ],
+      "position_agreement_m": 0.24931370389134877,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 13,
+      "source_circumference_cm": 168,
+      "source_ground_z_m": 10.324999809265137,
+      "ground_nearest_m": 0.09267212225391064,
+      "unambiguous_class5_points": 1337,
+      "train_points": 1003,
+      "spatial_held_points": 334,
+      "canopy_05_95_bounds_m": [
+        [
+          -390.14198913574216,
+          276.49571228027344,
+          16.01100025177002
+        ],
+        [
+          -381.15960388183595,
+          284.2619384765625,
+          23.205999183654786
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 13.413799934387207,
+      "held_points_within_.65m_envelope_fraction": 0.8982035928143712,
+      "held_envelope_distance_p90_m": 0.6430011749267546,
+      "coarse_aerial_green_fraction_diagnostic": 0.29357798165137616
+    },
+    {
+      "municipal_id": 108937,
+      "municipal_xy_m": [
+        -395.31151426601855,
+        288.5181941687295
+      ],
+      "osm_id": "node/3098030921",
+      "osm_xy_m": [
+        -395.14,
+        288.89
+      ],
+      "position_agreement_m": 0.40945905731173843,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 12,
+      "source_circumference_cm": 146,
+      "source_ground_z_m": 11.210000038146973,
+      "ground_nearest_m": 0.12677891965764437,
+      "unambiguous_class5_points": 1612,
+      "train_points": 1223,
+      "spatial_held_points": 389,
+      "canopy_05_95_bounds_m": [
+        [
+          -398.37681579589844,
+          284.31805114746095,
+          17.040000915527344
+        ],
+        [
+          -391.1440490722656,
+          292.2506866455078,
+          23.00900020599365
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 12.03559986114502,
+      "held_points_within_.65m_envelope_fraction": 0.9125964010282777,
+      "held_envelope_distance_p90_m": 0.562059402465843,
+      "coarse_aerial_green_fraction_diagnostic": 0.8695652173913043
+    },
+    {
+      "municipal_id": 108956,
+      "municipal_xy_m": [
+        -291.36776305386354,
+        377.86374617910127
+      ],
+      "osm_id": "node/3098031340",
+      "osm_xy_m": [
+        -291.62,
+        378.08
+      ],
+      "position_agreement_m": 0.33224869006444907,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 7,
+      "source_circumference_cm": 70,
+      "source_ground_z_m": 10.319999694824219,
+      "ground_nearest_m": 0.15105252932719432,
+      "unambiguous_class5_points": 313,
+      "train_points": 235,
+      "spatial_held_points": 78,
+      "canopy_05_95_bounds_m": [
+        [
+          -293.9497497558594,
+          375.3779602050781,
+          13.730999851226807
+        ],
+        [
+          -289.4371398925781,
+          379.98460693359374,
+          16.041999816894528
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 5.986000976562501,
+      "held_points_within_.65m_envelope_fraction": 0.9871794871794872,
+      "held_envelope_distance_p90_m": 0.17850941658018907,
+      "coarse_aerial_green_fraction_diagnostic": 1.0
+    },
+    {
+      "municipal_id": 2030964,
+      "municipal_xy_m": [
+        -379.9629021865318,
+        274.1172516620492
+      ],
+      "osm_id": "node/11244138983",
+      "osm_xy_m": [
+        -379.84,
+        274.39
+      ],
+      "position_agreement_m": 0.29915982903658633,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 7,
+      "source_circumference_cm": 73,
+      "source_ground_z_m": 9.579999923706055,
+      "ground_nearest_m": 0.020274311599954215,
+      "unambiguous_class5_points": 315,
+      "train_points": 239,
+      "spatial_held_points": 76,
+      "canopy_05_95_bounds_m": [
+        [
+          -381.8125396728516,
+          271.80039978027344,
+          13.97399959564209
+        ],
+        [
+          -377.31666870117186,
+          276.66778564453125,
+          16.829999923706055
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 8.1136003112793,
+      "held_points_within_.65m_envelope_fraction": 0.9078947368421053,
+      "held_envelope_distance_p90_m": 0.5189849853515653,
+      "coarse_aerial_green_fraction_diagnostic": 1.0
+    }
+  ],
+  "rejected": [
+    {
+      "municipal_id": 108554,
+      "municipal_xy_m": [
+        -398.4363982273269,
+        274.99611200183455
+      ],
+      "osm_id": "node/3098030906",
+      "osm_xy_m": [
+        -400.79,
+        278.97
+      ],
+      "position_agreement_m": 4.618574144288879,
+      "source_genus": "Aesculus",
+      "source_species": "hippocastanum",
+      "source_height_m": 20,
+      "source_circumference_cm": 294,
+      "source_ground_z_m": 10.675000190734863,
+      "ground_nearest_m": 0.2091085296954066,
+      "unambiguous_class5_points": 1050,
+      "train_points": 810,
+      "spatial_held_points": 240,
+      "canopy_05_95_bounds_m": [
+        [
+          -399.31514739990234,
+          270.96824340820314,
+          18.950000762939453
+        ],
+        [
+          -392.8706649780273,
+          278.84249114990234,
+          27.780000686645508
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 17.394999504089355,
+      "held_points_within_.65m_envelope_fraction": 0.9291666666666667,
+      "held_envelope_distance_p90_m": 0.3319433212280272,
+      "coarse_aerial_green_fraction_diagnostic": 0.03669724770642202,
+      "reasons": [
+        "ambiguous position match",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 108935,
+      "municipal_xy_m": [
+        -373.4570349294781,
+        268.2709475071835
+      ],
+      "osm_id": "node/3098030886",
+      "osm_xy_m": [
+        -373.47,
+        268.29
+      ],
+      "position_agreement_m": 0.02304540162727156,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 14,
+      "source_circumference_cm": 175,
+      "source_ground_z_m": 9.15500020980835,
+      "ground_nearest_m": 0.2457834967120701,
+      "unambiguous_class5_points": 1538,
+      "train_points": 1144,
+      "spatial_held_points": 394,
+      "canopy_05_95_bounds_m": [
+        [
+          -376.77723083496096,
+          265.8880615234375,
+          15.050000190734863
+        ],
+        [
+          -368.19595489501955,
+          272.31326446533205,
+          22.656999778747558
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 13.814999103546143,
+      "held_points_within_.65m_envelope_fraction": 0.9390862944162437,
+      "held_envelope_distance_p90_m": 0.4504884338378813,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 108957,
+      "municipal_xy_m": [
+        -285.0909634789402,
+        371.577226530835
+      ],
+      "osm_id": "node/11244139229",
+      "osm_xy_m": [
+        -284.95,
+        371.76
+      ],
+      "position_agreement_m": 0.2308177710349256,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 7,
+      "source_circumference_cm": 73,
+      "source_ground_z_m": 9.585000038146973,
+      "ground_nearest_m": 0.1957269808523062,
+      "unambiguous_class5_points": 281,
+      "train_points": 209,
+      "spatial_held_points": 72,
+      "canopy_05_95_bounds_m": [
+        [
+          -287.5004821777344,
+          369.0911437988281,
+          13.255999755859374
+        ],
+        [
+          -283.34458618164064,
+          373.2838439941406,
+          16.68000030517578
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 7.578200492858887,
+      "held_points_within_.65m_envelope_fraction": 0.9722222222222222,
+      "held_envelope_distance_p90_m": 0.3740606689452818,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 108958,
+      "municipal_xy_m": [
+        -277.9512213636708,
+        364.53634167144025
+      ],
+      "osm_id": "node/3098031220",
+      "osm_xy_m": [
+        -278.0,
+        364.68
+      ],
+      "position_agreement_m": 0.15171377896129593,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 5,
+      "source_circumference_cm": 30,
+      "source_ground_z_m": 8.850000381469727,
+      "ground_nearest_m": 0.07731743641059013,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2030967,
+      "municipal_xy_m": [
+        -391.5892660140378,
+        269.1298972034293
+      ],
+      "osm_id": "node/3098030876",
+      "osm_xy_m": [
+        -395.73,
+        261.69
+      ],
+      "position_agreement_m": 8.51456095991439,
+      "source_genus": "Prunus",
+      "source_species": null,
+      "source_height_m": 4,
+      "source_circumference_cm": 38,
+      "source_ground_z_m": 9.925000190734863,
+      "ground_nearest_m": 0.03259622399062446,
+      "unambiguous_class5_points": 19,
+      "coarse_aerial_green_fraction_diagnostic": 0.18181818181818182,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns"
+      ]
+    },
+    {
+      "municipal_id": 2048911,
+      "municipal_xy_m": [
+        -366.1985010595786,
+        295.4881822955532
+      ],
+      "osm_id": "node/3098030908",
+      "osm_xy_m": [
+        -385.89,
+        280.19
+      ],
+      "position_agreement_m": 24.93570757104348,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 7.775000095367432,
+      "ground_nearest_m": 0.17199694716258468,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048914,
+      "municipal_xy_m": [
+        -382.3181616368712,
+        311.3194265546946
+      ],
+      "osm_id": "node/3098031131",
+      "osm_xy_m": [
+        -400.9,
+        294.83
+      ],
+      "position_agreement_m": 24.843226542784492,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 9.065000057220459,
+      "ground_nearest_m": 0.11057020755209673,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048917,
+      "municipal_xy_m": [
+        -302.57084320279694,
+        367.92666881228814
+      ],
+      "osm_id": "node/3098031340",
+      "osm_xy_m": [
+        -291.62,
+        378.08
+      ],
+      "position_agreement_m": 14.933556209409925,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 9.1899995803833,
+      "ground_nearest_m": 0.14184729243220895,
+      "unambiguous_class5_points": 13,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048941,
+      "municipal_xy_m": [
+        -310.556340740803,
+        375.91805953586487
+      ],
+      "osm_id": "node/3098031349",
+      "osm_xy_m": [
+        -299.81,
+        386.17
+      ],
+      "position_agreement_m": 14.852142020517254,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 9.805000305175781,
+      "ground_nearest_m": 0.07488014294600116,
+      "unambiguous_class5_points": 15,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048942,
+      "municipal_xy_m": [
+        -355.95263417171907,
+        285.2778744287337
+      ],
+      "osm_id": "node/3098030886",
+      "osm_xy_m": [
+        -373.47,
+        268.29
+      ],
+      "position_agreement_m": 24.401761886557473,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 6.980000019073486,
+      "ground_nearest_m": 0.07283013590505938,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048946,
+      "municipal_xy_m": [
+        -338.939357756699,
+        269.60361258964986
+      ],
+      "osm_id": "node/11244138981",
+      "osm_xy_m": [
+        -358.76,
+        253.82
+      ],
+      "position_agreement_m": 25.33732987741766,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 5.644999980926514,
+      "ground_nearest_m": 0.38022228178615575,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048948,
+      "municipal_xy_m": [
+        -348.11890567128165,
+        277.5842190523639
+      ],
+      "osm_id": "node/3098030870",
+      "osm_xy_m": [
+        -364.67,
+        259.86
+      ],
+      "position_agreement_m": 24.250498231877874,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 6.4049999713897705,
+      "ground_nearest_m": 0.21808021572950284,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048955,
+      "municipal_xy_m": [
+        -389.4032081354582,
+        318.72173079530546
+      ],
+      "osm_id": "node/3098031143",
+      "osm_xy_m": [
+        -407.31,
+        300.84
+      ],
+      "position_agreement_m": 25.306313265977654,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 9.550000190734863,
+      "ground_nearest_m": 0.12892873502739077,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048960,
+      "municipal_xy_m": [
+        -292.32496035142486,
+        357.7162544388138
+      ],
+      "osm_id": "node/11244139229",
+      "osm_xy_m": [
+        -284.95,
+        371.76
+      ],
+      "position_agreement_m": 15.862434541154961,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 8.4399995803833,
+      "ground_nearest_m": 0.04946765762274597,
+      "unambiguous_class5_points": 3,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048980,
+      "municipal_xy_m": [
+        -275.3106432260504,
+        342.04182397281903
+      ],
+      "osm_id": "node/3098031197",
+      "osm_xy_m": [
+        -263.56,
+        351.08
+      ],
+      "position_agreement_m": 14.824514903504678,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 7.169999837875366,
+      "ground_nearest_m": 0.17308471738582185,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048983,
+      "municipal_xy_m": [
+        -398.28889210792306,
+        327.1519655616082
+      ],
+      "osm_id": "node/3098031155",
+      "osm_xy_m": [
+        -415.67,
+        309.12
+      ],
+      "position_agreement_m": 25.04505327546828,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 10.180000305175781,
+      "ground_nearest_m": 0.05096012357870675,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2048992,
+      "municipal_xy_m": [
+        -284.4912183930173,
+        350.0225175624002
+      ],
+      "osm_id": "node/3098031220",
+      "osm_xy_m": [
+        -278.0,
+        364.68
+      ],
+      "position_agreement_m": 16.03052424702301,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 7.825000047683716,
+      "ground_nearest_m": 0.11048714620411106,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    },
+    {
+      "municipal_id": 2049009,
+      "municipal_xy_m": [
+        -374.1849866383355,
+        303.4794810311173
+      ],
+      "osm_id": "node/3098030921",
+      "osm_xy_m": [
+        -395.14,
+        288.89
+      ],
+      "position_agreement_m": 25.533615915981613,
+      "source_genus": "Prunus",
+      "source_species": "x yedoensis",
+      "source_height_m": 3,
+      "source_circumference_cm": 25,
+      "source_ground_z_m": 8.414999961853027,
+      "ground_nearest_m": 0.20346588262182028,
+      "unambiguous_class5_points": 0,
+      "coarse_aerial_green_fraction_diagnostic": 0.0,
+      "reasons": [
+        "ambiguous position match",
+        "too few associated high-veg returns",
+        "coarse aerial context ambiguous/low vegetation corroboration"
+      ]
+    }
+  ],
+  "limits": "Source high-vegetation classification and spatial association provisional; held points are same flight spatial blocks, not independent exact individual crown surface. No unassigned points, no tree source claims from ambiguous temporary event. No actual rendering yet."
+}
