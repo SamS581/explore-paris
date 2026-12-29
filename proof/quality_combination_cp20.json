@@ -1,0 +1,11 @@
+{
+  "accepted_components": {
+    "CP10": "source-supported adaptive ground closure",
+    "CP12": "native daylight scoped appearance",
+    "CP14": "source eave envelopes, generic modeled context facade",
+    "CP15": "24 mapped yews with modeled foliage",
+    "CP17": "shading-only shallow normals"
+  },
+  "optional_components": {},
+  "limits": "Combined actual quality gate not yet conducted. CP2 remains selected. Unaccepted CP16 wall and CP13 untinted materials not included."
+}

@@ -1,0 +1,10 @@
+{
+  "original_base_vertices": 151548,
+  "new_vertices_pre_weld": 23040,
+  "new_vertices_post_weld": 2570,
+  "faces": 7680,
+  "maximum_vertex_displacement_m": 0.0,
+  "sum_projected_area_abs_change_m2": 0.0,
+  "sum_perface_projected_area_delta_m2": 0.0,
+  "limits": "Optional source float-rounding topology weld to permit physically continuous shading across material subdivision. No base coordinate alterations, no demonstrated appearance until actual tests."
+}
