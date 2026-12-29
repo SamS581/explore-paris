@@ -1,0 +1,10 @@
+# CP0027 bounded landing grade actual gate
+
+**Disposition: source-grade improvement demonstrated, not a worthwhile visible scene-level change.** Keep as an experimental physical candidate; do not promote CP25 optional or main CP2. Both fixed actuals still show the same conspicuously faceted broader foreground. The target 129m² patch itself is low-relief and changes tiny render regions, so the result cannot fix the much larger visible artifacts.
+
+- 942 retained training samples excluding original CP8 reserved and whole spatial blocks; 298 spatial blocked points spline p90 2.79cm. In 307 original CP8 reserved ground source points, exact same-support grade mean absolute error 1.447→1.311cm, p90 3.185→2.675cm; doubly reserved 64 points mean 1.641→1.470cm. Same flight, not independent survey.
+- 954 source vertex z displacements (median 8.1mm, max6.45cm), source boundary 0.5m blend, no material/face changes. In 1,744 original triangles within target, slope p90 goes 10.79→5.36°.
+- Actual 640×360 10-sample Cycles, one thread: `lower_a_translate2m_day_raw_cp27.png` 14.42s peak763.23MiB; `trocadero_day_raw_cp27.png` 13.72s peak557.51MiB. Both exit0. Identical camera audit to CP25: 417/418 connector support, 1.65m translated eye height, 24cm radius body probes clear. Identical 1,182,266 vertices / 997,484 faces.
+- Matched CP25 broad RGB8 mean absolute difference 0.0000304, zero pixels >5 mean RGB8; translated 0.08724, lower100 rows 0.31405, 938 pixels >5 mean RGB8. Descriptive changes only. No photographic error claim. Actual visible improvement negligible.
+- Candidate `c54b8200693ff92f479f20f92c0e9755d56eb530`, first actual and audit `ac33c5665c90152c9b168858f9a8b79eff15bc21`, second actual `1b8e9af63113a11d93cfcc6055c4e5d6a7dff292`.
+- Next: diagnose actual rendered-object/triangle identity in the larger faceted patch before another source fit; avoid repeatedly changing barely visible regions. CP26 stairs physically qualified separate but visibly unproven, no CP23/24 work mixed.
