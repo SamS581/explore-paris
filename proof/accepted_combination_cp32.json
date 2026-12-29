@@ -1,0 +1,17 @@
+{
+  "baseline_cp25": "d3e185af2fafc35e822f01372e69046ed9a1889b",
+  "components": [
+    {
+      "name": "CP29 mineral source surface",
+      "sha": "0f09e7431f76d127061fa41fa3089f86a6fcf017",
+      "actual_faces": 2170
+    },
+    {
+      "name": "CP31 source mature plane context",
+      "sha": "ac447b07e9474241e44562e1c97ae0aab81dac4a",
+      "actual_replaced_trees": 23
+    }
+  ],
+  "expected_checks": "Exact CP25 terrain mesh and all prior source material assignments except 2170 CP29 eligible; exact CP31 tree mesh/count and camera/ground/centerline; no alteration to remaining tree RNG. Same raw matched fixed Trocadero and translated normal-eye proof. CP2 main retained, no full navigation/realism claim. CP26/30 experimental, CP27 negligible visual, CP23 floor and CP24 unqualified trees not mixed.",
+  "reproduction": "Git branch contains CP29 source assets and exact masks, CP31 original generated RGBA textures and tree data. For source mask re-derivation, decompress proof/foreground_actual_identity_cp28.json.gz locally to its JSON file; source audit is original actual CP25 scene records."
+}
