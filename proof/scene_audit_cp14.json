@@ -1,0 +1,650 @@
+{
+  "type": "CP0014 measured context eave envelope and source-declared floor rhythm; CP12 lighting/ground unchanged",
+  "context_source_geometry": {
+    "source_eave_buildings": 326,
+    "declared_floor_buildings": 251,
+    "frustum_detail_buildings": 96,
+    "original_modeled_context_windows": 10685,
+    "wall_material_families": {
+      "wall": 84,
+      "city_concrete": 15,
+      "city_millstone": 13,
+      "city_brick": 14,
+      "city_stone": 120,
+      "city_stone_brick": 80
+    },
+    "roof_material_families": {
+      "roof": 169,
+      "city_roof_concrete": 19,
+      "city_slate_zinc": 99,
+      "city_slate": 34,
+      "city_tile": 5
+    },
+    "invalid_eave_candidates": 0,
+    "source_limit": "Source eave height and declared floors/structural material; generic model windows and finishes, not surveyed."
+  },
+  "measured_patch": {
+    "source_mesh_vertices": 151548,
+    "source_mesh_triangles": 298319,
+    "adaptive_spatially_validated_gap_triangles": 399,
+    "crop_rectangles_scene_xy_m": [
+      [
+        -466.5826721191406,
+        363.2577819824219,
+        -348.5473327636719,
+        476.8059387207031
+      ],
+      [
+        -400.7070617675781,
+        265.3028869628906,
+        -273.6577453613281,
+        381.4350280761719
+      ]
+    ],
+    "omitted_inferred_stair_flights": [
+      "way/14853073",
+      "way/14853075",
+      "way/14856298",
+      "way/42448202",
+      "way/51183811",
+      "way/79749361",
+      "way/79749380",
+      "way/595908338",
+      "way/595908341",
+      "way/595908348",
+      "way/595908364",
+      "way/595908366",
+      "way/595908373",
+      "way/1213647861",
+      "way/1213647885",
+      "way/1213647888",
+      "way/1213647949"
+    ],
+    "actual_source_wall_triangles": 238,
+    "unsupported_gaps": "explicit, no old terrain or huge inferred wall fill"
+  },
+  "terrace": {
+    "exact_terrain_cut": {
+      "cut_triangles": 63056,
+      "removed_planar_area_m2": 27249.08993841459,
+      "generated_boundary_vertices": 7860
+    },
+    "data_grid_samples": 3248,
+    "data_feature_points": 1027,
+    "mapped_stair_flights": 32,
+    "accepted_flights": 5,
+    "rejected_flights": [
+      {
+        "source": "way/79738440",
+        "start_xy_m": [
+          -252.84,
+          205.5
+        ],
+        "end_xy_m": [
+          -253.41,
+          204.71
+        ],
+        "source_step_count": 4,
+        "modeled_step_count": 4,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": -1.9000000000000021,
+        "ground_end_m": -4.890000000000004,
+        "source_midpoint_rel_m": -4.890000000000004,
+        "riser_m": 0.7475000000000005,
+        "tread_depth_m": 0.24354157755914846,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/79870892",
+        "start_xy_m": [
+          -543.74,
+          427.58
+        ],
+        "end_xy_m": [
+          -540.13,
+          431.32
+        ],
+        "source_step_count": 36,
+        "modeled_step_count": 36,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 26.22,
+        "ground_end_m": 25.949999999999996,
+        "source_midpoint_rel_m": 26.22,
+        "riser_m": 0.0075000000000000865,
+        "tread_depth_m": 0.14439021417886122,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/595908328",
+        "start_xy_m": [
+          -406.17,
+          332.58
+        ],
+        "end_xy_m": [
+          -408.19,
+          330.54
+        ],
+        "source_step_count": 8,
+        "modeled_step_count": 8,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 11.11,
+        "ground_end_m": 11.11,
+        "source_midpoint_rel_m": 11.11,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.35886104553154907,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1115318514",
+        "start_xy_m": [
+          -441.9,
+          529.79
+        ],
+        "end_xy_m": [
+          -445.95,
+          525.82
+        ],
+        "source_step_count": 22,
+        "modeled_step_count": 22,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 24.79,
+        "ground_end_m": 25.159999999999997,
+        "source_midpoint_rel_m": 25.159999999999997,
+        "riser_m": 0.0168181818181817,
+        "tread_depth_m": 0.25778538706668913,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647866",
+        "start_xy_m": [
+          -340.12,
+          228.1
+        ],
+        "end_xy_m": [
+          -338.23,
+          226.23
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 2,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": 5.109999999999999,
+        "ground_end_m": 4.829999999999998,
+        "source_midpoint_rel_m": 4.829999999999998,
+        "riser_m": 0.14000000000000057,
+        "tread_depth_m": 1.3293795545291012,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": null,
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647870",
+        "start_xy_m": [
+          -344.61,
+          268.64
+        ],
+        "end_xy_m": [
+          -342.46,
+          270.92
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": 6.5,
+        "ground_end_m": 6.5,
+        "source_midpoint_rel_m": 6.5,
+        "riser_m": 0.0,
+        "tread_depth_m": 3.1338315206788447,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": null,
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647943",
+        "start_xy_m": [
+          -235.47,
+          329.61
+        ],
+        "end_xy_m": [
+          -238.2,
+          332.26
+        ],
+        "source_step_count": 7,
+        "modeled_step_count": 7,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 4.140000000000001,
+        "ground_end_m": 4.140000000000001,
+        "source_midpoint_rel_m": 4.140000000000001,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.5435221490708623,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647945",
+        "start_xy_m": [
+          -247.0,
+          329.56
+        ],
+        "end_xy_m": [
+          -246.03,
+          330.55
+        ],
+        "source_step_count": 4,
+        "modeled_step_count": 4,
+        "count_basis": "mapped OSM step count",
+        "ground_start_m": 5.089999999999996,
+        "ground_end_m": 5.089999999999996,
+        "source_midpoint_rel_m": 5.089999999999996,
+        "riser_m": 0.0,
+        "tread_depth_m": 0.3465003607501744,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "no",
+        "incline_tag": "down",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647964",
+        "start_xy_m": [
+          -259.59,
+          197.38
+        ],
+        "end_xy_m": [
+          -263.55,
+          192.87
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": -2.360000000000003,
+        "ground_end_m": -2.3800000000000026,
+        "source_midpoint_rel_m": -2.3800000000000026,
+        "riser_m": 0.019999999999999574,
+        "tread_depth_m": 6.001808060909663,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": false,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      },
+      {
+        "source": "way/1213647966",
+        "start_xy_m": [
+          -254.39,
+          203.46
+        ],
+        "end_xy_m": [
+          -258.5,
+          198.68
+        ],
+        "source_step_count": null,
+        "modeled_step_count": 1,
+        "count_basis": "inferred from bare-earth rise / 0.14m nominal",
+        "ground_start_m": -2.5000000000000036,
+        "ground_end_m": -2.360000000000003,
+        "source_midpoint_rel_m": -2.5000000000000036,
+        "riser_m": 0.14000000000000057,
+        "tread_depth_m": 6.3040066624330375,
+        "width_m": 2.4,
+        "width_basis": "visual-width estimate, not surveyed",
+        "handrail": "yes",
+        "incline_tag": "up",
+        "tag_elevation_sign_agree": true,
+        "reason": "bare-earth endpoint rise / count or planar length incompatible with bounded visual riser/tread"
+      }
+    ],
+    "source_counted_flights": 5,
+    "modeled_treads": 49,
+    "actual_tread_top_rays_passed": 49,
+    "connector_tread_rays_total": 0,
+    "connector_tread_rays_passed": 0,
+    "tread_failure_examples": [],
+    "terrain_overlap_max_m": 0,
+    "wall_segment_candidates": 248,
+    "wall_actual_geometry": {
+      "mapped_segments_drawn": 85,
+      "graded_stair_side_caps": 0,
+      "crossing_rejected": 0,
+      "source_cap_triangles": 1325,
+      "source_ledge_triangles": 69,
+      "source_main_face_triangles": 238,
+      "source_pier_faces_drawn": 17,
+      "photo_supported_inferred_recess_bays": 9,
+      "source_lateral_qualified_segments": 9,
+      "source_cap_fascia_qualified_segments": 9,
+      "source_head_water_triangles": 2341,
+      "inferred_main_water_area_m2": 2453.28440306066,
+      "prior_source_narrow_side_grade_triangles": 3881
+    },
+    "basin_main_level_abs_m": 37.3,
+    "basin_plane_count": 9,
+    "actual_terrain_material_faces": {
+      "paving": 100210,
+      "grass": 35251
+    },
+    "connector_support": {
+      "samples": 418,
+      "supported": 417,
+      "max_adjacent_change_m": 0.27729034423828125,
+      "changes_gt_.30m": 0,
+      "probe_limit": "Support samples in terrain/tread meshes only, no continuous character collision or certified stair grade."
+    },
+    "connector_length_m": 206.36,
+    "connector_join_offset_m": 0.0046,
+    "combined_route_length_m": 914.64,
+    "grade_basis": "Direct endpoint bare-earth elevation + mapped step counts or explicitly inferred count; some incline tags contradict source height; rejected inconsistent fits. Physical steps tested by static downward raycasts only."
+  },
+  "foliage_actual_geometry": {
+    "detailed_mapped_trees": 19,
+    "leaf_meshes": 40128,
+    "secondary_branches": 836,
+    "municipal_source_trees": 17,
+    "qualified_measured_canopies": 15,
+    "unassigned_observed_voxels": 3483
+  },
+  "facade_actual_geometry": {
+    "palace_mapped_wings": 4,
+    "actual_recessed_bay_count": 129,
+    "generic_context_buildings": 5,
+    "inner_edge_derived": 19,
+    "actual_source_roof_pieces": 4
+  },
+  "tower_calibration": {
+    "candidate_widths_m": [
+      68.93,
+      40.17,
+      16.59
+    ],
+    "prior_widths_m": [
+      73,
+      42,
+      17
+    ],
+    "width_fit_proof": "proof/tower_profile_calibration.json"
+  },
+  "pbr_scan_sources": [
+    "Poly Haven pavement_01,1.5m",
+    "Poly Haven sandstone_blocks_08,3.0m"
+  ],
+  "isolated_native_daylight": {
+    "source_sun": {
+      "elevation_deg": 31.162924700965466,
+      "azimuth_clockwise_north_deg": 262.4842408114586,
+      "scene_vector_toward_sun_east_north_up": [
+        -0.848347910346676,
+        -0.1119245119843982,
+        0.5174734066862591
+      ],
+      "world_azimuth_rad_from_east_ccw": 3.2727673972168576,
+      "blender_nishita_sun_rotation_rad": 1.701971070421961
+    },
+    "sky_native_disc": true,
+    "artificial_sun_count": 0,
+    "exposure_stops": -0.7,
+    "sky_strength": 0.35,
+    "dust_density": 0.65,
+    "ozone_density": 1.2,
+    "scene_geometry_materials": "CP12 preserved except context building volumes and generic facade structure"
+  },
+  "camera_checks": [
+    {
+      "name": "trocadero",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.780000686645508
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "fixed prior CP2 camera anchor for matched comparison",
+      "terrain_ray_ground_m": 24.823776245117188,
+      "eye_clearance_above_terrain_m": 1.9562244415283203,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 24.823776245117188,
+      "eye_clearance_above_support_m": 1.9562244415283203,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "trocadero_actual",
+      "position_m": [
+        -423.27301025390625,
+        415.3030090332031,
+        26.47377586364746
+      ],
+      "target_m": [
+        0,
+        0,
+        125
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 30,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 24.823776245117188,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 24.823776245117188,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "bridge",
+      "position_m": [
+        -177.5675048828125,
+        172.92250061035156,
+        1.7699998617172241
+      ],
+      "target_m": [
+        0,
+        0,
+        116
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 22,
+      "ground_basis": "inferred bridge grade",
+      "terrain_ray_ground_m": -7.989990234375,
+      "eye_clearance_above_terrain_m": 9.759990096092224
+    },
+    {
+      "name": "tower_approach",
+      "position_m": [
+        -62.0,
+        58.0,
+        3.1405439376831055
+      ],
+      "target_m": [
+        0,
+        0,
+        135
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 17,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 1.5612030029296875,
+      "eye_clearance_above_terrain_m": 1.579340934753418
+    },
+    {
+      "name": "stair_mid",
+      "position_m": [
+        -395.9122009277344,
+        423.5159912109375,
+        16.891225814819336
+      ],
+      "target_m": [
+        -400.21,
+        419.07,
+        14.041226196289063
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 15.241226196289062,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 15.241226196289062,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_a",
+      "position_m": [
+        -389.2799987792969,
+        394.3384094238281,
+        13.637777328491211
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.987777709960938,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.987777709960938,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "lower_b",
+      "position_m": [
+        -377.95001220703125,
+        405.6816101074219,
+        13.592168807983398
+      ],
+      "target_m": [
+        0,
+        0,
+        53
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.942153930664062,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.942169189453125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "fountain_side",
+      "position_m": [
+        -302.0950012207031,
+        346.19500732421875,
+        8.723882675170898
+      ],
+      "target_m": [
+        -294.73026032788573,
+        285.0157631823169,
+        7.8
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 27,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 7.073883056640625,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 7.073883056640625,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "palace_reverse",
+      "position_m": [
+        -377.95001220703125,
+        405.6816101074219,
+        13.592168807983398
+      ],
+      "target_m": [
+        -431,
+        447,
+        25
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 24,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 11.942153930664062,
+      "eye_clearance_above_terrain_m": 1.650014877319336,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 11.942169189453125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    }
+  ],
+  "route_point_count": 59,
+  "route_length_m": 802.62,
+  "route_bridge_edges": 2,
+  "route_z_extent_m": [
+    -1.59776283514879,
+    13.386436462402344
+  ],
+  "route_direct_bare_earth_samples": 59,
+  "tower_approx_height_m": 330.0,
+  "tower_nominal_base_m": 125,
+  "official_floor_heights_m": [
+    57,
+    115,
+    276
+  ],
+  "terrain_sample_count": 2530,
+  "local_terrain_detail_sample_count": 289,
+  "local_detail_step_m": 5,
+  "terrain_source_elevation_extent_m": [
+    26.34,
+    68.84
+  ],
+  "terrain_grid_step_m": 25,
+  "water_level_inferred_rel_m": -7.3900000000000015,
+  "building_count": 670,
+  "tree_points": 4278,
+  "mesh_objects": 41,
+  "tri_or_quad_faces": 1015753,
+  "mesh_vertices": 1137897,
+  "orthophoto_loaded": true,
+  "bridge_length_m_derived": 33.025387204391706,
+  "bridge_width_m_source": 35,
+  "notes": [
+    "All world geometry in metres, x east/y north/z above tower datum.",
+    "Tree canopy, exact architectural facades, tower trusses and bridge grade are approximate. No lifelike/actual navigation claim.",
+    "Raw previews use generic day lighting, actual generated geometry; no source-photo holdout similarity test yet."
+  ]
+}
