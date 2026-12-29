@@ -1,0 +1,383 @@
+{
+  "source_view_ray_count": 612,
+  "selected_count": 3,
+  "selected": [
+    {
+      "municipal_id": 108936,
+      "municipal_xy_m": [
+        -385.9425245464942,
+        279.94628193550005
+      ],
+      "osm_id": "node/3098030908",
+      "osm_xy_m": [
+        -385.89,
+        280.19
+      ],
+      "position_agreement_m": 0.24931370389134877,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 13,
+      "source_circumference_cm": 168,
+      "source_ground_z_m": 10.324999809265137,
+      "ground_nearest_m": 0.09267212225391064,
+      "unambiguous_class5_points": 1337,
+      "train_points": 1003,
+      "spatial_held_points": 334,
+      "canopy_05_95_bounds_m": [
+        [
+          -390.14198913574216,
+          276.49571228027344,
+          16.01100025177002
+        ],
+        [
+          -381.15960388183595,
+          284.2619384765625,
+          23.205999183654786
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 13.413799934387207,
+      "held_points_within_.65m_envelope_fraction": 0.8982035928143712,
+      "held_envelope_distance_p90_m": 0.6430011749267546,
+      "coarse_aerial_green_fraction_diagnostic": 0.29357798165137616,
+      "actual_near_crown_matching_ray_count": 2,
+      "actual_component_matches": [
+        {
+          "object": "leaf2",
+          "component_center_m": [
+            -385.89158630371094,
+            280.1927947998047,
+            17.464197158813477
+          ],
+          "actual_bounds_m": [
+            [
+              -387.95062255859375,
+              278.4473876953125,
+              14.656196594238281
+            ],
+            [
+              -383.8325500488281,
+              281.9382019042969,
+              20.272197723388672
+            ]
+          ],
+          "extent_m": [
+            4.118072509765625,
+            3.490814208984375,
+            5.616001129150391
+          ],
+          "distance_to_osm_m": 0.0032136062938187314,
+          "next_nearest_margin_m": 8.380945521484147
+        }
+      ],
+      "max_matched_synthetic_component_top_m": 20.272197723388672,
+      "source_canopy_98pct_top_m": 23.738799743652343,
+      "matched_synthetic_top_minus_source_top_m": -3.4666020202636716
+    },
+    {
+      "municipal_id": 108956,
+      "municipal_xy_m": [
+        -291.36776305386354,
+        377.86374617910127
+      ],
+      "osm_id": "node/3098031340",
+      "osm_xy_m": [
+        -291.62,
+        378.08
+      ],
+      "position_agreement_m": 0.33224869006444907,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 7,
+      "source_circumference_cm": 70,
+      "source_ground_z_m": 10.319999694824219,
+      "ground_nearest_m": 0.15105252932719432,
+      "unambiguous_class5_points": 313,
+      "train_points": 235,
+      "spatial_held_points": 78,
+      "canopy_05_95_bounds_m": [
+        [
+          -293.9497497558594,
+          375.3779602050781,
+          13.730999851226807
+        ],
+        [
+          -289.4371398925781,
+          379.98460693359374,
+          16.041999816894528
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 5.986000976562501,
+      "held_points_within_.65m_envelope_fraction": 0.9871794871794872,
+      "held_envelope_distance_p90_m": 0.17850941658018907,
+      "coarse_aerial_green_fraction_diagnostic": 1.0,
+      "actual_near_crown_matching_ray_count": 19,
+      "actual_component_matches": [
+        {
+          "object": "leaf3",
+          "component_center_m": [
+            -291.4487609863281,
+            377.9560546875,
+            22.5011043548584
+          ],
+          "actual_bounds_m": [
+            [
+              -294.40765380859375,
+              375.04815673828125,
+              19.549104690551758
+            ],
+            [
+              -288.4898681640625,
+              380.86395263671875,
+              25.45310401916504
+            ]
+          ],
+          "extent_m": [
+            5.91778564453125,
+            5.8157958984375,
+            5.903999328613281
+          ],
+          "distance_to_osm_m": 0.21138883672993913,
+          "next_nearest_margin_m": 8.767752995756698
+        },
+        {
+          "object": "leaf3",
+          "component_center_m": [
+            -293.3445129394531,
+            378.7334747314453,
+            20.221275329589844
+          ],
+          "actual_bounds_m": [
+            [
+              -296.2325439453125,
+              376.0354919433594,
+              16.873275756835938
+            ],
+            [
+              -290.45648193359375,
+              381.43145751953125,
+              23.56927490234375
+            ]
+          ],
+          "extent_m": [
+            5.77606201171875,
+            5.395965576171875,
+            6.6959991455078125
+          ],
+          "distance_to_osm_m": 1.8441730132985859,
+          "next_nearest_margin_m": 8.009985043072934
+        },
+        {
+          "object": "leaf3",
+          "component_center_m": [
+            -292.6024475097656,
+            376.7852783203125,
+            20.950568199157715
+          ],
+          "actual_bounds_m": [
+            [
+              -295.2144470214844,
+              373.6634521484375,
+              17.602567672729492
+            ],
+            [
+              -289.9904479980469,
+              379.9071044921875,
+              24.298568725585938
+            ]
+          ],
+          "extent_m": [
+            5.2239990234375,
+            6.24365234375,
+            6.696001052856445
+          ],
+          "distance_to_osm_m": 1.6252714657242493,
+          "next_nearest_margin_m": 7.529693039194446
+        },
+        {
+          "object": "leaf3",
+          "component_center_m": [
+            -291.5209197998047,
+            379.5164489746094,
+            20.010043144226074
+          ],
+          "actual_bounds_m": [
+            [
+              -294.39532470703125,
+              376.4732666015625,
+              16.66204261779785
+            ],
+            [
+              -288.6465148925781,
+              382.55963134765625,
+              23.358043670654297
+            ]
+          ],
+          "extent_m": [
+            5.748809814453125,
+            6.08636474609375,
+            6.696001052856445
+          ],
+          "distance_to_osm_m": 1.4398619873887617,
+          "next_nearest_margin_m": 8.725741177755173
+        }
+      ],
+      "max_matched_synthetic_component_top_m": 25.45310401916504,
+      "source_canopy_98pct_top_m": 16.30600067138672,
+      "matched_synthetic_top_minus_source_top_m": 9.14710334777832
+    },
+    {
+      "municipal_id": 2030964,
+      "municipal_xy_m": [
+        -379.9629021865318,
+        274.1172516620492
+      ],
+      "osm_id": "node/11244138983",
+      "osm_xy_m": [
+        -379.84,
+        274.39
+      ],
+      "position_agreement_m": 0.29915982903658633,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 7,
+      "source_circumference_cm": 73,
+      "source_ground_z_m": 9.579999923706055,
+      "ground_nearest_m": 0.020274311599954215,
+      "unambiguous_class5_points": 315,
+      "train_points": 239,
+      "spatial_held_points": 76,
+      "canopy_05_95_bounds_m": [
+        [
+          -381.8125396728516,
+          271.80039978027344,
+          13.97399959564209
+        ],
+        [
+          -377.31666870117186,
+          276.66778564453125,
+          16.829999923706055
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 8.1136003112793,
+      "held_points_within_.65m_envelope_fraction": 0.9078947368421053,
+      "held_envelope_distance_p90_m": 0.5189849853515653,
+      "coarse_aerial_green_fraction_diagnostic": 1.0,
+      "actual_near_crown_matching_ray_count": 6,
+      "actual_component_matches": [
+        {
+          "object": "leaf3",
+          "component_center_m": [
+            -379.6898651123047,
+            274.34893798828125,
+            17.77544403076172
+          ],
+          "actual_bounds_m": [
+            [
+              -382.21514892578125,
+              272.4265441894531,
+              14.538362503051758
+            ],
+            [
+              -377.1645812988281,
+              276.2713317871094,
+              21.01252555847168
+            ]
+          ],
+          "extent_m": [
+            5.050567626953125,
+            3.84478759765625,
+            6.474163055419922
+          ],
+          "distance_to_osm_m": 0.15564887827949878,
+          "next_nearest_margin_m": 8.362547999602596
+        }
+      ],
+      "max_matched_synthetic_component_top_m": 21.01252555847168,
+      "source_canopy_98pct_top_m": 17.693600234985354,
+      "matched_synthetic_top_minus_source_top_m": 3.318925323486326
+    }
+  ],
+  "qualified_source_but_not_visible_matched": [
+    {
+      "municipal_id": 108257,
+      "municipal_xy_m": [
+        -278.6069308304506,
+        380.2987150954116
+      ],
+      "osm_id": "node/3098031346",
+      "osm_xy_m": [
+        -278.36,
+        380.63
+      ],
+      "position_agreement_m": 0.41318824164680124,
+      "source_genus": "Prunus",
+      "source_species": null,
+      "source_height_m": 5,
+      "source_circumference_cm": 74,
+      "source_ground_z_m": 9.609999656677246,
+      "ground_nearest_m": 0.09561368017261823,
+      "unambiguous_class5_points": 137,
+      "train_points": 101,
+      "spatial_held_points": 36,
+      "canopy_05_95_bounds_m": [
+        [
+          -280.3804626464844,
+          378.5711975097656,
+          12.670000076293945
+        ],
+        [
+          -276.63226318359375,
+          381.2234802246094,
+          14.6899995803833
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 5.170000076293945,
+      "held_points_within_.65m_envelope_fraction": 1.0,
+      "held_envelope_distance_p90_m": 0.3919205665588379,
+      "coarse_aerial_green_fraction_diagnostic": 0.7272727272727273,
+      "actual_near_crown_matching_ray_count": 0,
+      "reason": "No independently supported actual visible synthetic crown identity in sampled regions"
+    },
+    {
+      "municipal_id": 108937,
+      "municipal_xy_m": [
+        -395.31151426601855,
+        288.5181941687295
+      ],
+      "osm_id": "node/3098030921",
+      "osm_xy_m": [
+        -395.14,
+        288.89
+      ],
+      "position_agreement_m": 0.40945905731173843,
+      "source_genus": "Paulownia",
+      "source_species": "tomentosa",
+      "source_height_m": 12,
+      "source_circumference_cm": 146,
+      "source_ground_z_m": 11.210000038146973,
+      "ground_nearest_m": 0.12677891965764437,
+      "unambiguous_class5_points": 1612,
+      "train_points": 1223,
+      "spatial_held_points": 389,
+      "canopy_05_95_bounds_m": [
+        [
+          -398.37681579589844,
+          284.31805114746095,
+          17.040000915527344
+        ],
+        [
+          -391.1440490722656,
+          292.2506866455078,
+          23.00900020599365
+        ]
+      ],
+      "canopy_top_above_source_ground_m": 12.03559986114502,
+      "held_points_within_.65m_envelope_fraction": 0.9125964010282777,
+      "held_envelope_distance_p90_m": 0.562059402465843,
+      "coarse_aerial_green_fraction_diagnostic": 0.8695652173913043,
+      "actual_near_crown_matching_ray_count": 0,
+      "reason": "No independently supported actual visible synthetic crown identity in sampled regions"
+    }
+  ],
+  "limits": "Actual disconnected old visual geometry matched by unique nearest OSM point and substantial separation from next nearest mapped tree; cannot prove exact original source identity outside these matched components. Measured source envelope from classified vegetation plus independent position and open aerial corroboration; leave two unobserved qualified trees unchanged. No replacement or render yet."
+}
