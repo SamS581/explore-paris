@@ -28,9 +28,20 @@ if a.accepted_normalized_scans:
  s=s.replace("offset=len(MV);MV.extend(CLIP['new_vertices'].tolist());MF.extend([[offset+i for i in q]for q in CLIP['new_faces']]);MF_ASPHALT.extend(CLIP['new_inside_flags'].tolist())","WELD=np.load(D/'path_material_exact_welded_cp20.npz');MV.extend(WELD['vertices_new'].tolist());MF.extend(WELD['new_faces'].tolist());MF_ASPHALT.extend(CLIP['new_inside_flags'].tolist())")
  s=s.replace("poly('water',river,[river_z]*len(river))","normal_audit=SN.apply_source_smoothing(terrain_mesh)\npoly('water',river,[river_z]*len(river))")
 manifest={'accepted_components':{'CP10':'source-supported adaptive ground closure','CP12':'native daylight scoped appearance','CP14':'source eave envelopes, generic modeled context facade','CP15':'24 mapped yews with modeled foliage','CP17':'shading-only shallow normals'},'optional_components':{},'limits':'Combined actual quality gate not yet conducted. CP2 remains selected. Unaccepted CP16 wall and CP13 untinted materials not included.'}
+manifest['verified_component_commits']={
+ 'CP10':'6b24f08c274e340751929c1ef0922c3e3830cc99',
+ 'CP12':'f9b1d13a3d6c2fbd914582a49aef2a87c5c89672',
+ 'CP14':'96acbfd88a9fac16beff47c79f140b4b4dd5ffc8',
+ 'CP15':'9c5a9f2e0349a31b07c743a87651fa9ed2a15f6a',
+ 'CP17':'9cfe4a0385ab26bff1643cf33bf0bb0db6ad294b'}
+manifest['selected_main_cp2']='0050e03ee1d8d55cc0f26aee6928177cdb2a8e83'
 if a.accepted_canopy:manifest['optional_components']['CP18']='source-distance-limited foreground inferred envelope'
 if a.accepted_normalized_scans:manifest['optional_components']['CP19']='exact mapped path clipping plus normalized generic scan colors; CP20 zero-displacement weld enables smooth topology'
 s=s.replace("report={'type':","report={'quality_combination':"+repr(manifest)+",'context_source_geometry':context_audit,'mapped_yew_geometry':yew_audit,'source_surface_normal_smoothing':normal_audit,'type':",1) if a.accepted_normalized_scans else s.replace("report={'type':","report={'quality_combination':"+repr(manifest)+",'context_source_geometry':context_audit,'mapped_yew_geometry':yew_audit,'type':",1)
+# Replace inherited isolated candidate descriptors with accurate composition.
+import re
+s=re.sub(r"'type':'CP00(?:17|19) [^']*'", "'type':'CP0020 optional independently selected component combination; actual integrated visual gate pending'",s,count=1)
+s=re.sub(r"'scene_geometry_materials':'CP(?:12|13) [^']*'","'scene_geometry_materials':'See explicit quality_combination component manifest; unchanged outside selected additions'",s,count=1)
 # Rename only output artifacts, not source inputs.
 old=19 if a.accepted_normalized_scans else 17
 s=s.replace(f'build_scene_cp{old}.py','build_scene_cp20.py').replace(f'scene_audit_cp{old}.json','scene_audit_cp20.json').replace(f'paris_pilot_static_cp{old}.blend','paris_pilot_static_cp20.blend').replace(f'_day_raw_cp{old}.png','_day_raw_cp20.png')
