@@ -1,0 +1,397 @@
+{
+  "source": "OSM mapped tree points and explicit 2m height, ODbL; Ville de Paris garden official source describes cone-clipped yews",
+  "official_reference": "https://www.paris.fr/lieux/jardins-du-trocadero-1789",
+  "source_photo_context": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_from_trocadero.jpg (NonOmnisMoriar, CC BY-SA 3.0, no pixels used)",
+  "trees": [
+    {
+      "source": "node/2680395256",
+      "xy_m": [
+        -313.68,
+        285.4
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        169.2027415922406,
+        -15.995227277830793
+      ],
+      "ground_rel_m": 3.8625873555226007,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.0348258036368025,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395260",
+      "xy_m": [
+        -319.11,
+        290.68
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        161.6289569848355,
+        -16.028192723891095
+      ],
+      "ground_rel_m": 3.725135090673054,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 4.179689280301006,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395264",
+      "xy_m": [
+        -324.72,
+        296.13
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        153.80762828247413,
+        -16.06584016229054
+      ],
+      "ground_rel_m": 3.8737361013823994,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.8204553083857693,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395271",
+      "xy_m": [
+        -330.22,
+        301.48
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        146.13485333704182,
+        -16.097850109914305
+      ],
+      "ground_rel_m": 4.113293555748079,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.71605462262275,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395282",
+      "xy_m": [
+        -294.26,
+        305.2
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        169.20172959389646,
+        11.73880234240039
+      ],
+      "ground_rel_m": 3.664642692875718,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 2.3138872021897585,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395287",
+      "xy_m": [
+        -335.75,
+        306.86
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        138.41965396102648,
+        -16.129450558208084
+      ],
+      "ground_rel_m": 3.984759331985721,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.69615599777879,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395306",
+      "xy_m": [
+        -299.67,
+        310.49
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        161.63522047458684,
+        11.726980861743272
+      ],
+      "ground_rel_m": 3.6131283083475547,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.905947099249537,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395310",
+      "xy_m": [
+        -341.27,
+        312.22
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        130.72559855041436,
+        -16.168326494597373
+      ],
+      "ground_rel_m": 4.10346233091834,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.732640006416373,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395322",
+      "xy_m": [
+        -305.42,
+        316.09
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        153.60890860762893,
+        11.698383408535804
+      ],
+      "ground_rel_m": 3.6997074573478907,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.6918967717959723,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395326",
+      "xy_m": [
+        -346.75,
+        317.55
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        123.08110655870416,
+        -16.20060944177446
+      ],
+      "ground_rel_m": 3.9700043925298028,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.890207904572792,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395338",
+      "xy_m": [
+        -310.83,
+        321.38
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        146.04239948831935,
+        11.686561927878714
+      ],
+      "ground_rel_m": 4.1121354474009975,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.8513814658747516,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395343",
+      "xy_m": [
+        -352.24,
+        322.9
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        115.41547060159074,
+        -16.225616900856068
+      ],
+      "ground_rel_m": 3.5909342660085977,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 4.156217301733756,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395355",
+      "xy_m": [
+        -316.38,
+        326.79
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        138.29191467003974,
+        11.662373467457066
+      ],
+      "ground_rel_m": 3.980344193937598,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.782054208302824,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395360",
+      "xy_m": [
+        -357.75,
+        328.26
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        107.72855417929745,
+        -16.257490348703172
+      ],
+      "ground_rel_m": 3.631744783766035,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.896564692362898,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395382",
+      "xy_m": [
+        -321.85,
+        332.13
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        130.64755917810618,
+        11.644231997140984
+      ],
+      "ground_rel_m": 4.168005430547329,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.90518791294264,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395389",
+      "xy_m": [
+        -363.32,
+        333.68
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        99.95678889583799,
+        -16.288544797890353
+      ],
+      "ground_rel_m": 3.7459914386515893,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.808507203927739,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395397",
+      "xy_m": [
+        -327.15,
+        337.29
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        123.25061128135229,
+        11.616631042303055
+      ],
+      "ground_rel_m": 3.9654132707006395,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.865044311030212,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395398",
+      "xy_m": [
+        -368.9,
+        339.09
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        92.1848871126019,
+        -16.33374072393859
+      ],
+      "ground_rel_m": 3.8876831059589936,
+      "ground_basis": "actual source ground or spatially validated same-level gap",
+      "nearest_actual_ground_vertex_m": 0.6653825637214743,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395410",
+      "xy_m": [
+        -332.82,
+        342.83
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        115.32342625219819,
+        11.601219567520019
+      ],
+      "ground_rel_m": 3.8922286800999264,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.9553325295762565,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395420",
+      "xy_m": [
+        -338.34,
+        348.21
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        107.61536586450171,
+        11.57662160776841
+      ],
+      "ground_rel_m": 3.9437924987983206,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.7908083234368624,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395432",
+      "xy_m": [
+        -343.83,
+        353.57
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        99.94272741884608,
+        11.558753137005674
+      ],
+      "ground_rel_m": 3.9342054159529867,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.499707531988343,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/2680395443",
+      "xy_m": [
+        -349.35,
+        358.95
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        92.23466703114954,
+        11.534155177254029
+      ],
+      "ground_rel_m": 3.893617667677571,
+      "ground_basis": "actual source ground or spatially validated same-level gap",
+      "nearest_actual_ground_vertex_m": 0.7307370356156483,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/11244138946",
+      "xy_m": [
+        -288.78,
+        299.87
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        176.84622158560668,
+        11.771085289577485
+      ],
+      "ground_rel_m": 3.5099999904632564,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.5761705144678295,
+      "crown_radius_m_inferred": 0.61
+    },
+    {
+      "source": "node/11244138947",
+      "xy_m": [
+        -308.2,
+        280.07
+      ],
+      "height_osm_m": 2.0,
+      "station_cross_m": [
+        176.8472335839508,
+        -15.962944330653684
+      ],
+      "ground_rel_m": 3.509999990463257,
+      "ground_basis": "explicit earlier IGN side-grade fallback surface (unmeasured)",
+      "nearest_actual_ground_vertex_m": 3.8828880440984745,
+      "crown_radius_m_inferred": 0.61
+    }
+  ],
+  "left_count": 12,
+  "right_count": 12,
+  "left_median_spacing_m": 7.686916422293294,
+  "right_median_spacing_m": 7.672638445655636,
+  "actual_source_canopy_claim": false,
+  "limits": "Temporary March 2023 enclosure obscures actual crown returns in rows. OSM positions and stated height used, 0.61m inferred generic cone radius, seasonal original leaf/needle detail; actual individual yew species/shape unverified. Source or prior grade provenance recorded per base."
+}
