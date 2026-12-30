@@ -857,6 +857,2654 @@
     "improved_count": 279,
     "worsened_gt_005m_count": 2
   },
+  "source_independent_held_xyz": [
+    {
+      "source_xyz_m": [
+        -276.3907470703125,
+        294.374267578125,
+        2.4050002098083496
+      ],
+      "prior_offline_affected_root_grade_m": 2.4393807096200675,
+      "candidate_offline_affected_root_grade_m": 2.4571750426398253
+    },
+    {
+      "source_xyz_m": [
+        -276.5606689453125,
+        293.24761962890625,
+        2.3399999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 2.3400038475420715,
+      "candidate_offline_affected_root_grade_m": 2.3709002924216946
+    },
+    {
+      "source_xyz_m": [
+        -269.3195495605469,
+        300.5186767578125,
+        4.050000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 4.00204841995874,
+      "candidate_offline_affected_root_grade_m": 4.008456646474949
+    },
+    {
+      "source_xyz_m": [
+        -265.989990234375,
+        303.98406982421875,
+        4.055000305175781
+      ],
+      "prior_offline_affected_root_grade_m": 3.9085735404660227,
+      "candidate_offline_affected_root_grade_m": 3.909601081031722
+    },
+    {
+      "source_xyz_m": [
+        -265.68634033203125,
+        304.1368408203125,
+        4.019999980926514
+      ],
+      "prior_offline_affected_root_grade_m": 3.8912323882366735,
+      "candidate_offline_affected_root_grade_m": 3.898236588280996
+    },
+    {
+      "source_xyz_m": [
+        -262.03521728515625,
+        307.86944580078125,
+        4.150000095367432
+      ],
+      "prior_offline_affected_root_grade_m": 3.9293620012962513,
+      "candidate_offline_affected_root_grade_m": 3.9332346224662613
+    },
+    {
+      "source_xyz_m": [
+        -276.3240661621094,
+        293.07470703125,
+        2.4000000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 2.387503013252754,
+      "candidate_offline_affected_root_grade_m": 2.4235098813727944
+    },
+    {
+      "source_xyz_m": [
+        -269.5037841796875,
+        299.8719482421875,
+        4.010000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.9829407580080414,
+      "candidate_offline_affected_root_grade_m": 4.002597004594282
+    },
+    {
+      "source_xyz_m": [
+        -269.207275390625,
+        300.2696533203125,
+        4.029999732971191
+      ],
+      "prior_offline_affected_root_grade_m": 3.9791389799502213,
+      "candidate_offline_affected_root_grade_m": 3.9998590332397708
+    },
+    {
+      "source_xyz_m": [
+        -261.5643005371094,
+        307.8993835449219,
+        4.135000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.9193173731488073,
+      "candidate_offline_affected_root_grade_m": 3.9411027266833107
+    },
+    {
+      "source_xyz_m": [
+        -269.02880859375,
+        299.88616943359375,
+        3.9650001525878906
+      ],
+      "prior_offline_affected_root_grade_m": 3.943646958997128,
+      "candidate_offline_affected_root_grade_m": 3.9821180777769776
+    },
+    {
+      "source_xyz_m": [
+        -268.6480712890625,
+        300.36968994140625,
+        4.0
+      ],
+      "prior_offline_affected_root_grade_m": 3.9374127522489317,
+      "candidate_offline_affected_root_grade_m": 3.9763214824226427
+    },
+    {
+      "source_xyz_m": [
+        -265.3069763183594,
+        303.66015625,
+        3.990000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.8335196272309986,
+      "candidate_offline_affected_root_grade_m": 3.874433874814711
+    },
+    {
+      "source_xyz_m": [
+        -261.7882080078125,
+        307.21728515625,
+        4.135000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.896043020469371,
+      "candidate_offline_affected_root_grade_m": 3.936440260766539
+    },
+    {
+      "source_xyz_m": [
+        -269.7982177734375,
+        298.6941223144531,
+        3.934999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.946809587428291,
+      "candidate_offline_affected_root_grade_m": 3.954802644158189
+    },
+    {
+      "source_xyz_m": [
+        -269.1728820800781,
+        299.22479248046875,
+        3.9149999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.921566898842869,
+      "candidate_offline_affected_root_grade_m": 3.9543309364336885
+    },
+    {
+      "source_xyz_m": [
+        -266.04071044921875,
+        302.39337158203125,
+        4.019999980926514
+      ],
+      "prior_offline_affected_root_grade_m": 3.826950328168458,
+      "candidate_offline_affected_root_grade_m": 3.888979929941703
+    },
+    {
+      "source_xyz_m": [
+        -262.34356689453125,
+        306.13214111328125,
+        4.069999694824219
+      ],
+      "prior_offline_affected_root_grade_m": 3.863795589437359,
+      "candidate_offline_affected_root_grade_m": 3.925712901281076
+    },
+    {
+      "source_xyz_m": [
+        -262.0237121582031,
+        306.7200927734375,
+        4.110000133514404
+      ],
+      "prior_offline_affected_root_grade_m": 3.8808130420467926,
+      "candidate_offline_affected_root_grade_m": 3.931840156394173
+    },
+    {
+      "source_xyz_m": [
+        -269.28363037109375,
+        298.7487487792969,
+        3.880000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.906268135689608,
+      "candidate_offline_affected_root_grade_m": 3.9346451795005137
+    },
+    {
+      "source_xyz_m": [
+        -265.4078063964844,
+        302.63909912109375,
+        4.010000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.7868801838238184,
+      "candidate_offline_affected_root_grade_m": 3.864246735193591
+    },
+    {
+      "source_xyz_m": [
+        -261.7786560058594,
+        306.150146484375,
+        4.050000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.850993939825276,
+      "candidate_offline_affected_root_grade_m": 3.9351267587073377
+    },
+    {
+      "source_xyz_m": [
+        -258.2325439453125,
+        309.9742431640625,
+        4.170000076293945
+      ],
+      "prior_offline_affected_root_grade_m": 3.9371040626603655,
+      "candidate_offline_affected_root_grade_m": 3.9381503149867063
+    },
+    {
+      "source_xyz_m": [
+        -268.96441650390625,
+        298.3412780761719,
+        3.815000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.8582815547517413,
+      "candidate_offline_affected_root_grade_m": 3.8993033918770372
+    },
+    {
+      "source_xyz_m": [
+        -265.6470031738281,
+        301.98687744140625,
+        3.9850001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.771819042130666,
+      "candidate_offline_affected_root_grade_m": 3.8655464570489126
+    },
+    {
+      "source_xyz_m": [
+        -264.8662109375,
+        302.47393798828125,
+        3.9700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.740381714174873,
+      "candidate_offline_affected_root_grade_m": 3.8458793851808872
+    },
+    {
+      "source_xyz_m": [
+        -261.2294006347656,
+        306.2055358886719,
+        4.050000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.8401381527030054,
+      "candidate_offline_affected_root_grade_m": 3.94433199219784
+    },
+    {
+      "source_xyz_m": [
+        -257.8896484375,
+        309.6876220703125,
+        4.139999866485596
+      ],
+      "prior_offline_affected_root_grade_m": 3.9188938612816866,
+      "candidate_offline_affected_root_grade_m": 3.9315827698272185
+    },
+    {
+      "source_xyz_m": [
+        -269.5846252441406,
+        297.1808166503906,
+        3.859999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.8505043386743623,
+      "candidate_offline_affected_root_grade_m": 3.866958285309373
+    },
+    {
+      "source_xyz_m": [
+        -269.2590637207031,
+        297.683837890625,
+        3.8299999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.8490951449362925,
+      "candidate_offline_affected_root_grade_m": 3.87844533010648
+    },
+    {
+      "source_xyz_m": [
+        -266.05804443359375,
+        300.9830322265625,
+        3.930000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.752252802436125,
+      "candidate_offline_affected_root_grade_m": 3.8694625414587787
+    },
+    {
+      "source_xyz_m": [
+        -265.9458312988281,
+        301.2940673828125,
+        3.934999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.7595916949372636,
+      "candidate_offline_affected_root_grade_m": 3.868925637741631
+    },
+    {
+      "source_xyz_m": [
+        -265.46685791015625,
+        301.41839599609375,
+        3.9149999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.725938863423657,
+      "candidate_offline_affected_root_grade_m": 3.849321099068037
+    },
+    {
+      "source_xyz_m": [
+        -261.95050048828125,
+        305.24053955078125,
+        4.0
+      ],
+      "prior_offline_affected_root_grade_m": 3.8169147135136896,
+      "candidate_offline_affected_root_grade_m": 3.931015719586866
+    },
+    {
+      "source_xyz_m": [
+        -265.669921875,
+        300.71148681640625,
+        3.8949999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.7048794185946505,
+      "candidate_offline_affected_root_grade_m": 3.848220118638709
+    },
+    {
+      "source_xyz_m": [
+        -265.3609619140625,
+        301.3193359375,
+        3.9050002098083496
+      ],
+      "prior_offline_affected_root_grade_m": 3.711664987698896,
+      "candidate_offline_affected_root_grade_m": 3.8431660026835726
+    },
+    {
+      "source_xyz_m": [
+        -262.19476318359375,
+        304.55780029296875,
+        3.9700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.788795557711275,
+      "candidate_offline_affected_root_grade_m": 3.9202618727256775
+    },
+    {
+      "source_xyz_m": [
+        -258.1031494140625,
+        308.460693359375,
+        4.015000343322754
+      ],
+      "prior_offline_affected_root_grade_m": 3.8712058599747277,
+      "candidate_offline_affected_root_grade_m": 3.9337330724636557
+    },
+    {
+      "source_xyz_m": [
+        -268.97857666015625,
+        297.0469055175781,
+        3.7849998474121094
+      ],
+      "prior_offline_affected_root_grade_m": 3.7924991263440475,
+      "candidate_offline_affected_root_grade_m": 3.832960047207596
+    },
+    {
+      "source_xyz_m": [
+        -265.09259033203125,
+        300.95172119140625,
+        3.864999771118164
+      ],
+      "prior_offline_affected_root_grade_m": 3.6691961440083105,
+      "candidate_offline_affected_root_grade_m": 3.825890035921473
+    },
+    {
+      "source_xyz_m": [
+        -261.6494140625,
+        304.5681457519531,
+        3.9700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.776265820521804,
+      "candidate_offline_affected_root_grade_m": 3.9294746138111805
+    },
+    {
+      "source_xyz_m": [
+        -257.61822509765625,
+        308.419921875,
+        3.9700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.8607648279488824,
+      "candidate_offline_affected_root_grade_m": 3.9249481934093637
+    },
+    {
+      "source_xyz_m": [
+        -269.7426452636719,
+        295.8442077636719,
+        3.819999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.794660560702326,
+      "candidate_offline_affected_root_grade_m": 3.804854971985332
+    },
+    {
+      "source_xyz_m": [
+        -265.99542236328125,
+        299.5522155761719,
+        3.7950000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.670721314211555,
+      "candidate_offline_affected_root_grade_m": 3.829351817873249
+    },
+    {
+      "source_xyz_m": [
+        -265.4747314453125,
+        300.0681457519531,
+        3.8399999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 3.6536888512593606,
+      "candidate_offline_affected_root_grade_m": 3.8302457067431543
+    },
+    {
+      "source_xyz_m": [
+        -262.228515625,
+        303.3427734375,
+        3.869999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.723994113644583,
+      "candidate_offline_affected_root_grade_m": 3.902219391940161
+    },
+    {
+      "source_xyz_m": [
+        -269.272705078125,
+        295.8634033203125,
+        3.7799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.7560485243855553,
+      "candidate_offline_affected_root_grade_m": 3.784858344105306
+    },
+    {
+      "source_xyz_m": [
+        -268.97467041015625,
+        296.08612060546875,
+        3.75
+      ],
+      "prior_offline_affected_root_grade_m": 3.7424552162643536,
+      "candidate_offline_affected_root_grade_m": 3.783070872648384
+    },
+    {
+      "source_xyz_m": [
+        -265.32623291015625,
+        299.679443359375,
+        3.799999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.6209070907527376,
+      "candidate_offline_affected_root_grade_m": 3.8060457232670153
+    },
+    {
+      "source_xyz_m": [
+        -261.58050537109375,
+        303.5487976074219,
+        3.9000000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.719567165696933,
+      "candidate_offline_affected_root_grade_m": 3.915953773468209
+    },
+    {
+      "source_xyz_m": [
+        -258.3031005859375,
+        306.7235107421875,
+        3.994999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.8018432944605625,
+      "candidate_offline_affected_root_grade_m": 3.934935515746475
+    },
+    {
+      "source_xyz_m": [
+        -258.1115417480469,
+        307.11029052734375,
+        3.990000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.814639992594314,
+      "candidate_offline_affected_root_grade_m": 3.9320210740886976
+    },
+    {
+      "source_xyz_m": [
+        -268.88336181640625,
+        295.5074157714844,
+        3.7300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.7156255293331917,
+      "candidate_offline_affected_root_grade_m": 3.7357254316695645
+    },
+    {
+      "source_xyz_m": [
+        -268.6131591796875,
+        295.92437744140625,
+        3.7300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.7118247064092422,
+      "candidate_offline_affected_root_grade_m": 3.7484414166858215
+    },
+    {
+      "source_xyz_m": [
+        -265.18768310546875,
+        299.29058837890625,
+        3.744999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.5983671223279075,
+      "candidate_offline_affected_root_grade_m": 3.7683271673799013
+    },
+    {
+      "source_xyz_m": [
+        -261.90203857421875,
+        302.630615234375,
+        3.819999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.680506178879293,
+      "candidate_offline_affected_root_grade_m": 3.87740694624663
+    },
+    {
+      "source_xyz_m": [
+        -261.71044921875,
+        303.0123596191406,
+        3.859999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.695381304966576,
+      "candidate_offline_affected_root_grade_m": 3.8942181714373874
+    },
+    {
+      "source_xyz_m": [
+        -257.83795166015625,
+        306.7176818847656,
+        3.9650001525878906
+      ],
+      "prior_offline_affected_root_grade_m": 3.7950032738503072,
+      "candidate_offline_affected_root_grade_m": 3.9102819336083456
+    },
+    {
+      "source_xyz_m": [
+        -265.4296569824219,
+        298.4489440917969,
+        3.6600000858306885
+      ],
+      "prior_offline_affected_root_grade_m": 3.5858505940384937,
+      "candidate_offline_affected_root_grade_m": 3.7224711787828753
+    },
+    {
+      "source_xyz_m": [
+        -262.2304382324219,
+        301.81744384765625,
+        3.75
+      ],
+      "prior_offline_affected_root_grade_m": 3.6473851389760963,
+      "candidate_offline_affected_root_grade_m": 3.839511433978622
+    },
+    {
+      "source_xyz_m": [
+        -258.59136962890625,
+        305.510986328125,
+        3.9700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.7596966703917136,
+      "candidate_offline_affected_root_grade_m": 3.9055794503306984
+    },
+    {
+      "source_xyz_m": [
+        -265.7102355957031,
+        297.8555908203125,
+        3.635000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.5843444574609755,
+      "candidate_offline_affected_root_grade_m": 3.6974609584183753
+    },
+    {
+      "source_xyz_m": [
+        -261.5712585449219,
+        301.99346923828125,
+        3.7899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.643969135002406,
+      "candidate_offline_affected_root_grade_m": 3.8323313434273594
+    },
+    {
+      "source_xyz_m": [
+        -258.1830139160156,
+        305.4156799316406,
+        3.9800000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.7503580517062804,
+      "candidate_offline_affected_root_grade_m": 3.8796532695851056
+    },
+    {
+      "source_xyz_m": [
+        -265.42547607421875,
+        297.3681945800781,
+        3.554999828338623
+      ],
+      "prior_offline_affected_root_grade_m": 3.5488269755514956,
+      "candidate_offline_affected_root_grade_m": 3.6426365937149967
+    },
+    {
+      "source_xyz_m": [
+        -265.08367919921875,
+        297.7313232421875,
+        3.559999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.53843242240546,
+      "candidate_offline_affected_root_grade_m": 3.6466263996175243
+    },
+    {
+      "source_xyz_m": [
+        -261.88616943359375,
+        301.32073974609375,
+        3.7300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.6173465086845678,
+      "candidate_offline_affected_root_grade_m": 3.802111495155259
+    },
+    {
+      "source_xyz_m": [
+        -265.7801818847656,
+        296.7698974609375,
+        3.614999771118164
+      ],
+      "prior_offline_affected_root_grade_m": 3.5520846844461644,
+      "candidate_offline_affected_root_grade_m": 3.6221943816795843
+    },
+    {
+      "source_xyz_m": [
+        -265.58282470703125,
+        296.51165771484375,
+        3.5949997901916504
+      ],
+      "prior_offline_affected_root_grade_m": 3.530173692968674,
+      "candidate_offline_affected_root_grade_m": 3.590053921652725
+    },
+    {
+      "source_xyz_m": [
+        -265.1951599121094,
+        296.7000732421875,
+        3.5299999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.5107871492116836,
+      "candidate_offline_affected_root_grade_m": 3.578130949016483
+    },
+    {
+      "source_xyz_m": [
+        -261.6082458496094,
+        300.54290771484375,
+        3.7350001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.575007949960126,
+      "candidate_offline_affected_root_grade_m": 3.75037604766694
+    },
+    {
+      "source_xyz_m": [
+        -258.36572265625,
+        303.6922302246094,
+        3.869999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.674347177757589,
+      "candidate_offline_affected_root_grade_m": 3.799077072387444
+    },
+    {
+      "source_xyz_m": [
+        -261.83685302734375,
+        299.8257751464844,
+        3.6700000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.5471396645167257,
+      "candidate_offline_affected_root_grade_m": 3.7124949821460156
+    },
+    {
+      "source_xyz_m": [
+        -261.25994873046875,
+        300.1860046386719,
+        3.6550002098083496
+      ],
+      "prior_offline_affected_root_grade_m": 3.551607259457521,
+      "candidate_offline_affected_root_grade_m": 3.720862602430863
+    },
+    {
+      "source_xyz_m": [
+        -257.8160095214844,
+        303.7174377441406,
+        3.859999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.667861162195912,
+      "candidate_offline_affected_root_grade_m": 3.7704925555066424
+    },
+    {
+      "source_xyz_m": [
+        -257.60833740234375,
+        303.9843444824219,
+        3.8399999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 3.67776527924725,
+      "candidate_offline_affected_root_grade_m": 3.7744074210379033
+    },
+    {
+      "source_xyz_m": [
+        -261.9798583984375,
+        299.04437255859375,
+        3.609999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.523146096090203,
+      "candidate_offline_affected_root_grade_m": 3.6587148917635197
+    },
+    {
+      "source_xyz_m": [
+        -258.10009765625,
+        303.0548095703125,
+        3.815000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.640032238682032,
+      "candidate_offline_affected_root_grade_m": 3.7481297471211263
+    },
+    {
+      "source_xyz_m": [
+        -265.4650573730469,
+        295.092529296875,
+        3.5749998092651367
+      ],
+      "prior_offline_affected_root_grade_m": 3.4740879089877126,
+      "candidate_offline_affected_root_grade_m": 3.4777532066291315
+    },
+    {
+      "source_xyz_m": [
+        -265.1375732421875,
+        295.3804931640625,
+        3.554999828338623
+      ],
+      "prior_offline_affected_root_grade_m": 3.4620900311041645,
+      "candidate_offline_affected_root_grade_m": 3.477162237896117
+    },
+    {
+      "source_xyz_m": [
+        -261.4655456542969,
+        299.0946350097656,
+        3.5999999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.5155973972345222,
+      "candidate_offline_affected_root_grade_m": 3.6489614812104243
+    },
+    {
+      "source_xyz_m": [
+        -258.0108642578125,
+        302.5855407714844,
+        3.819999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.6162580690564923,
+      "candidate_offline_affected_root_grade_m": 3.7164295645401566
+    },
+    {
+      "source_xyz_m": [
+        -264.96478271484375,
+        295.0719909667969,
+        3.5299999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.441813837228983,
+      "candidate_offline_affected_root_grade_m": 3.4443782646922045
+    },
+    {
+      "source_xyz_m": [
+        -261.71038818359375,
+        298.5517272949219,
+        3.6050000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.5015457138579222,
+      "candidate_offline_affected_root_grade_m": 3.6154013842009576
+    },
+    {
+      "source_xyz_m": [
+        -258.1456298828125,
+        301.9992370605469,
+        3.7799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.5900022067638915,
+      "candidate_offline_affected_root_grade_m": 3.6902738712815335
+    },
+    {
+      "source_xyz_m": [
+        -257.723876953125,
+        302.3385314941406,
+        3.809999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.6003838048389305,
+      "candidate_offline_affected_root_grade_m": 3.6866336808801847
+    },
+    {
+      "source_xyz_m": [
+        -258.3389892578125,
+        301.25238037109375,
+        3.7300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.560129152765148,
+      "candidate_offline_affected_root_grade_m": 3.6754342252796044
+    },
+    {
+      "source_xyz_m": [
+        -261.79962158203125,
+        297.3507385253906,
+        3.559999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.4623182937619283,
+      "candidate_offline_affected_root_grade_m": 3.555764231218199
+    },
+    {
+      "source_xyz_m": [
+        -258.2673034667969,
+        301.0679931640625,
+        3.7150001525878906
+      ],
+      "prior_offline_affected_root_grade_m": 3.5523235483895395,
+      "candidate_offline_affected_root_grade_m": 3.671815408347174
+    },
+    {
+      "source_xyz_m": [
+        -257.85589599609375,
+        301.3960266113281,
+        3.7200000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.562976446938409,
+      "candidate_offline_affected_root_grade_m": 3.671625050113652
+    },
+    {
+      "source_xyz_m": [
+        -254.61309814453125,
+        304.5763244628906,
+        3.7950000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.656803150814085,
+      "candidate_offline_affected_root_grade_m": 3.6674608789413465
+    },
+    {
+      "source_xyz_m": [
+        -261.1692810058594,
+        297.3965148925781,
+        3.5399999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.4525285413372337,
+      "candidate_offline_affected_root_grade_m": 3.5608340138482157
+    },
+    {
+      "source_xyz_m": [
+        -257.83941650390625,
+        300.7767028808594,
+        3.700000047683716
+      ],
+      "prior_offline_affected_root_grade_m": 3.5381046149544986,
+      "candidate_offline_affected_root_grade_m": 3.66222875121457
+    },
+    {
+      "source_xyz_m": [
+        -254.38470458984375,
+        304.20330810546875,
+        3.755000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.6322899619204705,
+      "candidate_offline_affected_root_grade_m": 3.652331066183976
+    },
+    {
+      "source_xyz_m": [
+        -253.98025512695312,
+        304.8320617675781,
+        3.884999990463257
+      ],
+      "prior_offline_affected_root_grade_m": 3.6404532338739948,
+      "candidate_offline_affected_root_grade_m": 3.6446777874924
+    },
+    {
+      "source_xyz_m": [
+        -262.1812744140625,
+        295.85711669921875,
+        3.549999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.418404891504906,
+      "candidate_offline_affected_root_grade_m": 3.4903970360785026
+    },
+    {
+      "source_xyz_m": [
+        -261.8405456542969,
+        296.24969482421875,
+        3.5299999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.425619425671174,
+      "candidate_offline_affected_root_grade_m": 3.508769578200009
+    },
+    {
+      "source_xyz_m": [
+        -258.31085205078125,
+        299.79241943359375,
+        3.625
+      ],
+      "prior_offline_affected_root_grade_m": 3.5028073604713423,
+      "candidate_offline_affected_root_grade_m": 3.6476753776631092
+    },
+    {
+      "source_xyz_m": [
+        -258.09423828125,
+        300.1744384765625,
+        3.6500000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.515542962244945,
+      "candidate_offline_affected_root_grade_m": 3.656422416272107
+    },
+    {
+      "source_xyz_m": [
+        -254.61932373046875,
+        303.6359558105469,
+        3.75
+      ],
+      "prior_offline_affected_root_grade_m": 3.6194498704091522,
+      "candidate_offline_affected_root_grade_m": 3.653762949290103
+    },
+    {
+      "source_xyz_m": [
+        -258.1025390625,
+        299.42926025390625,
+        3.5999999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.4892100660828866,
+      "candidate_offline_affected_root_grade_m": 3.6296799198753433
+    },
+    {
+      "source_xyz_m": [
+        -257.71051025390625,
+        299.7976379394531,
+        3.6600000858306885
+      ],
+      "prior_offline_affected_root_grade_m": 3.499382742404123,
+      "candidate_offline_affected_root_grade_m": 3.640513569048199
+    },
+    {
+      "source_xyz_m": [
+        -254.08865356445312,
+        303.535888671875,
+        3.755000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.5931590328866143,
+      "candidate_offline_affected_root_grade_m": 3.6299893407907806
+    },
+    {
+      "source_xyz_m": [
+        -261.49420166015625,
+        295.64324951171875,
+        3.5
+      ],
+      "prior_offline_affected_root_grade_m": 3.398766073328442,
+      "candidate_offline_affected_root_grade_m": 3.4847137722827037
+    },
+    {
+      "source_xyz_m": [
+        -257.95538330078125,
+        299.1905517578125,
+        3.5850000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.480211039845017,
+      "candidate_offline_affected_root_grade_m": 3.6177254983515024
+    },
+    {
+      "source_xyz_m": [
+        -254.3182373046875,
+        302.9287414550781,
+        3.7200000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.57851565726596,
+      "candidate_offline_affected_root_grade_m": 3.6306189970142437
+    },
+    {
+      "source_xyz_m": [
+        -253.99273681640625,
+        303.4367370605469,
+        3.740000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.5851644633381525,
+      "candidate_offline_affected_root_grade_m": 3.62448896980786
+    },
+    {
+      "source_xyz_m": [
+        -262.2038879394531,
+        294.3074035644531,
+        3.450000047683716
+      ],
+      "prior_offline_affected_root_grade_m": 3.3730476231736244,
+      "candidate_offline_affected_root_grade_m": 3.4372371431556537
+    },
+    {
+      "source_xyz_m": [
+        -261.7825012207031,
+        294.8596496582031,
+        3.4749999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.378716569319659,
+      "candidate_offline_affected_root_grade_m": 3.4525797399343
+    },
+    {
+      "source_xyz_m": [
+        -258.50390625,
+        298.03009033203125,
+        3.569999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.4440464682178575,
+      "candidate_offline_affected_root_grade_m": 3.5751548418455066
+    },
+    {
+      "source_xyz_m": [
+        -258.21527099609375,
+        298.6181335449219,
+        3.5749998092651367
+      ],
+      "prior_offline_affected_root_grade_m": 3.4623081365571124,
+      "candidate_offline_affected_root_grade_m": 3.5965954006285763
+    },
+    {
+      "source_xyz_m": [
+        -254.601806640625,
+        302.1958312988281,
+        3.7100000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.5611091582992245,
+      "candidate_offline_affected_root_grade_m": 3.6316491470934125
+    },
+    {
+      "source_xyz_m": [
+        -257.99066162109375,
+        298.1100769042969,
+        3.5749998092651367
+      ],
+      "prior_offline_affected_root_grade_m": 3.443686548058759,
+      "candidate_offline_affected_root_grade_m": 3.5722417078432045
+    },
+    {
+      "source_xyz_m": [
+        -257.7270812988281,
+        298.2724609375,
+        3.5799999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.447626127240074,
+      "candidate_offline_affected_root_grade_m": 3.5759008876630105
+    },
+    {
+      "source_xyz_m": [
+        -254.63592529296875,
+        301.5506896972656,
+        3.680000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.536736471742916,
+      "candidate_offline_affected_root_grade_m": 3.6235052563744823
+    },
+    {
+      "source_xyz_m": [
+        -254.12576293945312,
+        302.100341796875,
+        3.6700000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.5372957382292967,
+      "candidate_offline_affected_root_grade_m": 3.610237803758354
+    },
+    {
+      "source_xyz_m": [
+        -261.79681396484375,
+        293.7109680175781,
+        3.440000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.351405811293807,
+      "candidate_offline_affected_root_grade_m": 3.424940408462135
+    },
+    {
+      "source_xyz_m": [
+        -261.42681884765625,
+        294.263671875,
+        3.4549999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.3580107941757884,
+      "candidate_offline_affected_root_grade_m": 3.4400392601353826
+    },
+    {
+      "source_xyz_m": [
+        -257.966796875,
+        297.68023681640625,
+        3.549999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.4289287901716303,
+      "candidate_offline_affected_root_grade_m": 3.5536809885437837
+    },
+    {
+      "source_xyz_m": [
+        -254.29595947265625,
+        301.5637512207031,
+        3.6700000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.522980365758123,
+      "candidate_offline_affected_root_grade_m": 3.609420582526944
+    },
+    {
+      "source_xyz_m": [
+        -253.81802368164062,
+        301.9039611816406,
+        3.6500000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.5165154605710995,
+      "candidate_offline_affected_root_grade_m": 3.5943975592701456
+    },
+    {
+      "source_xyz_m": [
+        -261.9917297363281,
+        293.12841796875,
+        3.430000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.3409330855123702,
+      "candidate_offline_affected_root_grade_m": 3.409993058796682
+    },
+    {
+      "source_xyz_m": [
+        -258.4808654785156,
+        296.61053466796875,
+        3.5399999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.395643309481965,
+      "candidate_offline_affected_root_grade_m": 3.514543638189206
+    },
+    {
+      "source_xyz_m": [
+        -254.89422607421875,
+        300.3219299316406,
+        3.630000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.4984347041827277,
+      "candidate_offline_affected_root_grade_m": 3.616113433733698
+    },
+    {
+      "source_xyz_m": [
+        -254.37451171875,
+        300.84295654296875,
+        3.630000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.497447766709957,
+      "candidate_offline_affected_root_grade_m": 3.6020198628015336
+    },
+    {
+      "source_xyz_m": [
+        -251.17843627929688,
+        304.1321105957031,
+        3.6500000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.4947787673459985,
+      "candidate_offline_affected_root_grade_m": 3.516610873534228
+    },
+    {
+      "source_xyz_m": [
+        -250.81362915039062,
+        304.6103820800781,
+        3.619999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.4985877290848286,
+      "candidate_offline_affected_root_grade_m": 3.5083887241868084
+    },
+    {
+      "source_xyz_m": [
+        -258.00152587890625,
+        296.76519775390625,
+        3.5199999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.3984923741983932,
+      "candidate_offline_affected_root_grade_m": 3.516046998431557
+    },
+    {
+      "source_xyz_m": [
+        -250.93997192382812,
+        303.75421142578125,
+        3.609999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.4733170885010622,
+      "candidate_offline_affected_root_grade_m": 3.4969624593897635
+    },
+    {
+      "source_xyz_m": [
+        -250.57777404785156,
+        304.16278076171875,
+        3.619999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.4738910952917657,
+      "candidate_offline_affected_root_grade_m": 3.488425233285671
+    },
+    {
+      "source_xyz_m": [
+        -257.88470458984375,
+        296.33575439453125,
+        3.5149998664855957
+      ],
+      "prior_offline_affected_root_grade_m": 3.3842828946158976,
+      "candidate_offline_affected_root_grade_m": 3.4982939285371675
+    },
+    {
+      "source_xyz_m": [
+        -257.42181396484375,
+        296.5799560546875,
+        3.5349998474121094
+      ],
+      "prior_offline_affected_root_grade_m": 3.3902457911986845,
+      "candidate_offline_affected_root_grade_m": 3.5037531291251067
+    },
+    {
+      "source_xyz_m": [
+        -253.7760772705078,
+        300.4732666015625,
+        3.5999999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.466533779080784,
+      "candidate_offline_affected_root_grade_m": 3.5615225178953587
+    },
+    {
+      "source_xyz_m": [
+        -262.22528076171875,
+        291.29107666015625,
+        3.369999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.2980735625518722,
+      "candidate_offline_affected_root_grade_m": 3.3555411266337627
+    },
+    {
+      "source_xyz_m": [
+        -262.0128173828125,
+        291.5780029296875,
+        3.375
+      ],
+      "prior_offline_affected_root_grade_m": 3.3012843749194882,
+      "candidate_offline_affected_root_grade_m": 3.3639421196072368
+    },
+    {
+      "source_xyz_m": [
+        -258.057861328125,
+        295.569091796875,
+        3.4850001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.360442304622846,
+      "candidate_offline_affected_root_grade_m": 3.469943510496524
+    },
+    {
+      "source_xyz_m": [
+        -254.97219848632812,
+        298.90228271484375,
+        3.5749998092651367
+      ],
+      "prior_offline_affected_root_grade_m": 3.4540389916277476,
+      "candidate_offline_affected_root_grade_m": 3.571479656278097
+    },
+    {
+      "source_xyz_m": [
+        -251.07452392578125,
+        302.58782958984375,
+        3.609999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.444694935248119,
+      "candidate_offline_affected_root_grade_m": 3.471725015732229
+    },
+    {
+      "source_xyz_m": [
+        -250.74790954589844,
+        303.0606384277344,
+        3.5999999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.44813515500282,
+      "candidate_offline_affected_root_grade_m": 3.4669491197135365
+    },
+    {
+      "source_xyz_m": [
+        -261.4964904785156,
+        291.5936279296875,
+        3.390000104904175
+      ],
+      "prior_offline_affected_root_grade_m": 3.2913640962942754,
+      "candidate_offline_affected_root_grade_m": 3.36377220987779
+    },
+    {
+      "source_xyz_m": [
+        -258.2369079589844,
+        294.8224792480469,
+        3.4600000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.338332008045109,
+      "candidate_offline_affected_root_grade_m": 3.443980409130746
+    },
+    {
+      "source_xyz_m": [
+        -257.9481506347656,
+        295.0450134277344,
+        3.450000047683716
+      ],
+      "prior_offline_affected_root_grade_m": 3.343232945459021,
+      "candidate_offline_affected_root_grade_m": 3.4485660065474804
+    },
+    {
+      "source_xyz_m": [
+        -254.37767028808594,
+        298.9676513671875,
+        3.569999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.438294932337886,
+      "candidate_offline_affected_root_grade_m": 3.5412347811063256
+    },
+    {
+      "source_xyz_m": [
+        -261.7269287109375,
+        290.93048095703125,
+        3.3350000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.278731051701472,
+      "candidate_offline_affected_root_grade_m": 3.344031817754149
+    },
+    {
+      "source_xyz_m": [
+        -257.3585205078125,
+        295.1003112792969,
+        3.4700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.3426439593997186,
+      "candidate_offline_affected_root_grade_m": 3.445556008444692
+    },
+    {
+      "source_xyz_m": [
+        -254.06858825683594,
+        298.5811462402344,
+        3.549999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.416654294807813,
+      "candidate_offline_affected_root_grade_m": 3.5091300871143183
+    },
+    {
+      "source_xyz_m": [
+        -250.6700439453125,
+        302.09637451171875,
+        3.559999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.418799775620574,
+      "candidate_offline_affected_root_grade_m": 3.4356549999065464
+    },
+    {
+      "source_xyz_m": [
+        -250.28318786621094,
+        302.45489501953125,
+        3.5299999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.4172326676096425,
+      "candidate_offline_affected_root_grade_m": 3.4243563720076082
+    },
+    {
+      "source_xyz_m": [
+        -262.21185302734375,
+        289.79595947265625,
+        3.309999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.2593400789832234,
+      "candidate_offline_affected_root_grade_m": 3.3116373782540904
+    },
+    {
+      "source_xyz_m": [
+        -258.3179626464844,
+        293.8538513183594,
+        3.4200000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.3134719243316795,
+      "candidate_offline_affected_root_grade_m": 3.41543807792623
+    },
+    {
+      "source_xyz_m": [
+        -254.57565307617188,
+        297.62567138671875,
+        3.5149998664855957
+      ],
+      "prior_offline_affected_root_grade_m": 3.4012910373450715,
+      "candidate_offline_affected_root_grade_m": 3.4998748672267546
+    },
+    {
+      "source_xyz_m": [
+        -254.30319213867188,
+        297.91314697265625,
+        3.494999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.4023164277081364,
+      "candidate_offline_affected_root_grade_m": 3.496046404018127
+    },
+    {
+      "source_xyz_m": [
+        -250.81854248046875,
+        301.36993408203125,
+        3.5399999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.40291438723507,
+      "candidate_offline_affected_root_grade_m": 3.423505151754945
+    },
+    {
+      "source_xyz_m": [
+        -261.75848388671875,
+        289.926025390625,
+        3.3249998092651367
+      ],
+      "prior_offline_affected_root_grade_m": 3.25339428387233,
+      "candidate_offline_affected_root_grade_m": 3.3141954324237304
+    },
+    {
+      "source_xyz_m": [
+        -257.72772216796875,
+        293.8868408203125,
+        3.430000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.3119686909019954,
+      "candidate_offline_affected_root_grade_m": 3.4112647585687244
+    },
+    {
+      "source_xyz_m": [
+        -250.95790100097656,
+        300.9080810546875,
+        3.5399999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.394163251052669,
+      "candidate_offline_affected_root_grade_m": 3.4182596350707186
+    },
+    {
+      "source_xyz_m": [
+        -261.5177307128906,
+        289.3703308105469,
+        3.299999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.235242567784736,
+      "candidate_offline_affected_root_grade_m": 3.3005595259062828
+    },
+    {
+      "source_xyz_m": [
+        -261.147705078125,
+        289.91552734375,
+        3.319999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.240926766465419,
+      "candidate_offline_affected_root_grade_m": 3.313184298935812
+    },
+    {
+      "source_xyz_m": [
+        -258.02801513671875,
+        293.35906982421875,
+        3.4100000858306885
+      ],
+      "prior_offline_affected_root_grade_m": 3.2994478288193925,
+      "candidate_offline_affected_root_grade_m": 3.3979563490516744
+    },
+    {
+      "source_xyz_m": [
+        -254.15638732910156,
+        297.15936279296875,
+        3.4800000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.3737911739313873,
+      "candidate_offline_affected_root_grade_m": 3.4585840271211055
+    },
+    {
+      "source_xyz_m": [
+        -250.56210327148438,
+        300.65716552734375,
+        3.5250000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.375263671588618,
+      "candidate_offline_affected_root_grade_m": 3.389403604915426
+    },
+    {
+      "source_xyz_m": [
+        -250.31948852539062,
+        300.92938232421875,
+        3.505000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.375607300602132,
+      "candidate_offline_affected_root_grade_m": 3.3836441626466716
+    },
+    {
+      "source_xyz_m": [
+        -250.30218505859375,
+        301.22955322265625,
+        3.5149998664855957
+      ],
+      "prior_offline_affected_root_grade_m": 3.383492987722276,
+      "candidate_offline_affected_root_grade_m": 3.3910945741168703
+    },
+    {
+      "source_xyz_m": [
+        -262.2181091308594,
+        288.26568603515625,
+        3.299999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.2227386734593892,
+      "candidate_offline_affected_root_grade_m": 3.2749186269371418
+    },
+    {
+      "source_xyz_m": [
+        -261.87762451171875,
+        288.77880859375,
+        3.2950000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.2282439172326125,
+      "candidate_offline_affected_root_grade_m": 3.286810343948309
+    },
+    {
+      "source_xyz_m": [
+        -258.44378662109375,
+        292.1999816894531,
+        3.380000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.270974650407153,
+      "candidate_offline_affected_root_grade_m": 3.3665937825353476
+    },
+    {
+      "source_xyz_m": [
+        -257.9910583496094,
+        292.5842590332031,
+        3.390000104904175
+      ],
+      "prior_offline_affected_root_grade_m": 3.2791549404573743,
+      "candidate_offline_affected_root_grade_m": 3.3742336340816115
+    },
+    {
+      "source_xyz_m": [
+        -254.6717529296875,
+        296.0745849609375,
+        3.430000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.3545392425323364,
+      "candidate_offline_affected_root_grade_m": 3.444749362627043
+    },
+    {
+      "source_xyz_m": [
+        -254.36904907226562,
+        296.5577087402344,
+        3.450000047683716
+      ],
+      "prior_offline_affected_root_grade_m": 3.3609180902669316,
+      "candidate_offline_affected_root_grade_m": 3.4468747377366533
+    },
+    {
+      "source_xyz_m": [
+        -251.06240844726562,
+        299.5675048828125,
+        3.4850001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.3580323366768425,
+      "candidate_offline_affected_root_grade_m": 3.3817487142470775
+    },
+    {
+      "source_xyz_m": [
+        -250.80177307128906,
+        300.09991455078125,
+        3.5
+      ],
+      "prior_offline_affected_root_grade_m": 3.366850731118758,
+      "candidate_offline_affected_root_grade_m": 3.387019654422332
+    },
+    {
+      "source_xyz_m": [
+        -261.6392822265625,
+        288.410888671875,
+        3.2899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.214647006371525,
+      "candidate_offline_affected_root_grade_m": 3.2776840215956327
+    },
+    {
+      "source_xyz_m": [
+        -254.54818725585938,
+        295.68060302734375,
+        3.445000171661377
+      ],
+      "prior_offline_affected_root_grade_m": 3.3382248413225177,
+      "candidate_offline_affected_root_grade_m": 3.422585626099316
+    },
+    {
+      "source_xyz_m": [
+        -254.02145385742188,
+        296.055419921875,
+        3.445000171661377
+      ],
+      "prior_offline_affected_root_grade_m": 3.334416976381906,
+      "candidate_offline_affected_root_grade_m": 3.4081352283523323
+    },
+    {
+      "source_xyz_m": [
+        -250.6429901123047,
+        299.6412658691406,
+        3.4700000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.347810131456935,
+      "candidate_offline_affected_root_grade_m": 3.3614890387376377
+    },
+    {
+      "source_xyz_m": [
+        -250.3343505859375,
+        299.799072265625,
+        3.4200000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.3436007471755147,
+      "candidate_offline_affected_root_grade_m": 3.3506135860283415
+    },
+    {
+      "source_xyz_m": [
+        -261.0389404296875,
+        288.396728515625,
+        3.2899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.204557633615332,
+      "candidate_offline_affected_root_grade_m": 3.268270102672977
+    },
+    {
+      "source_xyz_m": [
+        -257.98809814453125,
+        291.69915771484375,
+        3.380000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.2567559750023065,
+      "candidate_offline_affected_root_grade_m": 3.3518145669630033
+    },
+    {
+      "source_xyz_m": [
+        -257.8250732421875,
+        291.920654296875,
+        3.380000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.26174583840766,
+      "candidate_offline_affected_root_grade_m": 3.3562650550913533
+    },
+    {
+      "source_xyz_m": [
+        -257.52825927734375,
+        292.28338623046875,
+        3.369999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.269857769148075,
+      "candidate_offline_affected_root_grade_m": 3.363705766535714
+    },
+    {
+      "source_xyz_m": [
+        -253.80169677734375,
+        296.08740234375,
+        3.430000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.329291306217783,
+      "candidate_offline_affected_root_grade_m": 3.4013961423479495
+    },
+    {
+      "source_xyz_m": [
+        -250.59866333007812,
+        299.16162109375,
+        3.445000171661377
+      ],
+      "prior_offline_affected_root_grade_m": 3.3320905589192993,
+      "candidate_offline_affected_root_grade_m": 3.349298151987024
+    },
+    {
+      "source_xyz_m": [
+        -262.1764221191406,
+        286.96588134765625,
+        3.2799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.194140393233102,
+      "candidate_offline_affected_root_grade_m": 3.2310144483592023
+    },
+    {
+      "source_xyz_m": [
+        -261.94830322265625,
+        287.1779479980469,
+        3.255000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.194731822567702,
+      "candidate_offline_affected_root_grade_m": 3.23558361387113
+    },
+    {
+      "source_xyz_m": [
+        -258.0826721191406,
+        291.1844787597656,
+        3.369999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.2445928396293313,
+      "candidate_offline_affected_root_grade_m": 3.342925087329059
+    },
+    {
+      "source_xyz_m": [
+        -254.65647888183594,
+        294.37445068359375,
+        3.385000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.306055213875517,
+      "candidate_offline_affected_root_grade_m": 3.4046375880381685
+    },
+    {
+      "source_xyz_m": [
+        -254.3949432373047,
+        294.90625,
+        3.4100000858306885
+      ],
+      "prior_offline_affected_root_grade_m": 3.3120184650244493,
+      "candidate_offline_affected_root_grade_m": 3.4086518146228624
+    },
+    {
+      "source_xyz_m": [
+        -250.8924560546875,
+        298.4638671875,
+        3.4200000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.3201920717314355,
+      "candidate_offline_affected_root_grade_m": 3.353384593187367
+    },
+    {
+      "source_xyz_m": [
+        -258.3279113769531,
+        290.55596923828125,
+        3.3449997901916504
+      ],
+      "prior_offline_affected_root_grade_m": 3.2299991035470157,
+      "candidate_offline_affected_root_grade_m": 3.3314067922809047
+    },
+    {
+      "source_xyz_m": [
+        -250.30807495117188,
+        298.54412841796875,
+        3.4100000858306885
+      ],
+      "prior_offline_affected_root_grade_m": 3.3072454898399872,
+      "candidate_offline_affected_root_grade_m": 3.3430794144194813
+    },
+    {
+      "source_xyz_m": [
+        -261.73748779296875,
+        286.5347595214844,
+        3.2649998664855957
+      ],
+      "prior_offline_affected_root_grade_m": 3.1784949809240057,
+      "candidate_offline_affected_root_grade_m": 3.207282479858259
+    },
+    {
+      "source_xyz_m": [
+        -261.4750061035156,
+        286.75286865234375,
+        3.240000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.178657454239147,
+      "candidate_offline_affected_root_grade_m": 3.211536028214322
+    },
+    {
+      "source_xyz_m": [
+        -261.07135009765625,
+        286.98077392578125,
+        3.2200000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.1767570570460517,
+      "candidate_offline_affected_root_grade_m": 3.213910452401615
+    },
+    {
+      "source_xyz_m": [
+        -258.078369140625,
+        290.05810546875,
+        3.309999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.217551300476771,
+      "candidate_offline_affected_root_grade_m": 3.3245496806106534
+    },
+    {
+      "source_xyz_m": [
+        -257.7975158691406,
+        290.52569580078125,
+        3.3499999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.2282117517359437,
+      "candidate_offline_affected_root_grade_m": 3.3336215490344334
+    },
+    {
+      "source_xyz_m": [
+        -250.4982452392578,
+        298.0023193359375,
+        3.3949999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.297019272785837,
+      "candidate_offline_affected_root_grade_m": 3.3455744559629244
+    },
+    {
+      "source_xyz_m": [
+        -262.0128173828125,
+        285.4571228027344,
+        3.240000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.1613474980826144,
+      "candidate_offline_affected_root_grade_m": 3.169921754839015
+    },
+    {
+      "source_xyz_m": [
+        -261.9049377441406,
+        285.693115234375,
+        3.240000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.164341275750486,
+      "candidate_offline_affected_root_grade_m": 3.1773420447905654
+    },
+    {
+      "source_xyz_m": [
+        -254.74819946289062,
+        292.8934326171875,
+        3.369999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.272895547012741,
+      "candidate_offline_affected_root_grade_m": 3.3820860882609853
+    },
+    {
+      "source_xyz_m": [
+        -254.485595703125,
+        293.16583251953125,
+        3.375
+      ],
+      "prior_offline_affected_root_grade_m": 3.2726054471917454,
+      "candidate_offline_affected_root_grade_m": 3.381844388245373
+    },
+    {
+      "source_xyz_m": [
+        -251.0474853515625,
+        296.792236328125,
+        3.4050002098083496
+      ],
+      "prior_offline_affected_root_grade_m": 3.27741721018101,
+      "candidate_offline_affected_root_grade_m": 3.353371059044731
+    },
+    {
+      "source_xyz_m": [
+        -261.65081787109375,
+        285.2403564453125,
+        3.2350001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.1512201608071333,
+      "candidate_offline_affected_root_grade_m": 3.1557285289367414
+    },
+    {
+      "source_xyz_m": [
+        -261.4009094238281,
+        285.81268310546875,
+        3.2200000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.1586681671251426,
+      "candidate_offline_affected_root_grade_m": 3.173911671859969
+    },
+    {
+      "source_xyz_m": [
+        -258.18878173828125,
+        288.9869689941406,
+        3.315000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.19611694644118,
+      "candidate_offline_affected_root_grade_m": 3.2837745660799547
+    },
+    {
+      "source_xyz_m": [
+        -257.7672424316406,
+        289.3858642578125,
+        3.3249998092651367
+      ],
+      "prior_offline_affected_root_grade_m": 3.203251785317844,
+      "candidate_offline_affected_root_grade_m": 3.301387757160408
+    },
+    {
+      "source_xyz_m": [
+        -254.17813110351562,
+        292.8985595703125,
+        3.3550000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.2581968305617934,
+      "candidate_offline_affected_root_grade_m": 3.3719867043051632
+    },
+    {
+      "source_xyz_m": [
+        -250.4085693359375,
+        296.927978515625,
+        3.390000104904175
+      ],
+      "prior_offline_affected_root_grade_m": 3.2646061872423147,
+      "candidate_offline_affected_root_grade_m": 3.3421840848517608
+    },
+    {
+      "source_xyz_m": [
+        -261.375732421875,
+        285.23779296875,
+        3.240000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.1467675150954175,
+      "candidate_offline_affected_root_grade_m": 3.1512278000707727
+    },
+    {
+      "source_xyz_m": [
+        -261.01239013671875,
+        285.43109130859375,
+        3.240000009536743
+      ],
+      "prior_offline_affected_root_grade_m": 3.144819999078754,
+      "candidate_offline_affected_root_grade_m": 3.152905982852097
+    },
+    {
+      "source_xyz_m": [
+        -254.37384033203125,
+        292.416748046875,
+        3.3299999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.2517218001157744,
+      "candidate_offline_affected_root_grade_m": 3.3676130865875162
+    },
+    {
+      "source_xyz_m": [
+        -250.6512451171875,
+        296.1056823730469,
+        3.359999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.2478914815030286,
+      "candidate_offline_affected_root_grade_m": 3.3451500950497577
+    },
+    {
+      "source_xyz_m": [
+        -258.43145751953125,
+        287.6684265136719,
+        3.2699999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.1702314102076348,
+      "candidate_offline_affected_root_grade_m": 3.231432194652734
+    },
+    {
+      "source_xyz_m": [
+        -258.07745361328125,
+        288.2828674316406,
+        3.2699999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.1818122390090138,
+      "candidate_offline_affected_root_grade_m": 3.2570543309557243
+    },
+    {
+      "source_xyz_m": [
+        -254.73651123046875,
+        291.50335693359375,
+        3.319999933242798
+      ],
+      "prior_offline_affected_root_grade_m": 3.2392298686696446,
+      "candidate_offline_affected_root_grade_m": 3.359172786807175
+    },
+    {
+      "source_xyz_m": [
+        -250.45245361328125,
+        295.6874084472656,
+        3.359999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.2310112485778504,
+      "candidate_offline_affected_root_grade_m": 3.3409027701185554
+    },
+    {
+      "source_xyz_m": [
+        -247.53634643554688,
+        298.96905517578125,
+        3.385000228881836
+      ],
+      "prior_offline_affected_root_grade_m": 3.261860462321785,
+      "candidate_offline_affected_root_grade_m": 3.289010641086497
+    },
+    {
+      "source_xyz_m": [
+        -247.14385986328125,
+        299.25762939453125,
+        3.3949999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.262090808781796,
+      "candidate_offline_affected_root_grade_m": 3.2816413164080585
+    },
+    {
+      "source_xyz_m": [
+        -258.0246276855469,
+        287.4132080078125,
+        3.255000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.1643133738965843,
+      "candidate_offline_affected_root_grade_m": 3.223618738517687
+    },
+    {
+      "source_xyz_m": [
+        -257.7229919433594,
+        287.91680908203125,
+        3.2799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.173782138880051,
+      "candidate_offline_affected_root_grade_m": 3.2446775579956
+    },
+    {
+      "source_xyz_m": [
+        -254.5212860107422,
+        291.01519775390625,
+        3.299999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.221918209153955,
+      "candidate_offline_affected_root_grade_m": 3.347354974034534
+    },
+    {
+      "source_xyz_m": [
+        -254.17047119140625,
+        291.4884033203125,
+        3.3399999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 3.2241539553127954,
+      "candidate_offline_affected_root_grade_m": 3.3488173788937274
+    },
+    {
+      "source_xyz_m": [
+        -254.09274291992188,
+        291.744140625,
+        3.3299999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.2282707116406524,
+      "candidate_offline_affected_root_grade_m": 3.35160595231282
+    },
+    {
+      "source_xyz_m": [
+        -250.6581573486328,
+        295.20550537109375,
+        3.364999771118164
+      ],
+      "prior_offline_affected_root_grade_m": 3.2228662673318453,
+      "candidate_offline_affected_root_grade_m": 3.343775012994594
+    },
+    {
+      "source_xyz_m": [
+        -247.02200317382812,
+        299.0537109375,
+        3.369999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.2539439659653002,
+      "candidate_offline_affected_root_grade_m": 3.27886471497768
+    },
+    {
+      "source_xyz_m": [
+        -257.9783630371094,
+        287.27362060546875,
+        3.255000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.16142909264745,
+      "candidate_offline_affected_root_grade_m": 3.2184450607062898
+    },
+    {
+      "source_xyz_m": [
+        -254.08761596679688,
+        291.17413330078125,
+        3.304999828338623
+      ],
+      "prior_offline_affected_root_grade_m": 3.21445724825171,
+      "candidate_offline_affected_root_grade_m": 3.342204272453092
+    },
+    {
+      "source_xyz_m": [
+        -250.29144287109375,
+        295.02374267578125,
+        3.3299999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.208242349393549,
+      "candidate_offline_affected_root_grade_m": 3.336921810341301
+    },
+    {
+      "source_xyz_m": [
+        -246.87875366210938,
+        298.6949462890625,
+        3.3399999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 3.241033577886993,
+      "candidate_offline_affected_root_grade_m": 3.275402479807963
+    },
+    {
+      "source_xyz_m": [
+        -246.51116943359375,
+        298.9732666015625,
+        3.380000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.2414748616458393,
+      "candidate_offline_affected_root_grade_m": 3.268514131504344
+    },
+    {
+      "source_xyz_m": [
+        -258.478759765625,
+        286.1939697265625,
+        3.2100000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.139527755900054,
+      "candidate_offline_affected_root_grade_m": 3.170409705175553
+    },
+    {
+      "source_xyz_m": [
+        -258.271484375,
+        286.5008544921875,
+        3.2249999046325684
+      ],
+      "prior_offline_affected_root_grade_m": 3.1456493467267146,
+      "candidate_offline_affected_root_grade_m": 3.184468850493431
+    },
+    {
+      "source_xyz_m": [
+        -257.96832275390625,
+        286.713623046875,
+        3.2300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.1489368293230653,
+      "candidate_offline_affected_root_grade_m": 3.193259577910066
+    },
+    {
+      "source_xyz_m": [
+        -254.15530395507812,
+        290.48724365234375,
+        3.299999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.200446685486531,
+      "candidate_offline_affected_root_grade_m": 3.3280379398784135
+    },
+    {
+      "source_xyz_m": [
+        -250.85592651367188,
+        293.8385009765625,
+        3.315000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.1949892957039996,
+      "candidate_offline_affected_root_grade_m": 3.324441505159486
+    },
+    {
+      "source_xyz_m": [
+        -250.66885375976562,
+        294.1702575683594,
+        3.315000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.1977981988500694,
+      "candidate_offline_affected_root_grade_m": 3.32820081373211
+    },
+    {
+      "source_xyz_m": [
+        -257.938720703125,
+        286.1988220214844,
+        3.25
+      ],
+      "prior_offline_affected_root_grade_m": 3.1364039798136227,
+      "candidate_offline_affected_root_grade_m": 3.167411433381494
+    },
+    {
+      "source_xyz_m": [
+        -254.23153686523438,
+        289.9376220703125,
+        3.299999952316284
+      ],
+      "prior_offline_affected_root_grade_m": 3.1900598319989513,
+      "candidate_offline_affected_root_grade_m": 3.313551900099263
+    },
+    {
+      "source_xyz_m": [
+        -250.9431915283203,
+        293.5326843261719,
+        3.359999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.1903556837445652,
+      "candidate_offline_affected_root_grade_m": 3.318464120282444
+    },
+    {
+      "source_xyz_m": [
+        -246.9981689453125,
+        297.5137023925781,
+        3.2899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.2103470604386537,
+      "candidate_offline_affected_root_grade_m": 3.2629693179958856
+    },
+    {
+      "source_xyz_m": [
+        -257.6929931640625,
+        286.12603759765625,
+        3.2200000286102295
+      ],
+      "prior_offline_affected_root_grade_m": 3.1331827880087078,
+      "candidate_offline_affected_root_grade_m": 3.1623076771909826
+    },
+    {
+      "source_xyz_m": [
+        -257.45880126953125,
+        286.2181396484375,
+        3.2100000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.1339880894840464,
+      "candidate_offline_affected_root_grade_m": 3.165495192215893
+    },
+    {
+      "source_xyz_m": [
+        -254.29705810546875,
+        289.4369812011719,
+        3.2799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.179616950116177,
+      "candidate_offline_affected_root_grade_m": 3.290519715554545
+    },
+    {
+      "source_xyz_m": [
+        -253.95401000976562,
+        289.66009521484375,
+        3.2899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.1767385291735994,
+      "candidate_offline_affected_root_grade_m": 3.2915286369796384
+    },
+    {
+      "source_xyz_m": [
+        -250.54061889648438,
+        293.25628662109375,
+        3.2950000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.1746131737061667,
+      "candidate_offline_affected_root_grade_m": 3.2988637691305502
+    },
+    {
+      "source_xyz_m": [
+        -246.69580078125,
+        297.2563781738281,
+        3.2799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.197094604982704,
+      "candidate_offline_affected_root_grade_m": 3.2417539245492684
+    },
+    {
+      "source_xyz_m": [
+        -246.35855102539062,
+        297.5694580078125,
+        3.2799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.199115842136962,
+      "candidate_offline_affected_root_grade_m": 3.234893608641869
+    },
+    {
+      "source_xyz_m": [
+        -254.62271118164062,
+        288.388916015625,
+        3.2750000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.1622790415785857,
+      "candidate_offline_affected_root_grade_m": 3.2478616498585318
+    },
+    {
+      "source_xyz_m": [
+        -254.38790893554688,
+        288.9710998535156,
+        3.2750000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.170616208395222,
+      "candidate_offline_affected_root_grade_m": 3.2699677946802694
+    },
+    {
+      "source_xyz_m": [
+        -250.58753967285156,
+        292.7104187011719,
+        3.2899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.1637301646878786,
+      "candidate_offline_affected_root_grade_m": 3.2849845935852517
+    },
+    {
+      "source_xyz_m": [
+        -247.161376953125,
+        296.197021484375,
+        3.255000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.1767441322095706,
+      "candidate_offline_affected_root_grade_m": 3.2336645117262393
+    },
+    {
+      "source_xyz_m": [
+        -254.01551818847656,
+        288.6898193359375,
+        3.2899999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.154928081835532,
+      "candidate_offline_affected_root_grade_m": 3.244959774517337
+    },
+    {
+      "source_xyz_m": [
+        -250.80401611328125,
+        291.9587097167969,
+        3.2699999809265137
+      ],
+      "prior_offline_affected_root_grade_m": 3.152387986896793,
+      "candidate_offline_affected_root_grade_m": 3.270350218255773
+    },
+    {
+      "source_xyz_m": [
+        -246.68145751953125,
+        296.21636962890625,
+        3.2350001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.1676874782599054,
+      "candidate_offline_affected_root_grade_m": 3.2119690645951806
+    },
+    {
+      "source_xyz_m": [
+        -254.22943115234375,
+        288.01776123046875,
+        3.2799999713897705
+      ],
+      "prior_offline_affected_root_grade_m": 3.143932587077142,
+      "candidate_offline_affected_root_grade_m": 3.217756018193903
+    },
+    {
+      "source_xyz_m": [
+        -250.24057006835938,
+        292.0943298339844,
+        3.25
+      ],
+      "prior_offline_affected_root_grade_m": 3.141848914047296,
+      "candidate_offline_affected_root_grade_m": 3.257525972963778
+    },
+    {
+      "source_xyz_m": [
+        -246.89170837402344,
+        295.6549377441406,
+        3.25
+      ],
+      "prior_offline_affected_root_grade_m": 3.1561723968123268,
+      "candidate_offline_affected_root_grade_m": 3.2059909897368932
+    },
+    {
+      "source_xyz_m": [
+        -254.5076446533203,
+        287.269775390625,
+        3.2350001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.132658039296075,
+      "candidate_offline_affected_root_grade_m": 3.1886623815720654
+    },
+    {
+      "source_xyz_m": [
+        -250.52847290039062,
+        291.3460998535156,
+        3.255000114440918
+      ],
+      "prior_offline_affected_root_grade_m": 3.132297509604541,
+      "candidate_offline_affected_root_grade_m": 3.2450952712097223
+    },
+    {
+      "source_xyz_m": [
+        -247.1379852294922,
+        294.70703125,
+        3.2649998664855957
+      ],
+      "prior_offline_affected_root_grade_m": 3.1363143500675505,
+      "candidate_offline_affected_root_grade_m": 3.1908723892956914
+    },
+    {
+      "source_xyz_m": [
+        -254.52252197265625,
+        286.6995849609375,
+        3.2350001335144043
+      ],
+      "prior_offline_affected_root_grade_m": 3.1193305108783527,
+      "candidate_offline_affected_root_grade_m": 3.160668597917539
+    },
+    {
+      "source_xyz_m": [
+        -253.95709228515625,
+        287.26043701171875,
+        3.2100000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.1192206474835995,
+      "candidate_offline_affected_root_grade_m": 3.171960675099399
+    },
+    {
+      "source_xyz_m": [
+        -250.75572204589844,
+        290.47894287109375,
+        3.2300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.118674017962622,
+      "candidate_offline_affected_root_grade_m": 3.227550572264592
+    },
+    {
+      "source_xyz_m": [
+        -247.0196990966797,
+        294.22357177734375,
+        3.2300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.1233125027189086,
+      "candidate_offline_affected_root_grade_m": 3.171873666988539
+    },
+    {
+      "source_xyz_m": [
+        -246.73870849609375,
+        294.795654296875,
+        3.2150001525878906
+      ],
+      "prior_offline_affected_root_grade_m": 3.1302785133739235,
+      "candidate_offline_affected_root_grade_m": 3.1748497641150593
+    },
+    {
+      "source_xyz_m": [
+        -254.14144897460938,
+        286.58795166015625,
+        3.25
+      ],
+      "prior_offline_affected_root_grade_m": 3.1075055474895628,
+      "candidate_offline_affected_root_grade_m": 3.1438639857165995
+    },
+    {
+      "source_xyz_m": [
+        -253.9373779296875,
+        286.69482421875,
+        3.190000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.1051727814075996,
+      "candidate_offline_affected_root_grade_m": 3.143175030336714
+    },
+    {
+      "source_xyz_m": [
+        -250.15325927734375,
+        290.7744140625,
+        3.2300000190734863
+      ],
+      "prior_offline_affected_root_grade_m": 3.110715270679794,
+      "candidate_offline_affected_root_grade_m": 3.218045265704861
+    },
+    {
+      "source_xyz_m": [
+        -246.36141967773438,
+        294.4903259277344,
+        3.2100000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.116015493938175,
+      "candidate_offline_affected_root_grade_m": 3.1488307670675546
+    },
+    {
+      "source_xyz_m": [
+        -254.7230682373047,
+        285.5442199707031,
+        3.190000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.0964148377890517,
+      "candidate_offline_affected_root_grade_m": 3.10897057300026
+    },
+    {
+      "source_xyz_m": [
+        -254.29705810546875,
+        286.09649658203125,
+        3.2100000381469727
+      ],
+      "prior_offline_affected_root_grade_m": 3.0994452364277087,
+      "candidate_offline_affected_root_grade_m": 3.1239465845865197
+    },
+    {
+      "source_xyz_m": [
+        -250.54058837890625,
+        289.76220703125,
+        3.200000047683716
+      ],
+      "prior_offline_affected_root_grade_m": 3.0972670115210352,
+      "candidate_offline_affected_root_grade_m": 3.195957027364056
+    },
+    {
+      "source_xyz_m": [
+        -254.33871459960938,
+        285.1659851074219,
+        3.180000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.0820751170394933,
+      "candidate_offline_affected_root_grade_m": 3.085456978756701
+    },
+    {
+      "source_xyz_m": [
+        -253.90940856933594,
+        285.8099365234375,
+        3.180000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.08550943993614,
+      "candidate_offline_affected_root_grade_m": 3.102011482586386
+    },
+    {
+      "source_xyz_m": [
+        -250.75238037109375,
+        288.9937438964844,
+        3.190000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.0859379063243972,
+      "candidate_offline_affected_root_grade_m": 3.1673083967354607
+    },
+    {
+      "source_xyz_m": [
+        -246.92764282226562,
+        293.00323486328125,
+        3.180000066757202
+      ],
+      "prior_offline_affected_root_grade_m": 3.095038666688197,
+      "candidate_offline_affected_root_grade_m": 3.1343134038397693
+    },
+    {
+      "source_xyz_m": [
+        -250.09613037109375,
+        289.36407470703125,
+        3.1700000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.081363203655928,
+      "candidate_offline_affected_root_grade_m": 3.1702789950300936
+    },
+    {
+      "source_xyz_m": [
+        -246.3121337890625,
+        293.04937744140625,
+        3.1649999618530273
+      ],
+      "prior_offline_affected_root_grade_m": 3.0871598289872058,
+      "candidate_offline_affected_root_grade_m": 3.113893884216669
+    },
+    {
+      "source_xyz_m": [
+        -250.86985778808594,
+        288.152587890625,
+        3.190000057220459
+      ],
+      "prior_offline_affected_root_grade_m": 3.074359059944981,
+      "candidate_offline_affected_root_grade_m": 3.1385914267098993
+    },
+    {
+      "source_xyz_m": [
+        -250.52548217773438,
+        288.2306823730469,
+        3.200000047683716
+      ],
+      "prior_offline_affected_root_grade_m": 3.070098565961234,
+      "candidate_offline_affected_root_grade_m": 3.1359220678859856
+    },
+    {
+      "source_xyz_m": [
+        -247.37985229492188,
+        291.56939697265625,
+        3.1750001907348633
+      ],
+      "prior_offline_affected_root_grade_m": 3.0784282088963675,
+      "candidate_offline_affected_root_grade_m": 3.1269164828976503
+    },
+    {
+      "source_xyz_m": [
+        -247.03237915039062,
+        291.8575744628906,
+        3.1600000858306885
+      ],
+      "prior_offline_affected_root_grade_m": 3.078174424958707,
+      "candidate_offline_affected_root_grade_m": 3.119583111257816
+    },
+    {
+      "source_xyz_m": [
+        -246.7877960205078,
+        291.9097900390625,
+        3.134999990463257
+      ],
+      "prior_offline_affected_root_grade_m": 3.0755857128278876,
+      "candidate_offline_affected_root_grade_m": 3.112011142879055
+    },
+    {
+      "source_xyz_m": [
+        -250.75021362304688,
+        287.6177673339844,
+        3.1700000762939453
+      ],
+      "prior_offline_affected_root_grade_m": 3.0638876343844457,
+      "candidate_offline_affected_root_grade_m": 3.1172233056917324
+    },
+    {
+      "source_xyz_m": [
+        -250.0912628173828,
+        287.76953125,
+        3.2049999237060547
+      ],
+      "prior_offline_affected_root_grade_m": 3.0557726518891277,
+      "candidate_offline_affected_root_grade_m": 3.112200435408157
+    },
+    {
+      "source_xyz_m": [
+        -250.90878295898438,
+        286.3619689941406,
+        3.184999942779541
+      ],
+      "prior_offline_affected_root_grade_m": 3.046331987064332,
+      "candidate_offline_affected_root_grade_m": 3.0740814091230284
+    },
+    {
+      "source_xyz_m": [
+        -247.31642150878906,
+        290.01885986328125,
+        3.1500000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.0527316086467184,
+      "candidate_offline_affected_root_grade_m": 3.0999275128044257
+    },
+    {
+      "source_xyz_m": [
+        -246.84303283691406,
+        290.1050109863281,
+        3.1500000953674316
+      ],
+      "prior_offline_affected_root_grade_m": 3.0474825902150773,
+      "candidate_offline_affected_root_grade_m": 3.08503344216515
+    },
+    {
+      "source_xyz_m": [
+        -250.16586303710938,
+        286.0535888671875,
+        3.2150001525878906
+      ],
+      "prior_offline_affected_root_grade_m": 3.029511202324646,
+      "candidate_offline_affected_root_grade_m": 3.0509775369311676
+    },
+    {
+      "source_xyz_m": [
+        -246.86764526367188,
+        289.52301025390625,
+        3.119999885559082
+      ],
+      "prior_offline_affected_root_grade_m": 3.038515161022951,
+      "candidate_offline_affected_root_grade_m": 3.0668490563330106
+    },
+    {
+      "source_xyz_m": [
+        -250.8567352294922,
+        285.022216796875,
+        3.1750001907348633
+      ],
+      "prior_offline_affected_root_grade_m": 3.024063209473389,
+      "candidate_offline_affected_root_grade_m": 3.0245158653531696
+    },
+    {
+      "source_xyz_m": [
+        -250.3934326171875,
+        285.221435546875,
+        3.1399998664855957
+      ],
+      "prior_offline_affected_root_grade_m": 3.0198378717061134,
+      "candidate_offline_affected_root_grade_m": 3.024349507782608
+    },
+    {
+      "source_xyz_m": [
+        -247.34237670898438,
+        288.5093078613281,
+        3.109999895095825
+      ],
+      "prior_offline_affected_root_grade_m": 3.028942172105599,
+      "candidate_offline_affected_root_grade_m": 3.0462948098705933
+    },
+    {
+      "source_xyz_m": [
+        -246.791259765625,
+        288.39923095703125,
+        3.0899999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 3.019465313467662,
+      "candidate_offline_affected_root_grade_m": 3.023346464568748
+    },
+    {
+      "source_xyz_m": [
+        -246.63059997558594,
+        288.8857421875,
+        3.0899999141693115
+      ],
+      "prior_offline_affected_root_grade_m": 3.025000250816082,
+      "candidate_offline_affected_root_grade_m": 3.035520458450625
+    }
+  ],
   "old_root_changes_z": {
     "219363": 2.412917137145996,
     "219562": 2.401991128921509,
