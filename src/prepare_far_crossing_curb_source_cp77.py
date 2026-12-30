@@ -1,0 +1,42 @@
+"""CP77 source-only separated road/curb/sidewalk geometry.
+A source-anchored bounded TIN, not a renderable overlay. Municipal curb
+pair levels, same-side CP73 source training and original independent held ids.
+"""
+import numpy as np,json,gzip,terrace_cp2 as T,pathlib
+from shapely.geometry import Polygon,Point,box,LineString,mapping
+from shapely.ops import unary_union,linemerge
+from shapely.strtree import STRtree
+from scipy.spatial import Delaunay
+from acquire_terrain import to_xy
+R=pathlib.Path(__file__).resolve().parents[1] if '__file__' in globals() and __file__!='<stdin>' else pathlib.Path('.');D=R/'data';F=R/'proof'
+def p(r):return Polygon([T.station(to_xy(*v))for v in r['geo_shape']['geometry']['coordinates'][0]])
+A=np.load(D/'distal_adjacent_base_grade_cp73.npz');v=A['xyz'];sc=np.array([T.station(q[:2])for q in v]);held=set(A['held_cell_ids']);P={n:unary_union([p(r)for r in json.load(gzip.open(D/('crosswalk_far_edge_'+n+'_cp76.json.gz')))['records']]).intersection(box(187,37,198,45))for n in ['road','sidewalk']};line=linemerge(P['road'].boundary.intersection(P['sidewalk'].boundary).intersection(box(188,38,200,45)));r={x['id']:x for x in json.load(gzip.open(D/'crosswalk_far_edge_levels_cp76.json.gz'))['records']};pairs=[];pair_records=[]
+for a,b in [(1245691,1250790),(1246987,1250642),(1245690,1250643),(1245682,1250644)]:
+ x,y=[np.array(T.station(to_xy(*r[i]['geo_shape']['geometry']['coordinates']))) for i in [a,b]];pairs.append([line.project(Point(x)),r[a]['altitude_en_metre']-33.88,r[b]['altitude_en_metre']-33.88]);pair_records.append({'lower_id':a,'upper_id':b,'lower_xyz_sc_m':[*x,pairs[-1][1]],'upper_xyz_sc_m':[*y,pairs[-1][2]],'projected_arc_m':pairs[-1][0],'lower_xy_boundary_residual_m':line.distance(Point(x)),'horizontal_separation_m':np.linalg.norm(y-x)})
+pairs=np.array(pairs);a0,a1=pairs[[0,-1],0];vertex_arcs=[line.project(Point(x))for x in line.coords];arcs=np.unique(np.r_[np.arange(a0,a1,.18),pairs[:,0],[u for u in vertex_arcs if a0<u<a1],a1]);L=[];U=[]
+for u in arcs:
+ point=np.array(line.interpolate(u).coords[0]);d=np.array(line.interpolate(min(u+.003,line.length)).coords[0])-np.array(line.interpolate(max(0,u-.003)).coords[0]);d/=np.linalg.norm(d);norm=np.array([-d[1],d[0]]);w=point+norm*.0906
+ assert P['sidewalk'].covers(Point(w))
+ L.append([*point,np.interp(u,pairs[:,0],pairs[:,1])]);U.append([*w,np.interp(u,pairs[:,0],pairs[:,2])])
+L=np.array(L);U=np.array(U);curb=Polygon(np.r_[L[:,:2],U[::-1,:2]]);assert curb.is_valid and .5<curb.area<.6;allp=[curb];O={'municipal_pairs':pair_records,'exact_municipal_edge_sc_m':[list(x)for x in line.coords],'source_supported_arc_interval_m':[a0,a1],'curb_lower_anchor_xyz_sc_m':L.tolist(),'curb_upper_anchor_xyz_sc_m':U.tolist(),'curb_modeled_width_m':.0906,'curb_model_area_m2':curb.area,'curb_triangles_xyz_sc_m':[]}
+for i in range(len(L)-1):O['curb_triangles_xyz_sc_m']+=[[L[i].tolist(),L[i+1].tolist(),U[i+1].tolist()],[L[i].tolist(),U[i+1].tolist(),U[i].tolist()]]
+trees={}
+for n,anchor in [('road',L),('sidewalk',U)]:
+ p=P[n] if n=='road' else P[n].difference(curb);idx=[i for i,q in enumerate(sc)if i not in held and p.covers(Point(q)) and Point(q).distance(LineString(anchor[:,:2]))>.045];Q=np.r_[np.c_[sc[idx],v[idx,2]],anchor];f=[]
+ for t in Delaunay(Q[:,:2]).simplices:
+  X=Q[t];g=Polygon(X[:,:2]);e=np.linalg.norm(X[:,:2]-np.roll(X[:,:2],1,axis=0),axis=1)
+  if max(e)<=1.75 and p.buffer(1e-7).covers(g)and g.area>.000001:f.append(X)
+ f=np.array(f);ps=[Polygon(x[:,:2])for x in f];tree=STRtree(ps);trees[n]=tree;H=[];allp.extend(ps)
+ for i in A['held_supported_ids']:
+  j=tree.query(Point(sc[i]),predicate='intersects')
+  if len(j):z=np.r_[sc[i],1]@np.linalg.solve(np.c_[f[j[0],:,:2],np.ones(3)],f[j[0],:,2]);H.append([int(i),*sc[i],v[i,2],z])
+ h=np.array(H);assert len(h)>=10
+ O[n]={'source_train_cell_ids':idx,'triangles_xyz_sc_m':f.tolist(),'source_area_m2':unary_union(ps).area,'source_held_rows':H,'source_held_abs_error_median_p90':np.quantile(abs(h[:,3]-h[:,4]),[.5,.9]).tolist()}
+union=unary_union(allp);assert union.geom_type=='Polygon'
+target=[r for r in json.load(gzip.open(F/'crosswalk_exit_actual_identity_cp76.json.gz'))['actual_records']if r['label']=='new_dark'];rows=[]
+for r in target:
+ p=Point(r['actual_first']['station_cross_m']);hits=[n for n,t in trees.items()if len(t.query(p,predicate='intersects'))];hits+=['curb']if curb.covers(p)else []
+ rows.append({'pixel_xy':r['pixel_xy'],'source_sc_m':list(p.coords[0]),'source_supported_surfaces':hits,'source_union_boundary_distance_m':union.boundary.distance(p)})
+assert len(rows)==63 and all(r['source_supported_surfaces']for r in rows)
+O.update({'source_union_geojson':mapping(union),'source_union_area_m2':union.area,'source_union_hole_count':len(union.interiors),'raw_dark_source_support_rows':rows,'raw_dark_source_union_boundary_distances_m':np.quantile([r['source_union_boundary_distance_m']for r in rows],[0,.25,.5,.75,1]).tolist(),'limits':'Source-only. Municipal paired values constrain modeled 0.091m width curb strip, no exact ornamental profile or modern accessibility ramp claim. All 63 actual formerly dark XY supported across road, curb, sidewalk, but 9 source gaps and close outer edges remain. Direct source TIN overlay or arbitrary hidden seam is rejected. Need closed coherent outer boundary to existing physical terrain/proxy, independent actual collision and held grade tests, exact crossing material/UV and unaffected controls, unsupported gaps retained. No geometry mutation/render/selection.'})
+print(json.dumps(O,separators=(',',':'),default=lambda x:x.item()if isinstance(x,np.generic)else None))
