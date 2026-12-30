@@ -1,0 +1,280 @@
+{
+  "source_archive": "lidar_distal_exterior_cp65_05m_open.npz",
+  "source_sha256": "0409627e351ec9f833bd4d9f7d3999c57d99219d74037e9d7d88c9b5e2d191b9",
+  "original_source_overlap_2mm": 23406,
+  "original_overlap_max_residual_m": 0.0006587839704871491,
+  "class2_qualified_domain_points": 6939,
+  "source_cell_vertices": 1579,
+  "qualified_upward_tin_triangles": 2953,
+  "held_cell_test": {
+    "held_cell_count": 317,
+    "qualified_held_cell_count": 255,
+    "held_median_abs_m": 0.010305124756491146,
+    "held_p90_abs_m": 0.02883945475885845,
+    "held_p95_abs_m": 0.042304552154425856,
+    "held_max_abs_m": 0.16333191006121117
+  },
+  "held_1_5m_block_test": {
+    "held_cell_count": 319,
+    "qualified_held_cell_count": 279,
+    "held_median_abs_m": 0.011568704497388005,
+    "held_p90_abs_m": 0.03532562534671656,
+    "held_p95_abs_m": 0.05046231579325634,
+    "held_max_abs_m": 0.3482122390770628
+  },
+  "municipal_independent_height_labels": [
+    {
+      "id": 1245547,
+      "station_cross_m": [
+        192.87040609931677,
+        30.31522616486032
+      ],
+      "municipal_label_rel_z_m": 3.960000000000001,
+      "lidar_surface_predicted_z_m": 3.910659667412883,
+      "abs_delta_m": 0.049340332587117786
+    },
+    {
+      "id": 1245762,
+      "station_cross_m": [
+        182.3884804591476,
+        30.291351169368838
+      ],
+      "municipal_label_rel_z_m": 4.579999999999998,
+      "lidar_surface_predicted_z_m": 4.543593477289016,
+      "abs_delta_m": 0.036406522710982436
+    },
+    {
+      "id": 1245763,
+      "station_cross_m": [
+        193.47608074309136,
+        31.165172064020155
+      ],
+      "municipal_label_rel_z_m": 3.789999999999999,
+      "lidar_surface_predicted_z_m": 3.8017104264474373,
+      "abs_delta_m": 0.011710426447438138
+    },
+    {
+      "id": 1245764,
+      "station_cross_m": [
+        194.70540088928865,
+        27.71798570199519
+      ],
+      "municipal_label_rel_z_m": 3.6099999999999994,
+      "lidar_surface_predicted_z_m": 3.652618425118437,
+      "abs_delta_m": 0.042618425118437386
+    },
+    {
+      "id": 1245765,
+      "station_cross_m": [
+        194.73653531720686,
+        29.968980404741814
+      ],
+      "municipal_label_rel_z_m": 3.710000000000001,
+      "lidar_surface_predicted_z_m": 3.68131243934842,
+      "abs_delta_m": 0.028687560651580846
+    },
+    {
+      "id": 1245766,
+      "station_cross_m": [
+        191.52827598923415,
+        24.333539727274626
+      ],
+      "municipal_label_rel_z_m": 3.9099999999999966,
+      "lidar_surface_predicted_z_m": 3.8842023699060677,
+      "abs_delta_m": 0.02579763009392888
+    },
+    {
+      "id": 1245767,
+      "station_cross_m": [
+        195.65884534426328,
+        26.19653936146574
+      ],
+      "municipal_label_rel_z_m": 3.559999999999995,
+      "lidar_surface_predicted_z_m": 3.5432104770440924,
+      "abs_delta_m": 0.016789522955902747
+    },
+    {
+      "id": 1245768,
+      "station_cross_m": [
+        201.93772626112352,
+        21.249450846813133
+      ],
+      "municipal_label_rel_z_m": 3.3699999999999974,
+      "lidar_surface_predicted_z_m": 3.332012876211925,
+      "abs_delta_m": 0.03798712378807245
+    },
+    {
+      "id": 1245769,
+      "station_cross_m": [
+        199.1220839601684,
+        18.20932456585342
+      ],
+      "municipal_label_rel_z_m": 3.6199999999999974,
+      "lidar_surface_predicted_z_m": 3.587018128809712,
+      "abs_delta_m": 0.03298187119028562
+    },
+    {
+      "id": 1246011,
+      "station_cross_m": [
+        178.7843093889307,
+        31.109209109518986
+      ],
+      "municipal_label_rel_z_m": 4.369999999999997,
+      "lidar_surface_predicted_z_m": 4.595578311308611,
+      "abs_delta_m": 0.22557831130861317
+    },
+    {
+      "id": 1246012,
+      "station_cross_m": [
+        178.77627843613948,
+        28.419097005815445
+      ],
+      "municipal_label_rel_z_m": 4.619999999999997,
+      "lidar_surface_predicted_z_m": 4.785996286173708,
+      "abs_delta_m": 0.16599628617371032
+    },
+    {
+      "id": 1246013,
+      "station_cross_m": [
+        191.42286967756252,
+        28.437413526712945
+      ],
+      "municipal_label_rel_z_m": 4.029999999999994,
+      "lidar_surface_predicted_z_m": 4.001335529051319,
+      "abs_delta_m": 0.028664470948674747
+    },
+    {
+      "id": 1246510,
+      "station_cross_m": [
+        180.14950483349605,
+        30.01761821607535
+      ],
+      "municipal_label_rel_z_m": 4.689999999999998,
+      "lidar_surface_predicted_z_m": 4.665010624943846,
+      "abs_delta_m": 0.024989375056152063
+    },
+    {
+      "id": 1246990,
+      "station_cross_m": [
+        191.66141868055044,
+        31.18402182160169
+      ],
+      "municipal_label_rel_z_m": 3.8699999999999974,
+      "lidar_surface_predicted_z_m": 3.888352877722221,
+      "abs_delta_m": 0.018352877722223493
+    },
+    {
+      "id": 1246991,
+      "station_cross_m": [
+        189.84327488152005,
+        31.179606354848772
+      ],
+      "municipal_label_rel_z_m": 3.960000000000001,
+      "lidar_surface_predicted_z_m": 3.9818361851965274,
+      "abs_delta_m": 0.021836185196526525
+    },
+    {
+      "id": 1248066,
+      "station_cross_m": [
+        192.42625323320533,
+        19.532990054841378
+      ],
+      "municipal_label_rel_z_m": 3.4499999999999957,
+      "lidar_surface_predicted_z_m": 3.435985769072093,
+      "abs_delta_m": 0.014014230927902549
+    },
+    {
+      "id": 1249241,
+      "station_cross_m": [
+        190.73785415551754,
+        22.83535248839668
+      ],
+      "municipal_label_rel_z_m": 3.960000000000001,
+      "lidar_surface_predicted_z_m": 3.9044033218122496,
+      "abs_delta_m": 0.05559667818775127
+    },
+    {
+      "id": 1249243,
+      "station_cross_m": [
+        200.6913841521183,
+        14.187182077398163
+      ],
+      "municipal_label_rel_z_m": 3.5799999999999983,
+      "lidar_surface_predicted_z_m": 3.826530610123914,
+      "abs_delta_m": 0.24653061012391575
+    },
+    {
+      "id": 1250963,
+      "station_cross_m": [
+        201.87332723074684,
+        21.18655177073265
+      ],
+      "municipal_label_rel_z_m": 3.4499999999999957,
+      "lidar_surface_predicted_z_m": 3.339880888716449,
+      "abs_delta_m": 0.1101191112835469
+    },
+    {
+      "id": 1250964,
+      "station_cross_m": [
+        195.60858231852342,
+        26.122315884284177
+      ],
+      "municipal_label_rel_z_m": 3.6699999999999946,
+      "lidar_surface_predicted_z_m": 3.5559329925299203,
+      "abs_delta_m": 0.11406700747007426
+    },
+    {
+      "id": 1250965,
+      "station_cross_m": [
+        194.61487935649203,
+        27.71804406926381
+      ],
+      "municipal_label_rel_z_m": 3.739999999999995,
+      "lidar_surface_predicted_z_m": 3.667700876833948,
+      "abs_delta_m": 0.07229912316604681
+    },
+    {
+      "id": 1250966,
+      "station_cross_m": [
+        194.6460834522893,
+        29.96755361968053
+      ],
+      "municipal_label_rel_z_m": 3.8499999999999943,
+      "lidar_surface_predicted_z_m": 3.6931863735010193,
+      "abs_delta_m": 0.156813626498975
+    },
+    {
+      "id": 1250967,
+      "station_cross_m": [
+        193.47601743310665,
+        31.074650598685622
+      ],
+      "municipal_label_rel_z_m": 3.9499999999999957,
+      "lidar_surface_predicted_z_m": 3.819708810902004,
+      "abs_delta_m": 0.13029118909799164
+    },
+    {
+      "id": 1250968,
+      "station_cross_m": [
+        191.66206307970737,
+        31.094207087581808
+      ],
+      "municipal_label_rel_z_m": 4.029999999999994,
+      "lidar_surface_predicted_z_m": 3.9041006822291076,
+      "abs_delta_m": 0.12589931777088648
+    },
+    {
+      "id": 1250969,
+      "station_cross_m": [
+        189.84462599290703,
+        31.089083960329717
+      ],
+      "municipal_label_rel_z_m": 4.140000000000001,
+      "lidar_surface_predicted_z_m": 4.00240454087907,
+      "abs_delta_m": 0.13759545912093074
+    }
+  ],
+  "municipal_label_median_abs_m": 0.042618425118437386,
+  "municipal_label_p90_abs_m": 0.1623232223038162,
+  "limits": "Same flight holdout, not independent absolute survey. Municipal labels distinct static source, ambiguous upper/lower labels retained rather than tuned. Ground class and low spread support only, exact outside CP62 crest, no left patch, no geometry replacement yet."
+}

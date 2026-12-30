@@ -1,0 +1,10 @@
+verified ranges 1 bytes 1048576 reused 0
+verified ranges 2 bytes 1091272 reused 0
+header count 17121872 mins [6.470e+05 6.862e+06 2.621e+01] maxs [6.4800e+05 6.8630e+06 1.0442e+02]
+verified ranges 3 bytes 2139848 reused 0
+verified ranges 4 bytes 3188424 reused 0
+verified ranges 5 bytes 4237000 reused 0
+verified ranges 6 bytes 5285576 reused 0
+verified ranges 7 bytes 6334152 reused 0
+cropped raw point count 52915 transferred bytes 6334152
+verified archive {'1': 8441, '2': 35216, '3': 224, '4': 459, '5': 579, '6': 7472, '65': 35, '67': 489} affine held residual m 7.204056947607104e-05 bytes 448797
