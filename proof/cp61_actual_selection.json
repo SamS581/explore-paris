@@ -1,0 +1,29 @@
+{
+  "selection": "Scoped optional CP61 paired exterior arch geometry atop CP59, with prior CP60 failed actual retained, main CP2 unchanged. No global scene realism claim.",
+  "wide_verified_commit": "2a838e2768d975e8c56488bad10aa84ecf65c630",
+  "translated_exact_CP59_camera_and_exposure": true,
+  "translated_model_unchanged_wide": true,
+  "translated_horizontal_m": 1.9999846212440295,
+  "translated_eye_clearance_m": 1.65,
+  "projected_physical_envelope_roi_xyxy": [
+    273,
+    241,
+    366,
+    299
+  ],
+  "dark_occupancy_proxy_cp59_cp61": [
+    2790,
+    3179
+  ],
+  "outside_arch_roi_delta": 0.00011591266789167396,
+  "within_arch_roi_delta": 0.0956516681570663,
+  "actual_64_ground_contacts": 64,
+  "max_foot_gap_m": 0.0,
+  "actual_20_spacing_probe_max_abs_m": 2.7974444005707255e-06,
+  "actual_8_fascia_contacts": 8,
+  "prior_near_tower_route_118_unchanged": true,
+  "prior_route_samples": 417,
+  "route_loss": [],
+  "prior_tread_samples": 265,
+  "visual": "Exact translated CP59 comparison confirms continuous deeper paired arch/lattice, no new obvious floating or disconnected support artifact, static source material/light unchanged. Source inferred depth registration and simplified scene limitations retained; projected dark occupancy is visual proxy not source image error."
+}
