@@ -1,0 +1,595 @@
+{
+  "source": "Independent official IGN BD TOPO roof source contour pieces Open Licence 2.0 and three CC BY 2017 documentary photo views (proof/cascade_reference_sources_cp35.json). The legacy generic renderer skipped sub-4m curved edges, leaving central tall glaze absent.",
+  "facades": [
+    {
+      "side": "right",
+      "source_piece_id": "BATIMENT0000000245168717",
+      "source_selected_segments": [
+        42,
+        43,
+        44
+      ],
+      "source_edge_xy_m": [
+        [
+          -418.0368883887126,
+          472.37059927910946
+        ],
+        [
+          -416.65075533803054,
+          473.984212717868
+        ],
+        [
+          -415.8567924154173,
+          474.69148918040236
+        ],
+        [
+          -414.8625042822114,
+          475.2997914206975
+        ]
+      ],
+      "modeled_recess_xy_m": [
+        [
+          -418.3367258981039,
+          472.6647037978813
+        ],
+        [
+          -416.95059284742183,
+          474.27831723663985
+        ],
+        [
+          -416.1566299248086,
+          474.9855936991742
+        ],
+        [
+          -415.16234179160267,
+          475.59389593946935
+        ]
+      ],
+      "modeled_recess_depth_m": 0.42,
+      "source_chord_width_m": 4.314005681671169,
+      "source_arc_length_m": 4.356143502288644,
+      "source_full_front_chord_width_m": 20.367811438238647,
+      "source_ground_min_rel_m": 24.019999999999996,
+      "source_eave_rel_m": 50.32,
+      "modeled_sill_rel_m": 25.269999999999996,
+      "modeled_lintel_rel_m": 46.72,
+      "modeled_aperture_width_ratio": 0.21180506775372193,
+      "modeled_aperture_height_ratio": 0.8155893536121672,
+      "independent_photo_approx_proportions": [
+        {
+          "file": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+          "glazing_x": [
+            651,
+            679
+          ],
+          "pavilion_front_x": [
+            619,
+            726
+          ],
+          "glazing_y": [
+            153,
+            217
+          ],
+          "wall_y": [
+            145,
+            223
+          ],
+          "observed_width_ratio": 0.2616822429906542,
+          "observed_height_ratio": 0.8205128205128205
+        },
+        {
+          "file": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+          "glazing_x": [
+            584,
+            607
+          ],
+          "pavilion_front_x": [
+            548,
+            645
+          ],
+          "glazing_y": [
+            136,
+            193
+          ],
+          "wall_y": [
+            127,
+            195
+          ],
+          "observed_width_ratio": 0.23711340206185566,
+          "observed_height_ratio": 0.8382352941176471
+        },
+        {
+          "file": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+          "glazing_x": [
+            813,
+            838
+          ],
+          "pavilion_front_x": [
+            775,
+            875
+          ],
+          "glazing_y": [
+            177,
+            232
+          ],
+          "wall_y": [
+            170,
+            234
+          ],
+          "observed_width_ratio": 0.25,
+          "observed_height_ratio": 0.859375
+        }
+      ],
+      "predeclared_actual_rays": [
+        {
+          "source_edge_index": 42,
+          "outside_xy_m": [
+            -417.006262185826,
+            472.192187073165
+          ],
+          "glazing_target_xy_m": [
+            -417.9486086439129,
+            473.1165155607337
+          ],
+          "target_z_m": 31.061499999999995
+        },
+        {
+          "source_edge_index": 42,
+          "outside_xy_m": [
+            -417.006262185826,
+            472.192187073165
+          ],
+          "glazing_target_xy_m": [
+            -417.9486086439129,
+            473.1165155607337
+          ],
+          "target_z_m": 38.568999999999996
+        },
+        {
+          "source_edge_index": 42,
+          "outside_xy_m": [
+            -416.39636364352594,
+            472.90217698621876
+          ],
+          "glazing_target_xy_m": [
+            -417.33871010161283,
+            473.82650547378745
+          ],
+          "target_z_m": 31.061499999999995
+        },
+        {
+          "source_edge_index": 42,
+          "outside_xy_m": [
+            -416.39636364352594,
+            472.90217698621876
+          ],
+          "glazing_target_xy_m": [
+            -417.33871010161283,
+            473.82650547378745
+          ],
+          "target_z_m": 38.568999999999996
+        },
+        {
+          "source_edge_index": 43,
+          "outside_xy_m": [
+            -415.78593677100326,
+            473.55202615858076
+          ],
+          "glazing_target_xy_m": [
+            -416.72828322909015,
+            474.4763546461495
+          ],
+          "target_z_m": 31.061499999999995
+        },
+        {
+          "source_edge_index": 43,
+          "outside_xy_m": [
+            -415.78593677100326,
+            473.55202615858076
+          ],
+          "glazing_target_xy_m": [
+            -416.72828322909015,
+            474.4763546461495
+          ],
+          "target_z_m": 38.568999999999996
+        },
+        {
+          "source_edge_index": 43,
+          "outside_xy_m": [
+            -415.4365930850534,
+            473.8632278020958
+          ],
+          "glazing_target_xy_m": [
+            -416.3789395431403,
+            474.7875562896646
+          ],
+          "target_z_m": 31.061499999999995
+        },
+        {
+          "source_edge_index": 43,
+          "outside_xy_m": [
+            -415.4365930850534,
+            473.8632278020958
+          ],
+          "glazing_target_xy_m": [
+            -416.3789395431403,
+            474.7875562896646
+          ],
+          "target_z_m": 38.568999999999996
+        },
+        {
+          "source_edge_index": 44,
+          "outside_xy_m": [
+            -414.93588278942406,
+            474.23158983888806
+          ],
+          "glazing_target_xy_m": [
+            -415.87822924751094,
+            475.1559183264569
+          ],
+          "target_z_m": 31.061499999999995
+        },
+        {
+          "source_edge_index": 44,
+          "outside_xy_m": [
+            -414.93588278942406,
+            474.23158983888806
+          ],
+          "glazing_target_xy_m": [
+            -415.87822924751094,
+            475.1559183264569
+          ],
+          "target_z_m": 38.568999999999996
+        },
+        {
+          "source_edge_index": 44,
+          "outside_xy_m": [
+            -414.49839601081345,
+            474.49924282461797
+          ],
+          "glazing_target_xy_m": [
+            -415.44074246890034,
+            475.4235713121867
+          ],
+          "target_z_m": 31.061499999999995
+        },
+        {
+          "source_edge_index": 44,
+          "outside_xy_m": [
+            -414.49839601081345,
+            474.49924282461797
+          ],
+          "glazing_target_xy_m": [
+            -415.44074246890034,
+            475.4235713121867
+          ],
+          "target_z_m": 38.568999999999996
+        }
+      ]
+    },
+    {
+      "side": "left",
+      "source_piece_id": "BATIMENT0000000253247092",
+      "source_selected_segments": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "source_edge_xy_m": [
+        [
+          -486.6273599493116,
+          403.0430490462542
+        ],
+        [
+          -485.93539411195053,
+          403.9493860224784
+        ],
+        [
+          -485.2412268986295,
+          404.65555041501113
+        ],
+        [
+          -484.3474682667241,
+          405.36393894754707
+        ],
+        [
+          -483.45297584281036,
+          405.9722411878422
+        ]
+      ],
+      "modeled_recess_xy_m": [
+        [
+          -486.9271974587029,
+          403.3371535650261
+        ],
+        [
+          -486.2352316213418,
+          404.24349054125025
+        ],
+        [
+          -485.5410644080208,
+          404.949654933783
+        ],
+        [
+          -484.6473057761154,
+          405.65804346631893
+        ],
+        [
+          -483.75281335220166,
+          406.26634570661406
+        ]
+      ],
+      "modeled_recess_depth_m": 0.42,
+      "source_chord_width_m": 4.3140056816711265,
+      "source_arc_length_m": 4.352691950993371,
+      "source_full_front_chord_width_m": 20.43823525081229,
+      "source_ground_min_rel_m": 23.119999999999997,
+      "source_eave_rel_m": 50.02,
+      "modeled_sill_rel_m": 24.369999999999997,
+      "modeled_lintel_rel_m": 46.42,
+      "modeled_aperture_width_ratio": 0.21107525325601054,
+      "modeled_aperture_height_ratio": 0.8197026022304833,
+      "independent_photo_approx_proportions": [
+        {
+          "file": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+          "glazing_x": [
+            266,
+            291
+          ],
+          "pavilion_front_x": [
+            221,
+            336
+          ],
+          "glazing_y": [
+            151,
+            217
+          ],
+          "wall_y": [
+            145,
+            222
+          ],
+          "observed_width_ratio": 0.21739130434782608,
+          "observed_height_ratio": 0.8571428571428571
+        },
+        {
+          "file": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+          "glazing_x": [
+            240,
+            259
+          ],
+          "pavilion_front_x": [
+            193,
+            293
+          ],
+          "glazing_y": [
+            126,
+            189
+          ],
+          "wall_y": [
+            119,
+            191
+          ],
+          "observed_width_ratio": 0.19,
+          "observed_height_ratio": 0.875
+        },
+        {
+          "file": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+          "glazing_x": [
+            491,
+            510
+          ],
+          "pavilion_front_x": [
+            452,
+            549
+          ],
+          "glazing_y": [
+            187,
+            241
+          ],
+          "wall_y": [
+            180,
+            243
+          ],
+          "observed_width_ratio": 0.1958762886597938,
+          "observed_height_ratio": 0.8571428571428571
+        }
+      ],
+      "predeclared_actual_rays": [
+        {
+          "source_edge_index": 51,
+          "outside_xy_m": [
+            -485.7911005661549,
+            402.6665994308001
+          ],
+          "glazing_target_xy_m": [
+            -486.73344702424174,
+            403.59092791836883
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 51,
+          "outside_xy_m": [
+            -485.7911005661549,
+            402.6665994308001
+          ],
+          "glazing_target_xy_m": [
+            -486.73344702424174,
+            403.59092791836883
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 51,
+          "outside_xy_m": [
+            -485.48663559771603,
+            403.0653877003387
+          ],
+          "glazing_target_xy_m": [
+            -486.42898205580286,
+            403.98971618790745
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 51,
+          "outside_xy_m": [
+            -485.48663559771603,
+            403.0653877003387
+          ],
+          "glazing_target_xy_m": [
+            -486.42898205580286,
+            403.98971618790745
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 52,
+          "outside_xy_m": [
+            -485.0985183435251,
+            403.5168880835907
+          ],
+          "glazing_target_xy_m": [
+            -486.0408648016119,
+            404.4412165711594
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 52,
+          "outside_xy_m": [
+            -485.0985183435251,
+            403.5168880835907
+          ],
+          "glazing_target_xy_m": [
+            -486.0408648016119,
+            404.4412165711594
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 52,
+          "outside_xy_m": [
+            -484.79308476966384,
+            403.8276004163051
+          ],
+          "glazing_target_xy_m": [
+            -485.7354312277507,
+            404.7519289038738
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 52,
+          "outside_xy_m": [
+            -484.79308476966384,
+            403.8276004163051
+          ],
+          "glazing_target_xy_m": [
+            -485.7354312277507,
+            404.7519289038738
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 53,
+          "outside_xy_m": [
+            -484.3484655330004,
+            404.22367523532427
+          ],
+          "glazing_target_xy_m": [
+            -485.29081199108725,
+            405.14800372289307
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 53,
+          "outside_xy_m": [
+            -484.3484655330004,
+            404.22367523532427
+          ],
+          "glazing_target_xy_m": [
+            -485.29081199108725,
+            405.14800372289307
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 53,
+          "outside_xy_m": [
+            -483.955211734962,
+            404.5353661896401
+          ],
+          "glazing_target_xy_m": [
+            -484.8975581930489,
+            405.45969467720886
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 53,
+          "outside_xy_m": [
+            -483.955211734962,
+            404.5353661896401
+          ],
+          "glazing_target_xy_m": [
+            -484.8975581930489,
+            405.45969467720886
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 54,
+          "outside_xy_m": [
+            -483.45450143933266,
+            404.90403960603277
+          ],
+          "glazing_target_xy_m": [
+            -484.39684789741955,
+            405.82836809360157
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 54,
+          "outside_xy_m": [
+            -483.45450143933266,
+            404.90403960603277
+          ],
+          "glazing_target_xy_m": [
+            -484.39684789741955,
+            405.82836809360157
+          ],
+          "target_z_m": 38.041
+        },
+        {
+          "source_edge_index": 54,
+          "outside_xy_m": [
+            -483.0609247728106,
+            405.1716925917627
+          ],
+          "glazing_target_xy_m": [
+            -484.00327123089744,
+            406.0960210793314
+          ],
+          "target_z_m": 30.3235
+        },
+        {
+          "source_edge_index": 54,
+          "outside_xy_m": [
+            -483.0609247728106,
+            405.1716925917627
+          ],
+          "glazing_target_xy_m": [
+            -484.00327123089744,
+            406.0960210793314
+          ],
+          "target_z_m": 38.041
+        }
+      ]
+    }
+  ],
+  "limits": "Three photo views taken that day from distinct positions, approximate width/height annotations not calibrated projection errors. Exact source curved facade wall plan and eave retained; aperture sill, lintel, 42cm recess, windows/mullion subdivisions are original bounded model inferred from photographs, not measured glass or artwork. Left front bay uses independent map outline and independently visible photos; no left roof geometry or false mirror."
+}
