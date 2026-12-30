@@ -1,0 +1,101 @@
+{
+  "baseline_cp59": "defd9973cb95b28540c858071befd164a1810540",
+  "rejected_cp60": "1a0abb28a059dabade2290b531ab6ba8f6395364",
+  "source": {
+    "author": "Gustave Eiffel",
+    "title": "La tour de trois cents m\u00e8tres, Planches, Plate XI",
+    "year": 1900,
+    "institution": "ETH-Bibliothek Z\u00fcrich, Rar 9704",
+    "doi": "https://doi.org/10.3931/e-rara-28271",
+    "catalogue": "https://www.e-rara.ch/zut/content/titleinfo/8976346",
+    "license": "Public Domain Mark",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "manifest": "https://www.e-rara.ch/i3f/v20/8976346/manifest",
+    "files": [
+      {
+        "file": "eiffel_1900_plate_XI_cp61.jpg",
+        "sha256": "7b3b95ed60efadd6621fac5589a7a68c16125bcbff21ad6159e7affe964557d9",
+        "bytes": 525644,
+        "dimensions": [
+          2200,
+          1680
+        ],
+        "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/full/2200,/0/default.jpg"
+      },
+      {
+        "file": "eiffel_1900_plate_XI_fig14_18_cp61.jpg",
+        "sha256": "cafa99536abbfc56adef86a2c5d7eb184ab6c7b34571ee9cea7e604500bffa6d",
+        "bytes": 217707,
+        "dimensions": [
+          1100,
+          1219
+        ],
+        "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/4050,900,2120,2350/1100,/0/default.jpg"
+      },
+      {
+        "file": "eiffel_1900_plate_XI_fig1_2_cp61.jpg",
+        "sha256": "fd71d43b95770051e5ebeb2b134221ab24c60434735c38694bcc7ce35aea3180",
+        "bytes": 183346,
+        "dimensions": [
+          1500,
+          827
+        ],
+        "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/650,870,2450,1350/1500,/0/default.jpg"
+      },
+      {
+        "file": "eiffel_1900_plate_XI_fig19_25_cp61.jpg",
+        "sha256": "dba2d8a798e0d5a8964f8becd7d48949e5433a3488227c1c6486b9f13900e1c3",
+        "bytes": 264281,
+        "dimensions": [
+          1300,
+          1250
+        ],
+        "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/6050,900,2600,2500/1300,/0/default.jpg"
+      }
+    ]
+  },
+  "visible_source_details": {
+    "figure_1_2": "Two parallel decorative arch beams; outer faces 1 and 4 ornamented, inner faces 2 and 3 differently braced; upper connection / cross braces. Single planar CP60 cannot represent this obvious depth.",
+    "figure_14": "Panel visible lower radius annotation 38.064, panel width near 2.5488; chord web labels around 600/638mm; curved open ornaments and V bars.",
+    "figure_17_18": "Plan chord and nondecorated open face panel, interlaced diagonal bracing, no opaque solid infill.",
+    "figure_21_24_25": "Cross section across pair has visible 15.00m label. Fig24/25 transverse ties near summit; depth direction placement relative to original map/ground remains inferred."
+  },
+  "historical_nominal_radius_label_m": 38.064,
+  "cp60_radial_envelope_m": [
+    38.1,
+    39.0,
+    3.5
+  ],
+  "radius_label_vs_prior_fit_abs_m": 0.036000000000001364,
+  "nominal_panel_span_m": 2.548,
+  "candidate_arc_bays": 48,
+  "nominal_pair_separation_m": 15.0,
+  "candidate_girder_face_depth_m": 0.6,
+  "candidate_radial_chord_height_m": 0.64,
+  "candidate_chord_plate_depth_m": 0.16,
+  "candidate_web_round_radius_m": 0.15,
+  "candidate_modern_ornamental_approx_max_abs_theta_rad": 1.0,
+  "candidate_front_plane_y_ground_m": 53.6,
+  "candidate_front_plane_y_at_51_4m": 34.0,
+  "candidate_upper_cross_tie_x_m": [
+    -20,
+    -10,
+    0,
+    10,
+    20
+  ],
+  "modern_visual_source": {
+    "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_seen_from_Trocad%C3%A9ro_Gardens.jpg",
+    "author": "DiscoA340",
+    "license": "CC BY-SA 4.0",
+    "sha256": "fd510ec75f5fb1e870940936d3094db8e32cdeb780b2c0de3d3c1af51efd4b81",
+    "crop_xyxy": [
+      325,
+      985,
+      795,
+      1240
+    ],
+    "observations": "Visible bright front decorative arch, thick dark open rear plane behind it, positive open space in web; lower springings partially hidden. No metric depth estimate or matched source pixel claim."
+  },
+  "limits": "Original detail dimensions are historical drawn structural members, not current as-built survey. 15m nominal transverse separation from original Fig21; plane slope/position is modeled to match existing source-bounded supports and CP59 upper face, explicitly inferred. 0.64m chord visual plate, 0.60m individual girder depth and ~48 bays source proportional; no exact engineering connection, rivet, literal ornament or hidden interior. Open V/X webs only, no solid opaque sheet across arches; source image no pixels embedded."
+}
