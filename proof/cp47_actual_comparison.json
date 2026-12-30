@@ -1,0 +1,34 @@
+{
+  "actual_fixed_rois": [
+    {
+      "label": "left_dark",
+      "pixels": 85,
+      "cp42_mean_rgb8": 16.462745098039214,
+      "cp47_mean_rgb8": 216.58039215686276,
+      "cp42_below_65": 85,
+      "cp47_below_65": 0,
+      "mean_abs_delta_rgb8": 200.11764705882354
+    },
+    {
+      "label": "right_dark",
+      "pixels": 118,
+      "cp42_mean_rgb8": 14.923728813559322,
+      "cp47_mean_rgb8": 203.7090395480226,
+      "cp42_below_65": 118,
+      "cp47_below_65": 7,
+      "mean_abs_delta_rgb8": 188.78531073446328
+    },
+    {
+      "label": "central_control",
+      "pixels": 407,
+      "cp42_mean_rgb8": 194.22440622440624,
+      "cp47_mean_rgb8": 194.26044226044226,
+      "cp42_below_65": 0,
+      "cp47_below_65": 0,
+      "mean_abs_delta_rgb8": 0.044226044226044224
+    }
+  ],
+  "whole_frame_mean_abs_delta_rgb8": 1.9287051504629629,
+  "whole_frame_fraction_pixels_max_delta_gt5": 0.0173046875,
+  "limits": "Dark region recovery and stable bright reference controls. Not pixel-wise documentary photo comparison or absolute material reflectance. Visual review required."
+}
