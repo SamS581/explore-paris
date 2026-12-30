@@ -1,0 +1,67 @@
+{
+  "actual_matched": {
+    "distal_basin": {
+      "source_visible_sidewalk": {
+        "n": 1139,
+        "mean_abs_rgb_delta": 0.1399542081977655,
+        "p90_abs_rgb_delta": 0.17516339869281042,
+        "baseline_rgb_median": [
+          0.8862745098039215,
+          0.8705882352941177,
+          0.8549019607843137
+        ],
+        "candidate_rgb_median": [
+          0.7568627450980392,
+          0.7254901960784313,
+          0.6745098039215687
+        ]
+      },
+      "other_ground": {
+        "n": 556,
+        "mean_abs_rgb_delta": 0.00016927634363097748,
+        "p90_abs_rgb_delta": 0.0,
+        "baseline_rgb_median": [
+          0.7254901960784313,
+          0.7176470588235294,
+          0.6352941176470588
+        ],
+        "candidate_rgb_median": [
+          0.7254901960784313,
+          0.7176470588235294,
+          0.6352941176470588
+        ]
+      },
+      "fence": {
+        "n": 65,
+        "mean_abs_rgb_delta": 0.009753645047762697,
+        "p90_abs_rgb_delta": 0.03372549019607845,
+        "baseline_rgb_median": [
+          0.5411764705882353,
+          0.5333333333333333,
+          0.49411764705882355
+        ],
+        "candidate_rgb_median": [
+          0.5176470588235295,
+          0.5294117647058824,
+          0.4823529411764706
+        ]
+      },
+      "broad_upper_control": {
+        "n": 102400,
+        "mean_abs_rgb_delta": 2.0169526143790843e-06,
+        "p90_abs_rgb_delta": 0.0,
+        "baseline_rgb_median": [
+          0.6980392156862745,
+          0.7411764705882353,
+          0.7725490196078432
+        ],
+        "candidate_rgb_median": [
+          0.6980392156862745,
+          0.7411764705882353,
+          0.7725490196078432
+        ]
+      }
+    }
+  },
+  "limits": "Source polygon target and controls, not reference-photo error. Shading interreflection changes near geometry are plausible; upper control indicates unrelated render drift. Visual review required."
+}
