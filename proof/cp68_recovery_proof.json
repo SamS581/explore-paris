@@ -1,0 +1,15 @@
+{
+  "source_checkpoint": "c2dcea5271fd9101d1cdd0fc1c0b465099f7eab7",
+  "recovered_source_checkout": "shallow filtered source/data/materials/references/proof JSON and selected raw proof",
+  "original_CP42_audit_sha256": "a2804157bef309536c2fabf0668b1a8e875f58b5fe24fb90b8cfed172c7ffc39",
+  "rebuild_CP42_audit_sha256": "a2804157bef309536c2fabf0668b1a8e875f58b5fe24fb90b8cfed172c7ffc39",
+  "audit_byte_identical": true,
+  "local_compressed_scene_sha256": "1596348d8402c7ee6e877a63fa9828666c37d5f9ee1f75545207903a3df668a9",
+  "local_scene_bytes": 47650042,
+  "source_geometry_snapshot_sha256": "1be5476ee9755bab8879a8d5fa9f894032f96214421d6da59402efc8164d46ac",
+  "prior_CP67_raw_sha256": {
+    "distal_basin_day_raw_cp67.png": "71f2e8554bbf62db945517a84ddb5b5fa7319a5553543b092860dd70e46ec550",
+    "distal_basin_translate2m_day_raw_cp67.png": "413b0a950a866231a7c2877c2daabddf27f1be6d47ab9a1665b67aec5c5fdeb3"
+  },
+  "limits": "No render. CP42 source audit identical; subsequent CP68 actual pipeline must validate original geometry/indices and all CP62, CP66 and CP67 actual gates. Large local rebuild cache not embedded in repository; reproducible source and audit retained."
+}
