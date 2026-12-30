@@ -1,0 +1,10 @@
+{
+  "restored_branch": "d724b9921ab0cca5bcfabf8f72fd6cbbe3465b0c",
+  "expected_cp42_audit_sha256": "a2804157bef309536c2fabf0668b1a8e875f58b5fe24fb90b8cfed172c7ffc39",
+  "actual_rebuilt_cp42_audit_sha256": "a2804157bef309536c2fabf0668b1a8e875f58b5fe24fb90b8cfed172c7ffc39",
+  "byte_identical_audit": true,
+  "rebuilt_local_compressed_blend_sha256": "064ad4095d7f5145fb72f9f26ed4e0233b52dd4065ce43678c5530d3479b8654",
+  "rebuilt_local_compressed_blend_bytes": 47648455,
+  "lost_unarchived_baseline": "distal_basin_crosswalk_day_raw_baseline_cp73.png; actual completed and visually reviewed before reset, raw not verified durable; regenerate exact recipe before comparison",
+  "limits": "No actual rendering in CP42 rebuild; exact source audit and all geometry checkpoints restored. Local cache binary may differ due Blender metadata, not claiming bytes identical between cloud sessions."
+}
