@@ -1,0 +1,53 @@
+{
+  "camera": "palace_glazing_center",
+  "actual_groups": [
+    {
+      "roi": "left_residual_top",
+      "samples": 91,
+      "cp54_mean_rgb8": 18.326007326007325,
+      "cp55_mean_rgb8": 18.326007326007325,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp54_below65": 91,
+      "cp55_below65": 91
+    },
+    {
+      "roi": "right_wall_base",
+      "samples": 85,
+      "cp54_mean_rgb8": 20.4,
+      "cp55_mean_rgb8": 32.082352941176474,
+      "mean_abs_rgb8_delta": 22.654901960784315,
+      "cp54_below65": 85,
+      "cp55_below65": 73
+    },
+    {
+      "roi": "walkway_control",
+      "samples": 148,
+      "cp54_mean_rgb8": 178.1036036036036,
+      "cp55_mean_rgb8": 178.1036036036036,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp54_below65": 0,
+      "cp55_below65": 0
+    },
+    {
+      "roi": "wall_stone_control",
+      "samples": 127,
+      "cp54_mean_rgb8": 212.2729658792651,
+      "cp55_mean_rgb8": 210.8188976377953,
+      "mean_abs_rgb8_delta": 1.4698162729658792,
+      "cp54_below65": 0,
+      "cp55_below65": 0
+    },
+    {
+      "roi": "actual_stair_intersections",
+      "samples": 44,
+      "cp54_mean_rgb8": 21.40909090909091,
+      "cp55_mean_rgb8": 31.25,
+      "mean_abs_rgb8_delta": 31.007575757575758,
+      "cp54_below65": 44,
+      "cp55_below65": 38
+    }
+  ],
+  "whole_frame_mean_abs_delta": 0.034618055555555555,
+  "pixels_max_delta_gt5": 215,
+  "limits": "Exact matched actual CP54/55 wide; source stairs physically valid, shadow remains; no photo-matched accuracy claim."
+}

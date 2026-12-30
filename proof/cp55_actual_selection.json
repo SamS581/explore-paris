@@ -1,0 +1,45 @@
+{
+  "selection": "Scoped optional source-mapped physical stair geometry on CP54 optional combined prototype, no global default promotion. The actual translated step geometry visibly resolves some of the lower dark triangle while wider appearance broadly unchanged. Real shadows/other incomplete geometry remain.",
+  "source": "53 source-mapped tread intervals/54 risers, PVP exact nosing plan, inferred rise source LiDAR held p90 5.06cm, municipal level check 2.0\u201310.1cm.",
+  "actual_wide": "proof/palace_glazing_center_day_raw_cp55.png",
+  "actual_translated": "proof/right_palace_roof_translate2m_day_raw_cp55.png",
+  "actual_footing_passed": 265,
+  "actual_connector_samples": 417,
+  "actual_connector_lost": [],
+  "actual_connector_grade_change_max_m": 0.063568115234375,
+  "actual_connector_tread_body_clear_samples": 40,
+  "actual_eyes": [
+    "trocadero",
+    "trocadero_actual",
+    "stair_mid",
+    "lower_a",
+    "lower_b",
+    "fountain_side",
+    "palace_reverse",
+    "lower_a_translate2m",
+    "right_palace_roof",
+    "right_palace_roof_translate2m",
+    "palace_glazing_center"
+  ],
+  "explicit_stair_mid_reanchored": {
+    "name": "stair_mid",
+    "prior_support_m": 15.241226196289062,
+    "new_source_tread_support_m": 15.213356018066406,
+    "grade_delta_m": -0.02787017822265625,
+    "prior_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.891225814819336
+    ],
+    "actual_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.86335563659668
+    ],
+    "eye_clearance_m": 1.6499996185302734,
+    "only_nonrendered_diagnostic_reanchored": true
+  },
+  "actual_dark_ray_intersections": 59,
+  "actual_stair_control_hits": 0,
+  "limits": "No lifelike quality claim. Existing route alignment retained, no expanded walking access. Source tread elevations inferred from smoothed classified source, not surveyed individual riser heights. CP54 optional combined and CP41 prior optional intact, CP2 main unchanged."
+}
