@@ -32,8 +32,9 @@ assert set(k for k in before if before[k]!=after[k])==set(K)
 assert all(digest(bpy.data.objects[n])==h for n,h in oldhash.items())
 S.camera=bpy.data.objects['AUDIT right_palace_roof'];q=next(x for x in src['predeclared_views']if x['name']=='right_palace_roof')
 assert math.dist(S.camera.location,q['position_m'])<1e-5 and S.camera.data.lens==32 and S.render.resolution_x==640 and S.render.resolution_y==360 and S.cycles.samples==10
-assert S.view_settings.exposure==-.70
-audit={'baseline_cp40':'04f3d205122098cac604a47ad5feefec55d3b208','source':J,'actual_changed_objects':[{'name':n,'before':before[n],'after':after[n],'geometry_sha256':oldhash[n]} for n in K],'actual_unchanged_other_mesh_objects':len(before)-len(K),'roof_geometry_hashes_unchanged':oldhash,'actual_new_material_rgb':list(m.diffuse_color[:3]),'predeclared_camera':q,'fixed_cap_roi_xyxy':[300,104,340,113],'fixed_lower_facade_roi_xyxy':[295,125,352,137],'limits':'Material-only generic relative appearance, not actual calibrated albedo. No new geometry/artwork/photographic texture. CP40 broader mass remains experimental. Source and actual ROI ratios not matched photo pixel-error metrics.'}
+assert abs(S.view_settings.exposure+.70)<1e-6 # Blender stores exposure as Float32
+
+audit={'baseline_cp40':'04f3d205122098cac604a47ad5feefec55d3b208','source':J,'actual_changed_objects':[{'name':n,'before':before[n],'after':after[n],'geometry_sha256':oldhash[n]} for n in K],'actual_unchanged_other_mesh_objects':len(before)-len(K),'roof_geometry_hashes_unchanged':oldhash,'actual_exposure_stops':float(S.view_settings.exposure),'actual_new_material_rgb':list(m.diffuse_color[:3]),'predeclared_camera':q,'fixed_cap_roi_xyxy':[300,104,340,113],'fixed_lower_facade_roi_xyxy':[295,125,352,137],'limits':'Material-only generic relative appearance, not actual calibrated albedo. No new geometry/artwork/photographic texture. CP40 broader mass remains experimental. Source and actual ROI ratios not matched photo pixel-error metrics.'}
 (F/'scene_audit_cp43.json').write_text(json.dumps(audit,indent=2)+'\n')
 print(json.dumps(audit,indent=2),flush=True)
 if A.render:

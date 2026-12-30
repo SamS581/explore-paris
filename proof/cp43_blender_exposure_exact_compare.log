@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/render_right_roof_material_cp43.py", line 35, in <module>
+    assert S.view_settings.exposure==-.70
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp40.blend"
+
+Blender quit
