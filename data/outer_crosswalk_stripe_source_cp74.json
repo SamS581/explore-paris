@@ -1,0 +1,422 @@
+{
+  "source_crossing_id": 134991,
+  "source_municipal_polygon_area_m2": 36.105544754636526,
+  "source_municipal_polygon_sc_m": [
+    [
+      194.60873488920782,
+      30.360073247268232
+    ],
+    [
+      194.54933551419813,
+      30.46894951478282
+    ],
+    [
+      194.48222326318805,
+      30.571536679585478
+    ],
+    [
+      194.4058431858796,
+      30.6691087092956
+    ],
+    [
+      194.32174924625372,
+      30.758977241589847
+    ],
+    [
+      194.23050759291792,
+      30.841707674605985
+    ],
+    [
+      194.13155207179125,
+      30.916734613692213
+    ],
+    [
+      194.0282766501951,
+      30.983207217836437
+    ],
+    [
+      193.91870076832294,
+      31.040561019208894
+    ],
+    [
+      193.80558246220653,
+      31.088723514507095
+    ],
+    [
+      193.6881432565505,
+      31.126917282038946
+    ],
+    [
+      193.56800977075972,
+      31.155211999386992
+    ],
+    [
+      193.4456765950756,
+      31.172970859656118
+    ],
+    [
+      191.66141868055044,
+      31.18402182160169
+    ],
+    [
+      190.5992731401189,
+      31.18152382311493
+    ],
+    [
+      190.50889423282345,
+      40.07362641291979
+    ],
+    [
+      191.49401787934102,
+      40.06422189892828
+    ],
+    [
+      193.3340921243713,
+      40.07781534164913
+    ],
+    [
+      193.46995224178994,
+      40.0876991909505
+    ],
+    [
+      193.6035577466585,
+      40.109606881464956
+    ],
+    [
+      193.7358274542429,
+      40.14275990263555
+    ],
+    [
+      193.8637922174575,
+      40.188716015830835
+    ],
+    [
+      193.9868846817401,
+      40.245212540825335
+    ],
+    [
+      194.10567121240797,
+      40.31309775584124
+    ],
+    [
+      194.21746335821547,
+      40.39081756006199
+    ],
+    [
+      194.3207053757347,
+      40.478514387841955
+    ],
+    [
+      194.41695201387125,
+      40.57463140871553
+    ],
+    [
+      194.50394083067923,
+      40.68001871770397
+    ],
+    [
+      194.60873488920782,
+      30.360073247268232
+    ]
+  ],
+  "source_license": "Open Database License (ODbL)",
+  "source_polygon_sha256": "6123f862f915c1e22791d9c671cc71fae04effbfd5abd77f062b91d4fd0dc399",
+  "source_epochs": {
+    "2017": {
+      "source_file": "distal_exterior_ortho_2017_cp63.jpg",
+      "source_sha256": "ef3a465596d1a175fe2f192b8b48c0aaf9927745f98b9bc8a124fd78e679e853",
+      "native_source_pixel_m": [
+        0.08986928104575163,
+        0.09
+      ],
+      "license": "IGN Licence Ouverte 2.0"
+    },
+    "2016-2020": {
+      "source_file": "distal_exterior_ortho_2016-2020_cp63.jpg",
+      "source_sha256": "edfdeba8ddc29942688ebaff91cc37b6072c611ec7ae95198e176c2a46ef1caa",
+      "native_source_pixel_m": [
+        0.08986928104575163,
+        0.09
+      ],
+      "license": "IGN Licence Ouverte 2.0"
+    },
+    "2021-2023": {
+      "source_file": "distal_exterior_ortho_2021-2023_cp63.jpg",
+      "source_sha256": "a7a3eed0e94d30c1212d34e0aa0eebace9479d0f4f78fb7f5fcee7845e83573a",
+      "native_source_pixel_m": [
+        0.08986928104575163,
+        0.09
+      ],
+      "license": "IGN Licence Ouverte 2.0"
+    }
+  },
+  "training_2016_2020_peaks": [
+    {
+      "training_center_cross_m": 31.999999999999943,
+      "training_half_contrast_width_m": 0.5249999999999702,
+      "held_nearest_center_cross_m": 31.974999999999945,
+      "held_center_abs_error_m": 0.02499999999999858,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.55000000000004,
+        194.55000000000095
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 46.59804272982625,
+      "held_median_contrast_rgb8": 55.811913384274106,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          31.737499999999958
+        ],
+        [
+          190.75,
+          32.26249999999993
+        ],
+        [
+          193.9,
+          32.26249999999993
+        ],
+        [
+          193.9,
+          31.737499999999958
+        ],
+        [
+          190.75,
+          31.737499999999958
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 33.09999999999988,
+      "training_half_contrast_width_m": 0.5249999999999702,
+      "held_nearest_center_cross_m": 33.04999999999988,
+      "held_center_abs_error_m": 0.04999999999999716,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        191.85000000000034,
+        194.55000000000095
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 37.79937043657691,
+      "held_median_contrast_rgb8": 27.209055075508672,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          32.83749999999989
+        ],
+        [
+          190.75,
+          33.36249999999987
+        ],
+        [
+          193.9,
+          33.36249999999987
+        ],
+        [
+          193.9,
+          32.83749999999989
+        ],
+        [
+          190.75,
+          32.83749999999989
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 34.14999999999982,
+      "training_half_contrast_width_m": 0.474999999999973,
+      "held_nearest_center_cross_m": 34.04999999999983,
+      "held_center_abs_error_m": 0.09999999999999432,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.50000000000003,
+        194.50000000000094
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 29.0308181851113,
+      "held_median_contrast_rgb8": 34.647889600363,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          33.91249999999984
+        ],
+        [
+          190.75,
+          34.387499999999804
+        ],
+        [
+          193.9,
+          34.387499999999804
+        ],
+        [
+          193.9,
+          33.91249999999984
+        ],
+        [
+          190.75,
+          33.91249999999984
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 35.22499999999976,
+      "training_half_contrast_width_m": 0.5499999999999687,
+      "held_nearest_center_cross_m": 35.24999999999976,
+      "held_center_abs_error_m": 0.02499999999999858,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.50000000000003,
+        194.40000000000092
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 17.42078973398607,
+      "held_median_contrast_rgb8": 25.3848650647588,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          34.949999999999775
+        ],
+        [
+          190.75,
+          35.499999999999744
+        ],
+        [
+          193.9,
+          35.499999999999744
+        ],
+        [
+          193.9,
+          34.949999999999775
+        ],
+        [
+          190.75,
+          34.949999999999775
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 36.199999999999704,
+      "training_half_contrast_width_m": 0.5249999999999702,
+      "held_nearest_center_cross_m": 36.199999999999704,
+      "held_center_abs_error_m": 0.0,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.55000000000004,
+        194.15000000000086
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 23.021756418591224,
+      "held_median_contrast_rgb8": 36.92573029473468,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          35.937499999999716
+        ],
+        [
+          190.75,
+          36.46249999999969
+        ],
+        [
+          193.9,
+          36.46249999999969
+        ],
+        [
+          193.9,
+          35.937499999999716
+        ],
+        [
+          190.75,
+          35.937499999999716
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 37.34999999999964,
+      "training_half_contrast_width_m": 0.4999999999999716,
+      "held_nearest_center_cross_m": 37.34999999999964,
+      "held_center_abs_error_m": 0.0,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.4,
+        193.9000000000008
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 26.792667155740247,
+      "held_median_contrast_rgb8": 33.691571278546235,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          37.09999999999965
+        ],
+        [
+          190.75,
+          37.599999999999625
+        ],
+        [
+          193.9,
+          37.599999999999625
+        ],
+        [
+          193.9,
+          37.09999999999965
+        ],
+        [
+          190.75,
+          37.09999999999965
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 38.37499999999958,
+      "training_half_contrast_width_m": 0.4999999999999716,
+      "held_nearest_center_cross_m": 38.37499999999958,
+      "held_center_abs_error_m": 0.0,
+      "held_center_qualified": true,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.8500000000001,
+        193.80000000000078
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 33.99769005025068,
+      "held_median_contrast_rgb8": 54.21592890235104,
+      "candidate_source_clipped_band_polygon_sc_m": [
+        [
+          190.75,
+          38.124999999999595
+        ],
+        [
+          190.75,
+          38.62499999999957
+        ],
+        [
+          193.9,
+          38.62499999999957
+        ],
+        [
+          193.9,
+          38.124999999999595
+        ],
+        [
+          190.75,
+          38.124999999999595
+        ]
+      ]
+    },
+    {
+      "training_center_cross_m": 39.374999999999524,
+      "training_half_contrast_width_m": 0.5249999999999702,
+      "held_nearest_center_cross_m": 38.37499999999958,
+      "held_center_abs_error_m": 0.9999999999999432,
+      "held_center_qualified": false,
+      "training_and_held_supported_longitudinal_station_interval_m": [
+        190.4,
+        193.70000000000076
+      ],
+      "training_median_stripe_to_dark_contrast_rgb8": 20.895041723210056,
+      "held_median_contrast_rgb8": -17.51053037483956,
+      "candidate_source_clipped_band_polygon_sc_m": null
+    }
+  ],
+  "held_2021_2023_peak_count": 7,
+  "older_2017_peak_count": 2,
+  "independently_held_qualified_stripe_count": 7,
+  "held_center_error_median_max_m": [
+    0.02499999999999858,
+    0.09999999999999432
+  ],
+  "limits": "White source stripes visible older 2016\u201320 and later 2021\u201323; 2017 unresolved/unmarked. Seven source stripe centers within .1m (native9cm pixel, no claim finer accuracy), width about .475\u2013.55m. Proposed full band length 190.75\u2013193.9m station clipped to exact municipal footprint is conservative modeled extent from visible source patterns; source shadows/occlusion not claimed measured edges. Eighth training stripe c39.375m not independently held due recent dark occlusion, excluded from candidate. No source image pixels embedded; no paint/grade geometry yet."
+}
