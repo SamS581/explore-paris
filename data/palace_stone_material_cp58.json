@@ -1,0 +1,265 @@
+{
+  "baseline_commit": "33992f28ee05593ede514dcc466a6e28788db42e",
+  "source_relative_regions": [
+    {
+      "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+      "source_sha256": "457b318a64ac8642f3fd8e93234a2f8d909535dd258d9ade2957b70516837fac",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(01).jpg",
+      "side": "right",
+      "split": "train",
+      "roi_xyxy": [
+        641,
+        158,
+        648,
+        212
+      ],
+      "samples": 378,
+      "median_linear_rgb": [
+        0.23455058216100522,
+        0.20507873639031693,
+        0.1651321945016676
+      ],
+      "relative_rgb_to_green": [
+        1.1437099052268191,
+        1.0,
+        0.8052136335937778
+      ],
+      "luma_p10_p50_p90": [
+        0.10368370172165493,
+        0.20865017193301433,
+        0.24020920480646468
+      ]
+    },
+    {
+      "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+      "source_sha256": "457b318a64ac8642f3fd8e93234a2f8d909535dd258d9ade2957b70516837fac",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(01).jpg",
+      "side": "left",
+      "split": "train",
+      "roi_xyxy": [
+        294,
+        158,
+        306,
+        211
+      ],
+      "samples": 636,
+      "median_linear_rgb": [
+        0.14702726649759498,
+        0.1589608350608804,
+        0.1714411007328226
+      ],
+      "relative_rgb_to_green": [
+        0.9249276178077764,
+        1.0,
+        1.0785115759310295
+      ],
+      "luma_p10_p50_p90": [
+        0.025987747648843866,
+        0.15817978309321026,
+        0.19875523494081787
+      ]
+    },
+    {
+      "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+      "source_sha256": "692d9c0cdd981291277a6c45c76bcc0310edfe01acac48a5d599aaf777fec718",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(02).jpg",
+      "side": "right",
+      "split": "train",
+      "roi_xyxy": [
+        609,
+        140,
+        618,
+        190
+      ],
+      "samples": 450,
+      "median_linear_rgb": [
+        0.19120168274079138,
+        0.18782077230067787,
+        0.18782077230067787
+      ],
+      "relative_rgb_to_green": [
+        1.0180007269627296,
+        1.0,
+        1.0
+      ],
+      "luma_p10_p50_p90": [
+        0.07657801766473668,
+        0.18950992859520896,
+        0.25086590629960365
+      ]
+    },
+    {
+      "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+      "source_sha256": "692d9c0cdd981291277a6c45c76bcc0310edfe01acac48a5d599aaf777fec718",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(02).jpg",
+      "side": "left",
+      "split": "train",
+      "roi_xyxy": [
+        263,
+        133,
+        272,
+        187
+      ],
+      "samples": 486,
+      "median_linear_rgb": [
+        0.10946171077829933,
+        0.12743768043564743,
+        0.1589608350608804
+      ],
+      "relative_rgb_to_green": [
+        0.8589430567482317,
+        1.0,
+        1.247361333927851
+      ],
+      "luma_p10_p50_p90": [
+        0.012386039824296253,
+        0.12596334900874673,
+        0.18319107711026084
+      ]
+    },
+    {
+      "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+      "source_sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+      "side": "right",
+      "split": "held",
+      "roi_xyxy": [
+        843,
+        181,
+        852,
+        229
+      ],
+      "samples": 432,
+      "median_linear_rgb": [
+        0.23074004852434915,
+        0.23455058216100522,
+        0.238397573812271
+      ],
+      "relative_rgb_to_green": [
+        0.9837538939296243,
+        1.0,
+        1.0164015438197678
+      ],
+      "luma_p10_p50_p90": [
+        0.14229573910136598,
+        0.23415078695812516,
+        0.2681801553311684
+      ]
+    },
+    {
+      "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+      "source_sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+      "license": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+      "side": "left",
+      "split": "held",
+      "roi_xyxy": [
+        514,
+        191,
+        522,
+        239
+      ],
+      "samples": 384,
+      "median_linear_rgb": [
+        0.16826940018969075,
+        0.1946178304415758,
+        0.2195261997292692
+      ],
+      "relative_rgb_to_green": [
+        0.864614510437702,
+        1.0,
+        1.1279860598136249
+      ],
+      "luma_p10_p50_p90": [
+        0.09054721359359076,
+        0.19068357925260712,
+        0.23842005456658508
+      ]
+    }
+  ],
+  "right_training_relative_rgb_medians": [
+    1.0808553160947745,
+    1.0,
+    0.9026068167968889
+  ],
+  "right_held_relative_rgb": [
+    0.9837538939296243,
+    1.0,
+    1.0164015438197678
+  ],
+  "chosen_neutralized_relative_rgb": [
+    1.0404276580473872,
+    1.0,
+    0.9513034083984444
+  ],
+  "prior_nominal_base_rgb": [
+    0.38,
+    0.35,
+    0.29
+  ],
+  "prior_ramp_midpoint_linear_rgb": [
+    0.35719999999999996,
+    0.32899999999999996,
+    0.27259999999999995
+  ],
+  "prior_ramp_midpoint_luma": 0.33092323999999995,
+  "scan_p10_p50_p90_linear_rgb": [
+    [
+      0.11697066775851084,
+      0.09305896284668745,
+      0.06847816984440017
+    ],
+    [
+      0.17464740365558504,
+      0.14126329114027164,
+      0.10702310297826761
+    ],
+    [
+      0.26225065752969623,
+      0.21586050011389926,
+      0.1651321945016676
+    ]
+  ],
+  "generic_target_linear_rgb": [
+    0.3425618111769366,
+    0.32925096572291845,
+    0.3132175659106917
+  ],
+  "scan_linear_rgb_gain": [
+    1.9614480605305114,
+    2.3307609716948954,
+    2.9266350647139663
+  ],
+  "albedo_map_blend": 0.22,
+  "mixed_scan_p10_p90_linear_rgb": [
+    [
+      0.31767322838906636,
+      0.3045333569711586,
+      0.2884000362778328
+    ],
+    [
+      0.3803642423065949,
+      0.36750198364300035,
+      0.35063166897352394
+    ]
+  ],
+  "generic_roughness_range": [
+    0.74,
+    0.89
+  ],
+  "normal_strength": 0.18,
+  "physical_tile_width_m": 1.5,
+  "source_manifest": "materials/palace_stone_grain_source_cp58.json",
+  "limits": "Three documentary poses from same day; source ROI color relative only, uncalibrated illumination and exposure. No absolute albedo estimate or specific stone identification. Held source is not a photo-matched render. Generic CC0 natural stone scan reduced in amplitude for comparatively smooth facade. No source image pixels in surface, no copied ornament, inscription, or artificial emission. Luminance anchored to prior nominal ramp midpoint; no exposure/illumination edits."
+}

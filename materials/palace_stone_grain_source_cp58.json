@@ -1,0 +1,46 @@
+{
+  "asset": "Rock 01",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "license": "CC0 1.0",
+  "asset_url": "https://polyhaven.com/a/rock_01",
+  "license_url": "https://polyhaven.com/license",
+  "physical_tile_width_m": 1.5,
+  "files": [
+    {
+      "role": "diff",
+      "file": "rock_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_01/rock_01_diff_1k.jpg",
+      "bytes": 688083,
+      "sha256": "0b5f0418eb1e686190c5d33bb54c400b1f9ed58813b5e34aa5e573a5197302b5",
+      "dimensions_px": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "role": "normal",
+      "file": "rock_01_normal_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_01/rock_01_nor_gl_1k.jpg",
+      "bytes": 798807,
+      "sha256": "7a7146f51159a7667233c2c14c34ff18a9f4374cc8869d53a1162648d0941023",
+      "dimensions_px": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "role": "rough",
+      "file": "rock_01_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_01/rock_01_rough_1k.jpg",
+      "bytes": 383709,
+      "sha256": "e98b9c8ffb35513bd7b36a8730bf9745d05325376a85fae87ebf56a7c071a123",
+      "dimensions_px": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "provider_manifest": "API endpoint returned HTTP403; direct provider files verified JPEG format, 1024\u00b2 and local SHA256, no provider MD5 claim. Official asset page advertises 1K option and same download path at 4K.",
+  "limits": "Provider smooth grey natural stone appearance analogue, not exact Palais material. No site photo texture."
+}
