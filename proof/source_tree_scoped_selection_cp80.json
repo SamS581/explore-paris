@@ -1,0 +1,32 @@
+{
+  "selection": "Scoped optional CP80 source-scaled eight-tree replacement; previous CP71 and global main CP2 remain available, no global photorealism claim.",
+  "source_top8": [
+    262909,
+    108231,
+    108347,
+    108937,
+    262998,
+    263430,
+    263314,
+    108229
+  ],
+  "source_one_measured": "Paulownia108937 only, actual 564 anchors 549 active, 389 spatial held 97.17% within0.85m, p90 .67321m. Other seven original inferred canopy/branch shape with municipal height, circumference and exact matched position.",
+  "actual_pair": {
+    "fixed": {
+      "baseline_sha256": "177f7cfe857685c0e855b9ad3180af84cb8e5698f624bc4d7bc5babce32698a3",
+      "candidate_sha256": "83fc02f2188067d887acd67e3c89b2077cac5f0cebfa636ed09d6b468284af5a",
+      "whole_rgb_mean_abs_change": 0.0073383203976034855,
+      "lower160_rgb_mean_abs_change": 0.00010026041666666667
+    },
+    "translated": {
+      "baseline_sha256": "02e8f47df9e97f249623fea18d89397357a53f8524eda37e3f96a4d9485cbda0",
+      "candidate_sha256": "3e2c46bd5fbf22624de82f5dfba9a29f8edf10461b7f658bed9ad64135c7af6d",
+      "whole_rgb_mean_abs_change": 0.007412122140522876,
+      "upper160_rgb_mean_abs_change": 0.016469707414215686,
+      "lower160_rgb_mean_abs_change": 0.00008468647875816994
+    }
+  },
+  "actual_both_controls": "90 unchanged other mesh bindings; 417 route support/head clearance, 154 basin, 2 camera eye supports, 74 fence, 912 old foreground rays unchanged; same809 CP79 green sample replay 709 unchanged,32 new physically modeled source tree occlusions,68 original matched blobs replaced.",
+  "visual_selection": "Both fixed and translated actual raw outputs show recognizable individual branch/leaf detail for affected tree groups rather than solid angular blobs. Remaining tree rows still visibly schematic; geometry/material and foreground quality remain far from lifelike. No reference-photo pixel error claim.",
+  "limits": "Source canopies inferred except one measured occupancy proxy. Actual RGB difference is synthetic matched raw change, not photogrammetric error or realism percentage. Scope only eight trees and existing CP71 route; no global default selection."
+}
