@@ -1,0 +1,80 @@
+{
+  "source_references": [
+    "https://www.rhs.org.uk/plants/585/aesculus-hippocastanum/details",
+    "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/horse-chestnut",
+    "https://www.paris.fr/lieux/jardins-du-trocadero-1789",
+    "https://cdn.paris.fr/paris/2023/02/09/carnet-balade-urbaine-climat_ma16_031222_compressed-fWgJ.pdf"
+  ],
+  "license": "Original project-generated texture; no external image pixels; botanical and location facts reference only.",
+  "variants": [
+    {
+      "variant": 0,
+      "compound_leaf_count": 88,
+      "leaflet_count": 494,
+      "alpha_coverage": 0.2866490425084175,
+      "metric_width_height_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaflet_length_m": [
+        0.13,
+        0.19
+      ],
+      "leaf_count_source": "5\u20137 leaflets per compound, original species-informed representative geometry; no exact individual tree texture",
+      "asset": "original_aesculus_spray_cp79_0.png",
+      "sha256": "b3cc0d3289540b0649ddfcbea137d53284f2752a3d6979ffd0f4647f6ddcc679"
+    },
+    {
+      "variant": 1,
+      "compound_leaf_count": 88,
+      "leaflet_count": 496,
+      "alpha_coverage": 0.2786765221661055,
+      "metric_width_height_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaflet_length_m": [
+        0.13,
+        0.19
+      ],
+      "leaf_count_source": "5\u20137 leaflets per compound, original species-informed representative geometry; no exact individual tree texture",
+      "asset": "original_aesculus_spray_cp79_1.png",
+      "sha256": "5c23e4a2774d77b30a8fe8ad6c1e49468a52bf63aadd6276e1ff4b926ec9d671"
+    },
+    {
+      "variant": 2,
+      "compound_leaf_count": 91,
+      "leaflet_count": 517,
+      "alpha_coverage": 0.2899941252805836,
+      "metric_width_height_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaflet_length_m": [
+        0.13,
+        0.19
+      ],
+      "leaf_count_source": "5\u20137 leaflets per compound, original species-informed representative geometry; no exact individual tree texture",
+      "asset": "original_aesculus_spray_cp79_2.png",
+      "sha256": "28cb66e0f6ac96106f2ac9a97340f31f3b56de1230d377167a7e284a952b5a29"
+    },
+    {
+      "variant": 3,
+      "compound_leaf_count": 85,
+      "leaflet_count": 475,
+      "alpha_coverage": 0.29004015852974185,
+      "metric_width_height_m": [
+        2.2,
+        1.7
+      ],
+      "modeled_leaflet_length_m": [
+        0.13,
+        0.19
+      ],
+      "leaf_count_source": "5\u20137 leaflets per compound, original species-informed representative geometry; no exact individual tree texture",
+      "asset": "original_aesculus_spray_cp79_3.png",
+      "sha256": "af5a0ad3b14203156923a222736f8cf2668e16e18cc58a5532c1fbc676642dbd"
+    }
+  ],
+  "limits": "Representative original leaves, colors, and branching. No claim exact individual source tree crown or photographic material. Asset use conditional on actual CP79 source identity."
+}
