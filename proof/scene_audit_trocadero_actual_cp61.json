@@ -1,0 +1,1195 @@
+{
+  "source_fit": {
+    "baseline_cp59": "defd9973cb95b28540c858071befd164a1810540",
+    "source": {
+      "author": "B\u00fcro Gustave Eiffel",
+      "year": 1887,
+      "license": "Public Domain Mark 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_plans_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Eiffel_Tower_plans_01.jpg",
+      "sha256": "e72c1bbb552d23b7d4089e745dfc5baa1904b667b5301f1697cea58488834082",
+      "published_sha1": "793fc480ba3a0d1ca2d22dcbc5e56b435061fa09",
+      "size_bytes": 5458506
+    },
+    "operator_source": {
+      "url": "https://www.toureiffel.paris/en/the-monument/history",
+      "description": "Decorative monumental arches connecting columns and first floor, stone pedestals"
+    },
+    "operator_dimensions": "125m nominal base and 57m first floor, https://www.toureiffel.paris/fr/le-monument/chiffres-cle",
+    "modern_visual_source": "DiscoA340 2022 CC BY-SA 4.0, source verified CP59, demonstrates open spandrel lattice above arch; lower springing obscured, no metric measurement",
+    "training_left_elevation": {
+      "crop_xyxy": [
+        510,
+        2240,
+        1350,
+        2800
+      ],
+      "display_wh": [
+        800,
+        533
+      ],
+      "base_outer_x": [
+        30,
+        772
+      ],
+      "ground_y": 470,
+      "first_floor_y": 128,
+      "arch_inner_y_left_right": [
+        [
+          450,
+          177,
+          624
+        ],
+        [
+          425,
+          178,
+          625
+        ],
+        [
+          400,
+          183,
+          619
+        ],
+        [
+          375,
+          193,
+          610
+        ],
+        [
+          350,
+          207,
+          594
+        ],
+        [
+          325,
+          225,
+          576
+        ],
+        [
+          300,
+          247,
+          553
+        ],
+        [
+          275,
+          277,
+          524
+        ],
+        [
+          250,
+          323,
+          479
+        ]
+      ],
+      "arch_inner_apex_y": 236,
+      "arch_outer_apex_y": 215,
+      "stone_pedestal_inner_ground_x": [
+        177,
+        624
+      ],
+      "px_per_m_independent_xy": [
+        5.936,
+        6.0
+      ],
+      "arch_inner_z_radius_m": [
+        [
+          3.3333333333333335,
+          37.65161725067385
+        ],
+        [
+          7.5,
+          37.65161725067385
+        ],
+        [
+          11.666666666666666,
+          36.725067385444746
+        ],
+        [
+          15.833333333333334,
+          35.12466307277628
+        ],
+        [
+          20.0,
+          32.59770889487871
+        ],
+        [
+          24.166666666666668,
+          29.565363881401616
+        ],
+        [
+          28.333333333333332,
+          25.774932614555258
+        ],
+        [
+          32.5,
+          20.805256064690028
+        ],
+        [
+          36.666666666666664,
+          13.140161725067385
+        ]
+      ],
+      "inner_apex_rel_z_m": 39.0
+    },
+    "held_right_diagram_same_sheet": {
+      "crop_xyxy": [
+        3120,
+        2250,
+        3970,
+        2800
+      ],
+      "display_wh": [
+        800,
+        518
+      ],
+      "base_outer_x": [
+        52,
+        775
+      ],
+      "ground_y": 450,
+      "first_floor_y": 104,
+      "arch_inner_y_left_right": [
+        [
+          450,
+          190,
+          642
+        ],
+        [
+          425,
+          191,
+          640
+        ],
+        [
+          400,
+          195,
+          636
+        ],
+        [
+          375,
+          202,
+          629
+        ],
+        [
+          350,
+          214,
+          617
+        ],
+        [
+          325,
+          229,
+          602
+        ],
+        [
+          300,
+          250,
+          582
+        ],
+        [
+          275,
+          276,
+          555
+        ],
+        [
+          250,
+          313,
+          517
+        ],
+        [
+          225,
+          366,
+          466
+        ]
+      ],
+      "arch_inner_apex_y": 220,
+      "px_per_m_independent_xy": [
+        5.784,
+        6.0701754385964914
+      ],
+      "arch_inner_z_radius_m": [
+        [
+          0.0,
+          39.07330567081605
+        ],
+        [
+          4.118497109826589,
+          38.813969571230984
+        ],
+        [
+          8.236994219653178,
+          38.12240663900415
+        ],
+        [
+          12.355491329479769,
+          36.91217150760719
+        ],
+        [
+          16.473988439306357,
+          34.83748271092669
+        ],
+        [
+          20.59248554913295,
+          32.244121715076076
+        ],
+        [
+          24.710982658959537,
+          28.699861687413556
+        ],
+        [
+          28.829479768786126,
+          24.11825726141079
+        ],
+        [
+          32.947976878612714,
+          17.634854771784234
+        ],
+        [
+          37.066473988439306,
+          8.644536652835408
+        ]
+      ],
+      "inner_apex_rel_z_m": 37.89017341040462
+    },
+    "fit_inner_halfspan_m": 38.1,
+    "fit_inner_apex_z_m": 39.0,
+    "fit_training_joint_RMS_m": 0.2938494885320922,
+    "candidate_visible_arch_band_radial_width_m_from_apex": 3.5,
+    "prior_arch_centerline_halfspan_m": 42.0,
+    "prior_arch_centerline_apex_z_m": 42.0,
+    "prior_arch_centerline_spring_z_m": 7.0,
+    "held_common_z_comparison": [
+      {
+        "source_z_m": 8.236994219653178,
+        "held_source_halfspan_m": 38.12240663900415,
+        "old_halfspan_m": 41.97376058006697,
+        "candidate_halfspan_m": 37.240532268939624,
+        "old_abs_residual_m": 3.8513539410628255,
+        "new_abs_residual_m": 0.8818743700645229
+      },
+      {
+        "source_z_m": 12.355491329479769,
+        "held_source_halfspan_m": 36.91217150760719,
+        "old_halfspan_m": 41.505408637581304,
+        "candidate_halfspan_m": 36.137463915808354,
+        "old_abs_residual_m": 4.5932371299741135,
+        "new_abs_residual_m": 0.7747075917988369
+      },
+      {
+        "source_z_m": 16.473988439306357,
+        "held_source_halfspan_m": 34.83748271092669,
+        "old_halfspan_m": 40.43205043025546,
+        "candidate_halfspan_m": 34.53402633194882,
+        "old_abs_residual_m": 5.594567719328765,
+        "new_abs_residual_m": 0.30345637897787014
+      },
+      {
+        "source_z_m": 20.59248554913295,
+        "held_source_halfspan_m": 32.244121715076076,
+        "old_halfspan_m": 38.703382858596754,
+        "candidate_halfspan_m": 32.355915579103694,
+        "old_abs_residual_m": 6.459261143520678,
+        "new_abs_residual_m": 0.11179386402761793
+      },
+      {
+        "source_z_m": 24.710982658959537,
+        "held_source_halfspan_m": 28.699861687413556,
+        "old_halfspan_m": 36.22571426881477,
+        "candidate_halfspan_m": 29.476010467249516,
+        "old_abs_residual_m": 7.525852581401214,
+        "new_abs_residual_m": 0.7761487798359603
+      },
+      {
+        "source_z_m": 28.829479768786126,
+        "held_source_halfspan_m": 24.11825726141079,
+        "old_halfspan_m": 32.82989934122227,
+        "candidate_halfspan_m": 25.659086792122736,
+        "old_abs_residual_m": 8.711642079811483,
+        "new_abs_residual_m": 1.540829530711946
+      },
+      {
+        "source_z_m": 32.947976878612714,
+        "held_source_halfspan_m": 17.634854771784234,
+        "old_halfspan_m": 28.186017705700305,
+        "candidate_halfspan_m": 20.385433495094937,
+        "old_abs_residual_m": 10.551162933916071,
+        "new_abs_residual_m": 2.750578723310703
+      },
+      {
+        "source_z_m": 37.066473988439306,
+        "held_source_halfspan_m": 8.644536652835408,
+        "old_halfspan_m": 21.500006612547907,
+        "candidate_halfspan_m": 11.847644677198764,
+        "old_abs_residual_m": 12.855469959712499,
+        "new_abs_residual_m": 3.203108024363356
+      }
+    ],
+    "held_old_median_halfspan_abs_error_m": 6.992556862460946,
+    "held_new_median_halfspan_abs_error_m": 0.8290115749502416,
+    "source_pedestal_width_proxy_m": 24.4,
+    "prior_pedestal_width_m": 16.6,
+    "limits": "Original elevation and second diagram are different depictions on same 1887 source sheet, not independent survey datasets; independent contemporary photo qualitative only. Approx manually traced visual outer/inner lines, horizontal and vertical scale separately. Prior centerline rather than exact mesh inner edge proxy; source camera distortion, dating, arch depth/true grade unresolved. No construction accuracy. Need actual component support/route and no overlap gates before geometry selection."
+  },
+  "source_detail": {
+    "baseline_cp59": "defd9973cb95b28540c858071befd164a1810540",
+    "rejected_cp60": "1a0abb28a059dabade2290b531ab6ba8f6395364",
+    "source": {
+      "author": "Gustave Eiffel",
+      "title": "La tour de trois cents m\u00e8tres, Planches, Plate XI",
+      "year": 1900,
+      "institution": "ETH-Bibliothek Z\u00fcrich, Rar 9704",
+      "doi": "https://doi.org/10.3931/e-rara-28271",
+      "catalogue": "https://www.e-rara.ch/zut/content/titleinfo/8976346",
+      "license": "Public Domain Mark",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "manifest": "https://www.e-rara.ch/i3f/v20/8976346/manifest",
+      "files": [
+        {
+          "file": "eiffel_1900_plate_XI_cp61.jpg",
+          "sha256": "7b3b95ed60efadd6621fac5589a7a68c16125bcbff21ad6159e7affe964557d9",
+          "bytes": 525644,
+          "dimensions": [
+            2200,
+            1680
+          ],
+          "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/full/2200,/0/default.jpg"
+        },
+        {
+          "file": "eiffel_1900_plate_XI_fig14_18_cp61.jpg",
+          "sha256": "cafa99536abbfc56adef86a2c5d7eb184ab6c7b34571ee9cea7e604500bffa6d",
+          "bytes": 217707,
+          "dimensions": [
+            1100,
+            1219
+          ],
+          "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/4050,900,2120,2350/1100,/0/default.jpg"
+        },
+        {
+          "file": "eiffel_1900_plate_XI_fig1_2_cp61.jpg",
+          "sha256": "fd71d43b95770051e5ebeb2b134221ab24c60434735c38694bcc7ce35aea3180",
+          "bytes": 183346,
+          "dimensions": [
+            1500,
+            827
+          ],
+          "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/650,870,2450,1350/1500,/0/default.jpg"
+        },
+        {
+          "file": "eiffel_1900_plate_XI_fig19_25_cp61.jpg",
+          "sha256": "dba2d8a798e0d5a8964f8becd7d48949e5433a3488227c1c6486b9f13900e1c3",
+          "bytes": 264281,
+          "dimensions": [
+            1300,
+            1250
+          ],
+          "iiif_url": "https://www.e-rara.ch/i3f/v20/8976372/6050,900,2600,2500/1300,/0/default.jpg"
+        }
+      ]
+    },
+    "visible_source_details": {
+      "figure_1_2": "Two parallel decorative arch beams; outer faces 1 and 4 ornamented, inner faces 2 and 3 differently braced; upper connection / cross braces. Single planar CP60 cannot represent this obvious depth.",
+      "figure_14": "Panel visible lower radius annotation 38.064, panel width near 2.5488; chord web labels around 600/638mm; curved open ornaments and V bars.",
+      "figure_17_18": "Plan chord and nondecorated open face panel, interlaced diagonal bracing, no opaque solid infill.",
+      "figure_21_24_25": "Cross section across pair has visible 15.00m label. Fig24/25 transverse ties near summit; depth direction placement relative to original map/ground remains inferred."
+    },
+    "historical_nominal_radius_label_m": 38.064,
+    "cp60_radial_envelope_m": [
+      38.1,
+      39.0,
+      3.5
+    ],
+    "radius_label_vs_prior_fit_abs_m": 0.036000000000001364,
+    "nominal_panel_span_m": 2.548,
+    "candidate_arc_bays": 48,
+    "nominal_pair_separation_m": 15.0,
+    "candidate_girder_face_depth_m": 0.6,
+    "candidate_radial_chord_height_m": 0.64,
+    "candidate_chord_plate_depth_m": 0.16,
+    "candidate_web_round_radius_m": 0.15,
+    "candidate_modern_ornamental_approx_max_abs_theta_rad": 1.0,
+    "candidate_front_plane_y_ground_m": 53.6,
+    "candidate_front_plane_y_at_51_4m": 34.0,
+    "candidate_upper_cross_tie_x_m": [
+      -20,
+      -10,
+      0,
+      10,
+      20
+    ],
+    "modern_visual_source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_seen_from_Trocad%C3%A9ro_Gardens.jpg",
+      "author": "DiscoA340",
+      "license": "CC BY-SA 4.0",
+      "sha256": "fd510ec75f5fb1e870940936d3094db8e32cdeb780b2c0de3d3c1af51efd4b81",
+      "crop_xyxy": [
+        325,
+        985,
+        795,
+        1240
+      ],
+      "observations": "Visible bright front decorative arch, thick dark open rear plane behind it, positive open space in web; lower springings partially hidden. No metric depth estimate or matched source pixel claim."
+    },
+    "limits": "Original detail dimensions are historical drawn structural members, not current as-built survey. 15m nominal transverse separation from original Fig21; plane slope/position is modeled to match existing source-bounded supports and CP59 upper face, explicitly inferred. 0.64m chord visual plate, 0.60m individual girder depth and ~48 bays source proportional; no exact engineering connection, rivet, literal ornament or hidden interior. Open V/X webs only, no solid opaque sheet across arches; source image no pixels embedded."
+  },
+  "actual_pair_spacing_m": [
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444
+  ],
+  "actual_upper_cross_members": 80,
+  "actual_exact_prior_arch_removal": {
+    "iron": {
+      "exact_beam_components": 364,
+      "exact_removed_faces": 2184,
+      "other_faces_preserved": 7962
+    },
+    "iron_dark": {
+      "exact_beam_components": 164,
+      "exact_removed_faces": 984,
+      "other_faces_preserved": 1330
+    }
+  },
+  "actual_old_other_mesh_hashes_unchanged": 77,
+  "actual_new_objects": [
+    {
+      "name": "cp60_pedestal_inner_support",
+      "vertices": 64,
+      "faces": 48
+    },
+    {
+      "name": "cp61_paired_arch_chord_plates",
+      "vertices": 12288,
+      "faces": 9216
+    },
+    {
+      "name": "cp61_paired_arch_open_web",
+      "vertices": 56256,
+      "faces": 42192
+    },
+    {
+      "name": "cp61_paired_first_floor_spandrel",
+      "vertices": 3904,
+      "faces": 2928
+    },
+    {
+      "name": "cp61_upper_transverse_cross_braces",
+      "vertices": 640,
+      "faces": 480
+    }
+  ],
+  "actual_arch_endpoint_pedestal_ground_contact": [
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5629024505615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5556221008300781,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4856452941894531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.47027587890625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5793633460998535,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5720834732055664,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.5061798095703125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4908103942871094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.05199098587036133,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.09971809387207031,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0862417221069336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.019909381866455078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.024850845336914062,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.06662511825561523,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.10521602630615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.04638385772705078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.9002747535705566,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.846076488494873,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.28943967819213867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.1316981315612793,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.909947395324707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.8557500839233398,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.2994523048400879,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.14171123504638672,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6597104072570801,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6257357597351074,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.0416569709777832,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0756382942199707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6681170463562012,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6311664581298828,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.04913616180419922,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0741109848022461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.33507537841796875,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34640026092529297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4911484718322754,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5170340538024902,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34356069564819336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.3548855781555176,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5009913444519043,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5268774032592773,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4854888916015625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5404958724975586,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6647257804870605,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7108349800109863,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.47664451599121094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5252227783203125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6563315391540527,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6994643211364746,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.24959850311279297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.12340497970581055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7659850120544434,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6931805610656738,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.26351356506347656,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.13732099533081055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.777524471282959,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7047214508056641,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0951070785522461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.17033767700195312,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4802207946777344,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4510993957519531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.08438348770141602,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.1671137809753418,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.48902463912963867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4534749984741211,
+      "bottom_gap_m": 0.0
+    }
+  ],
+  "actual_spandrel_fascia_contact_rays": [
+    {
+      "side": 0,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 0,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    }
+  ],
+  "actual_max_foot_bottom_gap_m": 0.0,
+  "actual_main_route_source_samples_near_tower": 118,
+  "actual_main_route_nearest_footprint_clearance_m": 10.091629179958675,
+  "actual_main_route_first_hit_height_unchanged": true,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": [],
+  "actual_prior_treads": 265,
+  "actual_prior_new_fascia_rays": 24,
+  "actual_camera": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_exposure": -0.699999988079071,
+  "limits": "Original elevation and second diagram are different depictions on same 1887 source sheet, not independent survey datasets; independent contemporary photo qualitative only. Approx manually traced visual outer/inner lines, horizontal and vertical scale separately. Prior centerline rather than exact mesh inner edge proxy; source camera distortion, dating, arch depth/true grade unresolved. No construction accuracy. Need actual component support/route and no overlap gates before geometry selection."
+}

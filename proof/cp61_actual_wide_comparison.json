@@ -1,0 +1,47 @@
+{
+  "actual_fixed_camera_exposure_equal": true,
+  "physical_envelope_local_x_y_z_m": [
+    [
+      -43,
+      43
+    ],
+    [
+      -62.8,
+      62.8
+    ],
+    [
+      0,
+      51.4
+    ]
+  ],
+  "projected_roi_xyxy": [
+    273,
+    241,
+    366,
+    299
+  ],
+  "dark_occupancy_proxy_cp59_cp60_cp61": [
+    2797,
+    2749,
+    3183
+  ],
+  "sky_luma_threshold": 0.7415968627450981,
+  "whole_frame_delta_cp59_cp61": 0.002367834286492374,
+  "outside_arch_roi_delta_cp59_cp61": 0.00011921250727431582,
+  "within_arch_roi_delta_cp59_cp61": 0.09616712832704456,
+  "source_geometry_audit": {
+    "prior_exact_beam_matches": 528,
+    "old_other_faces_preserved": 9292,
+    "unchanged_other_mesh_hashes": 77,
+    "pairs_exact_15m_count": 20,
+    "pair_max_abs_m": 2.7974444005707255e-06,
+    "ground_endpoint_contacts": 64,
+    "max_foot_bottom_gap_m": 0.0,
+    "top_fascia_contacts": 8,
+    "near_tower_route_unchanged_count": 118,
+    "near_tower_route_nearest_clearance_m": 10.091629179958675,
+    "prior_route_count": 417,
+    "prior_loss": 0
+  },
+  "visual": "CP61 restores coherent weight relative to wispy CP60. Compared CP59, arch opening follows sourced smaller radius and lower crown, with denser paired open lattice and a more continuous braced spandrel. No obvious floating break in actual. Distant terrain/upper tower still schematic. Region is source coordinate projected, dark proxy no photo-match error."
+}
