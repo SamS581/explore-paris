@@ -1,0 +1,69 @@
+[
+  {
+    "file": "distal_palais_discoa340_2022_cp68.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_in_July_2022.jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Palais_de_Chaillot_in_July_2022.jpg/960px-Palais_de_Chaillot_in_July_2022.jpg",
+    "author": "DiscoA340",
+    "capture_date": "2022-07-19",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "camera_latlon": null,
+    "usage": "Documentary visual reference only; no image texture embedding, no copied sculpture or protected night illumination. Dated views not claims of unchanged current style.",
+    "sha256": "3bead98b107828bbcac77be3e5cdb6e253c8d33e7d3c151510c5dc3553639e5e",
+    "preview_size_wh": [
+      960,
+      705
+    ]
+  },
+  {
+    "file": "distal_palais_alfvanbeem_2008_cp68.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Trocadero_pic1.jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Trocadero_pic1.jpg/960px-Trocadero_pic1.jpg",
+    "author": "AlfvanBeem",
+    "capture_date": "2008-03-29",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "camera_latlon": null,
+    "usage": "Documentary visual reference only; no image texture embedding, no copied sculpture or protected night illumination. Dated views not claims of unchanged current style.",
+    "sha256": "c0463b46464a7a8cf45827b376330aa0f021204b0d9d3b26d175ada5e3fed9ff",
+    "preview_size_wh": [
+      960,
+      720
+    ]
+  },
+  {
+    "file": "distal_cannons_sirencom_2011_cp68.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Trocad%C3%A9ro_canons_%C3%A0_eau_2.jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Trocad%C3%A9ro_canons_%C3%A0_eau_2.jpg/960px-Trocad%C3%A9ro_canons_%C3%A0_eau_2.jpg",
+    "author": "Siren-Com",
+    "capture_date": "2011-08-21",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "camera_latlon": null,
+    "usage": "Documentary visual reference only; no image texture embedding, no copied sculpture or protected night illumination. Dated views not claims of unchanged current style.",
+    "sha256": "7ddc0423cfadc6143519a689d43eb69a0433ffa9557fe44581af753b481eefb7",
+    "preview_size_wh": [
+      960,
+      720
+    ]
+  },
+  {
+    "file": "distal_flowers_itsnyoty_2026_cp68.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_viewed_from_Jardins_du_Trocad%C3%A9ro_flower_beds,_Paris.jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Eiffel_Tower_viewed_from_Jardins_du_Trocad%C3%A9ro_flower_beds,_Paris.jpg/960px-Eiffel_Tower_viewed_from_Jardins_du_Trocad%C3%A9ro_flower_beds,_Paris.jpg",
+    "author": "ItsNyoty",
+    "capture_date": "2026-07-20",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "camera_latlon": [
+      48.861722,
+      2.290408
+    ],
+    "usage": "Documentary visual reference only; no image texture embedding, no copied sculpture or protected night illumination. Dated views not claims of unchanged current style.",
+    "sha256": "af1cf3f88f9affb21d9adb1098edf8d9ea96660ef6ee0ab20e020ddba78020ab",
+    "preview_size_wh": [
+      960,
+      1280
+    ]
+  }
+]

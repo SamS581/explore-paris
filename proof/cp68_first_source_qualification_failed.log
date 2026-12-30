@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/qualify_distal_garden_fence_first_cp68.py", line 78, in <module>
+    used=sorted({i for r in accepted for i in r['post_ids']});assert len(used)>=5 and len(accepted)>=4
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

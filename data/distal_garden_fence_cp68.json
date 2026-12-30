@@ -1,0 +1,2765 @@
+{
+  "municipal_source_file": "distal_basin_survey_walls_cp62.json.gz",
+  "municipal_source_sha256": "4e6a6a31c9897e7a9518596e246c98354d873d5d58ca0e0eb92fbec510b08b6a",
+  "municipal_license": "Ville de Paris ODbL PVP MUR-CLOTURE",
+  "all_source_post_fits": [
+    {
+      "id": 4092169,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        183.33276592538047,
+        28.43337605885563
+      ],
+      "xy_m": [
+        -272.48151355302514,
+        307.2229946749334
+      ],
+      "mapped_radius_m": 0.09998806261627738,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0005334938063984995,
+      "ground_test": {
+        "xy_m": [
+          -272.48151355302514,
+          307.2229946749334
+        ],
+        "actual_CP66_ground_z_m": 4.145039669512357,
+        "actual_parent_terrain_face": 20750,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 1100,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.527524119972552,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.3824844504601952,
+        "qualified": false
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4116189,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        175.73413595292953,
+        28.43067814554979
+      ],
+      "xy_m": [
+        -277.90805582497774,
+        312.5420005696169
+      ],
+      "mapped_radius_m": 0.09992627535010824,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00014917991040451495,
+      "ground_test": {
+        "xy_m": [
+          -277.90805582497774,
+          312.5420005696169
+        ],
+        "actual_CP66_ground_z_m": 4.948138920925679,
+        "actual_parent_terrain_face": 208010,
+        "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 76,
+        "source_cell_held_count": 18,
+        "source_grade_z_m": 4.936250501813488,
+        "source_held_p90_m": 0.03159177883954368,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.011888419112191073,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4122848,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        192.08238693573927,
+        23.961203545630497
+      ],
+      "xy_m": [
+        -269.36680301255683,
+        297.90340385440624
+      ],
+      "mapped_radius_m": 0.1000326533967926,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0003458319245838448,
+      "ground_test": {
+        "xy_m": [
+          -269.36680301255683,
+          297.90340385440624
+        ],
+        "actual_CP66_ground_z_m": 3.8695364457027708,
+        "actual_parent_terrain_face": 20065,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 1491,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 3.8584576725799877,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.011078773122783048,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4132743,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        189.33360363364795,
+        28.431644899541084
+      ],
+      "xy_m": [
+        -268.198734765094,
+        303.01967907275395
+      ],
+      "mapped_radius_m": 0.09996439528510478,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00045291081711032466,
+      "ground_test": {
+        "xy_m": [
+          -268.198734765094,
+          303.01967907275395
+        ],
+        "actual_CP66_ground_z_m": 4.0537753483227945,
+        "actual_parent_terrain_face": 20409,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 465,
+        "local_class2_count": 9,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.171199264373762,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.11742391605096714,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4133492,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        187.3332712367968,
+        28.432283613964614
+      ],
+      "xy_m": [
+        -269.62632246754254,
+        304.4208655191865
+      ],
+      "mapped_radius_m": 0.1001641808399709,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0002856847400526663,
+      "ground_test": {
+        "xy_m": [
+          -269.62632246754254,
+          304.4208655191865
+        ],
+        "actual_CP66_ground_z_m": 4.275597297178564,
+        "actual_parent_terrain_face": 20409,
+        "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 18,
+        "source_cell_held_count": 8,
+        "source_grade_z_m": 4.29745565804244,
+        "source_held_p90_m": 0.05937409506593062,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.02185836086387649,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4143205,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        179.33260616742976,
+        28.434408869532945
+      ],
+      "xy_m": [
+        -275.33649970708206,
+        310.0248392844664
+      ],
+      "mapped_radius_m": 0.09997689253700827,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00022473921084470438,
+      "ground_test": {
+        "xy_m": [
+          -275.33649970708206,
+          310.0248392844664
+        ],
+        "actual_CP66_ground_z_m": 4.740301689503056,
+        "actual_parent_terrain_face": 311637,
+        "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 20,
+        "source_cell_held_count": 6,
+        "source_grade_z_m": 4.7466145145764935,
+        "source_held_p90_m": 0.028782848349480528,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.006312825073437445,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4144233,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        181.33262148635646,
+        28.43386866238575
+      ],
+      "xy_m": [
+        -273.90906938658605,
+        308.6239451957167
+      ],
+      "mapped_radius_m": 0.09989883168704274,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00011904917955091188,
+      "ground_test": {
+        "xy_m": [
+          -273.90906938658605,
+          308.6239451957167
+        ],
+        "actual_CP66_ground_z_m": null,
+        "actual_parent_terrain_face": null,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 146,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.677308097781101,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": null,
+        "qualified": false
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4195187,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        177.73433151544916,
+        28.43253405099324
+      ],
+      "xy_m": [
+        -276.4788189536951,
+        311.14269084747724
+      ],
+      "mapped_radius_m": 0.1001009053046073,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0004533813371779549,
+      "ground_test": {
+        "xy_m": [
+          -276.4788189536951,
+          311.14269084747724
+        ],
+        "actual_CP66_ground_z_m": 4.86104197759072,
+        "actual_parent_terrain_face": 348862,
+        "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 17,
+        "source_cell_held_count": 3,
+        "source_grade_z_m": 4.859337297331429,
+        "source_held_p90_m": 0.030747274708711636,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.001704680259290825,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": [
+        {
+          "relative_z_m": 0.3106627789625165,
+          "classification": 1
+        }
+      ]
+    },
+    {
+      "id": 4195353,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        191.41994093890384,
+        28.51901809403705
+      ],
+      "xy_m": [
+        -266.6481180206206,
+        301.62109938672336
+      ],
+      "mapped_radius_m": 0.09996063671725045,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00040430811722365345,
+      "ground_test": {
+        "xy_m": [
+          -266.6481180206206,
+          301.62109938672336
+        ],
+        "actual_CP66_ground_z_m": 3.8364383364551955,
+        "actual_parent_terrain_face": 20408,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 555,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.003728139636792,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.16728980318159614,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4198170,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        191.5403966106087,
+        24.520321447020365
+      ],
+      "xy_m": [
+        -269.3622076027385,
+        298.68208557526424
+      ],
+      "mapped_radius_m": 0.09991431381882594,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0002641791229402446,
+      "ground_test": {
+        "xy_m": [
+          -269.3622076027385,
+          298.68208557526424
+        ],
+        "actual_CP66_ground_z_m": 3.909441160560725,
+        "actual_parent_terrain_face": 20065,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 950,
+        "local_class2_count": 11,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 3.8804045178241253,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.02903664273659956,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4212359,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        185.33279571724177,
+        28.432778189632586
+      ],
+      "xy_m": [
+        -271.05411327812055,
+        305.82204928663924
+      ],
+      "mapped_radius_m": 0.09993559250063916,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0004860471892905033,
+      "ground_test": {
+        "xy_m": [
+          -271.05411327812055,
+          305.82204928663924
+        ],
+        "actual_CP66_ground_z_m": 4.339582507260357,
+        "actual_parent_terrain_face": 20749,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 2657,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.476169249588061,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.13658674232770363,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4223813,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        191.48011989225202,
+        26.51957924250189
+      ],
+      "xy_m": [
+        -268.0052611009893,
+        300.15156208305876
+      ],
+      "mapped_radius_m": 0.10006505643220248,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0004657173645064433,
+      "ground_test": {
+        "xy_m": [
+          -268.0052611009893,
+          300.15156208305876
+        ],
+        "actual_CP66_ground_z_m": 3.871459666877591,
+        "actual_parent_terrain_face": 20408,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 565,
+        "local_class2_count": 11,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 3.923991959207818,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.05253229233022694,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    }
+  ],
+  "all_source_mapped_links": [
+    {
+      "id": 4270915,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4132743,
+        4133492
+      ],
+      "source_points_sc_m": [
+        [
+          189.23344472789378,
+          28.430973719038462
+        ],
+        [
+          187.53270008570965,
+          28.43213919388134
+        ]
+      ],
+      "mapped_line_length_m": 1.7007450415184653,
+      "source_endpoint_to_post_center_m": [
+        0.10016115457171985,
+        0.19942890120507317
+      ],
+      "post_spacing_m": 2.0003324988232283
+    },
+    {
+      "id": 4372225,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4198170,
+        4223813
+      ],
+      "source_points_sc_m": [
+        [
+          191.5368921296914,
+          24.620727713247106
+        ],
+        [
+          191.48581654493574,
+          26.32008933999019
+        ]
+      ],
+      "mapped_line_length_m": 1.7001290109297686,
+      "source_endpoint_to_post_center_m": [
+        0.1004674060782646,
+        0.19957122301556116
+      ],
+      "post_spacing_m": 2.0001662469828605
+    },
+    {
+      "id": 4531800,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4195353,
+        4132743
+      ],
+      "source_points_sc_m": [
+        [
+          191.23340590783982,
+          28.43039287381589
+        ],
+        [
+          189.53329750230384,
+          28.430922092499173
+        ]
+      ],
+      "mapped_line_length_m": 1.7001084879049704,
+      "source_endpoint_to_post_center_m": [
+        0.20651815289049247,
+        0.19969517677894388
+      ],
+      "post_spacing_m": 2.088166043785504
+    },
+    {
+      "id": 4550090,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4144233,
+        4143205
+      ],
+      "source_points_sc_m": [
+        [
+          181.2323953525276,
+          28.43321969651636
+        ],
+        [
+          179.53228594789226,
+          28.433745743656345
+        ]
+      ],
+      "mapped_line_length_m": 1.7001094860199684,
+      "source_endpoint_to_post_center_m": [
+        0.10022823483920085,
+        0.199680881562261
+      ],
+      "post_spacing_m": 2.00001539188208
+    },
+    {
+      "id": 4595007,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4133492,
+        4212359
+      ],
+      "source_points_sc_m": [
+        [
+          187.23277660369706,
+          28.432261475853338
+        ],
+        [
+          185.5327384709705,
+          28.432718658526326
+        ]
+      ],
+      "mapped_line_length_m": 1.7000381942004887,
+      "source_endpoint_to_post_center_m": [
+        0.1004946355381613,
+        0.19994276259113844
+      ],
+      "post_spacing_m": 2.000475580691775
+    },
+    {
+      "id": 4649984,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4212359,
+        4092169
+      ],
+      "source_points_sc_m": [
+        [
+          185.23288562295687,
+          28.43277006455257
+        ],
+        [
+          183.53206892232686,
+          28.432590634573188
+        ]
+      ],
+      "mapped_line_length_m": 1.7008167100946194,
+      "source_endpoint_to_post_center_m": [
+        0.09991009461527571,
+        0.1993045445621215
+      ],
+      "post_spacing_m": 2.000029881221863
+    },
+    {
+      "id": 4668468,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4116189,
+        4195187
+      ],
+      "source_points_sc_m": [
+        [
+          175.83440341842677,
+          28.431238975331055
+        ],
+        [
+          177.5352218702779,
+          28.432835243761488
+        ]
+      ],
+      "mapped_line_length_m": 1.7008192009235263,
+      "source_endpoint_to_post_center_m": [
+        0.1002690339401137,
+        0.19910987297798563
+      ],
+      "post_spacing_m": 2.0001964235314995
+    },
+    {
+      "id": 4680084,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4092169,
+        4144233
+      ],
+      "source_points_sc_m": [
+        [
+          183.232286806511,
+          28.43271259694751
+        ],
+        [
+          181.53217749925287,
+          28.43309783972569
+        ]
+      ],
+      "mapped_line_length_m": 1.7001093509059262,
+      "source_endpoint_to_post_center_m": [
+        0.10048130925941524,
+        0.19955750161465963
+      ],
+      "post_spacing_m": 2.00014449968419
+    },
+    {
+      "id": 4688803,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4122848,
+        4198170
+      ],
+      "source_points_sc_m": [
+        [
+          191.99912054838097,
+          24.01662345328819
+        ],
+        [
+          191.97013968185556,
+          24.037150889972622
+        ],
+        [
+          191.828765939229,
+          24.132006619094923
+        ],
+        [
+          191.68732142437418,
+          24.226791671804435
+        ],
+        [
+          191.54601736715853,
+          24.320162238122407
+        ]
+      ],
+      "mapped_line_length_m": 0.5453945069655519,
+      "source_endpoint_to_post_center_m": [
+        0.10002328443161916,
+        0.2002381127828785
+      ],
+      "post_spacing_m": 0.7786952807034027
+    },
+    {
+      "id": 4726594,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4223813,
+        4195353
+      ],
+      "source_points_sc_m": [
+        [
+          191.47598372513036,
+          26.619948114097568
+        ],
+        [
+          191.42490875998993,
+          28.31930994461139
+        ]
+      ],
+      "mapped_line_length_m": 1.7001291959940534,
+      "source_endpoint_to_post_center_m": [
+        0.10045406046471081,
+        0.19976992815077405
+      ],
+      "post_spacing_m": 2.0003442772318776
+    }
+  ],
+  "qualified_post_ids": [
+    4116189,
+    4122848,
+    4132743,
+    4133492,
+    4195187,
+    4195353,
+    4198170,
+    4212359,
+    4223813
+  ],
+  "qualified_posts": [
+    {
+      "id": 4116189,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        175.73413595292953,
+        28.43067814554979
+      ],
+      "xy_m": [
+        -277.90805582497774,
+        312.5420005696169
+      ],
+      "mapped_radius_m": 0.09992627535010824,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00014917991040451495,
+      "ground_test": {
+        "xy_m": [
+          -277.90805582497774,
+          312.5420005696169
+        ],
+        "actual_CP66_ground_z_m": 4.948138920925679,
+        "actual_parent_terrain_face": 208010,
+        "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 76,
+        "source_cell_held_count": 18,
+        "source_grade_z_m": 4.936250501813488,
+        "source_held_p90_m": 0.03159177883954368,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.011888419112191073,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4122848,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        192.08238693573927,
+        23.961203545630497
+      ],
+      "xy_m": [
+        -269.36680301255683,
+        297.90340385440624
+      ],
+      "mapped_radius_m": 0.1000326533967926,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0003458319245838448,
+      "ground_test": {
+        "xy_m": [
+          -269.36680301255683,
+          297.90340385440624
+        ],
+        "actual_CP66_ground_z_m": 3.8695364457027708,
+        "actual_parent_terrain_face": 20065,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 1491,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 3.8584576725799877,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.011078773122783048,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4132743,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        189.33360363364795,
+        28.431644899541084
+      ],
+      "xy_m": [
+        -268.198734765094,
+        303.01967907275395
+      ],
+      "mapped_radius_m": 0.09996439528510478,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00045291081711032466,
+      "ground_test": {
+        "xy_m": [
+          -268.198734765094,
+          303.01967907275395
+        ],
+        "actual_CP66_ground_z_m": 4.0537753483227945,
+        "actual_parent_terrain_face": 20409,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 465,
+        "local_class2_count": 9,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.171199264373762,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.11742391605096714,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4133492,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        187.3332712367968,
+        28.432283613964614
+      ],
+      "xy_m": [
+        -269.62632246754254,
+        304.4208655191865
+      ],
+      "mapped_radius_m": 0.1001641808399709,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0002856847400526663,
+      "ground_test": {
+        "xy_m": [
+          -269.62632246754254,
+          304.4208655191865
+        ],
+        "actual_CP66_ground_z_m": 4.275597297178564,
+        "actual_parent_terrain_face": 20409,
+        "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 18,
+        "source_cell_held_count": 8,
+        "source_grade_z_m": 4.29745565804244,
+        "source_held_p90_m": 0.05937409506593062,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.02185836086387649,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4195187,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        177.73433151544916,
+        28.43253405099324
+      ],
+      "xy_m": [
+        -276.4788189536951,
+        311.14269084747724
+      ],
+      "mapped_radius_m": 0.1001009053046073,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0004533813371779549,
+      "ground_test": {
+        "xy_m": [
+          -276.4788189536951,
+          311.14269084747724
+        ],
+        "actual_CP66_ground_z_m": 4.86104197759072,
+        "actual_parent_terrain_face": 348862,
+        "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+        "source_TIN_face": null,
+        "local_class2_count": 17,
+        "source_cell_held_count": 3,
+        "source_grade_z_m": 4.859337297331429,
+        "source_held_p90_m": 0.030747274708711636,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.001704680259290825,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": [
+        {
+          "relative_z_m": 0.3106627789625165,
+          "classification": 1
+        }
+      ]
+    },
+    {
+      "id": 4195353,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        191.41994093890384,
+        28.51901809403705
+      ],
+      "xy_m": [
+        -266.6481180206206,
+        301.62109938672336
+      ],
+      "mapped_radius_m": 0.09996063671725045,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.00040430811722365345,
+      "ground_test": {
+        "xy_m": [
+          -266.6481180206206,
+          301.62109938672336
+        ],
+        "actual_CP66_ground_z_m": 3.8364383364551955,
+        "actual_parent_terrain_face": 20408,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 555,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.003728139636792,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.16728980318159614,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4198170,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        191.5403966106087,
+        24.520321447020365
+      ],
+      "xy_m": [
+        -269.3622076027385,
+        298.68208557526424
+      ],
+      "mapped_radius_m": 0.09991431381882594,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0002641791229402446,
+      "ground_test": {
+        "xy_m": [
+          -269.3622076027385,
+          298.68208557526424
+        ],
+        "actual_CP66_ground_z_m": 3.909441160560725,
+        "actual_parent_terrain_face": 20065,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 950,
+        "local_class2_count": 11,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 3.8804045178241253,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": 0.02903664273659956,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4212359,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        185.33279571724177,
+        28.432778189632586
+      ],
+      "xy_m": [
+        -271.05411327812055,
+        305.82204928663924
+      ],
+      "mapped_radius_m": 0.09993559250063916,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0004860471892905033,
+      "ground_test": {
+        "xy_m": [
+          -271.05411327812055,
+          305.82204928663924
+        ],
+        "actual_CP66_ground_z_m": 4.339582507260357,
+        "actual_parent_terrain_face": 20749,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 2657,
+        "local_class2_count": 10,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 4.476169249588061,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.13658674232770363,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    },
+    {
+      "id": 4223813,
+      "source_shape_class": "MUR-CLOTURE",
+      "center_sc_m": [
+        191.48011989225202,
+        26.51957924250189
+      ],
+      "xy_m": [
+        -268.0052611009893,
+        300.15156208305876
+      ],
+      "mapped_radius_m": 0.10006505643220248,
+      "source_same_line_held_count": 7,
+      "max_held_radial_residual_m": 0.0004657173645064433,
+      "ground_test": {
+        "xy_m": [
+          -268.0052611009893,
+          300.15156208305876
+        ],
+        "actual_CP66_ground_z_m": 3.871459666877591,
+        "actual_parent_terrain_face": 20408,
+        "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+        "source_TIN_face": 565,
+        "local_class2_count": 11,
+        "source_cell_held_count": 279,
+        "source_grade_z_m": 3.923991959207818,
+        "source_held_p90_m": 0.03532562534671656,
+        "source_xy_hull_contains": true,
+        "actual_minus_source_z_m": -0.05253229233022694,
+        "qualified": true
+      },
+      "near_post_upper_return_diagnostic": []
+    }
+  ],
+  "qualified_mapped_links": [
+    {
+      "id": 4270915,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4132743,
+        4133492
+      ],
+      "source_points_sc_m": [
+        [
+          189.23344472789378,
+          28.430973719038462
+        ],
+        [
+          187.53270008570965,
+          28.43213919388134
+        ]
+      ],
+      "mapped_line_length_m": 1.7007450415184653,
+      "source_endpoint_to_post_center_m": [
+        0.10016115457171985,
+        0.19942890120507317
+      ],
+      "post_spacing_m": 2.0003324988232283,
+      "path_xy_m": [
+        [
+          -268.198734765094,
+          303.01967907275395
+        ],
+        [
+          -268.2707080842926,
+          303.0893360767713
+        ],
+        [
+          -269.48405157525747,
+          304.2811125949084
+        ],
+        [
+          -269.62632246754254,
+          304.4208655191865
+        ]
+      ],
+      "path_z_center_m": [
+        4.453775348322795,
+        4.46488245859486,
+        4.65348214878003,
+        4.675597297178564
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -268.198734765094,
+            303.01967907275395
+          ],
+          "actual_CP66_ground_z_m": 4.0537753483227945,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 465,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.171199264373762,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.11742391605096714,
+          "qualified": true,
+          "rail_center_z_m": 4.453775348322795,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -268.3578153077596,
+            303.17489498425397
+          ],
+          "actual_CP66_ground_z_m": 4.078435405567198,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 465,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.194546859919136,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.11611145435193748,
+          "qualified": true,
+          "rail_center_z_m": 4.478422231528992,
+          "rail_center_clearance_m": 0.39998682596179336
+        },
+        {
+          "xy_m": [
+            -268.51637938218335,
+            303.3306406094009
+          ],
+          "actual_CP66_ground_z_m": 4.103080661815952,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 466,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.213865786196088,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.11078512438013632,
+          "qualified": true,
+          "rail_center_z_m": 4.5030691147351884,
+          "rail_center_clearance_m": 0.3999884529192368
+        },
+        {
+          "xy_m": [
+            -268.674943456607,
+            303.48638623454787
+          ],
+          "actual_CP66_ground_z_m": 4.127725918064698,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 466,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.225222342970881,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.09749642490618271,
+          "qualified": true,
+          "rail_center_z_m": 4.527715997941385,
+          "rail_center_clearance_m": 0.39999007987668733
+        },
+        {
+          "xy_m": [
+            -268.83350753103076,
+            303.6421318596948
+          ],
+          "actual_CP66_ground_z_m": 4.152371174313451,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 466,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.236578899745673,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.08420772543222199,
+          "qualified": true,
+          "rail_center_z_m": 4.552362881147582,
+          "rail_center_clearance_m": 0.39999170683413077
+        },
+        {
+          "xy_m": [
+            -268.9920716054545,
+            303.79787748484176
+          ],
+          "actual_CP66_ground_z_m": 4.1770164305621975,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 56,
+          "source_cell_held_count": 15,
+          "source_grade_z_m": 4.24421537097928,
+          "source_held_p90_m": 0.027878644766208358,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.0671989404170823,
+          "qualified": true,
+          "rail_center_z_m": 4.577009764353778,
+          "rail_center_clearance_m": 0.3999933337915804
+        },
+        {
+          "xy_m": [
+            -269.1506356798782,
+            303.9536231099887
+          ],
+          "actual_CP66_ground_z_m": 4.201661686810951,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 59,
+          "source_cell_held_count": 17,
+          "source_grade_z_m": 4.271796705971079,
+          "source_held_p90_m": 0.04107148317312177,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.07013501916012821,
+          "qualified": true,
+          "rail_center_z_m": 4.601656647559975,
+          "rail_center_clearance_m": 0.39999496074902385
+        },
+        {
+          "xy_m": [
+            -269.30919975430186,
+            304.1093687351357
+          ],
+          "actual_CP66_ground_z_m": 4.226306943059697,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 17,
+          "source_cell_held_count": 4,
+          "source_grade_z_m": 4.276135716096309,
+          "source_held_p90_m": 0.02556250564653837,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.04982877303661226,
+          "qualified": true,
+          "rail_center_z_m": 4.626303530766171,
+          "rail_center_clearance_m": 0.3999965877064735
+        },
+        {
+          "xy_m": [
+            -269.4677638287256,
+            304.26511436028267
+          ],
+          "actual_CP66_ground_z_m": 4.250952199308443,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 17,
+          "source_cell_held_count": 6,
+          "source_grade_z_m": 4.290842583555191,
+          "source_held_p90_m": 0.027141729051647356,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.039890384246747956,
+          "qualified": true,
+          "rail_center_z_m": 4.650950413972367,
+          "rail_center_clearance_m": 0.39999821466392405
+        },
+        {
+          "xy_m": [
+            -269.62632246754254,
+            304.4208655191865
+          ],
+          "actual_CP66_ground_z_m": 4.275597297178564,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 18,
+          "source_cell_held_count": 8,
+          "source_grade_z_m": 4.29745565804244,
+          "source_held_p90_m": 0.05937409506593062,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.02185836086387649,
+          "qualified": true,
+          "rail_center_z_m": 4.675597297178564,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    },
+    {
+      "id": 4372225,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4198170,
+        4223813
+      ],
+      "source_points_sc_m": [
+        [
+          191.5368921296914,
+          24.620727713247106
+        ],
+        [
+          191.48581654493574,
+          26.32008933999019
+        ]
+      ],
+      "mapped_line_length_m": 1.7001290109297686,
+      "source_endpoint_to_post_center_m": [
+        0.1004674060782646,
+        0.19957122301556116
+      ],
+      "post_spacing_m": 2.0001662469828605,
+      "path_xy_m": [
+        [
+          -269.3622076027385,
+          298.68208557526424
+        ],
+        [
+          -269.2944000746901,
+          298.7562195001843
+        ],
+        [
+          -268.1408868429548,
+          300.0051574001684
+        ],
+        [
+          -268.0052611009893,
+          300.15156208305876
+        ]
+      ],
+      "path_z_center_m": [
+        4.309441160560725,
+        4.3075333693971425,
+        4.275249355798971,
+        4.2714596668775915
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -269.3622076027385,
+            298.68208557526424
+          ],
+          "actual_CP66_ground_z_m": 3.909441160560725,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 950,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8804045178241253,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.02903664273659956,
+          "qualified": true,
+          "rail_center_z_m": 4.309441160560725,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -269.2117785344093,
+            298.84567592788085
+          ],
+          "actual_CP66_ground_z_m": 3.905228196297891,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 970,
+          "local_class2_count": 12,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8808080052782614,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.024420191019629556,
+          "qualified": true,
+          "rail_center_z_m": 4.305220994595933,
+          "rail_center_clearance_m": 0.399992798298042
+        },
+        {
+          "xy_m": [
+            -269.06099129521726,
+            299.0089370788411
+          ],
+          "actual_CP66_ground_z_m": 3.9009680121804777,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 970,
+          "local_class2_count": 12,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.887410222740776,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.01355778943970165,
+          "qualified": true,
+          "rail_center_z_m": 4.301000828631141,
+          "rail_center_clearance_m": 0.400032816450663
+        },
+        {
+          "xy_m": [
+            -268.9102040560252,
+            299.17219822980127
+          ],
+          "actual_CP66_ground_z_m": 3.8967078280630503,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 969,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8936235088592923,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.003084319203757957,
+          "qualified": true,
+          "rail_center_z_m": 4.296780662666347,
+          "rail_center_clearance_m": 0.40007283460329646
+        },
+        {
+          "xy_m": [
+            -268.7594168168331,
+            299.33545938076145
+          ],
+          "actual_CP66_ground_z_m": 3.892447643945623,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 967,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8999059101446107,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.007458266198987928,
+          "qualified": true,
+          "rail_center_z_m": 4.2925604967015545,
+          "rail_center_clearance_m": 0.40011285275593167
+        },
+        {
+          "xy_m": [
+            -268.60862957764107,
+            299.4987205317217
+          ],
+          "actual_CP66_ground_z_m": 3.8881874598282025,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 967,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9068487069630677,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.018661247134865278,
+          "qualified": true,
+          "rail_center_z_m": 4.288340330736762,
+          "rail_center_clearance_m": 0.4001528709085598
+        },
+        {
+          "xy_m": [
+            -268.4578423384489,
+            299.6619816826819
+          ],
+          "actual_CP66_ground_z_m": 3.883927275710782,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 520,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9139418638418277,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.030014588131045628,
+          "qualified": true,
+          "rail_center_z_m": 4.284120164771969,
+          "rail_center_clearance_m": 0.400192889061187
+        },
+        {
+          "xy_m": [
+            -268.3070550992569,
+            299.8252428336421
+          ],
+          "actual_CP66_ground_z_m": 3.8796670915933547,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 564,
+          "local_class2_count": 12,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9181504894866492,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.03848339789329458,
+          "qualified": true,
+          "rail_center_z_m": 4.279899998807177,
+          "rail_center_clearance_m": 0.4002329072138222
+        },
+        {
+          "xy_m": [
+            -268.1562678600649,
+            299.9885039846023
+          ],
+          "actual_CP66_ground_z_m": 3.8754069074759343,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 565,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9210673765565573,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.045660469080623045,
+          "qualified": true,
+          "rail_center_z_m": 4.275679832842385,
+          "rail_center_clearance_m": 0.4002729253664503
+        },
+        {
+          "xy_m": [
+            -268.0052611009893,
+            300.15156208305876
+          ],
+          "actual_CP66_ground_z_m": 3.871459666877591,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 565,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.923991959207818,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.05253229233022694,
+          "qualified": true,
+          "rail_center_z_m": 4.2714596668775915,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    },
+    {
+      "id": 4531800,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4195353,
+        4132743
+      ],
+      "source_points_sc_m": [
+        [
+          191.23340590783982,
+          28.43039287381589
+        ],
+        [
+          189.53329750230384,
+          28.430922092499173
+        ]
+      ],
+      "mapped_line_length_m": 1.7001084879049704,
+      "source_endpoint_to_post_center_m": [
+        0.20651815289049247,
+        0.19969517677894388
+      ],
+      "post_spacing_m": 2.088166043785504,
+      "path_xy_m": [
+        [
+          -266.6481180206206,
+          301.62109938672336
+        ],
+        [
+          -266.8433448703174,
+          301.6884508873062
+        ],
+        [
+          -268.0566796903291,
+          302.87932765893026
+        ],
+        [
+          -268.198734765094,
+          303.01967907275395
+        ]
+      ],
+      "path_z_center_m": [
+        4.236438336455196,
+        4.257747539004941,
+        4.433170162238036,
+        4.453775348322795
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -266.6481180206206,
+            301.62109938672336
+          ],
+          "actual_CP66_ground_z_m": 3.8364383364551955,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 555,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.003728139636792,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.16728980318159614,
+          "qualified": true,
+          "rail_center_z_m": 4.236438336455196,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -266.8629836569499,
+            301.707726172609
+          ],
+          "actual_CP66_ground_z_m": 3.8592244910556275,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 555,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.012163578797718,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.15293908774209086,
+          "qualified": true,
+          "rail_center_z_m": 4.260586893329373,
+          "rail_center_clearance_m": 0.40136240227374564
+        },
+        {
+          "xy_m": [
+            -267.03001048831555,
+            301.87166144458064
+          ],
+          "actual_CP66_ground_z_m": 3.8821535800483105,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 209,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.02759276165429,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.14543918160597968,
+          "qualified": true,
+          "rail_center_z_m": 4.284735450203551,
+          "rail_center_clearance_m": 0.40258187015524083
+        },
+        {
+          "xy_m": [
+            -267.19703731968116,
+            302.0355967165523
+          ],
+          "actual_CP66_ground_z_m": 3.9050826690409792,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 209,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.044350903410287,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.13926823436930746,
+          "qualified": true,
+          "rail_center_z_m": 4.308884007077729,
+          "rail_center_clearance_m": 0.40380133803674934
+        },
+        {
+          "xy_m": [
+            -267.3640641510468,
+            302.199531988524
+          ],
+          "actual_CP66_ground_z_m": 3.928011758033662,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1407,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.06027774551848,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.13226598748481777,
+          "qualified": true,
+          "rail_center_z_m": 4.333032563951907,
+          "rail_center_clearance_m": 0.4050208059182445
+        },
+        {
+          "xy_m": [
+            -267.5310909824124,
+            302.36346726049567
+          ],
+          "actual_CP66_ground_z_m": 3.950940847026345,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1408,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.0750836815987554,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.12414283457241027,
+          "qualified": true,
+          "rail_center_z_m": 4.357181120826084,
+          "rail_center_clearance_m": 0.4062402737997388
+        },
+        {
+          "xy_m": [
+            -267.6981178137781,
+            302.5274025324673
+          ],
+          "actual_CP66_ground_z_m": 3.975930357187309,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1408,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.103707379833487,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.1277770226461783,
+          "qualified": true,
+          "rail_center_z_m": 4.381329677700262,
+          "rail_center_clearance_m": 0.40539932051295313
+        },
+        {
+          "xy_m": [
+            -267.8651446451437,
+            302.691337804439
+          ],
+          "actual_CP66_ground_z_m": 4.0018832147000865,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1420,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.117942030196623,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.11605881549653674,
+          "qualified": true,
+          "rail_center_z_m": 4.405478234574439,
+          "rail_center_clearance_m": 0.403595019874353
+        },
+        {
+          "xy_m": [
+            -268.03217147650935,
+            302.85527307641064
+          ],
+          "actual_CP66_ground_z_m": 4.027836072212864,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1406,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.138178625798005,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.11034255358514145,
+          "qualified": true,
+          "rail_center_z_m": 4.429626791448617,
+          "rail_center_clearance_m": 0.4017907192357528
+        },
+        {
+          "xy_m": [
+            -268.198734765094,
+            303.01967907275395
+          ],
+          "actual_CP66_ground_z_m": 4.0537753483227945,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 465,
+          "local_class2_count": 9,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.171199264373762,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.11742391605096714,
+          "qualified": true,
+          "rail_center_z_m": 4.453775348322795,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    },
+    {
+      "id": 4595007,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4133492,
+        4212359
+      ],
+      "source_points_sc_m": [
+        [
+          187.23277660369706,
+          28.432261475853338
+        ],
+        [
+          185.5327384709705,
+          28.432718658526326
+        ]
+      ],
+      "mapped_line_length_m": 1.7000381942004887,
+      "source_endpoint_to_post_center_m": [
+        0.1004946355381613,
+        0.19994276259113844
+      ],
+      "post_spacing_m": 2.000475580691775,
+      "path_xy_m": [
+        [
+          -269.62632246754254,
+          304.4208655191865
+        ],
+        [
+          -269.69808097091004,
+          304.4912209664979
+        ],
+        [
+          -270.9114160663789,
+          305.68199710324416
+        ],
+        [
+          -271.05411327812055,
+          305.82204928663924
+        ]
+      ],
+      "path_z_center_m": [
+        4.675597297178564,
+        4.678811618008896,
+        4.733187338172677,
+        4.739582507260358
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -269.62632246754254,
+            304.4208655191865
+          ],
+          "actual_CP66_ground_z_m": 4.275597297178564,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 18,
+          "source_cell_held_count": 8,
+          "source_grade_z_m": 4.29745565804244,
+          "source_held_p90_m": 0.05937409506593062,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.02185836086387649,
+          "qualified": true,
+          "rail_center_z_m": 4.675597297178564,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -269.7849969416804,
+            304.57652095022206
+          ],
+          "actual_CP66_ground_z_m": 4.300247171740033,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 849,
+          "local_class2_count": 13,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.312042351086862,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.011795179346829165,
+          "qualified": true,
+          "rail_center_z_m": 4.682706764965429,
+          "rail_center_clearance_m": 0.3824595932253967
+        },
+        {
+          "xy_m": [
+            -269.94363698819245,
+            304.7322114782752
+          ],
+          "actual_CP66_ground_z_m": 4.324896046189025,
+          "actual_parent_terrain_face": 20409,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1382,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.319841479624785,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.005054566564240304,
+          "qualified": true,
+          "rail_center_z_m": 4.689816232752296,
+          "rail_center_clearance_m": 0.3649201865632712
+        },
+        {
+          "xy_m": [
+            -270.1022770347045,
+            304.88790200632826
+          ],
+          "actual_CP66_ground_z_m": 4.333706837181893,
+          "actual_parent_terrain_face": 20406,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1395,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.336325209449334,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.0026183722674408827,
+          "qualified": true,
+          "rail_center_z_m": 4.696925700539162,
+          "rail_center_clearance_m": 0.36321886335726905
+        },
+        {
+          "xy_m": [
+            -270.26091708121663,
+            305.0435925343814
+          ],
+          "actual_CP66_ground_z_m": 4.350877456261858,
+          "actual_parent_terrain_face": 20749,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1395,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.3419338777761025,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.008943578485755665,
+          "qualified": true,
+          "rail_center_z_m": 4.704035168326028,
+          "rail_center_clearance_m": 0.3531577120641698
+        },
+        {
+          "xy_m": [
+            -270.4195571277287,
+            305.19928306243446
+          ],
+          "actual_CP66_ground_z_m": 4.348618512144619,
+          "actual_parent_terrain_face": 20749,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 2649,
+          "local_class2_count": 12,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.37553503869988,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.026916526555260667,
+          "qualified": true,
+          "rail_center_z_m": 4.711144636112894,
+          "rail_center_clearance_m": 0.36252612396827466
+        },
+        {
+          "xy_m": [
+            -270.57819717424076,
+            305.35497359048753
+          ],
+          "actual_CP66_ground_z_m": 4.346359568027381,
+          "actual_parent_terrain_face": 20749,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 2648,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.400685716567864,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.05432614854048268,
+          "qualified": true,
+          "rail_center_z_m": 4.71825410389976,
+          "rail_center_clearance_m": 0.37189453587237864
+        },
+        {
+          "xy_m": [
+            -270.7368372207528,
+            305.51066411854066
+          ],
+          "actual_CP66_ground_z_m": 4.3441006239101405,
+          "actual_parent_terrain_face": 20749,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 2648,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.425908283240865,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.08180765933072465,
+          "qualified": true,
+          "rail_center_z_m": 4.725363571686626,
+          "rail_center_clearance_m": 0.3812629477764853
+        },
+        {
+          "xy_m": [
+            -270.8954772672649,
+            305.66635464659373
+          ],
+          "actual_CP66_ground_z_m": 4.3418416797929025,
+          "actual_parent_terrain_face": 20749,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 2655,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.451163380077624,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.10932170028472132,
+          "qualified": true,
+          "rail_center_z_m": 4.732473039473492,
+          "rail_center_clearance_m": 0.39063135968058926
+        },
+        {
+          "xy_m": [
+            -271.05411327812055,
+            305.82204928663924
+          ],
+          "actual_CP66_ground_z_m": 4.339582507260357,
+          "actual_parent_terrain_face": 20749,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 2657,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.476169249588061,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.13658674232770363,
+          "qualified": true,
+          "rail_center_z_m": 4.739582507260358,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    },
+    {
+      "id": 4668468,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4116189,
+        4195187
+      ],
+      "source_points_sc_m": [
+        [
+          175.83440341842677,
+          28.431238975331055
+        ],
+        [
+          177.5352218702779,
+          28.432835243761488
+        ]
+      ],
+      "mapped_line_length_m": 1.7008192009235263,
+      "source_endpoint_to_post_center_m": [
+        0.1002690339401137,
+        0.19910987297798563
+      ],
+      "post_spacing_m": 2.0001964235314995,
+      "path_xy_m": [
+        [
+          -277.90805582497774,
+          312.5420005696169
+        ],
+        [
+          -277.83608227807156,
+          312.4721887675127
+        ],
+        [
+          -276.6207521869088,
+          311.2823321695377
+        ],
+        [
+          -276.4788189536951,
+          311.14269084747724
+        ]
+      ],
+      "path_z_center_m": [
+        5.348138920925679,
+        5.343772790224376,
+        5.269712049448204,
+        5.26104197759072
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -277.90805582497774,
+            312.5420005696169
+          ],
+          "actual_CP66_ground_z_m": 4.948138920925679,
+          "actual_parent_terrain_face": 208010,
+          "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 76,
+          "source_cell_held_count": 18,
+          "source_grade_z_m": 4.936250501813488,
+          "source_held_p90_m": 0.03159177883954368,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.011888419112191073,
+          "qualified": true,
+          "rail_center_z_m": 5.348138920925679,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -277.7489242008482,
+            312.3868575361007
+          ],
+          "actual_CP66_ground_z_m": 4.936410655581483,
+          "actual_parent_terrain_face": 126942,
+          "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 77,
+          "source_cell_held_count": 17,
+          "source_grade_z_m": 4.922514086680516,
+          "source_held_p90_m": 0.038241384005044135,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.013896568900967132,
+          "qualified": true,
+          "rail_center_z_m": 5.33846148277735,
+          "rail_center_clearance_m": 0.4020508271958674
+        },
+        {
+          "xy_m": [
+            -277.5901183117393,
+            312.23138024122613
+          ],
+          "actual_CP66_ground_z_m": 4.929098260714223,
+          "actual_parent_terrain_face": 126944,
+          "source_ground_method": "1.5m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 80,
+          "source_cell_held_count": 16,
+          "source_grade_z_m": 4.910900471536323,
+          "source_held_p90_m": 0.03419173411830334,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.018197789177900603,
+          "qualified": true,
+          "rail_center_z_m": 5.328784044629022,
+          "rail_center_clearance_m": 0.3996857839147987
+        },
+        {
+          "xy_m": [
+            -277.43131242263024,
+            312.0759029463516
+          ],
+          "actual_CP66_ground_z_m": 4.929054391512564,
+          "actual_parent_terrain_face": 208012,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 21,
+          "source_cell_held_count": 7,
+          "source_grade_z_m": 4.912221920163301,
+          "source_held_p90_m": 0.030459694132789573,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.016832471349263578,
+          "qualified": true,
+          "rail_center_z_m": 5.319106606480693,
+          "rail_center_clearance_m": 0.3900522149681285
+        },
+        {
+          "xy_m": [
+            -277.27250653352127,
+            311.9204256514771
+          ],
+          "actual_CP66_ground_z_m": 4.915570331578422,
+          "actual_parent_terrain_face": 339931,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 19,
+          "source_cell_held_count": 7,
+          "source_grade_z_m": 4.904538881740915,
+          "source_held_p90_m": 0.031220264390311316,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.0110314498375077,
+          "qualified": true,
+          "rail_center_z_m": 5.309429168332365,
+          "rail_center_clearance_m": 0.3938588367539424
+        },
+        {
+          "xy_m": [
+            -277.1137006444123,
+            311.76494835660253
+          ],
+          "actual_CP66_ground_z_m": 4.900000095367432,
+          "actual_parent_terrain_face": 339932,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 20,
+          "source_cell_held_count": 6,
+          "source_grade_z_m": 4.898840552509215,
+          "source_held_p90_m": 0.034028507860653257,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.0011595428582165113,
+          "qualified": true,
+          "rail_center_z_m": 5.299751730184035,
+          "rail_center_clearance_m": 0.39975163481660303
+        },
+        {
+          "xy_m": [
+            -276.95489475530326,
+            311.60947106172796
+          ],
+          "actual_CP66_ground_z_m": 4.8917679419473625,
+          "actual_parent_terrain_face": 339928,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 18,
+          "source_cell_held_count": 6,
+          "source_grade_z_m": 4.885992347924094,
+          "source_held_p90_m": 0.04685814732265481,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.00577559402326866,
+          "qualified": true,
+          "rail_center_z_m": 5.2900742920357064,
+          "rail_center_clearance_m": 0.3983063500883439
+        },
+        {
+          "xy_m": [
+            -276.7960888661943,
+            311.45399376685344
+          ],
+          "actual_CP66_ground_z_m": 4.897652760919794,
+          "actual_parent_terrain_face": 348863,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 19,
+          "source_cell_held_count": 6,
+          "source_grade_z_m": 4.872364223573047,
+          "source_held_p90_m": 0.03721480853567227,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.02528853734674641,
+          "qualified": true,
+          "rail_center_z_m": 5.280396853887377,
+          "rail_center_clearance_m": 0.3827440929675836
+        },
+        {
+          "xy_m": [
+            -276.6372829770853,
+            311.29851647197887
+          ],
+          "actual_CP66_ground_z_m": 4.90173701732145,
+          "actual_parent_terrain_face": 348863,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 19,
+          "source_cell_held_count": 4,
+          "source_grade_z_m": 4.859651871399917,
+          "source_held_p90_m": 0.02876972323825715,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.042085145921532785,
+          "qualified": true,
+          "rail_center_z_m": 5.270719415739048,
+          "rail_center_clearance_m": 0.3689823984175984
+        },
+        {
+          "xy_m": [
+            -276.4788189536951,
+            311.14269084747724
+          ],
+          "actual_CP66_ground_z_m": 4.86104197759072,
+          "actual_parent_terrain_face": 348862,
+          "source_ground_method": "0.75m surrounding plane, reserved spatial source cells",
+          "source_TIN_face": null,
+          "local_class2_count": 17,
+          "source_cell_held_count": 3,
+          "source_grade_z_m": 4.859337297331429,
+          "source_held_p90_m": 0.030747274708711636,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.001704680259290825,
+          "qualified": true,
+          "rail_center_z_m": 5.26104197759072,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    },
+    {
+      "id": 4688803,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4122848,
+        4198170
+      ],
+      "source_points_sc_m": [
+        [
+          191.99912054838097,
+          24.01662345328819
+        ],
+        [
+          191.97013968185556,
+          24.037150889972622
+        ],
+        [
+          191.828765939229,
+          24.132006619094923
+        ],
+        [
+          191.68732142437418,
+          24.226791671804435
+        ],
+        [
+          191.54601736715853,
+          24.320162238122407
+        ]
+      ],
+      "mapped_line_length_m": 0.5453945069655519,
+      "source_endpoint_to_post_center_m": [
+        0.10002328443161916,
+        0.2002381127828785
+      ],
+      "post_spacing_m": 0.7786952807034027,
+      "path_xy_m": [
+        [
+          -269.36680301255683,
+          297.90340385440624
+        ],
+        [
+          -269.38743906238886,
+          298.00127525408874
+        ],
+        [
+          -269.39375415513007,
+          298.036223585738
+        ],
+        [
+          -269.42825808921623,
+          298.2029377812469
+        ],
+        [
+          -269.46286203859063,
+          298.36965107911885
+        ],
+        [
+          -269.4983562078954,
+          298.53525622150727
+        ],
+        [
+          -269.3622076027385,
+          298.68208557526424
+        ]
+      ],
+      "path_z_center_m": [
+        4.269536445702771,
+        4.274256333099842,
+        4.275932178374913,
+        4.283965788830351,
+        4.292000315642071,
+        4.299992347213831,
+        4.309441160560725
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -269.36680301255683,
+            297.90340385440624
+          ],
+          "actual_CP66_ground_z_m": 3.8695364457027708,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1491,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8584576725799877,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.011078773122783048,
+          "qualified": true,
+          "rail_center_z_m": 4.269536445702771,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -269.40913198243817,
+            298.1105253190401
+          ],
+          "actual_CP66_ground_z_m": 3.883821084322946,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 1491,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8750548807741936,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.008766203548752571,
+          "qualified": true,
+          "rail_center_z_m": 4.27951262441726,
+          "rail_center_clearance_m": 0.3956915400943135
+        },
+        {
+          "xy_m": [
+            -269.452045191028,
+            298.31753817402137
+          ],
+          "actual_CP66_ground_z_m": 3.8981493411441264,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 932,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.878943560379593,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.019205780764533387,
+          "qualified": true,
+          "rail_center_z_m": 4.289488803131748,
+          "rail_center_clearance_m": 0.3913394619876218
+        },
+        {
+          "xy_m": [
+            -269.4960140755509,
+            298.5243285348475
+          ],
+          "actual_CP66_ground_z_m": 3.9125550548171333,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 950,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.881078090866204,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.03147696395092936,
+          "qualified": true,
+          "rail_center_z_m": 4.299464981846237,
+          "rail_center_clearance_m": 0.38690992702910343
+        },
+        {
+          "xy_m": [
+            -269.3622076027385,
+            298.68208557526424
+          ],
+          "actual_CP66_ground_z_m": 3.909441160560725,
+          "actual_parent_terrain_face": 20065,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 950,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.8804045178241253,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": 0.02903664273659956,
+          "qualified": true,
+          "rail_center_z_m": 4.309441160560725,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    },
+    {
+      "id": 4726594,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4223813,
+        4195353
+      ],
+      "source_points_sc_m": [
+        [
+          191.47598372513036,
+          26.619948114097568
+        ],
+        [
+          191.42490875998993,
+          28.31930994461139
+        ]
+      ],
+      "mapped_line_length_m": 1.7001291959940534,
+      "source_endpoint_to_post_center_m": [
+        0.10045406046471081,
+        0.19976992815077405
+      ],
+      "post_spacing_m": 2.0003442772318776,
+      "path_xy_m": [
+        [
+          -268.0052611009893,
+          300.15156208305876
+        ],
+        [
+          -267.93793071853185,
+          300.2261116495362
+        ],
+        [
+          -266.78441690176373,
+          301.47504926110713
+        ],
+        [
+          -266.6481180206206,
+          301.62109938672336
+        ]
+      ],
+      "path_z_center_m": [
+        4.2714596668775915,
+        4.269700960029785,
+        4.239935823157072,
+        4.236438336455196
+      ],
+      "segment_ground_probes": [
+        {
+          "xy_m": [
+            -268.0052611009893,
+            300.15156208305876
+          ],
+          "actual_CP66_ground_z_m": 3.871459666877591,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 565,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.923991959207818,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.05253229233022694,
+          "qualified": true,
+          "rail_center_z_m": 4.2714596668775915,
+          "rail_center_clearance_m": 0.40000000000000036
+        },
+        {
+          "xy_m": [
+            -267.8552861028184,
+            300.31559299554
+          ],
+          "actual_CP66_ground_z_m": 3.867677849382659,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 562,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.927618897450479,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.05994104806782019,
+          "qualified": true,
+          "rail_center_z_m": 4.26756840794177,
+          "rail_center_clearance_m": 0.39989055855911104
+        },
+        {
+          "xy_m": [
+            -267.70448481585345,
+            300.47886923586407
+          ],
+          "actual_CP66_ground_z_m": 3.8637856421362144,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 562,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9325895903769705,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.06880394824075609,
+          "qualified": true,
+          "rail_center_z_m": 4.2636771490059475,
+          "rail_center_clearance_m": 0.39989150686973307
+        },
+        {
+          "xy_m": [
+            -267.55368352888854,
+            300.6421454761882
+          ],
+          "actual_CP66_ground_z_m": 3.859893434889777,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 563,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9412514546938198,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.08135801980404267,
+          "qualified": true,
+          "rail_center_z_m": 4.259785890070127,
+          "rail_center_clearance_m": 0.39989245518034977
+        },
+        {
+          "xy_m": [
+            -267.40288224192363,
+            300.80542171651234
+          ],
+          "actual_CP66_ground_z_m": 3.8560012276433326,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 210,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9559405939224774,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.09993936627914479,
+          "qualified": true,
+          "rail_center_z_m": 4.255894631134304,
+          "rail_center_clearance_m": 0.3998934034909718
+        },
+        {
+          "xy_m": [
+            -267.2520809549586,
+            300.9686979568364
+          ],
+          "actual_CP66_ground_z_m": 3.852109020396888,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 518,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9723794523998066,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.12027043200291843,
+          "qualified": true,
+          "rail_center_z_m": 4.252003372198483,
+          "rail_center_clearance_m": 0.3998943518015947
+        },
+        {
+          "xy_m": [
+            -267.1012796679937,
+            301.13197419716056
+          ],
+          "actual_CP66_ground_z_m": 3.848216813150451,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 519,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9898951636121254,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.14167835046167454,
+          "qualified": true,
+          "rail_center_z_m": 4.2481121132626605,
+          "rail_center_clearance_m": 0.39989530011220964
+        },
+        {
+          "xy_m": [
+            -266.95047838102874,
+            301.2952504374847
+          ],
+          "actual_CP66_ground_z_m": 3.8443246059040064,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 208,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.996071874552534,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.15174726864852772,
+          "qualified": true,
+          "rail_center_z_m": 4.244220854326839,
+          "rail_center_clearance_m": 0.39989624842283256
+        },
+        {
+          "xy_m": [
+            -266.7996770940638,
+            301.4585266778088
+          ],
+          "actual_CP66_ground_z_m": 3.840432398657555,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 208,
+          "local_class2_count": 11,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 3.9982581056904074,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.1578257070328526,
+          "qualified": true,
+          "rail_center_z_m": 4.240329595391017,
+          "rail_center_clearance_m": 0.3998971967334626
+        },
+        {
+          "xy_m": [
+            -266.6481180206206,
+            301.62109938672336
+          ],
+          "actual_CP66_ground_z_m": 3.8364383364551955,
+          "actual_parent_terrain_face": 20408,
+          "source_ground_method": "CP65 qualified source TIN, independent municipal and reserved spatial cell tests",
+          "source_TIN_face": 555,
+          "local_class2_count": 10,
+          "source_cell_held_count": 279,
+          "source_grade_z_m": 4.003728139636792,
+          "source_held_p90_m": 0.03532562534671656,
+          "source_xy_hull_contains": true,
+          "actual_minus_source_z_m": -0.16728980318159614,
+          "qualified": true,
+          "rail_center_z_m": 4.236438336455196,
+          "rail_center_clearance_m": 0.40000000000000036
+        }
+      ]
+    }
+  ],
+  "rejected_mapped_links": [
+    {
+      "id": 4550090,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4144233,
+        4143205
+      ],
+      "source_points_sc_m": [
+        [
+          181.2323953525276,
+          28.43321969651636
+        ],
+        [
+          179.53228594789226,
+          28.433745743656345
+        ]
+      ],
+      "mapped_line_length_m": 1.7001094860199684,
+      "source_endpoint_to_post_center_m": [
+        0.10022823483920085,
+        0.199680881562261
+      ],
+      "post_spacing_m": 2.00001539188208,
+      "reason": "unqualified actual/source post base"
+    },
+    {
+      "id": 4649984,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4212359,
+        4092169
+      ],
+      "source_points_sc_m": [
+        [
+          185.23288562295687,
+          28.43277006455257
+        ],
+        [
+          183.53206892232686,
+          28.432590634573188
+        ]
+      ],
+      "mapped_line_length_m": 1.7008167100946194,
+      "source_endpoint_to_post_center_m": [
+        0.09991009461527571,
+        0.1993045445621215
+      ],
+      "post_spacing_m": 2.000029881221863,
+      "reason": "unqualified actual/source post base"
+    },
+    {
+      "id": 4680084,
+      "source_shape_class": "MUR-CLOTURE",
+      "post_ids": [
+        4092169,
+        4144233
+      ],
+      "source_points_sc_m": [
+        [
+          183.232286806511,
+          28.43271259694751
+        ],
+        [
+          181.53217749925287,
+          28.43309783972569
+        ]
+      ],
+      "mapped_line_length_m": 1.7001093509059262,
+      "source_endpoint_to_post_center_m": [
+        0.10048130925941524,
+        0.19955750161465963
+      ],
+      "post_spacing_m": 2.00014449968419,
+      "reason": "unqualified actual/source post base"
+    }
+  ],
+  "source_ground_archive": "lidar_distal_exterior_cp65_05m_open.npz",
+  "source_ground_license": "IGN Licence Ouverte 2.0",
+  "geometry_source_style": [
+    {
+      "file": "distal_palais_discoa340_2022_cp68.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_in_July_2022.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Palais_de_Chaillot_in_July_2022.jpg/960px-Palais_de_Chaillot_in_July_2022.jpg",
+      "author": "DiscoA340",
+      "capture_date": "2022-07-19",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "camera_latlon": null,
+      "usage": "Documentary visual reference only; no image texture embedding, no copied sculpture or protected night illumination. Dated views not claims of unchanged current style.",
+      "sha256": "3bead98b107828bbcac77be3e5cdb6e253c8d33e7d3c151510c5dc3553639e5e",
+      "preview_size_wh": [
+        960,
+        705
+      ]
+    },
+    {
+      "file": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg/960px-Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "camera_latlon": [
+        48.860658,
+        2.290702
+      ],
+      "sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+      "preview_size_wh": [
+        960,
+        641
+      ],
+      "usage": "Documentary reference only; no texture or sculpture reproduction. Source edits, EXIF GPS uncertainty and date differences retained."
+    }
+  ],
+  "photo_scale_proxy": {
+    "source_near_post_center_u_px": [
+      73.0,
+      147.0,
+      204.0,
+      256.0,
+      296.0,
+      330.0,
+      358.0,
+      381.0,
+      407.0,
+      425.0
+    ],
+    "source_visible_post_heights_px": [
+      25.0,
+      22.0,
+      19.0,
+      16.0,
+      16.0,
+      13.0,
+      13.0,
+      11.0,
+      10.0,
+      9.0
+    ],
+    "nominal_focal_px": 918.0,
+    "same_photo_train_count": 6,
+    "same_photo_held_count": 4,
+    "projective_fit_vanishing_x_px": 762.6411603060814,
+    "same_photo_held_abs_x_px": [
+      2.5503426822729693,
+      5.677212779472484,
+      2.6159224589702603,
+      4.9164727165897375
+    ],
+    "inferred_near_heights_m": [
+      0.4367364968279597,
+      0.43013635569645275,
+      0.4110430586137145,
+      0.37945660557974487,
+      0.4127716881163617,
+      0.36244550115554514
+    ],
+    "inferred_held_height_proxy_m": [
+      0.3895140057165463,
+      0.352492893311771,
+      0.34127001141426827,
+      0.32588274419968843
+    ],
+    "actual_camera_crop_pitch_unknown": true
+  },
+  "candidate_rail_center_height_m": 0.4,
+  "candidate_post_top_height_m": 0.42,
+  "candidate_post_diameter_m": 0.065,
+  "candidate_single_rail_diameter_m": 0.045,
+  "candidate_footing_radius_m": "source mapped circle radius, near-grade plate/footprint; inferred form",
+  "minimum_route_center_distance_m": 103.74642866231318,
+  "minimum_camera_xy_distance_m": 3.8399506340067417,
+  "limits": "Actual low dark single-bar in dated 2022/2017 reference, source measured plan circles/lines; 0.4m top bar height and diameters approximate image scale, no exact historic/current height survey. Small post center connectors only within 0.23m mapped endpoint distance, exact source polyline otherwise. Reject unsupported spans rather than bridge. No wall, no copied image/sculpture, no safety-rated fence claim."
+}
