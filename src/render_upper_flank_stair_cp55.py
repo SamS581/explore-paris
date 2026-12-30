@@ -90,10 +90,19 @@ for i,(a,z)in enumerate(zip(prior,post)):
     if r:blocks.append(r['object'])
   assert not blocks,(i,blocks);treadroute.append(i)
 assert not lost and all(abs(q['delta_m'])<.15 for q in changes),(lost,changes)
-base=json.load(open(F/'scene_audit_cp42.json'));eyes=[]
+base=json.load(open(F/'scene_audit_cp42.json'));eyes=[];stair_eye_correction=None
 for q in base['camera_checks']:
  if 'actual_support_m'not in q:continue
- p=Vector(q['position_m']);h=ray(p,(0,0,-1),6);assert h and abs(h['point'][2]-q['actual_support_m'])<.001,(q['name'],h)
+ p=Vector(q['position_m']);h=ray(p,(0,0,-1),6);assert h,(q['name'],h)
+ if q['name']=='stair_mid':
+  # This non-rendered diagnostic eye is on the source-mapped staircase itself.
+  # Report source-supported grade correction, retain fixed render cameras and
+  # every other exact support gate. Original strict equality failure archived.
+  delta=h['point'][2]-q['actual_support_m'];assert h['object']==o.name and abs(delta)<.15,(q['name'],delta,h)
+  old_eye=list(p);p.z=h['point'][2]+1.65;camera_obj=bpy.data.objects['AUDIT stair_mid'];camera_obj.location=p
+  camera_obj.rotation_euler=(Vector(q['target_m'])-p).to_track_quat('-Z','Y').to_euler()
+  stair_eye_correction={'name':'stair_mid','prior_support_m':q['actual_support_m'],'new_source_tread_support_m':h['point'][2],'grade_delta_m':delta,'prior_diagnostic_eye_m':old_eye,'actual_diagnostic_eye_m':list(p),'eye_clearance_m':float(p.z-h['point'][2]),'only_nonrendered_diagnostic_reanchored':True}
+ else:assert abs(h['point'][2]-q['actual_support_m'])<.001,(q['name'],h)
  for z0 in [.35,1.10,1.60]:
   for k in range(16):
    a=k*math.tau/16;assert ray((p.x,p.y,h['point'][2]+z0),(math.cos(a),math.sin(a),0),.24) is None,q['name']
@@ -108,8 +117,8 @@ for k,cam in RAYS['cameras'].items():
   if hit or (k,tuple(q['pixel_xy']))in pred:hits.append({'camera':k,'pixel_xy':q['pixel_xy'],'label':q['label'],'control':q['control'],'actual_stair_first_hit':hit,'actual_first':h,'analytical_expected':(k,tuple(q['pixel_xy']))in pred})
 confirmed=sum(x['actual_stair_first_hit']and x['analytical_expected']for x in hits);controls=sum(x['actual_stair_first_hit']and x['control']for x in hits)
 assert confirmed>=55 and controls==0,(confirmed,controls)
-O={'source_stair_fit':J,'source_terrain_cut':Q,'actual_old_terrain_vertices_unchanged':nv,'actual_old_terrain_faces_unchanged':len(oldkeep),'actual_new_residual_source_faces':len(newfaces),'actual_new_stair_tread_footings':foot,'actual_tread_footings_passed':len(foot),'actual_mapped_connector_support_samples':len(xy),'actual_mapped_connector_support_lost':lost,'actual_connector_source_grade_changes':changes,'actual_connector_tread_body_clear_samples':len(treadroute),'actual_prior_eye_clearance':eyes,'actual_analytical_dark_first_hits_confirmed':confirmed,'actual_stair_control_hits':controls,'actual_gap_ray_results':hits,'normal_rule':normal_audit,'limits':'CP55 inferred tread heights constrained to exact mapped nose lines/source held grade. Existing route alignment preserved; actual local grade correction reported, no expanded walkability claim. 21.66m² previously missing source terrain inside mapped stair footprint modeled with source-supported physical treads; no surrounding fills.'}
+O={'source_stair_fit':J,'source_terrain_cut':Q,'actual_old_terrain_vertices_unchanged':nv,'actual_old_terrain_faces_unchanged':len(oldkeep),'actual_new_residual_source_faces':len(newfaces),'actual_new_stair_tread_footings':foot,'actual_tread_footings_passed':len(foot),'actual_mapped_connector_support_samples':len(xy),'actual_mapped_connector_support_lost':lost,'actual_connector_source_grade_changes':changes,'actual_connector_tread_body_clear_samples':len(treadroute),'actual_prior_eye_clearance':eyes,'explicit_stair_mid_diagnostic_reanchor':stair_eye_correction,'actual_analytical_dark_first_hits_confirmed':confirmed,'actual_stair_control_hits':controls,'actual_gap_ray_results':hits,'normal_rule':normal_audit,'limits':'CP55 inferred tread heights constrained to exact mapped nose lines/source held grade. Existing route alignment preserved; actual local grade correction reported, no expanded walkability claim. 21.66m² previously missing source terrain inside mapped stair footprint modeled with source-supported physical treads; no surrounding fills.'}
 (F/f'scene_audit_{A.camera}_cp55.json').write_text(json.dumps(O,indent=2)+'\n')
-print(json.dumps({'actual_tread_footings':len(foot),'actual_connector_samples':len(xy),'actual_connector_lost':len(lost),'actual_connector_grade_changed':len(changes),'actual_connector_max_grade_change_m':max(abs(q['delta_m'])for q in changes)if changes else 0,'actual_tread_route_body_clear':len(treadroute),'actual_eyes':len(eyes),'actual_analytical_confirmed':confirmed,'actual_stair_controls':controls,'actual_unchanged_terrain_faces':len(oldkeep)},indent=2),flush=True)
+print(json.dumps({'actual_tread_footings':len(foot),'actual_connector_samples':len(xy),'actual_connector_lost':len(lost),'actual_connector_grade_changed':len(changes),'actual_connector_max_grade_change_m':max(abs(q['delta_m'])for q in changes)if changes else 0,'actual_tread_route_body_clear':len(treadroute),'actual_eyes':len(eyes),'explicit_stair_mid_diagnostic_reanchor':stair_eye_correction,'actual_analytical_confirmed':confirmed,'actual_stair_controls':controls,'actual_unchanged_terrain_faces':len(oldkeep)},indent=2),flush=True)
 S.camera=bpy.data.objects['AUDIT '+A.camera]
 if A.render:S.render.filepath=str(F/f'{A.camera}_day_raw_cp55.png');bpy.ops.render.render(write_still=True)
