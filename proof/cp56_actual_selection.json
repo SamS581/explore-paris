@@ -1,0 +1,16 @@
+{
+  "selection": "Scoped optional source-bounded right Palace narrow flanking recess geometry, alongside CP55 optional stairs and CP54 combined components. No global default change.",
+  "actual_wide": "proof/palace_glazing_center_day_raw_cp56.png",
+  "actual_translated": "proof/right_palace_roof_translate2m_day_raw_cp56.png",
+  "actual_wall_faces_cut": [
+    2180,
+    2259
+  ],
+  "actual_unchanged_stone_faces": 9585,
+  "actual_new_slot_rays": 12,
+  "actual_central_aperture_rays_unchanged": 28,
+  "prior_actual_tread_footings": 265,
+  "prior_actual_connector_support_samples": 417,
+  "prior_actual_connector_support_lost": [],
+  "limits": "Source documentary photos indicate narrow vertical dark recesses; exact function, depth and hidden lower extent unknown. Original modeled .42m recess, visible bound z27.20, documentary ratios held. No copied photos/inscriptions/sculpture. Localized architectural relief; overall pale and schematic. CP2 main and prior optional baselines intact."
+}

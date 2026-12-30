@@ -93,6 +93,88 @@
       ],
       "whole_frame_mean_abs_rgb8_delta": 0.1288454861111111,
       "whole_frame_pixels_max_delta_gt5": 468
+    },
+    "palace_glazing_center": {
+      "source_slot_upper_visible_regions": [
+        {
+          "side": "left",
+          "source_projected_roi_polygon_px": [
+            [
+              435.6211198231395,
+              171.51179952638407
+            ],
+            [
+              436.5610297603031,
+              171.51569386974853
+            ],
+            [
+              435.5598009624161,
+              147.30488493268865
+            ],
+            [
+              434.627911991205,
+              147.29974141419706
+            ]
+          ],
+          "sample_count": 24,
+          "cp55_mean_rgb8": 221.76388888888889,
+          "cp56_mean_rgb8": 189.125,
+          "actual_mean_abs_delta_rgb8": 32.638888888888886
+        },
+        {
+          "side": "right",
+          "source_projected_roi_polygon_px": [
+            [
+              450.06274560815905,
+              170.91169754263623
+            ],
+            [
+              451.56381751300194,
+              170.78132178962144
+            ],
+            [
+              450.42242976550216,
+              146.3350343479249
+            ],
+            [
+              448.93636163269105,
+              146.50720320177584
+            ]
+          ],
+          "sample_count": 38,
+          "cp55_mean_rgb8": 209.55263157894737,
+          "cp56_mean_rgb8": 137.12280701754386,
+          "actual_mean_abs_delta_rgb8": 72.4298245614035
+        }
+      ],
+      "fixed_cp48_controls": [
+        {
+          "roi": "left_residual_top",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 91,
+          "cp56_below65": 91
+        },
+        {
+          "roi": "right_wall_base",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 73,
+          "cp56_below65": 73
+        },
+        {
+          "roi": "walkway_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 0,
+          "cp56_below65": 0
+        },
+        {
+          "roi": "wall_stone_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 0,
+          "cp56_below65": 0
+        }
+      ],
+      "whole_frame_mean_abs_rgb8_delta": 0.03519675925925926,
+      "whole_frame_pixels_max_delta_gt5": 221
     }
   },
   "limits": "Source-derived approximate camera-projected ROIs, not exact photo match. Source documented narrow dark slots, relative appearance only."

@@ -1,0 +1,656 @@
+{
+  "source": {
+    "source": "Separate actual right BD TOPO facade contour Open Licence 2.0, PVP municipal detail curve12911653 ODbL in newly archived source survey, three CC BY2.0 documentary photos in proof/cascade_reference_sources_cp35.json. No image pixels or decoration included.",
+    "source_full_facade_width_m": 20.367811438238647,
+    "existing_central_glazing_cross_center_m": 46.56407646098107,
+    "source_documentary_approx_ratios": [
+      {
+        "file": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+        "sha256": "457b318a64ac8642f3fd8e93234a2f8d909535dd258d9ade2957b70516837fac",
+        "split": "train",
+        "facade_x": [
+          619,
+          726
+        ],
+        "central_dark_glazing_x": [
+          659,
+          675.4
+        ],
+        "left_dark_recess_x": [
+          652.2,
+          654.0
+        ],
+        "right_dark_recess_x": [
+          681.4,
+          684.4
+        ],
+        "left_center_offset_relative_to_full_facade": -0.13177570093457966,
+        "right_center_offset_relative_to_full_facade": 0.1467289719626162,
+        "left_relative_width": 0.01682242990654163,
+        "right_relative_width": 0.028037383177570093
+      },
+      {
+        "file": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+        "sha256": "692d9c0cdd981291277a6c45c76bcc0310edfe01acac48a5d599aaf777fec718",
+        "split": "train",
+        "facade_x": [
+          548,
+          645
+        ],
+        "central_dark_glazing_x": [
+          588,
+          602
+        ],
+        "left_dark_recess_x": [
+          581.8,
+          583.6
+        ],
+        "right_dark_recess_x": [
+          607,
+          610
+        ],
+        "left_center_offset_relative_to_full_facade": -0.12680412371133973,
+        "right_center_offset_relative_to_full_facade": 0.13917525773195877,
+        "left_relative_width": 0.01855670103092854,
+        "right_relative_width": 0.030927835051546393
+      },
+      {
+        "file": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+        "sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+        "split": "held",
+        "facade_x": [
+          775,
+          875
+        ],
+        "central_dark_glazing_x": [
+          816.4,
+          831.2
+        ],
+        "left_dark_recess_x": [
+          809.8,
+          811.2
+        ],
+        "right_dark_recess_x": [
+          837,
+          840
+        ],
+        "left_center_offset_relative_to_full_facade": -0.13299999999999954,
+        "right_center_offset_relative_to_full_facade": 0.14700000000000046,
+        "left_relative_width": 0.01400000000000091,
+        "right_relative_width": 0.03
+      }
+    ],
+    "slots": [
+      {
+        "side": "left",
+        "source_wall_segment": 41,
+        "source_wall_segment_xyz_endpoints": [
+          [
+            -418.6275909327974,
+            471.3652880806461,
+            50.32
+          ],
+          [
+            -418.0368883887126,
+            472.37059927910946,
+            50.32
+          ]
+        ],
+        "source_wall_ground_rel_m": 24.019999999999996,
+        "source_wall_eave_rel_m": 50.32,
+        "modeled_cross_bounds_m": [
+          43.75057503897484,
+          44.11087277286641
+        ],
+        "modeled_cross_center_m": 43.93072390592062,
+        "modeled_cross_width_m": 0.3602977338915707,
+        "documentary_predicted_cross_bounds_m": [
+          43.75057503897484,
+          44.11087277286641
+        ],
+        "conservative_source_segment_width_trim_m": 3.1086244689504383e-15,
+        "held_pred_center_m": 43.85515753969534,
+        "held_pred_width_m": 0.2851493601353596,
+        "held_center_resid_m": 0.07556636622528146,
+        "held_width_resid_m": 0.07514837375621114,
+        "outer_opening_xy_m": [
+          [
+            -418.3796669169348,
+            471.78722767107195
+          ],
+          [
+            -418.19154415401135,
+            472.1073920620106
+          ]
+        ],
+        "recessed_xy_m": [
+          [
+            -418.6795044263261,
+            472.0813321898438
+          ],
+          [
+            -418.49138166340265,
+            472.40149658078246
+          ]
+        ],
+        "model_recess_depth_m": 0.42,
+        "modeled_visible_slot_sill_rel_m": 27.2,
+        "source_existing_central_sill_rel_m": 25.269999999999996,
+        "source_existing_central_lintel_rel_m": 46.72,
+        "actual_predeclared_slot_rays": [
+          {
+            "origin_m": [
+              -417.61873739431996,
+              471.1670199145879,
+              31.104
+            ],
+            "target_m": [
+              -418.6324737355952,
+              472.1613732875785,
+              31.104
+            ]
+          },
+          {
+            "origin_m": [
+              -417.61873739431996,
+              471.1670199145879,
+              36.96
+            ],
+            "target_m": [
+              -418.6324737355952,
+              472.1613732875785,
+              36.96
+            ]
+          },
+          {
+            "origin_m": [
+              -417.61873739431996,
+              471.1670199145879,
+              42.816
+            ],
+            "target_m": [
+              -418.6324737355952,
+              472.1613732875785,
+              42.816
+            ]
+          },
+          {
+            "origin_m": [
+              -417.52467601285827,
+              471.3271021100572,
+              31.104
+            ],
+            "target_m": [
+              -418.5384123541335,
+              472.3214554830478,
+              31.104
+            ]
+          },
+          {
+            "origin_m": [
+              -417.52467601285827,
+              471.3271021100572,
+              36.96
+            ],
+            "target_m": [
+              -418.5384123541335,
+              472.3214554830478,
+              36.96
+            ]
+          },
+          {
+            "origin_m": [
+              -417.52467601285827,
+              471.3271021100572,
+              42.816
+            ],
+            "target_m": [
+              -418.5384123541335,
+              472.3214554830478,
+              42.816
+            ]
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "source_wall_segment": 45,
+        "source_wall_segment_xyz_endpoints": [
+          [
+            -414.8625042822114,
+            475.2997914206975,
+            50.32
+          ],
+          [
+            -413.8667485650213,
+            475.80911943954357,
+            50.32
+          ]
+        ],
+        "source_wall_ground_rel_m": 24.019999999999996,
+        "source_wall_eave_rel_m": 50.32,
+        "modeled_cross_bounds_m": [
+          49.17545006931175,
+          49.72196477956078
+        ],
+        "modeled_cross_center_m": 49.448707424436265,
+        "modeled_cross_width_m": 0.5465147102490278,
+        "documentary_predicted_cross_bounds_m": [
+          49.17545006931175,
+          49.77594629246437
+        ],
+        "conservative_source_segment_width_trim_m": 0.053981512903590656,
+        "held_pred_center_m": 49.55814474240216,
+        "held_pred_width_m": 0.6110343431471594,
+        "held_center_resid_m": 0.10943731796589873,
+        "held_width_resid_m": 0.06451963289813167,
+        "outer_opening_xy_m": [
+          [
+            -414.43602819318113,
+            475.51793349888106
+          ],
+          [
+            -413.9230650518474,
+            475.78031361481334
+          ]
+        ],
+        "recessed_xy_m": [
+          [
+            -414.7358657025724,
+            475.8120380176529
+          ],
+          [
+            -414.2229025612387,
+            476.0744181335852
+          ]
+        ],
+        "model_recess_depth_m": 0.42,
+        "modeled_visible_slot_sill_rel_m": 27.2,
+        "source_existing_central_sill_rel_m": 25.269999999999996,
+        "source_existing_central_lintel_rel_m": 46.72,
+        "actual_predeclared_slot_rays": [
+          {
+            "origin_m": [
+              -413.5938885759638,
+              474.8832796736454,
+              31.104
+            ],
+            "target_m": [
+              -414.607624917239,
+              475.877633046636,
+              31.104
+            ]
+          },
+          {
+            "origin_m": [
+              -413.5938885759638,
+              474.8832796736454,
+              36.96
+            ],
+            "target_m": [
+              -414.607624917239,
+              475.877633046636,
+              36.96
+            ]
+          },
+          {
+            "origin_m": [
+              -413.5938885759638,
+              474.8832796736454,
+              42.816
+            ],
+            "target_m": [
+              -414.607624917239,
+              475.877633046636,
+              42.816
+            ]
+          },
+          {
+            "origin_m": [
+              -413.3374070052968,
+              475.01446973161154,
+              31.104
+            ],
+            "target_m": [
+              -414.35114334657214,
+              476.00882310460213,
+              31.104
+            ]
+          },
+          {
+            "origin_m": [
+              -413.3374070052968,
+              475.01446973161154,
+              36.96
+            ],
+            "target_m": [
+              -414.35114334657214,
+              476.00882310460213,
+              36.96
+            ]
+          },
+          {
+            "origin_m": [
+              -413.3374070052968,
+              475.01446973161154,
+              42.816
+            ],
+            "target_m": [
+              -414.35114334657214,
+              476.00882310460213,
+              42.816
+            ]
+          }
+        ]
+      }
+    ],
+    "source_structural_direct_corroboration": {
+      "visible_base_ground_samples": [
+        {
+          "cross_range_m": [
+            43.5,
+            44.4
+          ],
+          "class2_points": 16,
+          "z_quantiles_05_50_95_m": [
+            26.61250066757202,
+            26.925000190734863,
+            27.137500762939453
+          ]
+        },
+        {
+          "cross_range_m": [
+            49.0,
+            49.9
+          ],
+          "class2_points": 16,
+          "z_quantiles_05_50_95_m": [
+            26.712499618530273,
+            27.06999969482422,
+            27.14750051498413
+          ]
+        }
+      ],
+      "selected_structural_points_30cm": 115,
+      "train": 93,
+      "held": 22,
+      "held_abs_source_contour_p90_m": 0.2322714296680126,
+      "limits": "Points selected within30cm of existing map contour, corroboration only; sparse outer flank and actual recess depths not measured."
+    },
+    "limits": "Source photographs show narrow dark flanking vertical slots distinct from central pane, but exact function/depth/finish unknown. Model source plan-bounded 0.42m interior recess and original dark dielectric backing only from visible local terrace top z27.20 to documentary-aligned central lintel; unknown hidden lower extent not modeled. Preserve central pane and roof, no copied inscriptions/artwork."
+  },
+  "actual_original_palace_stone_faces": 9587,
+  "actual_target_original_faces": [
+    2180,
+    2259
+  ],
+  "actual_unchanged_original_faces": 9585,
+  "exact_wall_area_conservation": [
+    {
+      "source_face": 2180,
+      "side": "left",
+      "original_area_m2": 30.665989109176294,
+      "actual_hole_area_m2": 7.248411640572557,
+      "retained_original_plane_area_m2": 23.41757699921375,
+      "quads": [
+        [
+          [
+            -418.6275939941406,
+            471.36529541015625,
+            24.019999999999996
+          ],
+          [
+            -418.0368957519531,
+            472.37060546875,
+            24.019999999999996
+          ],
+          [
+            -418.0368957519531,
+            472.37060546875,
+            27.2
+          ],
+          [
+            -418.6275939941406,
+            471.36529541015625,
+            27.2
+          ]
+        ],
+        [
+          [
+            -418.6275939941406,
+            471.36529541015625,
+            46.72
+          ],
+          [
+            -418.0368957519531,
+            472.37060546875,
+            46.72
+          ],
+          [
+            -418.0368957519531,
+            472.37060546875,
+            50.32
+          ],
+          [
+            -418.6275939941406,
+            471.36529541015625,
+            50.32
+          ]
+        ],
+        [
+          [
+            -418.6275939941406,
+            471.36529541015625,
+            27.2
+          ],
+          [
+            -418.3796691894531,
+            471.7872314453125,
+            27.2
+          ],
+          [
+            -418.3796691894531,
+            471.7872314453125,
+            46.72
+          ],
+          [
+            -418.6275939941406,
+            471.36529541015625,
+            46.72
+          ]
+        ],
+        [
+          [
+            -418.1915588378906,
+            472.1073913574219,
+            27.2
+          ],
+          [
+            -418.0368957519531,
+            472.37060546875,
+            27.2
+          ],
+          [
+            -418.0368957519531,
+            472.37060546875,
+            46.72
+          ],
+          [
+            -418.1915588378906,
+            472.1073913574219,
+            46.72
+          ]
+        ]
+      ]
+    },
+    {
+      "source_face": 2259,
+      "side": "right",
+      "original_area_m2": 29.415213931578236,
+      "actual_hole_area_m2": 11.246819846842389,
+      "retained_original_plane_area_m2": 18.168394252241445,
+      "quads": [
+        [
+          [
+            -414.8625183105469,
+            475.2998046875,
+            24.019999999999996
+          ],
+          [
+            -413.86676025390625,
+            475.8091125488281,
+            24.019999999999996
+          ],
+          [
+            -413.86676025390625,
+            475.8091125488281,
+            27.2
+          ],
+          [
+            -414.8625183105469,
+            475.2998046875,
+            27.2
+          ]
+        ],
+        [
+          [
+            -414.8625183105469,
+            475.2998046875,
+            46.72
+          ],
+          [
+            -413.86676025390625,
+            475.8091125488281,
+            46.72
+          ],
+          [
+            -413.86676025390625,
+            475.8091125488281,
+            50.32
+          ],
+          [
+            -414.8625183105469,
+            475.2998046875,
+            50.32
+          ]
+        ],
+        [
+          [
+            -414.8625183105469,
+            475.2998046875,
+            27.2
+          ],
+          [
+            -414.43603515625,
+            475.5179443359375,
+            27.2
+          ],
+          [
+            -414.43603515625,
+            475.5179443359375,
+            46.72
+          ],
+          [
+            -414.8625183105469,
+            475.2998046875,
+            46.72
+          ]
+        ],
+        [
+          [
+            -413.9230651855469,
+            475.7803039550781,
+            27.2
+          ],
+          [
+            -413.86676025390625,
+            475.8091125488281,
+            27.2
+          ],
+          [
+            -413.86676025390625,
+            475.8091125488281,
+            46.72
+          ],
+          [
+            -413.9230651855469,
+            475.7803039550781,
+            46.72
+          ]
+        ]
+      ]
+    }
+  ],
+  "actual_recess_objects": [
+    "cp56_right_flanking_left",
+    "cp56_right_flanking_right"
+  ],
+  "actual_slot_backing_rays": [
+    {
+      "side": "left",
+      "actual_backing": "cp56_right_flanking_left",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "actual_backing": "cp56_right_flanking_left",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "actual_backing": "cp56_right_flanking_left",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "actual_backing": "cp56_right_flanking_left",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "actual_backing": "cp56_right_flanking_left",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "actual_backing": "cp56_right_flanking_left",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "actual_backing": "cp56_right_flanking_right",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "actual_backing": "cp56_right_flanking_right",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "actual_backing": "cp56_right_flanking_right",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "actual_backing": "cp56_right_flanking_right",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "actual_backing": "cp56_right_flanking_right",
+      "actual_depth_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "actual_backing": "cp56_right_flanking_right",
+      "actual_depth_residual_m": 0.0
+    }
+  ],
+  "actual_central_aperture_rays_unchanged": 28,
+  "actual_central_max_residual_m": 4.315837287515549e-05,
+  "prior_cp55_tread_footings": 265,
+  "prior_cp55_connector_support_samples": 417,
+  "prior_cp55_connector_support_lost": [],
+  "limits": "Source photographs show narrow dark flanking vertical slots distinct from central pane, but exact function/depth/finish unknown. Model source plan-bounded 0.42m interior recess and original dark dielectric backing only from visible local terrace top z27.20 to documentary-aligned central lintel; unknown hidden lower extent not modeled. Preserve central pane and roof, no copied inscriptions/artwork."
+}
