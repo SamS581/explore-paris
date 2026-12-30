@@ -1,0 +1,233 @@
+{
+  "baseline_cp40": "04f3d205122098cac604a47ad5feefec55d3b208",
+  "source": {
+    "source": "Three documentarily separate CC BY 2.0 xiquinhosilva photographs (same day 2017) with same-front-facing cap and immediately below limestone sample regions. Source exact URLs, license, hashes in proof/cascade_reference_sources_cp35.json.",
+    "regions": [
+      {
+        "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+        "split": "train",
+        "source_sha256": "457b318a64ac8642f3fd8e93234a2f8d909535dd258d9ade2957b70516837fac",
+        "cap_roi_xyxy": [
+          639,
+          100,
+          690,
+          111
+        ],
+        "lower_stone_roi_xyxy": [
+          629,
+          118,
+          704,
+          138
+        ],
+        "cap_samples": 561,
+        "lower_samples": 1500,
+        "cap_median_srgb": [
+          0.3764705882352941,
+          0.3843137254901961,
+          0.396078431372549
+        ],
+        "lower_stone_median_srgb": [
+          0.5137254901960784,
+          0.49411764705882355,
+          0.4549019607843137
+        ],
+        "cap_over_lower_linear_rgb": [
+          0.5153667639523194,
+          0.5854131733502675,
+          0.7451383414035807
+        ],
+        "cap_over_lower_linear_luma": 0.5789114265421272
+      },
+      {
+        "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+        "split": "train",
+        "source_sha256": "692d9c0cdd981291277a6c45c76bcc0310edfe01acac48a5d599aaf777fec718",
+        "cap_roi_xyxy": [
+          568,
+          88,
+          616,
+          99
+        ],
+        "lower_stone_roi_xyxy": [
+          554,
+          105,
+          631,
+          122
+        ],
+        "cap_samples": 528,
+        "lower_samples": 1309,
+        "cap_median_srgb": [
+          0.29411764705882354,
+          0.32941176470588235,
+          0.3803921568627451
+        ],
+        "lower_stone_median_srgb": [
+          0.44313725490196076,
+          0.4392156862745098,
+          0.44313725490196076
+        ],
+        "cap_over_lower_linear_rgb": [
+          0.4260834533745952,
+          0.5471574887953409,
+          0.7238953515338794
+        ],
+        "cap_over_lower_linear_luma": 0.5340008160457956
+      },
+      {
+        "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+        "split": "held",
+        "source_sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+        "cap_roi_xyxy": [
+          794,
+          129,
+          846,
+          138
+        ],
+        "lower_stone_roi_xyxy": [
+          779,
+          145,
+          861,
+          165
+        ],
+        "cap_samples": 468,
+        "lower_samples": 1640,
+        "cap_median_srgb": [
+          0.3568627450980392,
+          0.3803921568627451,
+          0.41568627450980394
+        ],
+        "lower_stone_median_srgb": [
+          0.5058823529411764,
+          0.5019607843137255,
+          0.49411764705882355
+        ],
+        "cap_over_lower_linear_rgb": [
+          0.47655580163152517,
+          0.5537762949926962,
+          0.6908101658048916
+        ],
+        "cap_over_lower_linear_luma": 0.5466516892707617
+      }
+    ],
+    "training_relative_rgb_median": [
+      0.4707251086634573,
+      0.5662853310728042,
+      0.7345168464687301
+    ],
+    "held_relative_rgb": [
+      0.47655580163152517,
+      0.5537762949926962,
+      0.6908101658048916
+    ],
+    "held_rgb_absolute_ratio_delta": [
+      0.005830692968067874,
+      0.012509036080108005,
+      0.043706680663838426
+    ],
+    "held_linear_luma_predicted": 0.5573747118495441,
+    "held_linear_luma_observed": 0.5466516892707617,
+    "held_luma_delta": 0.010723022578782437,
+    "existing_generic_palace_stone_albedo": [
+      0.38,
+      0.35,
+      0.29
+    ],
+    "candidate_generic_cap_albedo": [
+      0.17887554129211378,
+      0.19819986587548147,
+      0.2130098854759317
+    ],
+    "candidate_properties": {
+      "roughness": 0.89,
+      "metallic": 0.0,
+      "noise_scale": 2.8,
+      "bump_strength": 0.25,
+      "bump_distance_m": 0.018
+    },
+    "scope": "Only existing CP40 top cap wall and raised rim objects, lower fascia and deck remain identical CP40 geometry/material/light. Reflectance ratio is inferred material analogue, not color-calibrated scan; source lighting, exposure and pose differ. No copied photographic textures/inscriptions."
+  },
+  "actual_changed_objects": [
+    {
+      "name": "cp40_right_wall_upper_deck",
+      "before": [
+        "Pale weathered ashlar, original generic limestone"
+      ],
+      "after": [
+        "CP43 generic darker weathered cap analogue from relative docume"
+      ],
+      "geometry_sha256": "7464d0573bfae6e6d83baf196bb9cecc5f8aa9d71f8c16df0c86257a1c3c68eb"
+    },
+    {
+      "name": "cp40_right_wall_upper_rim",
+      "before": [
+        "Pale weathered ashlar, original generic limestone"
+      ],
+      "after": [
+        "CP43 generic darker weathered cap analogue from relative docume"
+      ],
+      "geometry_sha256": "2cb8913d91f580d59ce93dea7c77d5e804e92cf55d1e69590f7e1a0e77531bf2"
+    },
+    {
+      "name": "cp40_right_roof_upper_rim",
+      "before": [
+        "Pale weathered ashlar, original generic limestone"
+      ],
+      "after": [
+        "CP43 generic darker weathered cap analogue from relative docume"
+      ],
+      "geometry_sha256": "bcd2ee968cd77ca9de3f1f5382d8963396553fec46bd753e5f90b08ffdcd377b"
+    }
+  ],
+  "actual_unchanged_other_mesh_objects": 56,
+  "roof_geometry_hashes_unchanged": {
+    "cp40_right_roof_base_side": "536b60a3676d7b9dd3795f3eda43de250abc46bee0bbc8c80ad283ff29024c10",
+    "cp40_right_wall_base_side": "671cdf67c5ed34faa5ca43b168c46bb992e04299abb13f654f59eee1eb535a5d",
+    "cp40_right_roof_base_front": "a94ef83a4adcc9229e9450f1e1ff1e14b0fd31bca5b069144ece2c6791fbf9a3",
+    "cp40_right_wall_base_front": "19fd2ebe5f93ee5f04dd9c0ef09472eaad3f42576c0fd5edb9254b35838c72d3",
+    "cp40_right_roof_upper_deck": "ae34a05981b3b0bec4bdb014cc367ea372f342077aa59e8efcbf3ac463dd0548",
+    "cp40_right_wall_upper_deck": "7464d0573bfae6e6d83baf196bb9cecc5f8aa9d71f8c16df0c86257a1c3c68eb",
+    "cp40_right_roof_upper_rim": "bcd2ee968cd77ca9de3f1f5382d8963396553fec46bd753e5f90b08ffdcd377b",
+    "cp40_right_wall_upper_rim": "2cb8913d91f580d59ce93dea7c77d5e804e92cf55d1e69590f7e1a0e77531bf2"
+  },
+  "actual_exposure_stops": -0.699999988079071,
+  "actual_new_material_rgb": [
+    0.17887553572654724,
+    0.19819986820220947,
+    0.21300987899303436
+  ],
+  "predeclared_camera": {
+    "name": "right_palace_roof",
+    "position_m": [
+      -332.48309326171875,
+      375.7247009277344,
+      11.021001815795898
+    ],
+    "target_m": [
+      -423.1460502077215,
+      475.4111016481991,
+      42.0
+    ],
+    "eye_height_m": 1.65,
+    "lens_mm": 32,
+    "ground_basis": "actual terrain or tread support ray",
+    "terrain_ray_ground_m": 9.371017456054688,
+    "eye_clearance_above_terrain_m": 1.649984359741211,
+    "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+    "actual_support_m": 9.371002197265625,
+    "eye_clearance_above_support_m": 1.6499996185302734,
+    "body_radius_24cm_probe_hits": []
+  },
+  "fixed_cap_roi_xyxy": [
+    300,
+    104,
+    340,
+    113
+  ],
+  "fixed_lower_facade_roi_xyxy": [
+    295,
+    125,
+    352,
+    137
+  ],
+  "limits": "Material-only generic relative appearance, not actual calibrated albedo. No new geometry/artwork/photographic texture. CP40 broader mass remains experimental. Source and actual ROI ratios not matched photo pixel-error metrics."
+}
