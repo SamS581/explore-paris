@@ -1,0 +1,20 @@
+{
+ "baseline":"CP57 same fixed cameras, actual 640x360. Visually predeclared interior ROIs on facade, no source photo registration.",
+ "palace_glazing_center":{
+  "right_near_stone":[421,151,434,184],
+  "right_wing_stone":[467,153,477,185],
+  "left_near_stone":[195,161,205,186],
+  "right_glass_control":[439,151,445,181],
+  "sky_control":[290,40,350,85],
+  "path_control":[350,272,391,306]
+ },
+ "right_palace_roof_translate2m":{
+  "right_near_stone":[298,159,319,204],
+  "right_wing_stone":[409,166,417,219],
+  "right_cornice_stone":[304,143,319,149],
+  "right_glass_control":[329,163,343,195],
+  "sky_control":[290,40,350,85],
+  "path_control":[270,307,303,328]
+ },
+ "limits":"Relative display RGB under same fixed scene exposure, geometry and camera, not calibrated material reflectance or photo pixel registration. Render sampling noise and light bounce may change controls slightly; raw image visual review mandatory. Source same-day independent pose ROI chromatic differences intrinsic material vs illumination unresolved."
+}
