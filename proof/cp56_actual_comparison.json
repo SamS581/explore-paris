@@ -1,0 +1,99 @@
+{
+  "matched_actuals": {
+    "right_palace_roof_translate2m": {
+      "source_slot_upper_visible_regions": [
+        {
+          "side": "left",
+          "source_projected_roi_polygon_px": [
+            [
+              324.6175152499117,
+              195.2335775393969
+            ],
+            [
+              326.1254289551307,
+              195.32513482752256
+            ],
+            [
+              326.02820780532124,
+              155.3268323936481
+            ],
+            [
+              324.5441693130406,
+              155.2050829511777
+            ]
+          ],
+          "sample_count": 40,
+          "cp55_mean_rgb8": 221.56666666666666,
+          "cp56_mean_rgb8": 112.1,
+          "actual_mean_abs_delta_rgb8": 109.46666666666667
+        },
+        {
+          "side": "right",
+          "source_projected_roi_polygon_px": [
+            [
+              347.7475210137089,
+              195.31823141469877
+            ],
+            [
+              350.150150821995,
+              195.19200860687656
+            ],
+            [
+              349.671065281201,
+              155.14980717179216
+            ],
+            [
+              347.30709360038645,
+              155.3176523862902
+            ]
+          ],
+          "sample_count": 98,
+          "cp55_mean_rgb8": 210.7517006802721,
+          "cp56_mean_rgb8": 112.5578231292517,
+          "actual_mean_abs_delta_rgb8": 98.1938775510204
+        }
+      ],
+      "fixed_cp48_controls": [
+        {
+          "roi": "foreground_ground_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 0,
+          "cp56_below65": 0
+        },
+        {
+          "roi": "foreground_ground_crack",
+          "actual_mean_abs_delta_rgb8": 0.01912568306010929,
+          "cp55_below65": 0,
+          "cp56_below65": 0
+        },
+        {
+          "roi": "near_step_ground_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 0,
+          "cp56_below65": 0
+        },
+        {
+          "roi": "near_step_ground_crack",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 3,
+          "cp56_below65": 3
+        },
+        {
+          "roi": "right_wall_base_stone_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 0,
+          "cp56_below65": 0
+        },
+        {
+          "roi": "right_wall_base_triangle",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp55_below65": 105,
+          "cp56_below65": 105
+        }
+      ],
+      "whole_frame_mean_abs_rgb8_delta": 0.1288454861111111,
+      "whole_frame_pixels_max_delta_gt5": 468
+    }
+  },
+  "limits": "Source-derived approximate camera-projected ROIs, not exact photo match. Source documented narrow dark slots, relative appearance only."
+}
