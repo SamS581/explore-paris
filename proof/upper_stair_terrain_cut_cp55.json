@@ -1,0 +1,15 @@
+{
+  "source_face_count": 304193,
+  "source_face_start_cp42": 62564,
+  "source_candidate_faces_bbox": 6033,
+  "source_faces_removed_and_replaced": 3225,
+  "outside_exact_plane_residual_triangles": 390,
+  "source_projected_total_area_m2": 228.56103973602876,
+  "source_projected_removed_area_sum_m2": 216.46067096898562,
+  "source_projected_removed_union_m2": 216.4606709689856,
+  "source_projected_preserved_area_m2": 12.10036876704316,
+  "source_projected_unsupported_footprint_area_m2": 21.655380703014345,
+  "footprint_area_m2": 238.11605167199994,
+  "max_float32_source_plane_roundoff_m": 1.927150367464492e-05,
+  "limits": "Only existing source terrain projected inside exact municipal stair footprint cut; outside original 3D triangle planes retained, candidate inferred physical tread heights fit source held. No coarse terrain or other source geometry edited."
+}
