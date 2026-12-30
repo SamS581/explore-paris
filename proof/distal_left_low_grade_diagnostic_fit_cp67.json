@@ -1,0 +1,93 @@
+{
+  "diagnostic_only": true,
+  "original_cp65_hold_gate": false,
+  "original_municipal_gate": true,
+  "source_archive": "lidar_distal_exterior_cp65_05m_open.npz",
+  "source_sha256": "0409627e351ec9f833bd4d9f7d3999c57d99219d74037e9d7d88c9b5e2d191b9",
+  "original_source_overlap_2mm": 23406,
+  "original_overlap_max_residual_m": 0.0006587839704871491,
+  "class2_qualified_domain_points": 2188,
+  "source_cell_vertices": 487,
+  "qualified_upward_tin_triangles": 855,
+  "held_cell_test": {
+    "held_cell_count": 90,
+    "qualified_held_cell_count": 59,
+    "held_median_abs_m": 0.007178398439374956,
+    "held_p90_abs_m": 0.026082060850555956,
+    "held_p95_abs_m": 0.028494073815576643,
+    "held_max_abs_m": 0.0489590445909589
+  },
+  "held_1_5m_block_test": {
+    "held_cell_count": 108,
+    "qualified_held_cell_count": 87,
+    "held_median_abs_m": 0.009434588606804795,
+    "held_p90_abs_m": 0.02758774468887194,
+    "held_p95_abs_m": 0.03318027168571987,
+    "held_max_abs_m": 0.042600223998461306
+  },
+  "municipal_independent_height_labels": [
+    {
+      "id": 1245771,
+      "station_cross_m": [
+        209.3628625281631,
+        10.053383664669639
+      ],
+      "municipal_label_rel_z_m": 3.1799999999999997,
+      "lidar_surface_predicted_z_m": 3.15758339386395,
+      "abs_delta_m": 0.022416606136049566
+    },
+    {
+      "id": 1245778,
+      "station_cross_m": [
+        211.71800751789425,
+        -2.0005517448337287
+      ],
+      "municipal_label_rel_z_m": 3.1199999999999974,
+      "lidar_surface_predicted_z_m": 3.1092711039780223,
+      "abs_delta_m": 0.010728896021975132
+    },
+    {
+      "id": 1245779,
+      "station_cross_m": [
+        208.86447227099876,
+        -0.05356191943093336
+      ],
+      "municipal_label_rel_z_m": 3.309999999999995,
+      "lidar_surface_predicted_z_m": 3.2704864926292565,
+      "abs_delta_m": 0.039513507370738665
+    },
+    {
+      "id": 1245781,
+      "station_cross_m": [
+        209.3481835397116,
+        -2.006233997955732
+      ],
+      "municipal_label_rel_z_m": 3.279999999999994,
+      "lidar_surface_predicted_z_m": 3.22056496363605,
+      "abs_delta_m": 0.05943503636394398
+    },
+    {
+      "id": 1250961,
+      "station_cross_m": [
+        211.62748525604687,
+        -2.0019076294992004
+      ],
+      "municipal_label_rel_z_m": 3.219999999999999,
+      "lidar_surface_predicted_z_m": 3.1183297859447205,
+      "abs_delta_m": 0.10167021405527832
+    },
+    {
+      "id": 1250962,
+      "station_cross_m": [
+        209.27804874259752,
+        10.023665474138426
+      ],
+      "municipal_label_rel_z_m": 3.279999999999994,
+      "lidar_surface_predicted_z_m": 3.1703355450003836,
+      "abs_delta_m": 0.10966445499961042
+    }
+  ],
+  "municipal_label_median_abs_m": 0.049474271867341324,
+  "municipal_label_p90_abs_m": 0.10566733452744437,
+  "limits": "Same flight holdout, not independent absolute survey. Municipal labels distinct static source, ambiguous upper/lower labels retained rather than tuned. Ground class and low spread support only, exact outside CP62 crest, no high event-like platform, no geometry replacement yet."
+}
