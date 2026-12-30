@@ -1,0 +1,135 @@
+{
+  "source": "IGN LiDAR HD COPC / Licence Ouverte 2.0",
+  "license_catalog": "https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd",
+  "source_url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_KE_2025-06-06/LHD_FXX_0647_6863_PTS_LAMB93_IGN69.copc.laz",
+  "source_tile_record": "metadata.10704",
+  "tile_acquisition": "2023-03-03",
+  "datum": "LAMB93 / IGN69. Source Z converted to scene datum33.88m",
+  "tile_bytes": 113288904,
+  "tile_points": 17121872,
+  "bbox_epsg2154": [
+    647975.0,
+    6862560.0,
+    647991.0,
+    6862576.0
+  ],
+  "query_resolution_m": 0.25,
+  "strict_transferred_bytes": 6334152,
+  "range_requests": 7,
+  "byte_cap": 32000000,
+  "point_count": 3183,
+  "class_histogram": {
+    "1": 473,
+    "2": 2483,
+    "3": 11,
+    "4": 24,
+    "5": 1,
+    "67": 191
+  },
+  "source_z_range_m": [
+    37.37,
+    41.65
+  ],
+  "coordinate_affine": {
+    "origin_local_lambert": [
+      647966.5,
+      6862548.5
+    ],
+    "coefficients": [
+      [
+        -273.3653824223821,
+        289.94581975613124
+      ],
+      [
+        1.0001159253890486,
+        0.00898260568578527
+      ],
+      [
+        -0.008983076323748345,
+        1.000063528156169
+      ]
+    ],
+    "control_lambert_xy": [
+      [
+        647934.0,
+        6862515.0
+      ],
+      [
+        647934.0,
+        6862582.0
+      ],
+      [
+        647999.0,
+        6862515.0
+      ],
+      [
+        647999.0,
+        6862582.0
+      ],
+      [
+        647966.5,
+        6862548.5
+      ],
+      [
+        647966.5,
+        6862515.0
+      ],
+      [
+        647966.5,
+        6862582.0
+      ],
+      [
+        647934.0,
+        6862548.5
+      ],
+      [
+        647999.0,
+        6862548.5
+      ]
+    ],
+    "control_scene_xy": [
+      [
+        -305.5680290294663,
+        256.151739341956
+      ],
+      [
+        -306.17027100646004,
+        323.15599250885856
+      ],
+      [
+        -240.56086974248075,
+        256.7356054919713
+      ],
+      [
+        -241.16235999286914,
+        323.7398650979952
+      ],
+      [
+        -273.36538234063465,
+        289.9458963398755
+      ],
+      [
+        -273.0644510237916,
+        256.4437635843814
+      ],
+      [
+        -273.66631713714054,
+        323.44801996491833
+      ],
+      [
+        -305.8691482770401,
+        289.6538704847066
+      ],
+      [
+        -240.861613128593,
+        290.2377398594187
+      ]
+    ],
+    "held_max_residual_m": 7.204056947607104e-05
+  },
+  "parent_CP65_source_archive_sha256": "0409627e351ec9f833bd4d9f7d3999c57d99219d74037e9d7d88c9b5e2d191b9",
+  "archive": "lidar_far_exit_cp78_025m_open.npz",
+  "archive_sha256": "d3af409de80fb1b0267f86b1c5831dc152213f7008771b82bf50e6a2ae4928d1",
+  "archive_bytes": 27167,
+  "limits": "Source survey acquisition only. Same 2023 survey, not a new epoch. Resolution request may provide no additional points if source hierarchy exhausted. Reuse original CP73 spatial holdout block rule independently; exclude all held-block raw points before train. Do not assume data supports unsupported curb transitions or grades."
+}

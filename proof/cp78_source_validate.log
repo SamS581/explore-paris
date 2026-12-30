@@ -1,0 +1,18 @@
+{
+  "source_raw_CP78_ground_count": 2483,
+  "source_raw_new_distinct_CP78_ground_count": 0,
+  "source_raw_new_distinct_training_ground_count": 0,
+  "source_raw_new_distinct_held_ground_count": 0,
+  "source_union_area_m2": 62.505191593610206,
+  "source_union_hole_count": 19,
+  "raw_dark_source_union_boundary_distances_m": [
+    0.025632601380114146,
+    0.04631414838680899,
+    0.1433311588892148,
+    0.2124215690280986,
+    0.32503439304047466
+  ]
+}
+independent original held [('road', 19, [0.021068683681983558, 0.03867308168731806]), ('sidewalk', 15, [0.013320659225207976, 0.05332512336875296])]
+new distinct held [('road', 0, None), ('sidewalk', 0, None)]
+all raw dark supported 63
