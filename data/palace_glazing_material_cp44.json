@@ -1,0 +1,300 @@
+{
+  "source": "Three checksum-matched documentary photos, separate positions same capture day, side-specific nearby stone/central tall glass medians in linear RGB. Reflection, lighting and orientation differ, not calibrated reflectance; no texture/inscription copied.",
+  "regions": [
+    {
+      "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+      "side": "right",
+      "split": "train",
+      "glazing_roi_xyxy": [
+        655,
+        158,
+        677,
+        212
+      ],
+      "adjacent_stone_roi_xyxy": [
+        641,
+        158,
+        648,
+        212
+      ],
+      "glass_pixels": 1188,
+      "stone_pixels": 378,
+      "median_glass_srgb": [
+        0.19607843137254902,
+        0.23921568627450981,
+        0.2823529411764706
+      ],
+      "median_stone_srgb": [
+        0.5215686274509804,
+        0.49019607843137253,
+        0.44313725490196076
+      ],
+      "relative_linear_rgb": [
+        0.13598786572662086,
+        0.22754717119021342,
+        0.39243266213755396
+      ],
+      "relative_linear_luma": 0.21507577213205498
+    },
+    {
+      "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+      "side": "left",
+      "split": "train",
+      "glazing_roi_xyxy": [
+        268,
+        158,
+        289,
+        211
+      ],
+      "adjacent_stone_roi_xyxy": [
+        294,
+        158,
+        306,
+        211
+      ],
+      "glass_pixels": 1113,
+      "stone_pixels": 636,
+      "median_glass_srgb": [
+        0.1843137254901961,
+        0.25098039215686274,
+        0.30980392156862746
+      ],
+      "median_stone_srgb": [
+        0.4196078431372549,
+        0.43529411764705883,
+        0.45098039215686275
+      ],
+      "relative_linear_rgb": [
+        0.19333855672876687,
+        0.32252886916709733,
+        0.45605996153183387
+      ],
+      "relative_linear_luma": 0.30736676077176944
+    },
+    {
+      "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+      "side": "right",
+      "split": "train",
+      "glazing_roi_xyxy": [
+        586,
+        140,
+        604,
+        190
+      ],
+      "adjacent_stone_roi_xyxy": [
+        609,
+        140,
+        618,
+        190
+      ],
+      "glass_pixels": 900,
+      "stone_pixels": 450,
+      "median_glass_srgb": [
+        0.15294117647058825,
+        0.20784313725490197,
+        0.26666666666666666
+      ],
+      "median_stone_srgb": [
+        0.4745098039215686,
+        0.47058823529411764,
+        0.47058823529411764
+      ],
+      "relative_linear_rgb": [
+        0.10611079759249416,
+        0.18954940094712758,
+        0.3077691007389101
+      ],
+      "relative_linear_luma": 0.18006280522663373
+    },
+    {
+      "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+      "side": "left",
+      "split": "train",
+      "glazing_roi_xyxy": [
+        241,
+        133,
+        257,
+        187
+      ],
+      "adjacent_stone_roi_xyxy": [
+        263,
+        133,
+        272,
+        187
+      ],
+      "glass_pixels": 864,
+      "stone_pixels": 486,
+      "median_glass_srgb": [
+        0.1411764705882353,
+        0.20392156862745098,
+        0.2823529411764706
+      ],
+      "median_stone_srgb": [
+        0.36470588235294116,
+        0.39215686274509803,
+        0.43529411764705883
+      ],
+      "relative_linear_rgb": [
+        0.16117009649260458,
+        0.26946352673158425,
+        0.4076681320155796
+      ],
+      "relative_linear_luma": 0.26204457324968494
+    },
+    {
+      "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+      "side": "right",
+      "split": "held",
+      "glazing_roi_xyxy": [
+        815,
+        181,
+        836,
+        229
+      ],
+      "adjacent_stone_roi_xyxy": [
+        843,
+        181,
+        852,
+        229
+      ],
+      "glass_pixels": 1008,
+      "stone_pixels": 432,
+      "median_glass_srgb": [
+        0.20392156862745098,
+        0.25098039215686274,
+        0.30196078431372547
+      ],
+      "median_stone_srgb": [
+        0.5176470588235295,
+        0.5215686274509804,
+        0.5254901960784314
+      ],
+      "relative_linear_rgb": [
+        0.14882464933285483,
+        0.21858593528814932,
+        0.31130169319000695
+      ],
+      "relative_linear_luma": 0.2107817935745151
+    },
+    {
+      "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+      "side": "left",
+      "split": "held",
+      "glazing_roi_xyxy": [
+        492,
+        191,
+        508,
+        239
+      ],
+      "adjacent_stone_roi_xyxy": [
+        514,
+        191,
+        522,
+        239
+      ],
+      "glass_pixels": 768,
+      "stone_pixels": 384,
+      "median_glass_srgb": [
+        0.19607843137254902,
+        0.2784313725490196,
+        0.35294117647058826
+      ],
+      "median_stone_srgb": [
+        0.4470588235294118,
+        0.47843137254901963,
+        0.5058823529411764
+      ],
+      "relative_linear_rgb": [
+        0.18955337712653048,
+        0.32376282024212194,
+        0.4657381816575469
+      ],
+      "relative_linear_luma": 0.310394139106703
+    }
+  ],
+  "held_relative_validation": [
+    {
+      "side": "right",
+      "train_median_relative_luma": 0.19756928867934437,
+      "held_relative_luma": 0.2107817935745151,
+      "absolute_delta": 0.013212504895170729
+    },
+    {
+      "side": "left",
+      "train_median_relative_luma": 0.2847056670107272,
+      "held_relative_luma": 0.310394139106703,
+      "absolute_delta": 0.0256884720959758
+    }
+  ],
+  "current_generic_window": {
+    "base_color": [
+      0.047,
+      0.071,
+      0.08
+    ],
+    "metallic": 0.18,
+    "roughness": 0.31
+  },
+  "proposed_generic_dark_dielectric": {
+    "base_color": [
+      0.012,
+      0.023,
+      0.038
+    ],
+    "metallic": 0.0,
+    "roughness": 0.22,
+    "ior": 1.47,
+    "specular_ior_level": 0.5,
+    "transmission": 0.0
+  },
+  "material_basis": "A closed opaque dark-interior absorber with roughly normal dielectric Fresnel response and mild reflective roughness (surface analogue). Transmission intentionally zero as interior unmodeled; no false transparent holes. One physical material for both left/right, source relative appearance differences are lighting/view-dependent, no forced separate albedo.",
+  "actual_roi_predeclared": {
+    "right_palace_roof": {
+      "right": {
+        "glass": [
+          330,
+          159,
+          344,
+          199
+        ],
+        "stone": [
+          312,
+          159,
+          324,
+          199
+        ]
+      }
+    },
+    "palace_glazing_center": {
+      "left": {
+        "glass": [
+          212,
+          164,
+          218,
+          187
+        ],
+        "stone": [
+          203,
+          164,
+          209,
+          187
+        ]
+      },
+      "right": {
+        "glass": [
+          441,
+          151,
+          447,
+          183
+        ],
+        "stone": [
+          433,
+          151,
+          439,
+          183
+        ]
+      }
+    }
+  },
+  "scope": "Only cp42_right_glass and cp42_left_glass material binding; exact aperture/frame/roof/terrain geometry and native lighting unchanged. Diagnostic actual luma ratios are not matched photographic pixel errors."
+}
