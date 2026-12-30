@@ -1,0 +1,146 @@
+{
+  "source": "Three documentarily separate CC BY 2.0 xiquinhosilva photographs (same day 2017) with same-front-facing cap and immediately below limestone sample regions. Source exact URLs, license, hashes in proof/cascade_reference_sources_cp35.json.",
+  "regions": [
+    {
+      "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+      "split": "train",
+      "source_sha256": "457b318a64ac8642f3fd8e93234a2f8d909535dd258d9ade2957b70516837fac",
+      "cap_roi_xyxy": [
+        639,
+        100,
+        690,
+        111
+      ],
+      "lower_stone_roi_xyxy": [
+        629,
+        118,
+        704,
+        138
+      ],
+      "cap_samples": 561,
+      "lower_samples": 1500,
+      "cap_median_srgb": [
+        0.3764705882352941,
+        0.3843137254901961,
+        0.396078431372549
+      ],
+      "lower_stone_median_srgb": [
+        0.5137254901960784,
+        0.49411764705882355,
+        0.4549019607843137
+      ],
+      "cap_over_lower_linear_rgb": [
+        0.5153667639523194,
+        0.5854131733502675,
+        0.7451383414035807
+      ],
+      "cap_over_lower_linear_luma": 0.5789114265421272
+    },
+    {
+      "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+      "split": "train",
+      "source_sha256": "692d9c0cdd981291277a6c45c76bcc0310edfe01acac48a5d599aaf777fec718",
+      "cap_roi_xyxy": [
+        568,
+        88,
+        616,
+        99
+      ],
+      "lower_stone_roi_xyxy": [
+        554,
+        105,
+        631,
+        122
+      ],
+      "cap_samples": 528,
+      "lower_samples": 1309,
+      "cap_median_srgb": [
+        0.29411764705882354,
+        0.32941176470588235,
+        0.3803921568627451
+      ],
+      "lower_stone_median_srgb": [
+        0.44313725490196076,
+        0.4392156862745098,
+        0.44313725490196076
+      ],
+      "cap_over_lower_linear_rgb": [
+        0.4260834533745952,
+        0.5471574887953409,
+        0.7238953515338794
+      ],
+      "cap_over_lower_linear_luma": 0.5340008160457956
+    },
+    {
+      "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+      "split": "held",
+      "source_sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+      "cap_roi_xyxy": [
+        794,
+        129,
+        846,
+        138
+      ],
+      "lower_stone_roi_xyxy": [
+        779,
+        145,
+        861,
+        165
+      ],
+      "cap_samples": 468,
+      "lower_samples": 1640,
+      "cap_median_srgb": [
+        0.3568627450980392,
+        0.3803921568627451,
+        0.41568627450980394
+      ],
+      "lower_stone_median_srgb": [
+        0.5058823529411764,
+        0.5019607843137255,
+        0.49411764705882355
+      ],
+      "cap_over_lower_linear_rgb": [
+        0.47655580163152517,
+        0.5537762949926962,
+        0.6908101658048916
+      ],
+      "cap_over_lower_linear_luma": 0.5466516892707617
+    }
+  ],
+  "training_relative_rgb_median": [
+    0.4707251086634573,
+    0.5662853310728042,
+    0.7345168464687301
+  ],
+  "held_relative_rgb": [
+    0.47655580163152517,
+    0.5537762949926962,
+    0.6908101658048916
+  ],
+  "held_rgb_absolute_ratio_delta": [
+    0.005830692968067874,
+    0.012509036080108005,
+    0.043706680663838426
+  ],
+  "held_linear_luma_predicted": 0.5573747118495441,
+  "held_linear_luma_observed": 0.5466516892707617,
+  "held_luma_delta": 0.010723022578782437,
+  "existing_generic_palace_stone_albedo": [
+    0.38,
+    0.35,
+    0.29
+  ],
+  "candidate_generic_cap_albedo": [
+    0.17887554129211378,
+    0.19819986587548147,
+    0.2130098854759317
+  ],
+  "candidate_properties": {
+    "roughness": 0.89,
+    "metallic": 0.0,
+    "noise_scale": 2.8,
+    "bump_strength": 0.25,
+    "bump_distance_m": 0.018
+  },
+  "scope": "Only existing CP40 top cap wall and raised rim objects, lower fascia and deck remain identical CP40 geometry/material/light. Reflectance ratio is inferred material analogue, not color-calibrated scan; source lighting, exposure and pose differ. No copied photographic textures/inscriptions."
+}
