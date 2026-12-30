@@ -1,0 +1,35 @@
+{
+  "camera": "palace_glazing_center",
+  "actual_groups": [
+    {
+      "group": "selected",
+      "pixels": 42,
+      "cp47_mean_rgb8": 21.404761904761905,
+      "cp50_mean_rgb8": 11.531746031746032,
+      "mean_abs_rgb8_delta": 19.936507936507937,
+      "cp47_below65": 42,
+      "cp50_below65": 41
+    },
+    {
+      "group": "control",
+      "pixels": 275,
+      "cp47_mean_rgb8": 193.88363636363636,
+      "cp50_mean_rgb8": 193.53333333333333,
+      "mean_abs_rgb8_delta": 0.3503030303030303,
+      "cp47_below65": 0,
+      "cp50_below65": 0
+    },
+    {
+      "group": "unselected_dark",
+      "pixels": 134,
+      "cp47_mean_rgb8": 18.676616915422887,
+      "cp50_mean_rgb8": 18.654228855721392,
+      "mean_abs_rgb8_delta": 1.0422885572139304,
+      "cp47_below65": 134,
+      "cp50_below65": 134
+    }
+  ],
+  "actual_whole_frame_mean_abs": 0.012008101851851851,
+  "actual_pixels_max_delta_gt5": 77,
+  "limits": "Fixed residual actual dark/bright sample comparison, not reference-photo accuracy or final visual selection."
+}
