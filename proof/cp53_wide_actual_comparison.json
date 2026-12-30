@@ -1,0 +1,44 @@
+{
+  "camera": "palace_glazing_center",
+  "actual_groups": [
+    {
+      "roi": "left_residual_top",
+      "samples": 91,
+      "cp47_mean_rgb8": 18.326007326007325,
+      "cp53_mean_rgb8": 18.326007326007325,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 91,
+      "cp53_below65": 91
+    },
+    {
+      "roi": "right_wall_base",
+      "samples": 85,
+      "cp47_mean_rgb8": 20.4,
+      "cp53_mean_rgb8": 20.4,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 85,
+      "cp53_below65": 85
+    },
+    {
+      "roi": "walkway_control",
+      "samples": 148,
+      "cp47_mean_rgb8": 178.1036036036036,
+      "cp53_mean_rgb8": 178.1036036036036,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 0,
+      "cp53_below65": 0
+    },
+    {
+      "roi": "wall_stone_control",
+      "samples": 127,
+      "cp47_mean_rgb8": 212.2729658792651,
+      "cp53_mean_rgb8": 212.2729658792651,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 0,
+      "cp53_below65": 0
+    }
+  ],
+  "whole_frame_mean_abs_delta": 0.016494502314814814,
+  "pixels_max_delta_gt5": 198,
+  "limits": "Exact matched actual CP47 and geometry-only CP53 wide view; local correction lies primarily out of this camera framing."
+}

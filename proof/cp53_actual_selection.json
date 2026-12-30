@@ -1,0 +1,23 @@
+{
+  "selection": "Scoped optional source-qualified geometry-only duplicate-ribbon correction, CP47 accepted component preserved, CP41 overall optional and CP2 main unchanged.",
+  "actual_translated_proof": "proof/right_palace_roof_translate2m_day_raw_cp53.png",
+  "actual_wide_proof": "proof/palace_glazing_center_day_raw_cp53.png",
+  "actual_overheads_removed": 81,
+  "actual_route_support_samples": 417,
+  "actual_lost_support": [],
+  "actual_grade_changes": [],
+  "actual_supported_eyes": [
+    "trocadero",
+    "trocadero_actual",
+    "stair_mid",
+    "lower_a",
+    "lower_b",
+    "fountain_side",
+    "palace_reverse",
+    "lower_a_translate2m",
+    "right_palace_roof",
+    "right_palace_roof_translate2m",
+    "palace_glazing_center"
+  ],
+  "visual_limit": "Translated crack foreground greatly improved; exact wide view unchanged aside from negligible differences and retains unrelated source gaps. Residual unqualified ribbon fragments and other architecture/foreground defects remain; no lifelike claim. No CP49/50 material or arbitrary lighting changes."
+}
