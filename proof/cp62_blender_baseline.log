@@ -1,0 +1,1372 @@
+{
+  "actual_confirmed": 196,
+  "actual_control": 0,
+  "contact_n": 42,
+  "max_face_residual": 1.6842499899638597e-05,
+  "actual_floor_support_count": 42,
+  "actual_cap_support_count": 42,
+  "camera_support_count": 11
+}
+{
+  "actual_overheads_removed": 81,
+  "actual_predicted_checks": 81,
+  "prior_mean_sky_open": 0.04938271604938271,
+  "after_mean_sky_open": 14.777777777777779,
+  "actual_route_support_n": 417,
+  "route_lost": 0,
+  "route_changed": 0,
+  "supported_eyes": 11,
+  "old_unchanged_paving_faces": 8163,
+  "new_residual_faces": 51
+}
+{
+  "all_geometry_hashes": 67,
+  "unchanged_materials": 65,
+  "actual_aperture_rays": 28,
+  "max_recess_residual_m": 4.315837287515549e-05,
+  "actual_route_clear": true,
+  "actual_overheads_removed": 81
+}
+{
+  "actual_tread_footings": 265,
+  "actual_connector_samples": 417,
+  "actual_connector_lost": 0,
+  "actual_connector_grade_changed": 40,
+  "actual_connector_max_grade_change_m": 0.063568115234375,
+  "actual_tread_route_body_clear": 40,
+  "actual_eyes": 11,
+  "explicit_stair_mid_diagnostic_reanchor": {
+    "name": "stair_mid",
+    "prior_support_m": 15.241226196289062,
+    "new_source_tread_support_m": 15.213356018066406,
+    "grade_delta_m": -0.02787017822265625,
+    "prior_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.891225814819336
+    ],
+    "actual_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.86335563659668
+    ],
+    "eye_clearance_m": 1.6499996185302734,
+    "only_nonrendered_diagnostic_reanchored": true
+  },
+  "actual_analytical_confirmed": 59,
+  "actual_stair_controls": 0,
+  "actual_unchanged_terrain_faces": 363532
+}
+{
+  "actual_wall_faces_removed": 2,
+  "actual_unchanged_wall_faces": 9585,
+  "actual_slot_backing_rays": 12,
+  "actual_slot_max_residual_m": 0.0,
+  "central_aperture_rays": 28,
+  "prior_tread_footing": 265
+}
+{
+  "actual_prior_thin_ledge_faces_removed": 96,
+  "actual_other_stone_faces_unchanged": 9497,
+  "actual_source_top_held_rays": 29,
+  "actual_source_top_p90_m": 0.053101348876953114,
+  "actual_top_interp_max_m": 2.8487290890666372e-06,
+  "actual_upper_roof_rays": 135,
+  "central_recess_rays": 28,
+  "flanking_slot_rays": 12
+}
+{
+  "actual_unchanged_prior_material_bindings": 71,
+  "actual_new_objects": [
+    {
+      "name": "cp59_first_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 51.400001525878906,
+      "z_max": 53.81800079345703
+    },
+    {
+      "name": "cp59_first_fascia_rib_relief",
+      "faces": 464,
+      "vertices": 640,
+      "z_min": 51.43000030517578,
+      "z_max": 57.060001373291016
+    },
+    {
+      "name": "cp59_second_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 110.0999984741211,
+      "z_max": 112.01799774169922
+    },
+    {
+      "name": "cp59_second_fascia_rib_relief",
+      "faces": 344,
+      "vertices": 480,
+      "z_min": 110.12999725341797,
+      "z_max": 115.05999755859375
+    },
+    {
+      "name": "cp59_first_documented_upper_glass",
+      "faces": 1,
+      "vertices": 4,
+      "z_min": 60.20000076293945,
+      "z_max": 64.19999694824219
+    },
+    {
+      "name": "cp59_first_documented_upper_frame",
+      "faces": 145,
+      "vertices": 196,
+      "z_min": 60.18000030517578,
+      "z_max": 64.4000015258789
+    },
+    {
+      "name": "cp59_summit_enclosed_exterior",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 276.3500061035156,
+      "z_max": 280.8500061035156
+    },
+    {
+      "name": "cp59_summit_enclosed_frames",
+      "faces": 220,
+      "vertices": 304,
+      "z_min": 276.3500061035156,
+      "z_max": 281.0899963378906
+    }
+  ],
+  "actual_new_fascia_surface_rays": [
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -21.79098892211914,
+        6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -6.452569484710693,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -6.452569007873535,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -21.79098892211914,
+        -6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        21.79098892211914,
+        -6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        6.452569484710693,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        6.452569007873535,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        21.79098892211914,
+        6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    }
+  ],
+  "actual_camera_xyz_m": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_camera_rotation": [
+    1.7354439496994019,
+    2.445114262172865e-07,
+    -2.3466906547546387
+  ],
+  "actual_ground_support_m": 24.823789215087892,
+  "actual_horizontal_translation_m": 0.0,
+  "actual_clearance_m": 1.65,
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_source_top_held": 29,
+  "actual_prior_roof_held": 135,
+  "actual_prior_central_recesses": 28,
+  "actual_prior_flanking_recesses": 12,
+  "actual_prior_tread_footings": 265,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": []
+}
+{
+  "actual_pair_spacing_m": [
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444
+  ],
+  "actual_upper_cross_members": 80,
+  "actual_exact_prior_arch_removal": {
+    "iron": {
+      "exact_beam_components": 364,
+      "exact_removed_faces": 2184,
+      "other_faces_preserved": 7962
+    },
+    "iron_dark": {
+      "exact_beam_components": 164,
+      "exact_removed_faces": 984,
+      "other_faces_preserved": 1330
+    }
+  },
+  "actual_old_other_mesh_hashes_unchanged": 77,
+  "actual_new_objects": [
+    {
+      "name": "cp60_pedestal_inner_support",
+      "vertices": 64,
+      "faces": 48
+    },
+    {
+      "name": "cp61_paired_arch_chord_plates",
+      "vertices": 12288,
+      "faces": 9216
+    },
+    {
+      "name": "cp61_paired_arch_open_web",
+      "vertices": 56256,
+      "faces": 42192
+    },
+    {
+      "name": "cp61_paired_first_floor_spandrel",
+      "vertices": 3904,
+      "faces": 2928
+    },
+    {
+      "name": "cp61_upper_transverse_cross_braces",
+      "vertices": 640,
+      "faces": 480
+    }
+  ],
+  "actual_arch_endpoint_pedestal_ground_contact": [
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5629024505615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5556221008300781,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4856452941894531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.47027587890625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5793633460998535,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5720834732055664,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.5061798095703125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4908103942871094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.05199098587036133,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.09971809387207031,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0862417221069336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.019909381866455078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.024850845336914062,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.06662511825561523,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.10521602630615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.04638385772705078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.9002747535705566,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.846076488494873,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.28943967819213867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.1316981315612793,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.909947395324707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.8557500839233398,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.2994523048400879,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.14171123504638672,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6597104072570801,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6257357597351074,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.0416569709777832,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0756382942199707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6681170463562012,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6311664581298828,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.04913616180419922,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0741109848022461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.33507537841796875,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34640026092529297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4911484718322754,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5170340538024902,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34356069564819336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.3548855781555176,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5009913444519043,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5268774032592773,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4854888916015625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5404958724975586,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6647257804870605,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7108349800109863,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.47664451599121094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5252227783203125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6563315391540527,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6994643211364746,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.24959850311279297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.12340497970581055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7659850120544434,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6931805610656738,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.26351356506347656,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.13732099533081055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.777524471282959,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7047214508056641,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0951070785522461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.17033767700195312,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4802207946777344,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4510993957519531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.08438348770141602,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.1671137809753418,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.48902463912963867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4534749984741211,
+      "bottom_gap_m": 0.0
+    }
+  ],
+  "actual_spandrel_fascia_contact_rays": [
+    {
+      "side": 0,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 0,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    }
+  ],
+  "actual_max_foot_bottom_gap_m": 0.0,
+  "actual_main_route_source_samples_near_tower": 118,
+  "actual_main_route_nearest_footprint_clearance_m": 10.091629179958675,
+  "actual_main_route_first_hit_height_unchanged": true,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": [],
+  "actual_prior_treads": 265,
+  "actual_prior_new_fascia_rays": 24,
+  "actual_camera": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_exposure": -0.699999988079071
+}
+{
+  "camera_positions": [
+    {
+      "position_m": [
+        -263.4652099609375,
+        303.7691955566406,
+        5.479795932769775
+      ],
+      "support_z_m": 3.8297958374023438,
+      "support_object": "paving",
+      "mapped_way": "way/1192650211",
+      "along_segment_m": 1.0,
+      "eye_clearance_m": 1.65,
+      "body_radius_m": 0.24,
+      "body_hits": []
+    },
+    {
+      "position_m": [
+        -262.07562255859375,
+        305.2076110839844,
+        5.5437493324279785
+      ],
+      "support_z_m": 3.893749237060547,
+      "support_object": "road",
+      "mapped_way": "way/1192650211",
+      "along_segment_m": 3.0,
+      "eye_clearance_m": 1.65,
+      "body_radius_m": 0.24,
+      "body_hits": []
+    }
+  ],
+  "first_hit_above_inferred_water_count": 10,
+  "probe_count": 102,
+  "first_hit_object_count": {
+    "no hit": 31,
+    "IGN terrain, 25 m grid, ground datum at tower": 71
+  }
+}
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp42.blend"
+Fra:1 Mem:432.40M (Peak 432.40M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp61_upper_transverse_cross_braces
+Fra:1 Mem:432.49M (Peak 432.49M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp61_paired_first_floor_spandrel
+Fra:1 Mem:432.99M (Peak 432.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp61_paired_arch_open_web
+Fra:1 Mem:438.92M (Peak 438.92M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp61_paired_arch_chord_plates
+Fra:1 Mem:440.21M (Peak 440.21M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp60_pedestal_inner_support
+Fra:1 Mem:440.23M (Peak 440.23M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_summit_enclosed_frames
+Fra:1 Mem:440.26M (Peak 440.26M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_summit_enclosed_exterior
+Fra:1 Mem:440.27M (Peak 440.27M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_first_documented_upper_frame
+Fra:1 Mem:440.29M (Peak 440.29M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_first_documented_upper_glass
+Fra:1 Mem:440.29M (Peak 440.29M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_second_fascia_rib_relief
+Fra:1 Mem:440.35M (Peak 440.35M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_second_fascia_panels
+Fra:1 Mem:440.35M (Peak 440.35M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_first_fascia_rib_relief
+Fra:1 Mem:440.43M (Peak 440.43M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp59_first_fascia_panels
+Fra:1 Mem:440.43M (Peak 440.43M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp57_right_cornice
+Fra:1 Mem:440.54M (Peak 440.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp56_right_flanking_right
+Fra:1 Mem:440.54M (Peak 440.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp56_right_flanking_left
+Fra:1 Mem:440.55M (Peak 440.55M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp55_upper_flank_stair
+Fra:1 Mem:440.60M (Peak 440.60M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp47_right_source_flank_wall
+Fra:1 Mem:440.64M (Peak 440.64M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp47_left_source_flank_wall
+Fra:1 Mem:440.67M (Peak 440.67M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_wall_upper_rim
+Fra:1 Mem:440.68M (Peak 440.68M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_roof_upper_rim
+Fra:1 Mem:440.68M (Peak 440.68M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_wall_upper_deck
+Fra:1 Mem:440.68M (Peak 440.68M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_roof_upper_deck
+Fra:1 Mem:440.68M (Peak 440.68M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_wall_base_front
+Fra:1 Mem:440.68M (Peak 440.68M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_roof_base_front
+Fra:1 Mem:440.68M (Peak 440.68M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_wall_base_side
+Fra:1 Mem:440.69M (Peak 440.69M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp40_right_roof_base_side
+Fra:1 Mem:440.69M (Peak 440.69M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp42_left_reveal
+Fra:1 Mem:440.69M (Peak 440.69M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp42_left_frame
+Fra:1 Mem:440.72M (Peak 440.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp42_left_glass
+Fra:1 Mem:440.72M (Peak 440.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp42_right_reveal
+Fra:1 Mem:440.73M (Peak 440.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp42_right_frame
+Fra:1 Mem:440.75M (Peak 440.75M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cp42_right_glass
+Fra:1 Mem:440.75M (Peak 440.75M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | two_terraces_boundary_cp41
+Fra:1 Mem:440.91M (Peak 440.91M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_stair_foundations
+Fra:1 Mem:441.00M (Peak 441.00M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_stair_rails
+Fra:1 Mem:441.01M (Peak 441.01M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_wall_caps
+Fra:1 Mem:441.09M (Peak 441.09M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_retaining_walls
+Fra:1 Mem:441.24M (Peak 441.24M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | terrace_treads
+Fra:1 Mem:441.33M (Peak 441.33M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_roof_concrete
+Fra:1 Mem:441.35M (Peak 441.35M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_tile
+Fra:1 Mem:441.36M (Peak 441.36M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_slate
+Fra:1 Mem:441.41M (Peak 441.41M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_slate_zinc
+Fra:1 Mem:441.60M (Peak 441.60M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_concrete
+Fra:1 Mem:442.34M (Peak 442.34M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_brick
+Fra:1 Mem:442.53M (Peak 442.53M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_millstone
+Fra:1 Mem:442.79M (Peak 442.79M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_stone_brick
+Fra:1 Mem:445.29M (Peak 445.29M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | city_stone
+Fra:1 Mem:449.90M (Peak 450.82M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | nozzles
+Fra:1 Mem:449.95M (Peak 450.82M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | basin_bottom
+Fra:1 Mem:449.96M (Peak 450.82M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | basin
+Fra:1 Mem:450.20M (Peak 450.82M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | water
+Fra:1 Mem:450.21M (Peak 450.82M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_spray_cp34_2
+Fra:1 Mem:450.47M (Peak 450.82M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_spray_cp34_1
+Fra:1 Mem:450.73M (Peak 450.82M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_spray_cp34_0
+Fra:1 Mem:450.98M (Peak 450.98M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paulownia_bark_cp34
+Fra:1 Mem:453.53M (Peak 453.53M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_3
+Fra:1 Mem:455.13M (Peak 455.13M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_2
+Fra:1 Mem:456.69M (Peak 456.69M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_1
+Fra:1 Mem:458.26M (Peak 458.26M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_spray_cp31_0
+Fra:1 Mem:459.85M (Peak 459.85M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | plane_bark_cp31
+Fra:1 Mem:468.16M (Peak 469.35M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf3
+Fra:1 Mem:475.46M (Peak 476.71M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf3
+Fra:1 Mem:480.59M (Peak 480.59M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf2
+Fra:1 Mem:487.93M (Peak 489.18M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf2
+Fra:1 Mem:492.96M (Peak 493.59M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf1
+Fra:1 Mem:500.22M (Peak 501.46M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf1
+Fra:1 Mem:506.63M (Peak 506.63M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | detail_leaf0
+Fra:1 Mem:513.95M (Peak 515.20M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | leaf0
+Fra:1 Mem:518.92M (Peak 519.54M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | trunk
+Fra:1 Mem:524.50M (Peak 524.50M) | Time:00:00.36 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | road
+Fra:1 Mem:524.52M (Peak 524.52M) | Time:00:00.36 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | paving
+Fra:1 Mem:527.58M (Peak 528.01M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | stone_light
+Fra:1 Mem:530.23M (Peak 530.23M) | Time:00:00.40 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window
+Fra:1 Mem:533.53M (Peak 533.53M) | Time:00:00.42 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window_frame
+Fra:1 Mem:534.67M (Peak 534.67M) | Time:00:00.43 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | palace_shadow
+Fra:1 Mem:541.22M (Peak 542.54M) | Time:00:00.46 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | palace_stone
+Fra:1 Mem:542.69M (Peak 542.69M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | roof
+Fra:1 Mem:543.35M (Peak 543.35M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | wall
+Fra:1 Mem:546.37M (Peak 546.37M) | Time:00:00.48 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | limestone
+Fra:1 Mem:548.35M (Peak 548.54M) | Time:00:00.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | glass
+Fra:1 Mem:548.35M (Peak 548.54M) | Time:00:00.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | iron_dark
+Fra:1 Mem:548.62M (Peak 548.62M) | Time:00:00.50 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | iron
+Fra:1 Mem:549.96M (Peak 549.96M) | Time:00:00.51 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | IGN terrain, 25 m grid, ground datum at tower
+Fra:1 Mem:646.51M (Peak 693.26M) | Time:00:02.68 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:646.18M (Peak 693.26M) | Time:00:02.68 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading original_paulownia_spray_cp34_2.png
+Fra:1 Mem:647.09M (Peak 693.26M) | Time:00:02.70 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Images | Loading original_paulownia_spray_cp34_1.png
+Fra:1 Mem:647.98M (Peak 693.26M) | Time:00:02.70 | Mem:1.79M, Peak:1.79M | Scene, ViewLayer | Updating Images | Loading original_paulownia_spray_cp34_0.png
+Fra:1 Mem:648.87M (Peak 693.26M) | Time:00:02.70 | Mem:2.68M, Peak:2.68M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_3.png
+Fra:1 Mem:649.64M (Peak 693.26M) | Time:00:02.71 | Mem:3.45M, Peak:3.45M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_2.png
+Fra:1 Mem:650.42M (Peak 693.26M) | Time:00:02.71 | Mem:4.22M, Peak:4.22M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_1.png
+Fra:1 Mem:651.19M (Peak 693.26M) | Time:00:02.72 | Mem:5.00M, Peak:5.00M | Scene, ViewLayer | Updating Images | Loading original_plane_spray_cp31_0.png
+Fra:1 Mem:651.96M (Peak 693.26M) | Time:00:02.72 | Mem:5.77M, Peak:5.77M | Scene, ViewLayer | Updating Images | Loading sandstone_blocks_08_rough_1k.jpg
+Fra:1 Mem:655.96M (Peak 693.26M) | Time:00:02.73 | Mem:9.77M, Peak:9.77M | Scene, ViewLayer | Updating Images | Loading sandstone_blocks_08_normal_1k.jpg
+Fra:1 Mem:659.96M (Peak 693.26M) | Time:00:02.74 | Mem:13.77M, Peak:13.77M | Scene, ViewLayer | Updating Images | Loading sandstone_blocks_08_diff_1k.jpg
+Fra:1 Mem:663.96M (Peak 693.26M) | Time:00:02.76 | Mem:17.77M, Peak:17.77M | Scene, ViewLayer | Updating Images | Loading asphalt_03_rough_1k.jpg
+Fra:1 Mem:667.96M (Peak 693.26M) | Time:00:02.78 | Mem:21.77M, Peak:21.77M | Scene, ViewLayer | Updating Images | Loading asphalt_03_normal_1k.jpg
+Fra:1 Mem:671.96M (Peak 693.26M) | Time:00:02.80 | Mem:25.77M, Peak:25.77M | Scene, ViewLayer | Updating Images | Loading asphalt_03_diff_1k.jpg
+Fra:1 Mem:675.96M (Peak 693.26M) | Time:00:02.82 | Mem:29.77M, Peak:29.77M | Scene, ViewLayer | Updating Images | Loading leafy_grass_rough_1k.jpg
+Fra:1 Mem:679.96M (Peak 693.26M) | Time:00:02.83 | Mem:33.77M, Peak:33.77M | Scene, ViewLayer | Updating Images | Loading leafy_grass_normal_1k.jpg
+Fra:1 Mem:683.96M (Peak 693.26M) | Time:00:02.85 | Mem:37.77M, Peak:37.77M | Scene, ViewLayer | Updating Images | Loading leafy_grass_diff_1k.jpg
+Fra:1 Mem:687.96M (Peak 695.97M) | Time:00:02.89 | Mem:41.77M, Peak:41.77M | Scene, ViewLayer | Updating Images | Loading pavement_01_rough_1k.jpg
+Fra:1 Mem:691.96M (Peak 699.97M) | Time:00:02.90 | Mem:45.77M, Peak:45.77M | Scene, ViewLayer | Updating Images | Loading pavement_01_normal_1k.jpg
+Fra:1 Mem:695.96M (Peak 703.97M) | Time:00:02.91 | Mem:49.77M, Peak:49.77M | Scene, ViewLayer | Updating Images | Loading pavement_01_diff_1k.jpg
+Fra:1 Mem:699.96M (Peak 707.97M) | Time:00:02.93 | Mem:53.77M, Peak:53.77M | Scene, ViewLayer | Updating Images | Loading ortho_ign_open.jpg
+Fra:1 Mem:707.63M (Peak 739.98M) | Time:00:03.03 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:707.63M (Peak 739.98M) | Time:00:03.03 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:707.63M (Peak 739.98M) | Time:00:03.03 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:707.63M (Peak 739.98M) | Time:00:03.03 | Mem:67.11M, Peak:67.11M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:707.87M (Peak 739.98M) | Time:00:03.03 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:707.87M (Peak 739.98M) | Time:00:03.03 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:707.87M (Peak 739.98M) | Time:00:03.03 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:707.87M (Peak 739.98M) | Time:00:03.03 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:707.87M (Peak 739.98M) | Time:00:03.03 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:707.87M (Peak 739.98M) | Time:00:03.03 | Mem:67.27M, Peak:67.27M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:707.89M (Peak 739.98M) | Time:00:03.03 | Mem:67.29M, Peak:67.29M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:707.89M (Peak 739.98M) | Time:00:03.03 | Mem:67.29M, Peak:67.29M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:707.89M (Peak 739.98M) | Time:00:03.03 | Mem:67.29M, Peak:67.29M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:707.89M (Peak 739.98M) | Time:00:03.03 | Mem:67.29M, Peak:67.29M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:732.58M (Peak 739.98M) | Time:00:03.10 | Mem:67.29M, Peak:67.29M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:810.83M (Peak 810.83M) | Time:00:03.37 | Mem:67.29M, Peak:67.29M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.37 | Mem:145.52M, Peak:145.52M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_2 15/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.37 | Mem:145.56M, Peak:145.56M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_2 15/15 | Building BVH 0%
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.37 | Mem:145.61M, Peak:145.66M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_1 14/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.37 | Mem:145.71M, Peak:145.75M | Scene, ViewLayer | Updating Geometry BVH paulownia_spray_cp34_0 13/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.37 | Mem:145.80M, Peak:145.85M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_3 12/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.38 | Mem:146.39M, Peak:146.67M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_2 11/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.38 | Mem:146.96M, Peak:147.24M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_1 10/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.39 | Mem:147.54M, Peak:147.82M | Scene, ViewLayer | Updating Geometry BVH plane_spray_cp31_0 9/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.39 | Mem:148.13M, Peak:148.41M | Scene, ViewLayer | Updating Geometry BVH detail_leaf3 8/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.43 | Mem:152.67M, Peak:154.55M | Scene, ViewLayer | Updating Geometry BVH leaf3 7/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.47 | Mem:157.06M, Peak:159.40M | Scene, ViewLayer | Updating Geometry BVH detail_leaf2 6/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.50 | Mem:161.63M, Peak:163.53M | Scene, ViewLayer | Updating Geometry BVH leaf2 5/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.53 | Mem:165.92M, Peak:168.21M | Scene, ViewLayer | Updating Geometry BVH detail_leaf1 4/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.56 | Mem:170.44M, Peak:172.32M | Scene, ViewLayer | Updating Geometry BVH leaf1 3/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.59 | Mem:176.00M, Peak:178.95M | Scene, ViewLayer | Updating Geometry BVH detail_leaf0 2/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.62 | Mem:180.55M, Peak:182.45M | Scene, ViewLayer | Updating Geometry BVH leaf0 1/15 | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.62 | Mem:183.05M, Peak:183.05M | Scene, ViewLayer | Updating Geometry BVH leaf0 1/15 | Building BVH 0%
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.65 | Mem:184.80M, Peak:187.05M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.65 | Mem:184.80M, Peak:187.05M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:03.87 | Mem:235.55M, Peak:235.55M | Scene, ViewLayer | Updating Scene BVH | Building BVH 28%
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:04.12 | Mem:267.55M, Peak:267.55M | Scene, ViewLayer | Updating Scene BVH | Building BVH 80%
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:04.30 | Mem:248.80M, Peak:279.55M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:810.81M (Peak 810.83M) | Time:00:04.30 | Mem:248.80M, Peak:279.55M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:887.44M (Peak 887.44M) | Time:00:04.51 | Mem:248.80M, Peak:279.55M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:887.44M (Peak 887.44M) | Time:00:04.51 | Mem:325.43M, Peak:325.43M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:887.44M (Peak 887.44M) | Time:00:04.51 | Mem:325.43M, Peak:325.43M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:887.44M (Peak 887.44M) | Time:00:04.51 | Mem:325.43M, Peak:325.43M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:887.44M (Peak 887.44M) | Time:00:04.51 | Mem:325.43M, Peak:325.43M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:888.44M (Peak 888.44M) | Time:00:04.86 | Mem:326.43M, Peak:326.43M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:888.44M (Peak 888.44M) | Time:00:04.86 | Mem:326.43M, Peak:326.43M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:888.44M (Peak 888.44M) | Time:00:04.86 | Mem:326.51M, Peak:326.51M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:888.44M (Peak 888.44M) | Time:00:04.86 | Mem:326.51M, Peak:326.51M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:889.44M (Peak 893.94M) | Time:00:04.90 | Mem:327.53M, Peak:330.02M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:889.44M (Peak 893.94M) | Time:00:04.90 | Mem:327.53M, Peak:330.02M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:889.44M (Peak 893.94M) | Time:00:04.90 | Mem:327.53M, Peak:330.02M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:889.45M (Peak 893.94M) | Time:00:04.90 | Mem:327.45M, Peak:330.02M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:889.45M (Peak 893.94M) | Time:00:04.90 | Mem:327.53M, Peak:330.02M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:889.45M (Peak 893.94M) | Time:00:04.90 | Mem:327.53M, Peak:330.02M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:889.45M (Peak 893.94M) | Time:00:04.90 | Mem:327.53M, Peak:330.02M | Scene, ViewLayer | Sample 0/10
+Fra:1 Mem:897.37M (Peak 897.37M) | Time:00:06.26 | Remaining:00:12.23 | Mem:335.44M, Peak:335.44M | Scene, ViewLayer | Sample 1/10
+Fra:1 Mem:900.88M (Peak 907.91M) | Time:00:17.73 | Mem:335.44M, Peak:335.44M | Scene, ViewLayer | Sample 10/10
+Fra:1 Mem:900.88M (Peak 907.91M) | Time:00:17.73 | Mem:335.44M, Peak:335.44M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/distal_basin_day_raw_baseline_cp61.png'
+Time: 00:17.96 (Saving: 00:00.20)
+
+
+Blender quit
