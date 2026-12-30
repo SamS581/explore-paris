@@ -1,0 +1,90 @@
+{
+  "baseline_cp41": "48cc12aec3b77635a8426a5015eee01062a5ef7d",
+  "actual_pair": {
+    "baseline": "right_palace_baseline_day_raw_cp40.png",
+    "candidate": "right_palace_roof_day_raw_cp40.png",
+    "same_camera": [
+      -332.48309326171875,
+      375.7247009277344,
+      11.021001815795898
+    ],
+    "mean_abs_rgb8_change": 0.5280251736111111,
+    "pixels_gt5_fraction": 0.014592013888888889,
+    "fixed_roof_roi_xyxy": [
+      230,
+      60,
+      400,
+      160
+    ],
+    "new_sky_occlusion_pixel_proxy": 2796,
+    "limits": "Actual same-camera image change and rough blue-sky proxy, not photo-error metric."
+  },
+  "actual_roof_rays": 135,
+  "actual_held_by_band": {
+    "upper_deck": {
+      "rays": 40,
+      "source_abs_p90_m": 0.07550888061523438
+    },
+    "upper_rim": {
+      "rays": 15,
+      "source_abs_p90_m": 0.06597976684570311
+    },
+    "base_side": {
+      "rays": 40,
+      "source_abs_p90_m": 0.044612121582031254
+    },
+    "base_front": {
+      "rays": 40,
+      "source_abs_p90_m": 0.1277206420898438
+    }
+  },
+  "actual_max_model_error_m": 3.0272669206965475e-06,
+  "actual_eyes": [
+    {
+      "name": "right_palace_roof",
+      "position_m": [
+        -332.48309326171875,
+        375.7247009277344,
+        11.021001815795898
+      ],
+      "target_m": [
+        -423.1460502077215,
+        475.4111016481991,
+        42.0
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 32,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 9.371017456054688,
+      "eye_clearance_above_terrain_m": 1.649984359741211,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 9.371002197265625,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    },
+    {
+      "name": "right_palace_roof_translate2m",
+      "position_m": [
+        -331.04876708984375,
+        374.3309020996094,
+        10.942266464233398
+      ],
+      "target_m": [
+        -423.1460502077215,
+        475.4111016481991,
+        42.0
+      ],
+      "eye_height_m": 1.65,
+      "lens_mm": 32,
+      "ground_basis": "actual terrain or tread support ray",
+      "terrain_ray_ground_m": 9.292266845703125,
+      "eye_clearance_above_terrain_m": 1.6499996185302734,
+      "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+      "actual_support_m": 9.292266845703125,
+      "eye_clearance_above_support_m": 1.6499996185302734,
+      "body_radius_24cm_probe_hits": []
+    }
+  ],
+  "translated_render": "Not rendered: 150s exclusive limit, candidate and baseline consumed 129s elapsed including archive. Translated eye support/clearance actually verified but image not claimed.",
+  "selection": "Scoped source-qualified visible right roof mass is substantially closer to the real stepped tower silhouette than flat baseline, but still obvious plain white blocks. Keep only as an optional architectural mass candidate; translated actual and refined appearance/architectural joints needed before integrated quality selection. No left symmetry or photorealism claim."
+}
