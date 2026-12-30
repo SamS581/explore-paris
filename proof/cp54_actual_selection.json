@@ -1,0 +1,12 @@
+{
+  "selection": "Qualified combined optional physical quality prototype CP44 glazing, CP47 source flanking retaining walls, CP53 clipped duplicate paving together; underlying CP42 remains experimental and no global default promotion.",
+  "components": {
+    "CP44": "d3e58e08eae2a9da3581842dedfea13e8be83e89",
+    "CP47": "13c70f44e36876df76700e9c2f0bf9a6a30d0fda",
+    "CP53": "a4dc76d1a4fe425af325521990ede5539dea32a7"
+  },
+  "actual_wide": "proof/palace_glazing_center_day_raw_cp54.png",
+  "actual_translated": "proof/right_palace_roof_translate2m_day_raw_cp54.png",
+  "actual_gates": "67 geometry hashes unchanged vs CP53, 65 other bindings unchanged, 28 source recess rays max 0.0432mm; prior CP47 196 exact dark interceptions/0 controls, 42 face/cap/floor contacts; CP53 81/81 geometric overhead removal, 417 zero support/grade regression, 11 eye clearance.",
+  "limits": "Recognizable but pale schematic architecture, foliage, residual wall/stair/ground defects, no lifelike claim. CP41 optional baseline and CP2 main retained."
+}

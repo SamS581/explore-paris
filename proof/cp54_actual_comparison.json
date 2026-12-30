@@ -73,6 +73,75 @@
       ],
       "whole_frame_mean_abs_rgb8_delta": 0.0989916087962963,
       "whole_frame_pixels_max_delta_gt5": 736
+    },
+    "right_palace_roof_translate2m": {
+      "glass_stone_relative_linear_luma": {
+        "right": {
+          "rois_xyxy": [
+            [
+              330,
+              165,
+              342,
+              195
+            ],
+            [
+              312,
+              165,
+              324,
+              195
+            ]
+          ],
+          "cp53": 0.5010441083501467,
+          "cp54": 0.28651091119926214,
+          "documentary_held_relative_luma": 0.211
+        }
+      },
+      "cp48_frozen_regions": [
+        {
+          "roi": "foreground_ground_control",
+          "sample_count": 147,
+          "cp53_below65": 0,
+          "cp54_below65": 0,
+          "actual_mean_abs_rgb8_delta": 0.0
+        },
+        {
+          "roi": "foreground_ground_crack",
+          "sample_count": 122,
+          "cp53_below65": 0,
+          "cp54_below65": 0,
+          "actual_mean_abs_rgb8_delta": 0.00819672131147541
+        },
+        {
+          "roi": "near_step_ground_control",
+          "sample_count": 147,
+          "cp53_below65": 0,
+          "cp54_below65": 0,
+          "actual_mean_abs_rgb8_delta": 0.0
+        },
+        {
+          "roi": "near_step_ground_crack",
+          "sample_count": 118,
+          "cp53_below65": 3,
+          "cp54_below65": 3,
+          "actual_mean_abs_rgb8_delta": 0.0
+        },
+        {
+          "roi": "right_wall_base_stone_control",
+          "sample_count": 147,
+          "cp53_below65": 0,
+          "cp54_below65": 0,
+          "actual_mean_abs_rgb8_delta": 0.0
+        },
+        {
+          "roi": "right_wall_base_triangle",
+          "sample_count": 122,
+          "cp53_below65": 122,
+          "cp54_below65": 122,
+          "actual_mean_abs_rgb8_delta": 0.0
+        }
+      ],
+      "whole_frame_mean_abs_rgb8_delta": 0.1682421875,
+      "whole_frame_pixels_max_delta_gt5": 1194
     }
   },
   "limits": "Fixed approximate glass/stone ROI relative luma; photographs not exact matched illumination/view or calibrated material. CP53 crack controls should remain stable; compare actual inspection. No global quality claim."

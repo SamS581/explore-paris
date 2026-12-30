@@ -1,0 +1,574 @@
+{
+  "verified_components": {
+    "CP44": "d3e58e08eae2a9da3581842dedfea13e8be83e89",
+    "CP47": "13c70f44e36876df76700e9c2f0bf9a6a30d0fda",
+    "CP53": "a4dc76d1a4fe425af325521990ede5539dea32a7"
+  },
+  "underlying_experimental_cp42": "25d2b66fbcaecd02e78a28ea5561a51e81d33c9b",
+  "optional_prior_cp41": "48cc12aec3b77635a8426a5015eee01062a5ef7d",
+  "main_retained_cp2": "0050e03ee1d8d55cc0f26aee6928177cdb2a8e83",
+  "actual_full_mesh_geometry_hashes_unchanged_vs_CP53": {
+    "IGN terrain, 25 m grid, ground datum at tower": "113c19f06a197e33810553ec8889d4084ef196068aee6fe38b972c0f06e1f9fb",
+    "iron": "1ac6a085ce3266fa6a5c3d444de51eb4723b5184b4cecf6b602055c6547b8038",
+    "iron_dark": "c0ca86b8da5d229cd9efdd0078b0bf2f772c780afdaba6aba89618fead0960a2",
+    "glass": "0f16dc736401abfb6ba55b7cc0313d1304e46e446029e3166cd7425d03618786",
+    "limestone": "2fb8997545522c1e310b4250c9c61f08b403f08a30e89f9446a913a9066c77ab",
+    "wall": "90f998deb3117d61d64d3113c0e03594e8f7fb4411b6a8bf379973c7ab50a24b",
+    "roof": "e6f75d449f8f92dd3ea3a1e63d310a40550250cecf21f1e7d9c85900009a3568",
+    "palace_stone": "de638464024842a4d9df913cf9b2acadb0936d07e67e302197d3611666aadcb9",
+    "palace_shadow": "5cbc9547e41b32ad633b92c6cade9cdd301e43a96a72c5ddbcfbea7a01a83a63",
+    "window_frame": "3ee36c0ccdebae346ed295bd2a5dc0f384eaa756a5bbe21b2e403ddb4638fbad",
+    "window": "b842f069120706c2a826268155fc13184244dabc27ba1a9bdd2e40f105073b68",
+    "stone_light": "b5f3adb3784f179490cb4d2adc4026731fb5a8871c01df9dfecad7ceca9c3d3b",
+    "paving": "b2d8cc2b9cbf575d873cbc461c2ac1d6997d3c678763e8a0e3d3197f7bb2e7db",
+    "road": "e64b836ecf4a4933140fa87b6ac58aa2e9fc54fc622793316740aa0654f94a38",
+    "trunk": "089d8e764eb1702bdc19994a16e873399526f9933e1f4566c651e11f423c3a36",
+    "leaf0": "5de89f785569c10f2de102b1daec94235a6f3a86abc3642dac2ee8c24a4c7de4",
+    "detail_leaf0": "a4db87c8f34116180b0d17d33e9b5871d2745dfb74e9bf5fc041afac2ebe9774",
+    "leaf1": "6499c27984f51d9eb007e85446bbfa675297219332b7ad7bf378a4ce601779b3",
+    "detail_leaf1": "4e4e643eae4b91d3a2c6922f5efc41746020319260d2451a59085ae1cd7d10b6",
+    "leaf2": "3275351f73a5b4a1298f0f4db68a1828d57831771ccbbb8302dd4be3e5a15bd0",
+    "detail_leaf2": "c25573b827746285a7dcd79aaf6d8ee9c93ca3455f36aa83b6e7043aaf46e161",
+    "leaf3": "68543ab8898e55cdcb2bf83ad8ec3ade5a516eaad20663948fea55416597a8c2",
+    "detail_leaf3": "0323648afe704361d85ab3ff207ea8c8b6c79481d021a1404c56b75263dbb57f",
+    "plane_bark_cp31": "243514b39c208d7dc6822118b53844c398fdd42017414e75ce5d7c424b36dded",
+    "plane_spray_cp31_0": "abde1de1817c08fa61efdde216a1ef11dd952483f78cb89e6f7d9ec654755701",
+    "plane_spray_cp31_1": "299266da36f137f872576ca1ae6e7195b8cd8f8d90df1d009a9fab9fdce22362",
+    "plane_spray_cp31_2": "9aacce10d504a615b45d115190c43cb4b248fec9ee4f3455ee3bcc8baf955fda",
+    "plane_spray_cp31_3": "6f5bbc05e661137f39078cfdc6b24a65dbb04b38a57917d48fee6e12d9b3f20a",
+    "paulownia_bark_cp34": "cfa875a2a618ed0522944ba7a84f09e17d049941f8f1cdd66ff98682205340d2",
+    "paulownia_spray_cp34_0": "c91cc7be724481bdad8a9c7f54ab0c235af2fdcf118e1a9b3a4e6263f3970175",
+    "paulownia_spray_cp34_1": "eb380aa2254e7a8f31116939f4eebc8134acfa1cd21b90fb6c22dc9d500eec9d",
+    "paulownia_spray_cp34_2": "ffe074f1f97951be16e452c6b226c8ecf2237a57b35523138a322d1fe63e1787",
+    "water": "36c8402cc3fbda37633ad6754bcf04e5116c936c912bb60fbde8f27bd94d9673",
+    "basin": "e3014db5d18b37f2d9197c4395adf3eb51b5b6ac9cce4ab136c54e0a1a54e444",
+    "basin_bottom": "ee668898037fc565afb4cc2aa40e6a29da317dbdde070be8ef1da43d1d024fd3",
+    "nozzles": "731f9bed921da397c39501dcf5389815898730261b17f8bb9fa440424670de32",
+    "city_stone": "a7dbc501ff1315a1bbc89961c1b306cd623a26663307a543ffbca63a28815b10",
+    "city_stone_brick": "c81e38e211e2a13182fa64cae1b0e465d5a5da77f31e6acaecba245a43a897bf",
+    "city_millstone": "c4013bad4a319324c148cd2203c57619876986c06ca3d420910d4e5a7c07af5c",
+    "city_brick": "871e51c9df765317fa38676ed699ad1d1f7a9dd387f1229d6979de9069728ee6",
+    "city_concrete": "db52630b2c1b8da7b47f98dfe14a18b68a6dfc043560a7b4ebc32ca6f93fb080",
+    "city_slate_zinc": "cb8191b6f91a5651e74f00ea530bfbfcd9dff48d96bbfa5c4c25fd8ef897c24d",
+    "city_slate": "6773447aca033497ad7c20c3b8a9d9c3d74bfe9daa78962dd90eff0573b739c2",
+    "city_tile": "7f65fac629c4c272352a35db8b9c5ed0bd5e0c6a42e0aae66dce3c33e66b2d02",
+    "city_roof_concrete": "0e02977f898939ba894359f30e10d98859ebda17c700bb15df953cb2e48a6d73",
+    "terrace_treads": "db64f9fe05de92949cc234480e58c9661ccbce3fbb0a9169cbbefe5986d57c49",
+    "terrace_retaining_walls": "084758f81c3f77347c4bda0d5dbb1fca6047cd07731d22bcf6c7ea872cbe4e9b",
+    "terrace_wall_caps": "10cf202e690095cdb6329637e1eabf385e226f864f6275660e2ed1ac6f4dea35",
+    "terrace_stair_rails": "89022e3224a21aedd52aa50197c78367d535475e8f898bdf1b0c27c56cf3955d",
+    "terrace_stair_foundations": "eb94b6584b0443a845caeb47183c4019646d655ab8d081ac7892309f03e472d9",
+    "two_terraces_boundary_cp41": "98cd531b111525bd10938b840b7dffa2e7e3b62415fdc03aad39826bf2faeeb0",
+    "cp42_right_glass": "bcc1d30c7678e345d894767abb854b007a7df4c5f7c939d771acb2bbb8cdb2bf",
+    "cp42_right_frame": "0b4cb004300004e29a9fbbbf0d9147e6293a6360979abcaf6cceaf440977b125",
+    "cp42_right_reveal": "0b4233c54131cc3d01bbe8f84ce12d823223e2fafef1e189264630072b9fbe3c",
+    "cp42_left_glass": "ec8052d339a360f561ff32a7d8bc4fc7c2e31c9f433960fb3b0cffa8919a0148",
+    "cp42_left_frame": "5b7401d9cba468c99f4e2f721b9b5d35ceaa3d1c6a413c59644d38c04d306f3e",
+    "cp42_left_reveal": "163f27f199103c9a0a485e547d0258e2cd9e5cee0993a601e8e73286a41fa877",
+    "cp40_right_roof_base_side": "536b60a3676d7b9dd3795f3eda43de250abc46bee0bbc8c80ad283ff29024c10",
+    "cp40_right_wall_base_side": "671cdf67c5ed34faa5ca43b168c46bb992e04299abb13f654f59eee1eb535a5d",
+    "cp40_right_roof_base_front": "a94ef83a4adcc9229e9450f1e1ff1e14b0fd31bca5b069144ece2c6791fbf9a3",
+    "cp40_right_wall_base_front": "19fd2ebe5f93ee5f04dd9c0ef09472eaad3f42576c0fd5edb9254b35838c72d3",
+    "cp40_right_roof_upper_deck": "ae34a05981b3b0bec4bdb014cc367ea372f342077aa59e8efcbf3ac463dd0548",
+    "cp40_right_wall_upper_deck": "7464d0573bfae6e6d83baf196bb9cecc5f8aa9d71f8c16df0c86257a1c3c68eb",
+    "cp40_right_roof_upper_rim": "bcd2ee968cd77ca9de3f1f5382d8963396553fec46bd753e5f90b08ffdcd377b",
+    "cp40_right_wall_upper_rim": "2cb8913d91f580d59ce93dea7c77d5e804e92cf55d1e69590f7e1a0e77531bf2",
+    "cp47_left_source_flank_wall": "275665f6a92e30d427a4ce1c9e0dfa8bb68f0aae167aba267713edf2abb554d7",
+    "cp47_right_source_flank_wall": "0696e9acc6e9e9ddb4cd96ef1ceab7dc347c534e50a9202afdd8811ee8483e66"
+  },
+  "actual_changed_material_bindings": [
+    {
+      "object": "cp42_right_glass",
+      "before": [
+        "Generic recessed dark window"
+      ],
+      "after": [
+        "CP44 generic dielectric dark interior glazing analogue"
+      ]
+    },
+    {
+      "object": "cp42_left_glass",
+      "before": [
+        "Generic recessed dark window"
+      ],
+      "after": [
+        "CP44 generic dielectric dark interior glazing analogue"
+      ]
+    }
+  ],
+  "actual_unchanged_bindings": 65,
+  "actual_glazing_rays": [
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -417.9486083984375,
+        473.11651611328125,
+        31.061500549316406
+      ],
+      "actual_m": [
+        -417.9486083984375,
+        473.11651611328125,
+        31.061500549316406
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -417.9486083984375,
+        473.11651611328125,
+        38.569000244140625
+      ],
+      "actual_m": [
+        -417.9486083984375,
+        473.11651611328125,
+        38.569000244140625
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -417.3387145996094,
+        473.8265075683594,
+        31.061500549316406
+      ],
+      "actual_m": [
+        -417.3387145996094,
+        473.8265075683594,
+        31.061500549316406
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -417.3387145996094,
+        473.8265075683594,
+        38.569000244140625
+      ],
+      "actual_m": [
+        -417.3387145996094,
+        473.8265075683594,
+        38.569000244140625
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -416.728271484375,
+        474.4763488769531,
+        31.061500549316406
+      ],
+      "actual_m": [
+        -416.728271484375,
+        474.4763488769531,
+        31.061500549316406
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -416.728271484375,
+        474.4763488769531,
+        38.569000244140625
+      ],
+      "actual_m": [
+        -416.728271484375,
+        474.4763488769531,
+        38.569000244140625
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -416.3789367675781,
+        474.7875671386719,
+        31.061500549316406
+      ],
+      "actual_m": [
+        -416.3789367675781,
+        474.7875671386719,
+        31.061500549316406
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -416.3789367675781,
+        474.7875671386719,
+        38.569000244140625
+      ],
+      "actual_m": [
+        -416.3789367675781,
+        474.7875671386719,
+        38.569000244140625
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -415.87823486328125,
+        475.1559143066406,
+        31.061500549316406
+      ],
+      "actual_m": [
+        -415.87823486328125,
+        475.1559143066406,
+        31.061500549316406
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -415.87823486328125,
+        475.1559143066406,
+        38.569000244140625
+      ],
+      "actual_m": [
+        -415.87823486328125,
+        475.1559143066406,
+        38.569000244140625
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -415.44073486328125,
+        475.423583984375,
+        31.061500549316406
+      ],
+      "actual_m": [
+        -415.44073486328125,
+        475.423583984375,
+        31.061500549316406
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "right",
+      "object": "cp42_right_glass",
+      "target_m": [
+        -415.44073486328125,
+        475.423583984375,
+        38.569000244140625
+      ],
+      "actual_m": [
+        -415.44073486328125,
+        475.423583984375,
+        38.569000244140625
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -486.73345947265625,
+        403.5909423828125,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -486.7334289550781,
+        403.5909118652344,
+        30.32349967956543
+      ],
+      "abs_residual_m": 4.315837287515549e-05
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -486.73345947265625,
+        403.5909423828125,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -486.7334289550781,
+        403.5909118652344,
+        38.04100036621094
+      ],
+      "abs_residual_m": 4.315837287515549e-05
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -486.4289855957031,
+        403.9897155761719,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -486.4289855957031,
+        403.9897155761719,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -486.4289855957031,
+        403.9897155761719,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -486.4289855957031,
+        403.9897155761719,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -486.0408630371094,
+        404.44122314453125,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -486.0408630371094,
+        404.44122314453125,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -486.0408630371094,
+        404.44122314453125,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -486.0408630371094,
+        404.44122314453125,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -485.7354431152344,
+        404.7519226074219,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -485.7354431152344,
+        404.7519226074219,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -485.7354431152344,
+        404.7519226074219,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -485.7354431152344,
+        404.7519226074219,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -485.2908020019531,
+        405.14801025390625,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -485.2908020019531,
+        405.14801025390625,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -485.2908020019531,
+        405.14801025390625,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -485.2908020019531,
+        405.14801025390625,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -484.8975524902344,
+        405.4596862792969,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -484.8975524902344,
+        405.4596862792969,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -484.8975524902344,
+        405.4596862792969,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -484.8975524902344,
+        405.4596862792969,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -484.3968505859375,
+        405.828369140625,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -484.3968505859375,
+        405.828369140625,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -484.3968505859375,
+        405.828369140625,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -484.3968505859375,
+        405.828369140625,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -484.0032653808594,
+        406.09600830078125,
+        30.32349967956543
+      ],
+      "actual_m": [
+        -484.0032653808594,
+        406.09600830078125,
+        30.32349967956543
+      ],
+      "abs_residual_m": 0.0
+    },
+    {
+      "side": "left",
+      "object": "cp42_left_glass",
+      "target_m": [
+        -484.0032653808594,
+        406.09600830078125,
+        38.04100036621094
+      ],
+      "actual_m": [
+        -484.0032653808594,
+        406.09600830078125,
+        38.04100036621094
+      ],
+      "abs_residual_m": 0.0
+    }
+  ],
+  "actual_glazing_shader": {
+    "base_color": [
+      0.012000000104308128,
+      0.023000000044703484,
+      0.03799999877810478
+    ],
+    "metallic": 0.0,
+    "roughness": 0.2199999988079071,
+    "ior": 1.4700000286102295,
+    "specular_ior_level": 0.5,
+    "transmission": 0.0
+  },
+  "actual_cp53_source_overheads_removed": 81,
+  "actual_cp53_route_support_samples": 417,
+  "actual_cp53_route_support_lost": [],
+  "actual_cp53_route_grade_changes": [],
+  "actual_cp53_supported_eyes": [
+    "trocadero",
+    "trocadero_actual",
+    "stair_mid",
+    "lower_a",
+    "lower_b",
+    "fountain_side",
+    "palace_reverse",
+    "lower_a_translate2m",
+    "right_palace_roof",
+    "right_palace_roof_translate2m",
+    "palace_glazing_center"
+  ],
+  "actual_camera": {
+    "name": "right_palace_roof_translate2m",
+    "position_m": [
+      -331.04876708984375,
+      374.3309020996094,
+      10.942266464233398
+    ],
+    "target_m": [
+      -423.1460502077215,
+      475.4111016481991,
+      42.0
+    ],
+    "eye_height_m": 1.65,
+    "lens_mm": 32,
+    "ground_basis": "actual terrain or tread support ray",
+    "terrain_ray_ground_m": 9.292266845703125,
+    "eye_clearance_above_terrain_m": 1.6499996185302734,
+    "actual_support_object": "IGN terrain, 25 m grid, ground datum at tower",
+    "actual_support_m": 9.292266845703125,
+    "eye_clearance_above_support_m": 1.6499996185302734,
+    "body_radius_24cm_probe_hits": []
+  },
+  "limits": "Only qualified CP44 materials on exact CP53 geometry with CP47 walls. CP42 underlying right-only roof architecture remains experimental and broader scene not selected. Generic glazing appearance, source-held clear geometry, no exact photo reflectance or lifelike quality claim."
+}
