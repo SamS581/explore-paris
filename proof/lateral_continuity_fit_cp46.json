@@ -1,0 +1,504 @@
+{
+  "source": "CP5 actual classified/all-return IGN LiDAR HD Open Licence 2.0, CP21 PVP official wall lines ODbL. Independent source photo views show continuous sloped stair-side masonry walls.",
+  "source_spatial_holdout": "Frozen 0.5m XY blocks for upper/lower ground; separate 0.5m cross/height blocks for front surface. Same acquisition, not geodetic accuracy. Robust face inliers and unfiltered residual both reported.",
+  "sides": [
+    {
+      "side": "positive",
+      "source_plan_ids": [
+        4339939,
+        4441517
+      ],
+      "source_front_basis": "PVP positive front wall line directly corroborated",
+      "upper_grade_model": "minimum(stair slope, high plateau)",
+      "upper_grade_coefficients": [
+        14.007774423159363,
+        0.31110564749738634,
+        19.925619069417902
+      ],
+      "upper_train": 67,
+      "upper_held": 14,
+      "upper_held_p90_m": 0.024381693521551284,
+      "lower_grade_knots_cross_z": [
+        [
+          21.685459902339325,
+          13.100000381469727,
+          9
+        ],
+        [
+          23.502688293342718,
+          13.0,
+          11
+        ],
+        [
+          24.86774570256111,
+          12.925000190734863,
+          12
+        ],
+        [
+          26.430814834597047,
+          12.84000015258789,
+          13
+        ],
+        [
+          28.035932450535064,
+          12.770000457763672,
+          10
+        ],
+        [
+          29.474937927537766,
+          12.720000267028809,
+          12
+        ],
+        [
+          30.609925817272043,
+          12.4399995803833,
+          5
+        ],
+        [
+          32.61523237267025,
+          12.399999618530273,
+          6
+        ],
+        [
+          33.972932884746655,
+          12.459999084472656,
+          8
+        ],
+        [
+          35.620735010309986,
+          12.600000381469727,
+          10
+        ],
+        [
+          36.86538637646081,
+          12.880000114440918,
+          12
+        ],
+        [
+          38.43556216343343,
+          13.354999542236328,
+          10
+        ],
+        [
+          39.84286223653403,
+          13.809999465942383,
+          12
+        ],
+        [
+          41.366943334219556,
+          14.140000343322754,
+          11
+        ],
+        [
+          42.7880503610469,
+          14.149999618530273,
+          7
+        ]
+      ],
+      "lower_train": 148,
+      "lower_held": 26,
+      "lower_held_p90_m": 0.09091075027797046,
+      "face_plane_station_at_c_center_z16": [
+        20.53129263344737,
+        -0.006603837121164983,
+        -0.00035263053450103245
+      ],
+      "face_center_cross_m": 32.225,
+      "face_train_candidates": 115,
+      "face_train_inliers": 93,
+      "face_held_candidates": 20,
+      "face_held_inliers": 17,
+      "face_all_held_p90_m": 0.320301270477106,
+      "face_qualified_held_p90_m": 0.07614806952493965,
+      "source_sections": [
+        {
+          "cross_interval_m": [
+            21.1,
+            23.1
+          ],
+          "direct_train_in": 4,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 0.9300003051757812,
+          "local_grade_drop_m": 1.2674962239792116,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            23.1,
+            25.1
+          ],
+          "direct_train_in": 3,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 0.06000041961669922,
+          "local_grade_drop_m": 1.9686573058335046,
+          "qualified": false
+        },
+        {
+          "cross_interval_m": [
+            25.1,
+            27.1
+          ],
+          "direct_train_in": 9,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 1.7000007629394531,
+          "local_grade_drop_m": 2.7003900397903466,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            27.1,
+            29.1
+          ],
+          "direct_train_in": 6,
+          "direct_held_in": 5,
+          "vertical_train_extent_m": 2.90000057220459,
+          "local_grade_drop_m": 3.416821323106902,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            29.1,
+            31.1
+          ],
+          "direct_train_in": 5,
+          "direct_held_in": 2,
+          "vertical_train_extent_m": 2.25,
+          "local_grade_drop_m": 4.222427756711799,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            31.1,
+            33.1
+          ],
+          "direct_train_in": 9,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 3.799999237060547,
+          "local_grade_drop_m": 5.025186401565438,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            33.1,
+            35.1
+          ],
+          "direct_train_in": 10,
+          "direct_held_in": 2,
+          "vertical_train_extent_m": 4.649999618530273,
+          "local_grade_drop_m": 5.5762638017182065,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            35.1,
+            37.1
+          ],
+          "direct_train_in": 10,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 4.719999313354492,
+          "local_grade_drop_m": 5.966518698309249,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            37.1,
+            39.1
+          ],
+          "direct_train_in": 11,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 4.3600006103515625,
+          "local_grade_drop_m": 6.040712868341766,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            39.1,
+            41.1
+          ],
+          "direct_train_in": 13,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 5.9900007247924805,
+          "local_grade_drop_m": 6.03046121579985,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            41.1,
+            43.1
+          ],
+          "direct_train_in": 11,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 4.94999885559082,
+          "local_grade_drop_m": 5.780595615246341,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            43.1,
+            43.35
+          ],
+          "direct_train_in": 2,
+          "direct_held_in": 0,
+          "vertical_train_extent_m": 3.0399999618530273,
+          "local_grade_drop_m": 5.775619450887628,
+          "qualified": false
+        }
+      ],
+      "qualified_contiguous_spans_cross_m": [
+        [
+          25.1,
+          43.1
+        ]
+      ],
+      "length_qualified_m": 18.0
+    },
+    {
+      "side": "negative",
+      "source_plan_ids": [
+        4710223
+      ],
+      "source_front_basis": "PVP mapped rear line is offset from actual surface; independent CP7 direct front plane serves candidate ROI only, newly fitted actual face used",
+      "upper_grade_model": "minimum(stair slope, high plateau)",
+      "upper_grade_coefficients": [
+        13.748231307061937,
+        0.3121513903134088,
+        19.95
+      ],
+      "upper_train": 65,
+      "upper_held": 15,
+      "upper_held_p90_m": 0.020015832253287864,
+      "lower_grade_knots_cross_z": [
+        [
+          -44.58720145967486,
+          13.475000381469727,
+          4
+        ],
+        [
+          -43.40960332700895,
+          13.200000762939453,
+          6
+        ],
+        [
+          -42.35909733029129,
+          12.90999984741211,
+          7
+        ],
+        [
+          -41.50722475413492,
+          12.670000076293945,
+          4
+        ],
+        [
+          -40.83875506697272,
+          12.5,
+          5
+        ],
+        [
+          -39.87732904000712,
+          12.270000457763672,
+          5
+        ],
+        [
+          -38.62502997976581,
+          12.3100004196167,
+          7
+        ],
+        [
+          -37.11212323437122,
+          12.319999694824219,
+          3
+        ],
+        [
+          -36.35505420029727,
+          12.880000114440918,
+          5
+        ],
+        [
+          -35.78223675988349,
+          12.779999732971191,
+          5
+        ],
+        [
+          -34.778242199054965,
+          12.739999771118164,
+          5
+        ],
+        [
+          -33.526381819126144,
+          12.789999961853027,
+          5
+        ],
+        [
+          -32.42331488317321,
+          12.890000343322754,
+          9
+        ],
+        [
+          -31.351751062635024,
+          12.875,
+          6
+        ],
+        [
+          -30.577285840442308,
+          12.944999694824219,
+          6
+        ],
+        [
+          -29.5412010977463,
+          12.949999809265137,
+          6
+        ],
+        [
+          -28.544182238089242,
+          12.960000038146973,
+          6
+        ],
+        [
+          -27.543336660450482,
+          13.0,
+          10
+        ],
+        [
+          -26.468263527874857,
+          13.050000190734863,
+          5
+        ]
+      ],
+      "lower_train": 110,
+      "lower_held": 30,
+      "lower_held_p90_m": 0.11415167087435628,
+      "face_plane_station_at_c_center_z16": [
+        20.82152480743886,
+        -0.001042678922385752,
+        0.03311978620489791
+      ],
+      "face_center_cross_m": -35.375,
+      "face_train_candidates": 61,
+      "face_train_inliers": 50,
+      "face_held_candidates": 17,
+      "face_held_inliers": 16,
+      "face_all_held_p90_m": 0.1191783628558973,
+      "face_qualified_held_p90_m": 0.10859319440980997,
+      "source_sections": [
+        {
+          "cross_interval_m": [
+            -45.1,
+            -43.1
+          ],
+          "direct_train_in": 10,
+          "direct_held_in": 4,
+          "vertical_train_extent_m": 5.899999618530273,
+          "local_grade_drop_m": 6.1449762445377285,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -43.1,
+            -41.1
+          ],
+          "direct_train_in": 4,
+          "direct_held_in": 0,
+          "vertical_train_extent_m": 3.260000228881836,
+          "local_grade_drop_m": 6.045173628753836,
+          "qualified": false
+        },
+        {
+          "cross_interval_m": [
+            -41.1,
+            -39.1
+          ],
+          "direct_train_in": 5,
+          "direct_held_in": 3,
+          "vertical_train_extent_m": 3.989999771118164,
+          "local_grade_drop_m": 5.93290637017462,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -39.1,
+            -37.1
+          ],
+          "direct_train_in": 4,
+          "direct_held_in": 2,
+          "vertical_train_extent_m": 2.9800004959106445,
+          "local_grade_drop_m": 5.315192216157528,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -37.1,
+            -35.1
+          ],
+          "direct_train_in": 10,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 4.090000152587891,
+          "local_grade_drop_m": 4.170083401382129,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -35.1,
+            -33.1
+          ],
+          "direct_train_in": 7,
+          "direct_held_in": 3,
+          "vertical_train_extent_m": 3.5099992752075195,
+          "local_grade_drop_m": 3.6116008654034495,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -33.1,
+            -31.1
+          ],
+          "direct_train_in": 6,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 2.5900001525878906,
+          "local_grade_drop_m": 2.8752237099515963,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -31.1,
+            -29.1
+          ],
+          "direct_train_in": 2,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 0.75,
+          "local_grade_drop_m": 2.187965213900579,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -29.1,
+            -27.1
+          ],
+          "direct_train_in": 2,
+          "direct_held_in": 1,
+          "vertical_train_extent_m": 1.4200000762939453,
+          "local_grade_drop_m": 1.52582155197324,
+          "qualified": true
+        },
+        {
+          "cross_interval_m": [
+            -27.1,
+            -25.65
+          ],
+          "direct_train_in": 0,
+          "direct_held_in": 0,
+          "vertical_train_extent_m": 0,
+          "local_grade_drop_m": 0.9257912352132696,
+          "qualified": false
+        }
+      ],
+      "qualified_contiguous_spans_cross_m": [
+        [
+          -41.1,
+          -27.1
+        ]
+      ],
+      "length_qualified_m": 14.0
+    }
+  ],
+  "limits": "Source study only; actual dark-pixel first-object diagnostic pending. No scene addition, no assumed exact parapet thickness or cap, no fill across failed sectors. A modeled face would be bounded by measured upper/lower adjacent grade and direct front support."
+}

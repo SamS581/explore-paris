@@ -1,0 +1,7957 @@
+{
+  "camera": "palace_glazing_center",
+  "source_actual": "palace_glazing_center_day_raw_cp42.png",
+  "rois_xyxy": {
+    "left_dark": [
+      158,
+      192,
+      230,
+      225
+    ],
+    "right_dark": [
+      348,
+      184,
+      420,
+      225
+    ],
+    "central_control": [
+      226,
+      190,
+      344,
+      225
+    ]
+  },
+  "selection": "fixed 3px grid with observed raw meanRGB8<65 dark or >150 control",
+  "records": [
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        209,
+        195
+      ],
+      "actual_rgb8": [
+        45,
+        31,
+        19
+      ],
+      "mean_rgb8": 31.666666666666668
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        179,
+        198
+      ],
+      "actual_rgb8": [
+        48,
+        61,
+        60
+      ],
+      "mean_rgb8": 56.333333333333336
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        185,
+        198
+      ],
+      "actual_rgb8": [
+        8,
+        12,
+        15
+      ],
+      "mean_rgb8": 11.666666666666666
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        188,
+        198
+      ],
+      "actual_rgb8": [
+        58,
+        46,
+        36
+      ],
+      "mean_rgb8": 46.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        194,
+        198
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        198
+      ],
+      "actual_rgb8": [
+        72,
+        55,
+        40
+      ],
+      "mean_rgb8": 55.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        200,
+        198
+      ],
+      "actual_rgb8": [
+        45,
+        39,
+        29
+      ],
+      "mean_rgb8": 37.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        198
+      ],
+      "actual_rgb8": [
+        30,
+        23,
+        13
+      ],
+      "mean_rgb8": 22.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        215,
+        198
+      ],
+      "actual_rgb8": [
+        72,
+        54,
+        36
+      ],
+      "mean_rgb8": 54.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        218,
+        198
+      ],
+      "actual_rgb8": [
+        7,
+        6,
+        4
+      ],
+      "mean_rgb8": 5.666666666666667
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        191,
+        201
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        201
+      ],
+      "actual_rgb8": [
+        3,
+        2,
+        2
+      ],
+      "mean_rgb8": 2.3333333333333335
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        200,
+        201
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        203,
+        201
+      ],
+      "actual_rgb8": [
+        12,
+        10,
+        7
+      ],
+      "mean_rgb8": 9.666666666666666
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        201
+      ],
+      "actual_rgb8": [
+        8,
+        5,
+        2
+      ],
+      "mean_rgb8": 5.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        215,
+        201
+      ],
+      "actual_rgb8": [
+        17,
+        15,
+        10
+      ],
+      "mean_rgb8": 14.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        218,
+        201
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        179,
+        204
+      ],
+      "actual_rgb8": [
+        4,
+        3,
+        2
+      ],
+      "mean_rgb8": 3.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        182,
+        204
+      ],
+      "actual_rgb8": [
+        64,
+        51,
+        37
+      ],
+      "mean_rgb8": 50.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        185,
+        204
+      ],
+      "actual_rgb8": [
+        4,
+        2,
+        0
+      ],
+      "mean_rgb8": 2.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        188,
+        204
+      ],
+      "actual_rgb8": [
+        9,
+        5,
+        2
+      ],
+      "mean_rgb8": 5.333333333333333
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        194,
+        204
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        0
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        204
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        200,
+        204
+      ],
+      "actual_rgb8": [
+        7,
+        6,
+        3
+      ],
+      "mean_rgb8": 5.333333333333333
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        203,
+        204
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        206,
+        204
+      ],
+      "actual_rgb8": [
+        58,
+        50,
+        40
+      ],
+      "mean_rgb8": 49.333333333333336
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        209,
+        204
+      ],
+      "actual_rgb8": [
+        19,
+        14,
+        7
+      ],
+      "mean_rgb8": 13.333333333333334
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        204
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        0
+      ],
+      "mean_rgb8": 0.6666666666666666
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        215,
+        204
+      ],
+      "actual_rgb8": [
+        76,
+        54,
+        33
+      ],
+      "mean_rgb8": 54.333333333333336
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        218,
+        204
+      ],
+      "actual_rgb8": [
+        45,
+        35,
+        23
+      ],
+      "mean_rgb8": 34.333333333333336
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        173,
+        207
+      ],
+      "actual_rgb8": [
+        4,
+        3,
+        1
+      ],
+      "mean_rgb8": 2.6666666666666665
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        176,
+        207
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        0
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        179,
+        207
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        182,
+        207
+      ],
+      "actual_rgb8": [
+        3,
+        2,
+        1
+      ],
+      "mean_rgb8": 2.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        185,
+        207
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        188,
+        207
+      ],
+      "actual_rgb8": [
+        10,
+        8,
+        4
+      ],
+      "mean_rgb8": 7.333333333333333
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        191,
+        207
+      ],
+      "actual_rgb8": [
+        29,
+        22,
+        11
+      ],
+      "mean_rgb8": 20.666666666666668
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        194,
+        207
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        207
+      ],
+      "actual_rgb8": [
+        1,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.3333333333333333
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        206,
+        207
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        209,
+        207
+      ],
+      "actual_rgb8": [
+        20,
+        17,
+        9
+      ],
+      "mean_rgb8": 15.333333333333334
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        207
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        215,
+        207
+      ],
+      "actual_rgb8": [
+        3,
+        3,
+        2
+      ],
+      "mean_rgb8": 2.6666666666666665
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        218,
+        207
+      ],
+      "actual_rgb8": [
+        6,
+        4,
+        1
+      ],
+      "mean_rgb8": 3.6666666666666665
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        170,
+        210
+      ],
+      "actual_rgb8": [
+        11,
+        8,
+        4
+      ],
+      "mean_rgb8": 7.666666666666667
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        173,
+        210
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        176,
+        210
+      ],
+      "actual_rgb8": [
+        9,
+        7,
+        4
+      ],
+      "mean_rgb8": 6.666666666666667
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        179,
+        210
+      ],
+      "actual_rgb8": [
+        44,
+        33,
+        17
+      ],
+      "mean_rgb8": 31.333333333333332
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        182,
+        210
+      ],
+      "actual_rgb8": [
+        27,
+        23,
+        15
+      ],
+      "mean_rgb8": 21.666666666666668
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        185,
+        210
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        188,
+        210
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        191,
+        210
+      ],
+      "actual_rgb8": [
+        56,
+        44,
+        26
+      ],
+      "mean_rgb8": 42.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        210
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        0
+      ],
+      "mean_rgb8": 0.6666666666666666
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        200,
+        210
+      ],
+      "actual_rgb8": [
+        44,
+        34,
+        20
+      ],
+      "mean_rgb8": 32.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        203,
+        210
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        206,
+        210
+      ],
+      "actual_rgb8": [
+        14,
+        10,
+        5
+      ],
+      "mean_rgb8": 9.666666666666666
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        209,
+        210
+      ],
+      "actual_rgb8": [
+        31,
+        27,
+        18
+      ],
+      "mean_rgb8": 25.333333333333332
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        210
+      ],
+      "actual_rgb8": [
+        26,
+        23,
+        15
+      ],
+      "mean_rgb8": 21.333333333333332
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        215,
+        210
+      ],
+      "actual_rgb8": [
+        37,
+        29,
+        18
+      ],
+      "mean_rgb8": 28.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        218,
+        210
+      ],
+      "actual_rgb8": [
+        29,
+        27,
+        20
+      ],
+      "mean_rgb8": 25.333333333333332
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        176,
+        213
+      ],
+      "actual_rgb8": [
+        37,
+        40,
+        44
+      ],
+      "mean_rgb8": 40.333333333333336
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        179,
+        213
+      ],
+      "actual_rgb8": [
+        20,
+        17,
+        9
+      ],
+      "mean_rgb8": 15.333333333333334
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        182,
+        213
+      ],
+      "actual_rgb8": [
+        9,
+        6,
+        3
+      ],
+      "mean_rgb8": 6.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        185,
+        213
+      ],
+      "actual_rgb8": [
+        78,
+        64,
+        41
+      ],
+      "mean_rgb8": 61.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        188,
+        213
+      ],
+      "actual_rgb8": [
+        2,
+        2,
+        1
+      ],
+      "mean_rgb8": 1.6666666666666667
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        191,
+        213
+      ],
+      "actual_rgb8": [
+        28,
+        24,
+        16
+      ],
+      "mean_rgb8": 22.666666666666668
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        194,
+        213
+      ],
+      "actual_rgb8": [
+        60,
+        48,
+        29
+      ],
+      "mean_rgb8": 45.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        213
+      ],
+      "actual_rgb8": [
+        2,
+        2,
+        1
+      ],
+      "mean_rgb8": 1.6666666666666667
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        200,
+        213
+      ],
+      "actual_rgb8": [
+        24,
+        19,
+        11
+      ],
+      "mean_rgb8": 18.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        203,
+        213
+      ],
+      "actual_rgb8": [
+        26,
+        21,
+        12
+      ],
+      "mean_rgb8": 19.666666666666668
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        206,
+        213
+      ],
+      "actual_rgb8": [
+        5,
+        3,
+        1
+      ],
+      "mean_rgb8": 3.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        209,
+        213
+      ],
+      "actual_rgb8": [
+        21,
+        15,
+        7
+      ],
+      "mean_rgb8": 14.333333333333334
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        213
+      ],
+      "actual_rgb8": [
+        3,
+        3,
+        2
+      ],
+      "mean_rgb8": 2.6666666666666665
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        215,
+        213
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        218,
+        213
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        185,
+        216
+      ],
+      "actual_rgb8": [
+        38,
+        48,
+        60
+      ],
+      "mean_rgb8": 48.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        188,
+        216
+      ],
+      "actual_rgb8": [
+        24,
+        17,
+        7
+      ],
+      "mean_rgb8": 16.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        191,
+        216
+      ],
+      "actual_rgb8": [
+        3,
+        3,
+        2
+      ],
+      "mean_rgb8": 2.6666666666666665
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        194,
+        216
+      ],
+      "actual_rgb8": [
+        35,
+        26,
+        13
+      ],
+      "mean_rgb8": 24.666666666666668
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        197,
+        216
+      ],
+      "actual_rgb8": [
+        70,
+        55,
+        35
+      ],
+      "mean_rgb8": 53.333333333333336
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        200,
+        216
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.3333333333333333
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        203,
+        216
+      ],
+      "actual_rgb8": [
+        8,
+        4,
+        1
+      ],
+      "mean_rgb8": 4.333333333333333
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        206,
+        216
+      ],
+      "actual_rgb8": [
+        71,
+        58,
+        38
+      ],
+      "mean_rgb8": 55.666666666666664
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        209,
+        216
+      ],
+      "actual_rgb8": [
+        60,
+        54,
+        33
+      ],
+      "mean_rgb8": 49.0
+    },
+    {
+      "label": "left_dark",
+      "pixel_xy": [
+        212,
+        216
+      ],
+      "actual_rgb8": [
+        5,
+        3,
+        1
+      ],
+      "mean_rgb8": 3.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        399,
+        184
+      ],
+      "actual_rgb8": [
+        44,
+        61,
+        70
+      ],
+      "mean_rgb8": 58.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        402,
+        190
+      ],
+      "actual_rgb8": [
+        90,
+        64,
+        38
+      ],
+      "mean_rgb8": 64.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        193
+      ],
+      "actual_rgb8": [
+        76,
+        62,
+        44
+      ],
+      "mean_rgb8": 60.666666666666664
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        193
+      ],
+      "actual_rgb8": [
+        14,
+        12,
+        8
+      ],
+      "mean_rgb8": 11.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        193
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        193
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        193
+      ],
+      "actual_rgb8": [
+        38,
+        27,
+        17
+      ],
+      "mean_rgb8": 27.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        381,
+        193
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        387,
+        193
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        1
+      ],
+      "mean_rgb8": 0.3333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        390,
+        193
+      ],
+      "actual_rgb8": [
+        10,
+        8,
+        4
+      ],
+      "mean_rgb8": 7.333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        393,
+        193
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        396,
+        193
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        399,
+        193
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        0
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        402,
+        193
+      ],
+      "actual_rgb8": [
+        67,
+        48,
+        32
+      ],
+      "mean_rgb8": 49.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        411,
+        193
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        414,
+        193
+      ],
+      "actual_rgb8": [
+        59,
+        54,
+        44
+      ],
+      "mean_rgb8": 52.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        417,
+        193
+      ],
+      "actual_rgb8": [
+        29,
+        28,
+        22
+      ],
+      "mean_rgb8": 26.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        360,
+        196
+      ],
+      "actual_rgb8": [
+        1,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.3333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        196
+      ],
+      "actual_rgb8": [
+        2,
+        2,
+        1
+      ],
+      "mean_rgb8": 1.6666666666666667
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        196
+      ],
+      "actual_rgb8": [
+        45,
+        36,
+        26
+      ],
+      "mean_rgb8": 35.666666666666664
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        196
+      ],
+      "actual_rgb8": [
+        16,
+        14,
+        10
+      ],
+      "mean_rgb8": 13.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        196
+      ],
+      "actual_rgb8": [
+        2,
+        2,
+        1
+      ],
+      "mean_rgb8": 1.6666666666666667
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        196
+      ],
+      "actual_rgb8": [
+        49,
+        44,
+        34
+      ],
+      "mean_rgb8": 42.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        196
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        381,
+        196
+      ],
+      "actual_rgb8": [
+        59,
+        56,
+        47
+      ],
+      "mean_rgb8": 54.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        384,
+        196
+      ],
+      "actual_rgb8": [
+        25,
+        20,
+        13
+      ],
+      "mean_rgb8": 19.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        387,
+        196
+      ],
+      "actual_rgb8": [
+        54,
+        38,
+        23
+      ],
+      "mean_rgb8": 38.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        390,
+        196
+      ],
+      "actual_rgb8": [
+        19,
+        17,
+        11
+      ],
+      "mean_rgb8": 15.666666666666666
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        393,
+        196
+      ],
+      "actual_rgb8": [
+        23,
+        15,
+        6
+      ],
+      "mean_rgb8": 14.666666666666666
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        396,
+        196
+      ],
+      "actual_rgb8": [
+        7,
+        5,
+        3
+      ],
+      "mean_rgb8": 5.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        399,
+        196
+      ],
+      "actual_rgb8": [
+        13,
+        12,
+        8
+      ],
+      "mean_rgb8": 11.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        405,
+        196
+      ],
+      "actual_rgb8": [
+        10,
+        9,
+        6
+      ],
+      "mean_rgb8": 8.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        408,
+        196
+      ],
+      "actual_rgb8": [
+        4,
+        3,
+        2
+      ],
+      "mean_rgb8": 3.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        411,
+        196
+      ],
+      "actual_rgb8": [
+        3,
+        2,
+        1
+      ],
+      "mean_rgb8": 2.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        414,
+        196
+      ],
+      "actual_rgb8": [
+        31,
+        28,
+        21
+      ],
+      "mean_rgb8": 26.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        417,
+        196
+      ],
+      "actual_rgb8": [
+        17,
+        15,
+        10
+      ],
+      "mean_rgb8": 14.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        360,
+        199
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        199
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        199
+      ],
+      "actual_rgb8": [
+        35,
+        29,
+        22
+      ],
+      "mean_rgb8": 28.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        199
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        199
+      ],
+      "actual_rgb8": [
+        2,
+        2,
+        1
+      ],
+      "mean_rgb8": 1.6666666666666667
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        199
+      ],
+      "actual_rgb8": [
+        3,
+        2,
+        1
+      ],
+      "mean_rgb8": 2.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        199
+      ],
+      "actual_rgb8": [
+        1,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.3333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        381,
+        199
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        384,
+        199
+      ],
+      "actual_rgb8": [
+        8,
+        6,
+        3
+      ],
+      "mean_rgb8": 5.666666666666667
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        387,
+        199
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        390,
+        199
+      ],
+      "actual_rgb8": [
+        16,
+        14,
+        8
+      ],
+      "mean_rgb8": 12.666666666666666
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        393,
+        199
+      ],
+      "actual_rgb8": [
+        13,
+        15,
+        8
+      ],
+      "mean_rgb8": 12.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        396,
+        199
+      ],
+      "actual_rgb8": [
+        11,
+        18,
+        24
+      ],
+      "mean_rgb8": 17.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        399,
+        199
+      ],
+      "actual_rgb8": [
+        34,
+        40,
+        44
+      ],
+      "mean_rgb8": 39.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        402,
+        199
+      ],
+      "actual_rgb8": [
+        39,
+        47,
+        53
+      ],
+      "mean_rgb8": 46.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        405,
+        199
+      ],
+      "actual_rgb8": [
+        37,
+        46,
+        52
+      ],
+      "mean_rgb8": 45.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        411,
+        199
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        414,
+        199
+      ],
+      "actual_rgb8": [
+        53,
+        41,
+        28
+      ],
+      "mean_rgb8": 40.666666666666664
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        417,
+        199
+      ],
+      "actual_rgb8": [
+        31,
+        29,
+        23
+      ],
+      "mean_rgb8": 27.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        360,
+        202
+      ],
+      "actual_rgb8": [
+        74,
+        61,
+        47
+      ],
+      "mean_rgb8": 60.666666666666664
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        202
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        202
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        202
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        0
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        202
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        202
+      ],
+      "actual_rgb8": [
+        14,
+        21,
+        26
+      ],
+      "mean_rgb8": 20.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        387,
+        202
+      ],
+      "actual_rgb8": [
+        45,
+        38,
+        29
+      ],
+      "mean_rgb8": 37.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        396,
+        202
+      ],
+      "actual_rgb8": [
+        72,
+        57,
+        40
+      ],
+      "mean_rgb8": 56.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        399,
+        202
+      ],
+      "actual_rgb8": [
+        1,
+        2,
+        4
+      ],
+      "mean_rgb8": 2.3333333333333335
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        402,
+        202
+      ],
+      "actual_rgb8": [
+        8,
+        11,
+        12
+      ],
+      "mean_rgb8": 10.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        405,
+        202
+      ],
+      "actual_rgb8": [
+        16,
+        23,
+        29
+      ],
+      "mean_rgb8": 22.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        411,
+        202
+      ],
+      "actual_rgb8": [
+        15,
+        17,
+        15
+      ],
+      "mean_rgb8": 15.666666666666666
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        205
+      ],
+      "actual_rgb8": [
+        8,
+        6,
+        4
+      ],
+      "mean_rgb8": 6.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        205
+      ],
+      "actual_rgb8": [
+        17,
+        25,
+        1
+      ],
+      "mean_rgb8": 14.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        205
+      ],
+      "actual_rgb8": [
+        42,
+        44,
+        23
+      ],
+      "mean_rgb8": 36.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        205
+      ],
+      "actual_rgb8": [
+        9,
+        7,
+        5
+      ],
+      "mean_rgb8": 7.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        387,
+        205
+      ],
+      "actual_rgb8": [
+        9,
+        6,
+        3
+      ],
+      "mean_rgb8": 6.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        390,
+        205
+      ],
+      "actual_rgb8": [
+        5,
+        3,
+        1
+      ],
+      "mean_rgb8": 3.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        393,
+        205
+      ],
+      "actual_rgb8": [
+        30,
+        21,
+        9
+      ],
+      "mean_rgb8": 20.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        396,
+        205
+      ],
+      "actual_rgb8": [
+        22,
+        18,
+        10
+      ],
+      "mean_rgb8": 16.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        399,
+        205
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        208
+      ],
+      "actual_rgb8": [
+        3,
+        3,
+        2
+      ],
+      "mean_rgb8": 2.6666666666666665
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        208
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        208
+      ],
+      "actual_rgb8": [
+        5,
+        2,
+        1
+      ],
+      "mean_rgb8": 2.6666666666666665
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        208
+      ],
+      "actual_rgb8": [
+        21,
+        19,
+        13
+      ],
+      "mean_rgb8": 17.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        208
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        208
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        381,
+        208
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        384,
+        208
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.3333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        387,
+        208
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        390,
+        208
+      ],
+      "actual_rgb8": [
+        21,
+        18,
+        12
+      ],
+      "mean_rgb8": 17.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        393,
+        208
+      ],
+      "actual_rgb8": [
+        23,
+        15,
+        5
+      ],
+      "mean_rgb8": 14.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        211
+      ],
+      "actual_rgb8": [
+        3,
+        2,
+        1
+      ],
+      "mean_rgb8": 2.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        211
+      ],
+      "actual_rgb8": [
+        26,
+        22,
+        16
+      ],
+      "mean_rgb8": 21.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        211
+      ],
+      "actual_rgb8": [
+        19,
+        18,
+        14
+      ],
+      "mean_rgb8": 17.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        211
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        211
+      ],
+      "actual_rgb8": [
+        3,
+        2,
+        1
+      ],
+      "mean_rgb8": 2.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        211
+      ],
+      "actual_rgb8": [
+        16,
+        10,
+        4
+      ],
+      "mean_rgb8": 10.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        381,
+        211
+      ],
+      "actual_rgb8": [
+        17,
+        14,
+        9
+      ],
+      "mean_rgb8": 13.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        384,
+        211
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        214
+      ],
+      "actual_rgb8": [
+        16,
+        13,
+        8
+      ],
+      "mean_rgb8": 12.333333333333334
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        214
+      ],
+      "actual_rgb8": [
+        2,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.3333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        214
+      ],
+      "actual_rgb8": [
+        8,
+        7,
+        5
+      ],
+      "mean_rgb8": 6.666666666666667
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        214
+      ],
+      "actual_rgb8": [
+        9,
+        8,
+        5
+      ],
+      "mean_rgb8": 7.333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        214
+      ],
+      "actual_rgb8": [
+        26,
+        22,
+        16
+      ],
+      "mean_rgb8": 21.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        214
+      ],
+      "actual_rgb8": [
+        47,
+        43,
+        34
+      ],
+      "mean_rgb8": 41.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        217
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        217
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        217
+      ],
+      "actual_rgb8": [
+        4,
+        4,
+        2
+      ],
+      "mean_rgb8": 3.3333333333333335
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        217
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        0
+      ],
+      "mean_rgb8": 0.6666666666666666
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        217
+      ],
+      "actual_rgb8": [
+        9,
+        9,
+        4
+      ],
+      "mean_rgb8": 7.333333333333333
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        217
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        220
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        366,
+        220
+      ],
+      "actual_rgb8": [
+        16,
+        13,
+        7
+      ],
+      "mean_rgb8": 12.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        220
+      ],
+      "actual_rgb8": [
+        1,
+        1,
+        1
+      ],
+      "mean_rgb8": 1.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        220
+      ],
+      "actual_rgb8": [
+        22,
+        17,
+        10
+      ],
+      "mean_rgb8": 16.333333333333332
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        220
+      ],
+      "actual_rgb8": [
+        41,
+        38,
+        30
+      ],
+      "mean_rgb8": 36.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        220
+      ],
+      "actual_rgb8": [
+        56,
+        52,
+        43
+      ],
+      "mean_rgb8": 50.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        363,
+        223
+      ],
+      "actual_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "mean_rgb8": 0.0
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        369,
+        223
+      ],
+      "actual_rgb8": [
+        51,
+        50,
+        47
+      ],
+      "mean_rgb8": 49.333333333333336
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        372,
+        223
+      ],
+      "actual_rgb8": [
+        31,
+        26,
+        17
+      ],
+      "mean_rgb8": 24.666666666666668
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        375,
+        223
+      ],
+      "actual_rgb8": [
+        8,
+        7,
+        5
+      ],
+      "mean_rgb8": 6.666666666666667
+    },
+    {
+      "label": "right_dark",
+      "pixel_xy": [
+        378,
+        223
+      ],
+      "actual_rgb8": [
+        53,
+        51,
+        42
+      ],
+      "mean_rgb8": 48.666666666666664
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        190
+      ],
+      "actual_rgb8": [
+        229,
+        217,
+        205
+      ],
+      "mean_rgb8": 217.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        190
+      ],
+      "actual_rgb8": [
+        222,
+        211,
+        199
+      ],
+      "mean_rgb8": 210.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        190
+      ],
+      "actual_rgb8": [
+        217,
+        205,
+        191
+      ],
+      "mean_rgb8": 204.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        190
+      ],
+      "actual_rgb8": [
+        206,
+        191,
+        175
+      ],
+      "mean_rgb8": 190.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        190
+      ],
+      "actual_rgb8": [
+        216,
+        202,
+        186
+      ],
+      "mean_rgb8": 201.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        190
+      ],
+      "actual_rgb8": [
+        211,
+        196,
+        179
+      ],
+      "mean_rgb8": 195.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        190
+      ],
+      "actual_rgb8": [
+        196,
+        182,
+        165
+      ],
+      "mean_rgb8": 181.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        190
+      ],
+      "actual_rgb8": [
+        199,
+        177,
+        154
+      ],
+      "mean_rgb8": 176.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        190
+      ],
+      "actual_rgb8": [
+        176,
+        153,
+        128
+      ],
+      "mean_rgb8": 152.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        190
+      ],
+      "actual_rgb8": [
+        210,
+        195,
+        178
+      ],
+      "mean_rgb8": 194.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        262,
+        190
+      ],
+      "actual_rgb8": [
+        227,
+        212,
+        196
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        190
+      ],
+      "actual_rgb8": [
+        211,
+        193,
+        173
+      ],
+      "mean_rgb8": 192.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        190
+      ],
+      "actual_rgb8": [
+        196,
+        169,
+        140
+      ],
+      "mean_rgb8": 168.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        190
+      ],
+      "actual_rgb8": [
+        204,
+        182,
+        159
+      ],
+      "mean_rgb8": 181.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        274,
+        190
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        190
+      ],
+      "actual_rgb8": [
+        221,
+        206,
+        189
+      ],
+      "mean_rgb8": 205.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        190
+      ],
+      "actual_rgb8": [
+        232,
+        218,
+        203
+      ],
+      "mean_rgb8": 217.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        190
+      ],
+      "actual_rgb8": [
+        231,
+        216,
+        200
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        190
+      ],
+      "actual_rgb8": [
+        232,
+        218,
+        203
+      ],
+      "mean_rgb8": 217.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        190
+      ],
+      "actual_rgb8": [
+        227,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        190
+      ],
+      "actual_rgb8": [
+        229,
+        215,
+        199
+      ],
+      "mean_rgb8": 214.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        190
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        195
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        190
+      ],
+      "actual_rgb8": [
+        227,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        304,
+        190
+      ],
+      "actual_rgb8": [
+        230,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        190
+      ],
+      "actual_rgb8": [
+        201,
+        181,
+        159
+      ],
+      "mean_rgb8": 180.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        190
+      ],
+      "actual_rgb8": [
+        230,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        190
+      ],
+      "actual_rgb8": [
+        229,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        190
+      ],
+      "actual_rgb8": [
+        230,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        190
+      ],
+      "actual_rgb8": [
+        231,
+        218,
+        203
+      ],
+      "mean_rgb8": 217.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        190
+      ],
+      "actual_rgb8": [
+        190,
+        171,
+        149
+      ],
+      "mean_rgb8": 170.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        190
+      ],
+      "actual_rgb8": [
+        230,
+        215,
+        199
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        190
+      ],
+      "actual_rgb8": [
+        221,
+        206,
+        188
+      ],
+      "mean_rgb8": 205.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        190
+      ],
+      "actual_rgb8": [
+        232,
+        217,
+        201
+      ],
+      "mean_rgb8": 216.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        190
+      ],
+      "actual_rgb8": [
+        231,
+        216,
+        201
+      ],
+      "mean_rgb8": 216.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        337,
+        190
+      ],
+      "actual_rgb8": [
+        190,
+        170,
+        148
+      ],
+      "mean_rgb8": 169.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        190
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        198
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        190
+      ],
+      "actual_rgb8": [
+        222,
+        205,
+        186
+      ],
+      "mean_rgb8": 204.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        193
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        193
+      ],
+      "actual_rgb8": [
+        231,
+        216,
+        201
+      ],
+      "mean_rgb8": 216.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        193
+      ],
+      "actual_rgb8": [
+        229,
+        212,
+        195
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        193
+      ],
+      "actual_rgb8": [
+        185,
+        160,
+        135
+      ],
+      "mean_rgb8": 160.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        193
+      ],
+      "actual_rgb8": [
+        231,
+        214,
+        198
+      ],
+      "mean_rgb8": 214.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        193
+      ],
+      "actual_rgb8": [
+        225,
+        207,
+        187
+      ],
+      "mean_rgb8": 206.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        193
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        193
+      ],
+      "actual_rgb8": [
+        214,
+        195,
+        175
+      ],
+      "mean_rgb8": 194.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        193
+      ],
+      "actual_rgb8": [
+        232,
+        217,
+        202
+      ],
+      "mean_rgb8": 217.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        193
+      ],
+      "actual_rgb8": [
+        222,
+        206,
+        189
+      ],
+      "mean_rgb8": 205.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        193
+      ],
+      "actual_rgb8": [
+        220,
+        203,
+        184
+      ],
+      "mean_rgb8": 202.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        193
+      ],
+      "actual_rgb8": [
+        221,
+        207,
+        190
+      ],
+      "mean_rgb8": 206.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        262,
+        193
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        199
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        193
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        196
+      ],
+      "mean_rgb8": 211.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        193
+      ],
+      "actual_rgb8": [
+        220,
+        199,
+        177
+      ],
+      "mean_rgb8": 198.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        193
+      ],
+      "actual_rgb8": [
+        214,
+        199,
+        183
+      ],
+      "mean_rgb8": 198.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        274,
+        193
+      ],
+      "actual_rgb8": [
+        206,
+        188,
+        169
+      ],
+      "mean_rgb8": 187.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        193
+      ],
+      "actual_rgb8": [
+        198,
+        181,
+        165
+      ],
+      "mean_rgb8": 181.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        193
+      ],
+      "actual_rgb8": [
+        222,
+        204,
+        185
+      ],
+      "mean_rgb8": 203.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        193
+      ],
+      "actual_rgb8": [
+        196,
+        172,
+        146
+      ],
+      "mean_rgb8": 171.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        193
+      ],
+      "actual_rgb8": [
+        221,
+        210,
+        198
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        193
+      ],
+      "actual_rgb8": [
+        191,
+        175,
+        157
+      ],
+      "mean_rgb8": 174.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        193
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        193
+      ],
+      "actual_rgb8": [
+        233,
+        218,
+        204
+      ],
+      "mean_rgb8": 218.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        193
+      ],
+      "actual_rgb8": [
+        207,
+        193,
+        178
+      ],
+      "mean_rgb8": 192.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        193
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        195
+      ],
+      "mean_rgb8": 210.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        193
+      ],
+      "actual_rgb8": [
+        229,
+        215,
+        198
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        193
+      ],
+      "actual_rgb8": [
+        226,
+        212,
+        196
+      ],
+      "mean_rgb8": 211.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        193
+      ],
+      "actual_rgb8": [
+        233,
+        219,
+        204
+      ],
+      "mean_rgb8": 218.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        193
+      ],
+      "actual_rgb8": [
+        197,
+        175,
+        150
+      ],
+      "mean_rgb8": 174.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        196
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        196
+      ],
+      "actual_rgb8": [
+        226,
+        218,
+        208
+      ],
+      "mean_rgb8": 217.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        196
+      ],
+      "actual_rgb8": [
+        218,
+        200,
+        181
+      ],
+      "mean_rgb8": 199.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        196
+      ],
+      "actual_rgb8": [
+        228,
+        214,
+        199
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        196
+      ],
+      "actual_rgb8": [
+        226,
+        212,
+        197
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        196
+      ],
+      "actual_rgb8": [
+        230,
+        220,
+        210
+      ],
+      "mean_rgb8": 220.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        196
+      ],
+      "actual_rgb8": [
+        218,
+        209,
+        197
+      ],
+      "mean_rgb8": 208.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        196
+      ],
+      "actual_rgb8": [
+        232,
+        217,
+        201
+      ],
+      "mean_rgb8": 216.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        196
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        196
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        196
+      ],
+      "actual_rgb8": [
+        230,
+        221,
+        210
+      ],
+      "mean_rgb8": 220.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        196
+      ],
+      "actual_rgb8": [
+        231,
+        222,
+        213
+      ],
+      "mean_rgb8": 222.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        196
+      ],
+      "actual_rgb8": [
+        227,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        196
+      ],
+      "actual_rgb8": [
+        225,
+        210,
+        194
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        196
+      ],
+      "actual_rgb8": [
+        227,
+        219,
+        209
+      ],
+      "mean_rgb8": 218.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        274,
+        196
+      ],
+      "actual_rgb8": [
+        228,
+        219,
+        209
+      ],
+      "mean_rgb8": 218.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        196
+      ],
+      "actual_rgb8": [
+        225,
+        215,
+        204
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        215,
+        200
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        196
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        196
+      ],
+      "mean_rgb8": 212.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        221,
+        211
+      ],
+      "mean_rgb8": 220.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        196
+      ],
+      "actual_rgb8": [
+        226,
+        218,
+        208
+      ],
+      "mean_rgb8": 217.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        196
+      ],
+      "actual_rgb8": [
+        224,
+        213,
+        200
+      ],
+      "mean_rgb8": 212.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        196
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        196
+      ],
+      "actual_rgb8": [
+        222,
+        206,
+        189
+      ],
+      "mean_rgb8": 205.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        196
+      ],
+      "actual_rgb8": [
+        223,
+        213,
+        201
+      ],
+      "mean_rgb8": 212.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        304,
+        196
+      ],
+      "actual_rgb8": [
+        232,
+        224,
+        215
+      ],
+      "mean_rgb8": 223.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        196
+      ],
+      "actual_rgb8": [
+        215,
+        197,
+        179
+      ],
+      "mean_rgb8": 197.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        196
+      ],
+      "actual_rgb8": [
+        222,
+        206,
+        188
+      ],
+      "mean_rgb8": 205.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        219,
+        208
+      ],
+      "mean_rgb8": 218.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        196
+      ],
+      "actual_rgb8": [
+        192,
+        175,
+        157
+      ],
+      "mean_rgb8": 174.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        196
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        197
+      ],
+      "mean_rgb8": 213.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        196
+      ],
+      "actual_rgb8": [
+        227,
+        215,
+        202
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        196
+      ],
+      "actual_rgb8": [
+        225,
+        217,
+        206
+      ],
+      "mean_rgb8": 216.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        196
+      ],
+      "actual_rgb8": [
+        230,
+        222,
+        212
+      ],
+      "mean_rgb8": 221.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        337,
+        196
+      ],
+      "actual_rgb8": [
+        164,
+        154,
+        141
+      ],
+      "mean_rgb8": 153.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        196
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        196
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        196
+      ],
+      "actual_rgb8": [
+        200,
+        176,
+        151
+      ],
+      "mean_rgb8": 175.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        199
+      ],
+      "actual_rgb8": [
+        226,
+        209,
+        191
+      ],
+      "mean_rgb8": 208.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        199
+      ],
+      "actual_rgb8": [
+        227,
+        217,
+        206
+      ],
+      "mean_rgb8": 216.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        199
+      ],
+      "actual_rgb8": [
+        228,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        199
+      ],
+      "actual_rgb8": [
+        221,
+        204,
+        186
+      ],
+      "mean_rgb8": 203.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        199
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        199
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        199
+      ],
+      "actual_rgb8": [
+        220,
+        202,
+        182
+      ],
+      "mean_rgb8": 201.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        199
+      ],
+      "actual_rgb8": [
+        227,
+        217,
+        206
+      ],
+      "mean_rgb8": 216.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        199
+      ],
+      "actual_rgb8": [
+        231,
+        222,
+        212
+      ],
+      "mean_rgb8": 221.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        199
+      ],
+      "actual_rgb8": [
+        228,
+        214,
+        198
+      ],
+      "mean_rgb8": 213.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        199
+      ],
+      "actual_rgb8": [
+        231,
+        216,
+        200
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        199
+      ],
+      "actual_rgb8": [
+        230,
+        221,
+        211
+      ],
+      "mean_rgb8": 220.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        199
+      ],
+      "actual_rgb8": [
+        229,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        262,
+        199
+      ],
+      "actual_rgb8": [
+        190,
+        181,
+        168
+      ],
+      "mean_rgb8": 179.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        199
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        199
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        199
+      ],
+      "actual_rgb8": [
+        230,
+        222,
+        212
+      ],
+      "mean_rgb8": 221.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        274,
+        199
+      ],
+      "actual_rgb8": [
+        226,
+        217,
+        206
+      ],
+      "mean_rgb8": 216.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        199
+      ],
+      "actual_rgb8": [
+        185,
+        167,
+        148
+      ],
+      "mean_rgb8": 166.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        199
+      ],
+      "actual_rgb8": [
+        231,
+        217,
+        201
+      ],
+      "mean_rgb8": 216.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        199
+      ],
+      "actual_rgb8": [
+        220,
+        206,
+        190
+      ],
+      "mean_rgb8": 205.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        199
+      ],
+      "actual_rgb8": [
+        229,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        199
+      ],
+      "actual_rgb8": [
+        229,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        199
+      ],
+      "actual_rgb8": [
+        218,
+        202,
+        185
+      ],
+      "mean_rgb8": 201.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        199
+      ],
+      "actual_rgb8": [
+        226,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        199
+      ],
+      "actual_rgb8": [
+        214,
+        197,
+        176
+      ],
+      "mean_rgb8": 195.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        199
+      ],
+      "actual_rgb8": [
+        225,
+        216,
+        206
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        304,
+        199
+      ],
+      "actual_rgb8": [
+        225,
+        215,
+        204
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        199
+      ],
+      "actual_rgb8": [
+        216,
+        200,
+        183
+      ],
+      "mean_rgb8": 199.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        199
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        199
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        199
+      ],
+      "actual_rgb8": [
+        230,
+        222,
+        212
+      ],
+      "mean_rgb8": 221.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        199
+      ],
+      "actual_rgb8": [
+        229,
+        220,
+        210
+      ],
+      "mean_rgb8": 219.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        199
+      ],
+      "actual_rgb8": [
+        185,
+        169,
+        151
+      ],
+      "mean_rgb8": 168.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        199
+      ],
+      "actual_rgb8": [
+        226,
+        212,
+        197
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        199
+      ],
+      "actual_rgb8": [
+        227,
+        214,
+        200
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        199
+      ],
+      "actual_rgb8": [
+        230,
+        221,
+        211
+      ],
+      "mean_rgb8": 220.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        199
+      ],
+      "actual_rgb8": [
+        231,
+        222,
+        212
+      ],
+      "mean_rgb8": 221.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        199
+      ],
+      "actual_rgb8": [
+        230,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        199
+      ],
+      "actual_rgb8": [
+        207,
+        188,
+        168
+      ],
+      "mean_rgb8": 187.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        202
+      ],
+      "actual_rgb8": [
+        225,
+        208,
+        190
+      ],
+      "mean_rgb8": 207.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        202
+      ],
+      "actual_rgb8": [
+        228,
+        218,
+        207
+      ],
+      "mean_rgb8": 217.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        202
+      ],
+      "actual_rgb8": [
+        213,
+        204,
+        192
+      ],
+      "mean_rgb8": 203.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        202
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        194
+      ],
+      "mean_rgb8": 210.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        202
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        198
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        202
+      ],
+      "actual_rgb8": [
+        218,
+        202,
+        185
+      ],
+      "mean_rgb8": 201.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        202
+      ],
+      "actual_rgb8": [
+        211,
+        202,
+        190
+      ],
+      "mean_rgb8": 201.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        202
+      ],
+      "actual_rgb8": [
+        188,
+        184,
+        172
+      ],
+      "mean_rgb8": 181.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        202
+      ],
+      "actual_rgb8": [
+        231,
+        214,
+        198
+      ],
+      "mean_rgb8": 214.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        202
+      ],
+      "actual_rgb8": [
+        230,
+        215,
+        199
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        202
+      ],
+      "actual_rgb8": [
+        195,
+        188,
+        174
+      ],
+      "mean_rgb8": 185.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        202
+      ],
+      "actual_rgb8": [
+        176,
+        174,
+        165
+      ],
+      "mean_rgb8": 171.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        202
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        195
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        202
+      ],
+      "actual_rgb8": [
+        215,
+        195,
+        174
+      ],
+      "mean_rgb8": 194.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        202
+      ],
+      "actual_rgb8": [
+        150,
+        157,
+        148
+      ],
+      "mean_rgb8": 151.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        202
+      ],
+      "actual_rgb8": [
+        226,
+        209,
+        193
+      ],
+      "mean_rgb8": 209.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        202
+      ],
+      "actual_rgb8": [
+        219,
+        204,
+        187
+      ],
+      "mean_rgb8": 203.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        202
+      ],
+      "actual_rgb8": [
+        160,
+        166,
+        159
+      ],
+      "mean_rgb8": 161.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        202
+      ],
+      "actual_rgb8": [
+        148,
+        156,
+        149
+      ],
+      "mean_rgb8": 151.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        202
+      ],
+      "actual_rgb8": [
+        215,
+        197,
+        178
+      ],
+      "mean_rgb8": 196.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        202
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        196
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        202
+      ],
+      "actual_rgb8": [
+        220,
+        201,
+        181
+      ],
+      "mean_rgb8": 200.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        304,
+        202
+      ],
+      "actual_rgb8": [
+        150,
+        156,
+        149
+      ],
+      "mean_rgb8": 151.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        202
+      ],
+      "actual_rgb8": [
+        218,
+        199,
+        180
+      ],
+      "mean_rgb8": 199.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        202
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        198
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        202
+      ],
+      "actual_rgb8": [
+        225,
+        209,
+        192
+      ],
+      "mean_rgb8": 208.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        202
+      ],
+      "actual_rgb8": [
+        164,
+        168,
+        160
+      ],
+      "mean_rgb8": 164.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        202
+      ],
+      "actual_rgb8": [
+        155,
+        163,
+        157
+      ],
+      "mean_rgb8": 158.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        202
+      ],
+      "actual_rgb8": [
+        189,
+        168,
+        143
+      ],
+      "mean_rgb8": 166.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        202
+      ],
+      "actual_rgb8": [
+        225,
+        211,
+        195
+      ],
+      "mean_rgb8": 210.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        202
+      ],
+      "actual_rgb8": [
+        217,
+        199,
+        180
+      ],
+      "mean_rgb8": 198.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        202
+      ],
+      "actual_rgb8": [
+        161,
+        166,
+        159
+      ],
+      "mean_rgb8": 162.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        202
+      ],
+      "actual_rgb8": [
+        149,
+        157,
+        152
+      ],
+      "mean_rgb8": 152.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        202
+      ],
+      "actual_rgb8": [
+        231,
+        217,
+        202
+      ],
+      "mean_rgb8": 216.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        202
+      ],
+      "actual_rgb8": [
+        183,
+        157,
+        126
+      ],
+      "mean_rgb8": 155.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        205
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        205
+      ],
+      "actual_rgb8": [
+        164,
+        166,
+        154
+      ],
+      "mean_rgb8": 161.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        205
+      ],
+      "actual_rgb8": [
+        162,
+        166,
+        155
+      ],
+      "mean_rgb8": 161.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        205
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        205
+      ],
+      "actual_rgb8": [
+        230,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        205
+      ],
+      "actual_rgb8": [
+        220,
+        206,
+        189
+      ],
+      "mean_rgb8": 205.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        205
+      ],
+      "actual_rgb8": [
+        156,
+        161,
+        153
+      ],
+      "mean_rgb8": 156.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        205
+      ],
+      "actual_rgb8": [
+        162,
+        168,
+        161
+      ],
+      "mean_rgb8": 163.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        205
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        205
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        195
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        205
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        196
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        205
+      ],
+      "actual_rgb8": [
+        221,
+        204,
+        186
+      ],
+      "mean_rgb8": 203.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        205
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        205
+      ],
+      "actual_rgb8": [
+        222,
+        206,
+        187
+      ],
+      "mean_rgb8": 205.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        205
+      ],
+      "actual_rgb8": [
+        217,
+        200,
+        183
+      ],
+      "mean_rgb8": 200.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        205
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        199
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        205
+      ],
+      "actual_rgb8": [
+        200,
+        174,
+        147
+      ],
+      "mean_rgb8": 173.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        205
+      ],
+      "actual_rgb8": [
+        216,
+        200,
+        182
+      ],
+      "mean_rgb8": 199.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        205
+      ],
+      "actual_rgb8": [
+        227,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        205
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        196
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        205
+      ],
+      "actual_rgb8": [
+        160,
+        166,
+        159
+      ],
+      "mean_rgb8": 161.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        205
+      ],
+      "actual_rgb8": [
+        230,
+        215,
+        199
+      ],
+      "mean_rgb8": 214.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        205
+      ],
+      "actual_rgb8": [
+        213,
+        198,
+        181
+      ],
+      "mean_rgb8": 197.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        205
+      ],
+      "actual_rgb8": [
+        156,
+        161,
+        151
+      ],
+      "mean_rgb8": 156.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        205
+      ],
+      "actual_rgb8": [
+        153,
+        156,
+        146
+      ],
+      "mean_rgb8": 151.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        205
+      ],
+      "actual_rgb8": [
+        227,
+        212,
+        197
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        205
+      ],
+      "actual_rgb8": [
+        192,
+        168,
+        143
+      ],
+      "mean_rgb8": 167.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        208
+      ],
+      "actual_rgb8": [
+        225,
+        207,
+        189
+      ],
+      "mean_rgb8": 207.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        208
+      ],
+      "actual_rgb8": [
+        162,
+        162,
+        150
+      ],
+      "mean_rgb8": 158.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        208
+      ],
+      "actual_rgb8": [
+        154,
+        159,
+        150
+      ],
+      "mean_rgb8": 154.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        208
+      ],
+      "actual_rgb8": [
+        231,
+        215,
+        200
+      ],
+      "mean_rgb8": 215.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        208
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        208
+      ],
+      "actual_rgb8": [
+        206,
+        188,
+        167
+      ],
+      "mean_rgb8": 187.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        208
+      ],
+      "actual_rgb8": [
+        151,
+        159,
+        151
+      ],
+      "mean_rgb8": 153.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        208
+      ],
+      "actual_rgb8": [
+        159,
+        162,
+        153
+      ],
+      "mean_rgb8": 158.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        208
+      ],
+      "actual_rgb8": [
+        230,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        208
+      ],
+      "actual_rgb8": [
+        227,
+        210,
+        193
+      ],
+      "mean_rgb8": 210.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        208
+      ],
+      "actual_rgb8": [
+        159,
+        163,
+        155
+      ],
+      "mean_rgb8": 159.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        208
+      ],
+      "actual_rgb8": [
+        153,
+        157,
+        148
+      ],
+      "mean_rgb8": 152.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        208
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        196
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        208
+      ],
+      "actual_rgb8": [
+        220,
+        203,
+        184
+      ],
+      "mean_rgb8": 202.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        208
+      ],
+      "actual_rgb8": [
+        157,
+        163,
+        154
+      ],
+      "mean_rgb8": 158.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        274,
+        208
+      ],
+      "actual_rgb8": [
+        157,
+        160,
+        153
+      ],
+      "mean_rgb8": 156.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        208
+      ],
+      "actual_rgb8": [
+        226,
+        211,
+        194
+      ],
+      "mean_rgb8": 210.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        208
+      ],
+      "actual_rgb8": [
+        217,
+        201,
+        184
+      ],
+      "mean_rgb8": 200.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        208
+      ],
+      "actual_rgb8": [
+        168,
+        171,
+        161
+      ],
+      "mean_rgb8": 166.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        208
+      ],
+      "actual_rgb8": [
+        153,
+        160,
+        153
+      ],
+      "mean_rgb8": 155.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        208
+      ],
+      "actual_rgb8": [
+        225,
+        207,
+        189
+      ],
+      "mean_rgb8": 207.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        208
+      ],
+      "actual_rgb8": [
+        229,
+        216,
+        201
+      ],
+      "mean_rgb8": 215.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        208
+      ],
+      "actual_rgb8": [
+        203,
+        182,
+        156
+      ],
+      "mean_rgb8": 180.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        208
+      ],
+      "actual_rgb8": [
+        159,
+        164,
+        158
+      ],
+      "mean_rgb8": 160.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        304,
+        208
+      ],
+      "actual_rgb8": [
+        155,
+        156,
+        147
+      ],
+      "mean_rgb8": 152.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        208
+      ],
+      "actual_rgb8": [
+        212,
+        194,
+        174
+      ],
+      "mean_rgb8": 193.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        208
+      ],
+      "actual_rgb8": [
+        226,
+        209,
+        192
+      ],
+      "mean_rgb8": 209.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        208
+      ],
+      "actual_rgb8": [
+        222,
+        205,
+        187
+      ],
+      "mean_rgb8": 204.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        208
+      ],
+      "actual_rgb8": [
+        160,
+        165,
+        158
+      ],
+      "mean_rgb8": 161.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        208
+      ],
+      "actual_rgb8": [
+        149,
+        154,
+        148
+      ],
+      "mean_rgb8": 150.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        208
+      ],
+      "actual_rgb8": [
+        195,
+        173,
+        149
+      ],
+      "mean_rgb8": 172.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        208
+      ],
+      "actual_rgb8": [
+        228,
+        214,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        208
+      ],
+      "actual_rgb8": [
+        205,
+        190,
+        172
+      ],
+      "mean_rgb8": 189.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        208
+      ],
+      "actual_rgb8": [
+        158,
+        165,
+        158
+      ],
+      "mean_rgb8": 160.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        208
+      ],
+      "actual_rgb8": [
+        152,
+        159,
+        152
+      ],
+      "mean_rgb8": 154.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        208
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        208
+      ],
+      "actual_rgb8": [
+        196,
+        173,
+        148
+      ],
+      "mean_rgb8": 172.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        211
+      ],
+      "actual_rgb8": [
+        229,
+        212,
+        194
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        211
+      ],
+      "actual_rgb8": [
+        164,
+        170,
+        161
+      ],
+      "mean_rgb8": 165.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        211
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        199
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        211
+      ],
+      "actual_rgb8": [
+        231,
+        217,
+        201
+      ],
+      "mean_rgb8": 216.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        211
+      ],
+      "actual_rgb8": [
+        202,
+        187,
+        168
+      ],
+      "mean_rgb8": 185.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        211
+      ],
+      "actual_rgb8": [
+        155,
+        162,
+        154
+      ],
+      "mean_rgb8": 157.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        211
+      ],
+      "actual_rgb8": [
+        232,
+        216,
+        200
+      ],
+      "mean_rgb8": 216.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        211
+      ],
+      "actual_rgb8": [
+        224,
+        209,
+        192
+      ],
+      "mean_rgb8": 208.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        211
+      ],
+      "actual_rgb8": [
+        166,
+        169,
+        160
+      ],
+      "mean_rgb8": 165.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        211
+      ],
+      "actual_rgb8": [
+        154,
+        159,
+        153
+      ],
+      "mean_rgb8": 155.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        211
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        211
+      ],
+      "actual_rgb8": [
+        216,
+        197,
+        176
+      ],
+      "mean_rgb8": 196.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        211
+      ],
+      "actual_rgb8": [
+        183,
+        164,
+        143
+      ],
+      "mean_rgb8": 163.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        211
+      ],
+      "actual_rgb8": [
+        231,
+        215,
+        199
+      ],
+      "mean_rgb8": 215.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        211
+      ],
+      "actual_rgb8": [
+        217,
+        200,
+        182
+      ],
+      "mean_rgb8": 199.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        211
+      ],
+      "actual_rgb8": [
+        153,
+        160,
+        152
+      ],
+      "mean_rgb8": 155.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        211
+      ],
+      "actual_rgb8": [
+        156,
+        162,
+        154
+      ],
+      "mean_rgb8": 157.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        211
+      ],
+      "actual_rgb8": [
+        223,
+        206,
+        188
+      ],
+      "mean_rgb8": 205.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        211
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        198
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        211
+      ],
+      "actual_rgb8": [
+        197,
+        171,
+        143
+      ],
+      "mean_rgb8": 170.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        211
+      ],
+      "actual_rgb8": [
+        215,
+        195,
+        174
+      ],
+      "mean_rgb8": 194.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        211
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        198
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        211
+      ],
+      "actual_rgb8": [
+        224,
+        207,
+        190
+      ],
+      "mean_rgb8": 207.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        211
+      ],
+      "actual_rgb8": [
+        160,
+        161,
+        151
+      ],
+      "mean_rgb8": 157.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        211
+      ],
+      "actual_rgb8": [
+        168,
+        153,
+        135
+      ],
+      "mean_rgb8": 152.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        211
+      ],
+      "actual_rgb8": [
+        232,
+        216,
+        200
+      ],
+      "mean_rgb8": 216.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        211
+      ],
+      "actual_rgb8": [
+        208,
+        189,
+        169
+      ],
+      "mean_rgb8": 188.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        211
+      ],
+      "actual_rgb8": [
+        154,
+        160,
+        154
+      ],
+      "mean_rgb8": 156.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        211
+      ],
+      "actual_rgb8": [
+        160,
+        162,
+        152
+      ],
+      "mean_rgb8": 158.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        211
+      ],
+      "actual_rgb8": [
+        232,
+        217,
+        203
+      ],
+      "mean_rgb8": 217.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        211
+      ],
+      "actual_rgb8": [
+        202,
+        186,
+        167
+      ],
+      "mean_rgb8": 185.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        214
+      ],
+      "actual_rgb8": [
+        221,
+        205,
+        188
+      ],
+      "mean_rgb8": 204.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        214
+      ],
+      "actual_rgb8": [
+        159,
+        164,
+        155
+      ],
+      "mean_rgb8": 159.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        214
+      ],
+      "actual_rgb8": [
+        168,
+        171,
+        165
+      ],
+      "mean_rgb8": 168.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        214
+      ],
+      "actual_rgb8": [
+        227,
+        212,
+        197
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        214
+      ],
+      "actual_rgb8": [
+        232,
+        217,
+        202
+      ],
+      "mean_rgb8": 217.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        214
+      ],
+      "actual_rgb8": [
+        212,
+        197,
+        180
+      ],
+      "mean_rgb8": 196.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        214
+      ],
+      "actual_rgb8": [
+        165,
+        170,
+        161
+      ],
+      "mean_rgb8": 165.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        214
+      ],
+      "actual_rgb8": [
+        231,
+        217,
+        203
+      ],
+      "mean_rgb8": 217.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        214
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        214
+      ],
+      "actual_rgb8": [
+        160,
+        164,
+        154
+      ],
+      "mean_rgb8": 159.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        214
+      ],
+      "actual_rgb8": [
+        166,
+        169,
+        161
+      ],
+      "mean_rgb8": 165.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        214
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        214
+      ],
+      "actual_rgb8": [
+        210,
+        191,
+        170
+      ],
+      "mean_rgb8": 190.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        214
+      ],
+      "actual_rgb8": [
+        155,
+        163,
+        157
+      ],
+      "mean_rgb8": 158.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        214
+      ],
+      "actual_rgb8": [
+        231,
+        215,
+        199
+      ],
+      "mean_rgb8": 215.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        214
+      ],
+      "actual_rgb8": [
+        213,
+        195,
+        174
+      ],
+      "mean_rgb8": 194.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        214
+      ],
+      "actual_rgb8": [
+        158,
+        165,
+        159
+      ],
+      "mean_rgb8": 160.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        214
+      ],
+      "actual_rgb8": [
+        156,
+        163,
+        157
+      ],
+      "mean_rgb8": 158.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        214
+      ],
+      "actual_rgb8": [
+        221,
+        203,
+        185
+      ],
+      "mean_rgb8": 203.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        214
+      ],
+      "actual_rgb8": [
+        232,
+        218,
+        203
+      ],
+      "mean_rgb8": 217.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        214
+      ],
+      "actual_rgb8": [
+        192,
+        168,
+        141
+      ],
+      "mean_rgb8": 167.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        214
+      ],
+      "actual_rgb8": [
+        156,
+        163,
+        157
+      ],
+      "mean_rgb8": 158.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        304,
+        214
+      ],
+      "actual_rgb8": [
+        153,
+        158,
+        150
+      ],
+      "mean_rgb8": 153.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        214
+      ],
+      "actual_rgb8": [
+        203,
+        185,
+        163
+      ],
+      "mean_rgb8": 183.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        214
+      ],
+      "actual_rgb8": [
+        231,
+        216,
+        201
+      ],
+      "mean_rgb8": 216.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        214
+      ],
+      "actual_rgb8": [
+        227,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        214
+      ],
+      "actual_rgb8": [
+        158,
+        165,
+        158
+      ],
+      "mean_rgb8": 160.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        214
+      ],
+      "actual_rgb8": [
+        151,
+        155,
+        147
+      ],
+      "mean_rgb8": 151.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        214
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        197
+      ],
+      "mean_rgb8": 213.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        214
+      ],
+      "actual_rgb8": [
+        222,
+        207,
+        190
+      ],
+      "mean_rgb8": 206.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        214
+      ],
+      "actual_rgb8": [
+        162,
+        167,
+        160
+      ],
+      "mean_rgb8": 163.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        214
+      ],
+      "actual_rgb8": [
+        147,
+        156,
+        152
+      ],
+      "mean_rgb8": 151.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        214
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        214
+      ],
+      "actual_rgb8": [
+        213,
+        193,
+        172
+      ],
+      "mean_rgb8": 192.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        217
+      ],
+      "actual_rgb8": [
+        224,
+        208,
+        190
+      ],
+      "mean_rgb8": 207.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        217
+      ],
+      "actual_rgb8": [
+        150,
+        159,
+        153
+      ],
+      "mean_rgb8": 154.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        217
+      ],
+      "actual_rgb8": [
+        154,
+        159,
+        151
+      ],
+      "mean_rgb8": 154.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        217
+      ],
+      "actual_rgb8": [
+        225,
+        207,
+        190
+      ],
+      "mean_rgb8": 207.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        217
+      ],
+      "actual_rgb8": [
+        229,
+        212,
+        195
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        217
+      ],
+      "actual_rgb8": [
+        205,
+        189,
+        170
+      ],
+      "mean_rgb8": 188.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        217
+      ],
+      "actual_rgb8": [
+        163,
+        167,
+        159
+      ],
+      "mean_rgb8": 163.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        217
+      ],
+      "actual_rgb8": [
+        151,
+        159,
+        152
+      ],
+      "mean_rgb8": 154.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        217
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        195
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        217
+      ],
+      "actual_rgb8": [
+        222,
+        206,
+        187
+      ],
+      "mean_rgb8": 205.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        217
+      ],
+      "actual_rgb8": [
+        168,
+        170,
+        161
+      ],
+      "mean_rgb8": 166.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        217
+      ],
+      "actual_rgb8": [
+        147,
+        156,
+        151
+      ],
+      "mean_rgb8": 151.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        217
+      ],
+      "actual_rgb8": [
+        228,
+        210,
+        193
+      ],
+      "mean_rgb8": 210.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        217
+      ],
+      "actual_rgb8": [
+        208,
+        187,
+        164
+      ],
+      "mean_rgb8": 186.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        217
+      ],
+      "actual_rgb8": [
+        148,
+        157,
+        152
+      ],
+      "mean_rgb8": 152.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        217
+      ],
+      "actual_rgb8": [
+        197,
+        173,
+        149
+      ],
+      "mean_rgb8": 173.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        217
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        217
+      ],
+      "actual_rgb8": [
+        211,
+        193,
+        173
+      ],
+      "mean_rgb8": 192.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        217
+      ],
+      "actual_rgb8": [
+        151,
+        159,
+        154
+      ],
+      "mean_rgb8": 154.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        217
+      ],
+      "actual_rgb8": [
+        220,
+        204,
+        186
+      ],
+      "mean_rgb8": 203.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        217
+      ],
+      "actual_rgb8": [
+        230,
+        214,
+        198
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        217
+      ],
+      "actual_rgb8": [
+        185,
+        158,
+        128
+      ],
+      "mean_rgb8": 157.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        217
+      ],
+      "actual_rgb8": [
+        156,
+        163,
+        156
+      ],
+      "mean_rgb8": 158.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        217
+      ],
+      "actual_rgb8": [
+        215,
+        196,
+        177
+      ],
+      "mean_rgb8": 196.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        217
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        194
+      ],
+      "mean_rgb8": 210.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        217
+      ],
+      "actual_rgb8": [
+        222,
+        206,
+        187
+      ],
+      "mean_rgb8": 205.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        217
+      ],
+      "actual_rgb8": [
+        157,
+        164,
+        159
+      ],
+      "mean_rgb8": 160.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        319,
+        217
+      ],
+      "actual_rgb8": [
+        157,
+        163,
+        155
+      ],
+      "mean_rgb8": 158.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        217
+      ],
+      "actual_rgb8": [
+        181,
+        159,
+        134
+      ],
+      "mean_rgb8": 158.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        217
+      ],
+      "actual_rgb8": [
+        231,
+        217,
+        202
+      ],
+      "mean_rgb8": 216.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        217
+      ],
+      "actual_rgb8": [
+        205,
+        188,
+        169
+      ],
+      "mean_rgb8": 187.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        217
+      ],
+      "actual_rgb8": [
+        159,
+        164,
+        157
+      ],
+      "mean_rgb8": 160.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        217
+      ],
+      "actual_rgb8": [
+        153,
+        159,
+        152
+      ],
+      "mean_rgb8": 154.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        217
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        217
+      ],
+      "actual_rgb8": [
+        210,
+        189,
+        166
+      ],
+      "mean_rgb8": 188.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        220
+      ],
+      "actual_rgb8": [
+        225,
+        213,
+        197
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        220
+      ],
+      "actual_rgb8": [
+        154,
+        159,
+        150
+      ],
+      "mean_rgb8": 154.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        220
+      ],
+      "actual_rgb8": [
+        161,
+        163,
+        153
+      ],
+      "mean_rgb8": 159.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        220
+      ],
+      "actual_rgb8": [
+        229,
+        214,
+        199
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        220
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        195
+      ],
+      "mean_rgb8": 211.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        220
+      ],
+      "actual_rgb8": [
+        160,
+        159,
+        146
+      ],
+      "mean_rgb8": 155.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        220
+      ],
+      "actual_rgb8": [
+        154,
+        158,
+        150
+      ],
+      "mean_rgb8": 154.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        220
+      ],
+      "actual_rgb8": [
+        149,
+        156,
+        150
+      ],
+      "mean_rgb8": 151.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        220
+      ],
+      "actual_rgb8": [
+        233,
+        218,
+        203
+      ],
+      "mean_rgb8": 218.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        220
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        194
+      ],
+      "mean_rgb8": 210.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        220
+      ],
+      "actual_rgb8": [
+        157,
+        161,
+        153
+      ],
+      "mean_rgb8": 157.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        220
+      ],
+      "actual_rgb8": [
+        231,
+        216,
+        199
+      ],
+      "mean_rgb8": 215.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        220
+      ],
+      "actual_rgb8": [
+        190,
+        164,
+        135
+      ],
+      "mean_rgb8": 163.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        220
+      ],
+      "actual_rgb8": [
+        189,
+        168,
+        146
+      ],
+      "mean_rgb8": 167.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        220
+      ],
+      "actual_rgb8": [
+        228,
+        212,
+        194
+      ],
+      "mean_rgb8": 211.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        283,
+        220
+      ],
+      "actual_rgb8": [
+        218,
+        202,
+        185
+      ],
+      "mean_rgb8": 201.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        220
+      ],
+      "actual_rgb8": [
+        161,
+        167,
+        160
+      ],
+      "mean_rgb8": 162.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        220
+      ],
+      "actual_rgb8": [
+        224,
+        208,
+        191
+      ],
+      "mean_rgb8": 207.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        220
+      ],
+      "actual_rgb8": [
+        232,
+        215,
+        198
+      ],
+      "mean_rgb8": 215.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        220
+      ],
+      "actual_rgb8": [
+        154,
+        161,
+        154
+      ],
+      "mean_rgb8": 156.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        220
+      ],
+      "actual_rgb8": [
+        218,
+        199,
+        179
+      ],
+      "mean_rgb8": 198.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        220
+      ],
+      "actual_rgb8": [
+        226,
+        210,
+        193
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        220
+      ],
+      "actual_rgb8": [
+        227,
+        211,
+        194
+      ],
+      "mean_rgb8": 210.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        220
+      ],
+      "actual_rgb8": [
+        163,
+        167,
+        159
+      ],
+      "mean_rgb8": 163.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        322,
+        220
+      ],
+      "actual_rgb8": [
+        192,
+        170,
+        149
+      ],
+      "mean_rgb8": 170.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        220
+      ],
+      "actual_rgb8": [
+        230,
+        214,
+        197
+      ],
+      "mean_rgb8": 213.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        220
+      ],
+      "actual_rgb8": [
+        215,
+        199,
+        181
+      ],
+      "mean_rgb8": 198.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        220
+      ],
+      "actual_rgb8": [
+        161,
+        167,
+        161
+      ],
+      "mean_rgb8": 163.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        334,
+        220
+      ],
+      "actual_rgb8": [
+        153,
+        157,
+        148
+      ],
+      "mean_rgb8": 152.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        220
+      ],
+      "actual_rgb8": [
+        232,
+        218,
+        203
+      ],
+      "mean_rgb8": 217.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        220
+      ],
+      "actual_rgb8": [
+        218,
+        200,
+        181
+      ],
+      "mean_rgb8": 199.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        226,
+        223
+      ],
+      "actual_rgb8": [
+        212,
+        214,
+        210
+      ],
+      "mean_rgb8": 212.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        229,
+        223
+      ],
+      "actual_rgb8": [
+        172,
+        177,
+        171
+      ],
+      "mean_rgb8": 173.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        232,
+        223
+      ],
+      "actual_rgb8": [
+        171,
+        175,
+        168
+      ],
+      "mean_rgb8": 171.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        235,
+        223
+      ],
+      "actual_rgb8": [
+        230,
+        216,
+        200
+      ],
+      "mean_rgb8": 215.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        238,
+        223
+      ],
+      "actual_rgb8": [
+        230,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        241,
+        223
+      ],
+      "actual_rgb8": [
+        214,
+        211,
+        204
+      ],
+      "mean_rgb8": 209.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        244,
+        223
+      ],
+      "actual_rgb8": [
+        209,
+        211,
+        207
+      ],
+      "mean_rgb8": 209.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        247,
+        223
+      ],
+      "actual_rgb8": [
+        201,
+        205,
+        200
+      ],
+      "mean_rgb8": 202.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        250,
+        223
+      ],
+      "actual_rgb8": [
+        216,
+        215,
+        209
+      ],
+      "mean_rgb8": 213.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        253,
+        223
+      ],
+      "actual_rgb8": [
+        211,
+        214,
+        210
+      ],
+      "mean_rgb8": 211.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        256,
+        223
+      ],
+      "actual_rgb8": [
+        211,
+        214,
+        209
+      ],
+      "mean_rgb8": 211.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        259,
+        223
+      ],
+      "actual_rgb8": [
+        207,
+        210,
+        205
+      ],
+      "mean_rgb8": 207.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        265,
+        223
+      ],
+      "actual_rgb8": [
+        229,
+        213,
+        197
+      ],
+      "mean_rgb8": 213.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        268,
+        223
+      ],
+      "actual_rgb8": [
+        197,
+        175,
+        152
+      ],
+      "mean_rgb8": 174.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        271,
+        223
+      ],
+      "actual_rgb8": [
+        156,
+        159,
+        149
+      ],
+      "mean_rgb8": 154.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        277,
+        223
+      ],
+      "actual_rgb8": [
+        202,
+        182,
+        161
+      ],
+      "mean_rgb8": 181.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        280,
+        223
+      ],
+      "actual_rgb8": [
+        230,
+        214,
+        198
+      ],
+      "mean_rgb8": 214.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        286,
+        223
+      ],
+      "actual_rgb8": [
+        154,
+        160,
+        152
+      ],
+      "mean_rgb8": 155.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        289,
+        223
+      ],
+      "actual_rgb8": [
+        154,
+        162,
+        155
+      ],
+      "mean_rgb8": 157.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        292,
+        223
+      ],
+      "actual_rgb8": [
+        224,
+        206,
+        188
+      ],
+      "mean_rgb8": 206.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        295,
+        223
+      ],
+      "actual_rgb8": [
+        224,
+        208,
+        192
+      ],
+      "mean_rgb8": 208.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        298,
+        223
+      ],
+      "actual_rgb8": [
+        189,
+        168,
+        143
+      ],
+      "mean_rgb8": 166.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        301,
+        223
+      ],
+      "actual_rgb8": [
+        165,
+        168,
+        159
+      ],
+      "mean_rgb8": 164.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        307,
+        223
+      ],
+      "actual_rgb8": [
+        210,
+        194,
+        175
+      ],
+      "mean_rgb8": 193.0
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        310,
+        223
+      ],
+      "actual_rgb8": [
+        228,
+        213,
+        197
+      ],
+      "mean_rgb8": 212.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        313,
+        223
+      ],
+      "actual_rgb8": [
+        198,
+        176,
+        152
+      ],
+      "mean_rgb8": 175.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        316,
+        223
+      ],
+      "actual_rgb8": [
+        151,
+        159,
+        154
+      ],
+      "mean_rgb8": 154.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        325,
+        223
+      ],
+      "actual_rgb8": [
+        224,
+        208,
+        191
+      ],
+      "mean_rgb8": 207.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        328,
+        223
+      ],
+      "actual_rgb8": [
+        214,
+        196,
+        176
+      ],
+      "mean_rgb8": 195.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        331,
+        223
+      ],
+      "actual_rgb8": [
+        150,
+        155,
+        146
+      ],
+      "mean_rgb8": 150.33333333333334
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        340,
+        223
+      ],
+      "actual_rgb8": [
+        233,
+        219,
+        204
+      ],
+      "mean_rgb8": 218.66666666666666
+    },
+    {
+      "label": "central_control",
+      "pixel_xy": [
+        343,
+        223
+      ],
+      "actual_rgb8": [
+        224,
+        207,
+        189
+      ],
+      "mean_rgb8": 206.66666666666666
+    }
+  ]
+}
