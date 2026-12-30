@@ -1,0 +1,735 @@
+{
+  "baseline_mode": false,
+  "camera": "trocadero_translate2m_cp59",
+  "source_fit": {
+    "baseline_cp57": "33992f28ee05593ede514dcc466a6e28788db42e",
+    "operator_sources": [
+      {
+        "url": "https://www.toureiffel.paris/fr/le-monument/chiffres-cle",
+        "facts": "first 57m/4415m\u00b2; second115m/1430m\u00b2; nominal base125m; current330m"
+      },
+      {
+        "url": "https://www.toureiffel.paris/en/explore/second-floor",
+        "facts": "lower/upper second-floor levels; restaurant at125m; no exact upper platform envelope stated"
+      },
+      {
+        "url": "https://www.toureiffel.paris/en/explore/top",
+        "facts": "276m summit, enclosed and open-air levels"
+      },
+      {
+        "url": "https://www.toureiffel.paris/en/news/events/redevelopment-first-floor-eiffel-tower",
+        "facts": "first floor pavilion and glass-floor modernization, historical exterior appearance not directly transferred"
+      }
+    ],
+    "source_annotations": [
+      {
+        "name": "discoa340_2022",
+        "file": "discoa340_2022_cc_by_sa_4_preview.jpg",
+        "sha256": "fd510ec75f5fb1e870940936d3094db8e32cdeb780b2c0de3d3c1af51efd4b81",
+        "author": "DiscoA340",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_seen_from_Trocad%C3%A9ro_Gardens.jpg",
+        "image_size": [
+          960,
+          1280
+        ],
+        "role": "modern training",
+        "measurements": [
+          {
+            "band": "first_fascia",
+            "crop_xyxy": [
+              345,
+              900,
+              755,
+              1030
+            ],
+            "display_wh": [
+              600,
+              260
+            ],
+            "width_px": [
+              40,
+              572
+            ],
+            "height_px": [
+              156,
+              215
+            ],
+            "nominal_envelope_width_m": 68.93,
+            "observed_dimensionless_height_width": 0.08114799193104713,
+            "nominal_height_proxy_m": 5.593531083807079
+          },
+          {
+            "band": "first_glazing",
+            "crop_xyxy": [
+              345,
+              900,
+              755,
+              1030
+            ],
+            "display_wh": [
+              600,
+              260
+            ],
+            "width_px": [
+              40,
+              572
+            ],
+            "height_px": [
+              85,
+              154
+            ],
+            "nominal_envelope_width_m": 68.93,
+            "observed_dimensionless_height_width": 0.09490188886851274,
+            "nominal_height_proxy_m": 6.5415871997065835
+          },
+          {
+            "band": "second_fascia",
+            "crop_xyxy": [
+              410,
+              615,
+              660,
+              800
+            ],
+            "display_wh": [
+              500,
+              370
+            ],
+            "width_px": [
+              60,
+              455
+            ],
+            "height_px": [
+              188,
+              236
+            ],
+            "nominal_envelope_width_m": 40.17,
+            "observed_dimensionless_height_width": 0.12151898734177215,
+            "nominal_height_proxy_m": 4.881417721518988
+          },
+          {
+            "band": "summit_enclosed",
+            "crop_xyxy": [
+              465,
+              25,
+              580,
+              145
+            ],
+            "display_wh": [
+              230,
+              240
+            ],
+            "width_px": [
+              47,
+              192
+            ],
+            "height_px": [
+              76,
+              115
+            ],
+            "nominal_envelope_width_m": 16.59,
+            "observed_dimensionless_height_width": 0.2689655172413793,
+            "nominal_height_proxy_m": 4.462137931034483
+          }
+        ]
+      },
+      {
+        "name": "schomburg_2005",
+        "file": "schomburg_2005_cc_by_sa_3.jpg",
+        "sha256": "92dec7f69f577b1537d33806753e0a5416f5134dfba68ceea7f0736bd6b3c8e3",
+        "author": "J.M. Schomburg",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eiffel_trocadero_i.jpg",
+        "image_size": [
+          1000,
+          1504
+        ],
+        "role": "held old fascia only; glazing remodelled later",
+        "measurements": [
+          {
+            "band": "first_fascia",
+            "thumbnail_wh": [
+              479,
+              720
+            ],
+            "crop_xyxy": [
+              158,
+              406,
+              320,
+              460
+            ],
+            "display_wh": [
+              486,
+              162
+            ],
+            "width_px": [
+              84,
+              400
+            ],
+            "height_px": [
+              94,
+              126
+            ],
+            "nominal_envelope_width_m": 68.93,
+            "observed_dimensionless_height_width": 0.10126582278481013,
+            "nominal_height_proxy_m": 6.980253164556963
+          },
+          {
+            "band": "second_fascia",
+            "thumbnail_wh": [
+              479,
+              720
+            ],
+            "crop_xyxy": [
+              191,
+              330,
+              287,
+              370
+            ],
+            "display_wh": [
+              288,
+              120
+            ],
+            "width_px": [
+              56,
+              234
+            ],
+            "height_px": [
+              68,
+              95
+            ],
+            "nominal_envelope_width_m": 40.17,
+            "observed_dimensionless_height_width": 0.15168539325842695,
+            "nominal_height_proxy_m": 6.093202247191011
+          }
+        ]
+      },
+      {
+        "name": "svendsen_2001",
+        "file": "svendsen_2001_cc_by_sa_3.jpg",
+        "sha256": "d4f28c42a80c053963fb5dd34a3c6418eea573fe5ff9a6b4d6e4d09265a90bc7",
+        "author": "Peter L. Svendsen",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_Place_du_Trocad%C3%A9ro.jpg",
+        "image_size": [
+          2100,
+          3490
+        ],
+        "role": "held old fascia only; first fascia underside dark shadow uncertainty",
+        "measurements": [
+          {
+            "band": "first_fascia",
+            "thumbnail_wh": [
+              433,
+              720
+            ],
+            "crop_xyxy": [
+              142,
+              406,
+              290,
+              460
+            ],
+            "display_wh": [
+              444,
+              162
+            ],
+            "width_px": [
+              55,
+              383
+            ],
+            "height_px": [
+              58,
+              105
+            ],
+            "nominal_envelope_width_m": 68.93,
+            "observed_dimensionless_height_width": 0.14329268292682926,
+            "nominal_height_proxy_m": 9.877164634146341
+          },
+          {
+            "band": "second_fascia",
+            "thumbnail_wh": [
+              433,
+              720
+            ],
+            "crop_xyxy": [
+              173,
+              330,
+              259,
+              370
+            ],
+            "display_wh": [
+              258,
+              120
+            ],
+            "width_px": [
+              38,
+              219
+            ],
+            "height_px": [
+              31,
+              56
+            ],
+            "nominal_envelope_width_m": 40.17,
+            "observed_dimensionless_height_width": 0.13812154696132597,
+            "nominal_height_proxy_m": 5.548342541436464
+          }
+        ]
+      }
+    ],
+    "prior_nominal_band_heights_m": {
+      "first_fascia": 3.2,
+      "first_glazing": 2.5,
+      "second_fascia": 3.0,
+      "summit_enclosed": 0.0
+    },
+    "training_height_proxies_m": {
+      "first_fascia": 5.593531083807079,
+      "first_glazing": 6.5415871997065835,
+      "second_fascia": 4.881417721518988,
+      "summit_enclosed": 4.462137931034483
+    },
+    "candidate_rounded_height_m": {
+      "first_fascia": 5.6,
+      "first_glazing": 6.5,
+      "second_fascia": 4.9,
+      "summit_enclosed": 4.5
+    },
+    "held_exterior_fascia_proxy_checks": [
+      {
+        "photo": "schomburg_2005",
+        "band": "first_fascia",
+        "source_height_proxy_m": 6.980253164556963,
+        "prior_abs_proxy_error_m": 3.780253164556963,
+        "new_abs_proxy_error_m": 1.3802531645569633
+      },
+      {
+        "photo": "schomburg_2005",
+        "band": "second_fascia",
+        "source_height_proxy_m": 6.093202247191011,
+        "prior_abs_proxy_error_m": 3.0932022471910106,
+        "new_abs_proxy_error_m": 1.1932022471910102
+      },
+      {
+        "photo": "svendsen_2001",
+        "band": "first_fascia",
+        "source_height_proxy_m": 9.877164634146341,
+        "prior_abs_proxy_error_m": 6.677164634146341,
+        "new_abs_proxy_error_m": 4.277164634146342
+      },
+      {
+        "photo": "svendsen_2001",
+        "band": "second_fascia",
+        "source_height_proxy_m": 5.548342541436464,
+        "prior_abs_proxy_error_m": 2.5483425414364644,
+        "new_abs_proxy_error_m": 0.6483425414364641
+      }
+    ],
+    "fixed_floor_z_m": [
+      57,
+      115,
+      276
+    ],
+    "prior_deck_width_m": [
+      68.93,
+      40.17,
+      16.59
+    ],
+    "limits": "Ratios from projected width/height and prior calibrated geometric deck widths; perspective/occlusion/shadow, oblique angles and dates bias estimates, NOT survey-grade dimensions or photo match. Older held only stable iron fascias. Candidate rounded from modern image alone. Modern first-floor upper glazing only documented Trocadero-facing side; historical fascia ring generalized. Summit enclosed external band only. No claimed interior, upper second-floor geometry unresolved, no protected night lighting, sculpture, inscription, or projected photos."
+  },
+  "actual_exact_prior_geometry_hashes": {
+    "IGN terrain, 25 m grid, ground datum at tower": "de9f21b5c9fe9c8b21fc5e6cbd79a85e460410d5156191b5ee306c94d2df3020",
+    "iron": "7013c84bee1881e797ed20dff68bbb7d066bbd3cbdbc003410499ba04c76fdc1",
+    "iron_dark": "0772564ec77410784f631cc02c33d8fe6b5a30d7d0c87576ef0a45a9233f5281",
+    "glass": "5efbe737fd99cd6b8c0694888efa90cf5f40f2c3d99b7580a63de3cb48394e13",
+    "limestone": "994d0082545d1e93c38e38518f282a814788c396889cf1d6219391c93d2be48e",
+    "wall": "fba539d0a5982067143511acf3419c26f296226510921e00bc2fbd99dd860ab8",
+    "roof": "8404234d51a1a76648fe49b1fe6261ff7ac93b6f10fe5f723268c51dba900b0d",
+    "palace_stone": "54b4802bdbcba62c2162982b99fbce77d0b2e3205c8fd73e06ba4dd125ed537f",
+    "palace_shadow": "44828be2cbed5c1aeb4eb2ca9b9ea5ae0bff6d778080d3d3f25b125e5d653bee",
+    "window_frame": "16d6af93511ed5ce00d88a147a14a219adc8be6da1f449657badc31044df4ae3",
+    "window": "bc89c58a3c9b0f9b327f6e4801791cabc79756d2223e904119e7ccea0a7e1a1d",
+    "stone_light": "6679d0c3aa2fe27169455de2e86c948ecded8b522d7f32e90997a7db6951680c",
+    "paving": "97e438c9697a1719f0931ee34fb988a71e8f1f355010f716790afdcd69ea6196",
+    "road": "b4ac4b9f2b59ea655e1e8709d4cb046c16adb6fff27d358bb95e6639fef4974b",
+    "trunk": "ed8fd03d1273e6611e6f82c60dbd951142530466db87a947266139b942724d2a",
+    "leaf0": "121ab6f1245859ac1833a1141940e946016b6cbe1e10acec132b7acb846bb1f6",
+    "detail_leaf0": "17e39bf7b2f31c4932f600a1f20cc7e84e690d16cefa4040d850611d80bf78e4",
+    "leaf1": "4b38d5bcfb3c6af2ba1be2ff08b0cac9c3f2bbdb78b95cb73c14ae75a6a19209",
+    "detail_leaf1": "bbfb59e72306f480cc99a705d9f36723255089dbc00412a93a48c041ee027c0d",
+    "leaf2": "3a774dcd0b6c4a8399aedc9751de3bc411b3dafcbab4ca10757d5d0b3856a417",
+    "detail_leaf2": "0581d9aa93d4304f59501619964b720a309d72a3a8b606f11ee128ad02d5f39a",
+    "leaf3": "a620aa5aa7294b838f9dfc75ab9f6daa3ce7d5c7754c6415b49bb78d393f560d",
+    "detail_leaf3": "cfe4cad5c26a87d8c62e105bc746d944039cadd3ee697de7aaaaaadbdc505b85",
+    "plane_bark_cp31": "9b4d4ade8ca4c6a977c95d8db1d0ca10bbf05c09e75739f182b68dd74f25f070",
+    "plane_spray_cp31_0": "f6155a8c34e425c4dea6adf5fa54e457702163ea99f44d3500a81256b4ca1f4b",
+    "plane_spray_cp31_1": "7caf655a79d1762bc41b639468d073114e6b4df5642a3f0d9a79ca678617d597",
+    "plane_spray_cp31_2": "bf7963b41a8e87fcbf2e486432892a2a4397360c5fe854127221c13916400d53",
+    "plane_spray_cp31_3": "bde2791577fe144c719ade4b646573faabd2102f10ff58a35a45ea3c08bba992",
+    "paulownia_bark_cp34": "d9d45a2ebce0862149ed9f9c96d170e3265db2ec0c6c73b2361c747264876f98",
+    "paulownia_spray_cp34_0": "019a9c96a8a5ddfb6493fd0103cb0f934ba5b50541f7eb190608c561b6a832ab",
+    "paulownia_spray_cp34_1": "b984dccc19304fe8efeafe2fee43fc423e37363597520df0524a6420936558a0",
+    "paulownia_spray_cp34_2": "b18d68f59f3b4a768ab24287ab59f6822e2c993837819194598da868e40ef3e3",
+    "water": "b1a3338062643ec34ac0c8bb8917d004198258773cf2c468b3b296f1d810ab49",
+    "basin": "fcc43387703f7500f612b6df4059c9802a600ab82ce99aa1aa6f5b3ffde9cb4b",
+    "basin_bottom": "f70321157b96b9f44300ce0d92c323ab3b3ee364fbd7381b450d44162a62a57e",
+    "nozzles": "2de4046444ecbbe232cbfe5ee4a19100027408bacda00617d58965247618ec50",
+    "city_stone": "cb5afa7d000ebe51791e66bacc0432b9ec4fa8a7b327fdc701a1582335a60b88",
+    "city_stone_brick": "434b0411fe4f4194689d0ce6fe8a1cfd1def26468c89c8f7ccfc15dbd6da97fb",
+    "city_millstone": "99254f577ca75a8e3ce7095c14cdbd0830a947d0b053dafb96a2f3ceda4a29c5",
+    "city_brick": "fe02143aea660b79a0515ca68d693c3fc27e855bf5fb91b5281c23e18d5d03b7",
+    "city_concrete": "e958b05f7efe89d5461d17ef0d093c4ee09b2f0a3f61cc30859b9a4e9350b249",
+    "city_slate_zinc": "263157aae5657f5265f6e936dcb49adacbfab7897fd5c8d54cf0fe304bd71f88",
+    "city_slate": "4a4ecae0225f740ece415d1891f77c3f8bc10d9318169ae0d7576940276d1ec2",
+    "city_tile": "b00d39d86924bce1784c65fee3b79f47e7614ca40b37ad0189c36bb7d4f848f4",
+    "city_roof_concrete": "15a49b723d1e16d8dc0d2249cea38bc05d5b6429befe28506edcd6703830f6c1",
+    "terrace_treads": "eb593a89e39c6620ecc008fe0d91cf072cb6449d7e5d67ff7618f23e08a11538",
+    "terrace_retaining_walls": "c8e2ac6dce0b31c3848d4c5d055c73fb6439069b23214f29d8d43011bd6b80f2",
+    "terrace_wall_caps": "7a6f0e8f15520f014f1756f023c5711f267870c5af1f31918d916834ad82cec9",
+    "terrace_stair_rails": "64031fc52d62e29785e6e377fe59ddb98e8de631685a26c42555b30e01cc5096",
+    "terrace_stair_foundations": "4b1cc52dee7b4fdd21ef2a2b9070ab1de8363b3192116c5c0a6fbbf65cf68610",
+    "two_terraces_boundary_cp41": "8b6944e2c2508e35b1e5faa6b48f46fd41318b8ba26dcc6e660107609aee4ce1",
+    "cp42_right_glass": "564b8cc30f4252411d4f860a1295b7da9b58a37a29dafcb7a70ce6193a84e1aa",
+    "cp42_right_frame": "3af2606bb4685cb71bf557e69462eb223d10201109d14f554d6c37d87abcddb5",
+    "cp42_right_reveal": "494973c5f453df8b6b1478022dad9f0f7333f543c023af69a5afa9411e17dd03",
+    "cp42_left_glass": "1e6557764de2ce552a6d9c6cd5e142058cb6c4cc6232da6ed56953c2a800310b",
+    "cp42_left_frame": "e5c142e6d1b63242b08b73075f47c56d15fd43a0418bc0a3a471d14e3eb7a852",
+    "cp42_left_reveal": "0d927c39d49a88bb46d404c7eadc4a2ce8f754e018e2b976efca95f7efde6e7a",
+    "cp40_right_roof_base_side": "f4f161d3570d5d049271d9a448965af8c4a45863494eaef21976464e60073ac7",
+    "cp40_right_wall_base_side": "74d87287d156c2b675fadf9cf0ef4c75e8149fd6f2982a3fe28579006d5b8ea3",
+    "cp40_right_roof_base_front": "dada04c5b5401b9b70bdd58716332d3ab942e40084fbc75356687dadbcdc087e",
+    "cp40_right_wall_base_front": "2e2c1241006f2fb54978a65e1cffc49d705249f42283fcb4c60431de2118ca9d",
+    "cp40_right_roof_upper_deck": "ca47c855c9ddd9ee1227956be97b65835546cb419a55d1b03697b8bbb934a3ac",
+    "cp40_right_wall_upper_deck": "eb450ef4d2948a0e4846839f830a1f575f6599863de3b577e3afa6c62826bc9c",
+    "cp40_right_roof_upper_rim": "cb358cd3da80bf9783caf79c9bbc808e5499a019eba4702037c7ea4dddf91de5",
+    "cp40_right_wall_upper_rim": "27052c8fd90350f15aec77af0b9508495f9eaa64b50abc199596c4a82ec2541e",
+    "cp47_left_source_flank_wall": "c7afd8177a703c977c8e1a7d8e23e0757ee444cf2a2221587cdb7f1d295cd290",
+    "cp47_right_source_flank_wall": "eb5563c4bbc3e3841de1b2c6eecc4a85bf13f928191aba80ab3e74e5e680ab0f",
+    "cp55_upper_flank_stair": "ac1635a108842d0306e89e59e261dc172aeed00ad024d27ebb27068deccb9a03",
+    "cp56_right_flanking_left": "a6c82ac123f2217498ef3070c0326cc9f058d4f68a9cf9578de2f5d5abf5503a",
+    "cp56_right_flanking_right": "3a2e42a8672a0341a0e6e9672a868300f68c65f53be3b11aafa15985392a57a6",
+    "cp57_right_cornice": "d6130a4505a4cdcd133207fd946a94d55edc22e484f585f0a0ca0356b31de815"
+  },
+  "actual_unchanged_prior_material_bindings": 71,
+  "actual_new_objects": [
+    {
+      "name": "cp59_first_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 51.400001525878906,
+      "z_max": 53.81800079345703
+    },
+    {
+      "name": "cp59_first_fascia_rib_relief",
+      "faces": 464,
+      "vertices": 640,
+      "z_min": 51.43000030517578,
+      "z_max": 57.060001373291016
+    },
+    {
+      "name": "cp59_second_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 110.0999984741211,
+      "z_max": 112.01799774169922
+    },
+    {
+      "name": "cp59_second_fascia_rib_relief",
+      "faces": 344,
+      "vertices": 480,
+      "z_min": 110.12999725341797,
+      "z_max": 115.05999755859375
+    },
+    {
+      "name": "cp59_first_documented_upper_glass",
+      "faces": 1,
+      "vertices": 4,
+      "z_min": 60.20000076293945,
+      "z_max": 64.19999694824219
+    },
+    {
+      "name": "cp59_first_documented_upper_frame",
+      "faces": 145,
+      "vertices": 196,
+      "z_min": 60.18000030517578,
+      "z_max": 64.4000015258789
+    },
+    {
+      "name": "cp59_summit_enclosed_exterior",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 276.3500061035156,
+      "z_max": 280.8500061035156
+    },
+    {
+      "name": "cp59_summit_enclosed_frames",
+      "faces": 220,
+      "vertices": 304,
+      "z_min": 276.3500061035156,
+      "z_max": 281.0899963378906
+    }
+  ],
+  "actual_new_fascia_surface_rays": [
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -21.79098892211914,
+        6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -6.452569484710693,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -6.452569007873535,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -21.79098892211914,
+        -6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        21.79098892211914,
+        -6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        6.452569484710693,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        6.452569007873535,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        21.79098892211914,
+        6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    }
+  ],
+  "actual_camera_xyz_m": [
+    -421.872314453125,
+    416.7305908203125,
+    26.47443199157715
+  ],
+  "actual_camera_rotation": [
+    1.735442042350769,
+    1.3371612794799148e-07,
+    -2.3500633239746094
+  ],
+  "actual_ground_support_m": 24.82443199157715,
+  "actual_horizontal_translation_m": 1.9999846212440295,
+  "actual_clearance_m": 1.65,
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_source_top_held": 29,
+  "actual_prior_roof_held": 135,
+  "actual_prior_central_recesses": 28,
+  "actual_prior_flanking_recesses": 12,
+  "actual_prior_tread_footings": 265,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": [],
+  "limits": "Ratios from projected width/height and prior calibrated geometric deck widths; perspective/occlusion/shadow, oblique angles and dates bias estimates, NOT survey-grade dimensions or photo match. Older held only stable iron fascias. Candidate rounded from modern image alone. Modern first-floor upper glazing only documented Trocadero-facing side; historical fascia ring generalized. Summit enclosed external band only. No claimed interior, upper second-floor geometry unresolved, no protected night lighting, sculpture, inscription, or projected photos."
+}

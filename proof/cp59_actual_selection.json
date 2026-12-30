@@ -1,0 +1,18 @@
+{
+  "selection": "Scoped optional exterior observation band geometry on CP57; main CP2 unchanged, CP58 experimental excluded. No global realism claim.",
+  "baseline": "33992f28ee05593ede514dcc466a6e28788db42e",
+  "matched_wide_archive": "29ad0e052745e65d87e185037ec71a73066ec806",
+  "matched_wide_metrics": "proof/cp59_actual_wide_comparison.json",
+  "translated_raw": "proof/trocadero_translate2m_cp59_day_raw_candidate_cp59.png",
+  "translated_geometry_identical_to_candidate": true,
+  "translated_horizontal_m": 1.9999846212440295,
+  "translated_actual_support_z_m": 24.82443199157715,
+  "translated_eye_clearance_m": 1.65,
+  "body_radius_24cm_clear": true,
+  "prior_mesh_geometry_hashes_unchanged": 71,
+  "actual_new_fascia_rays": 24,
+  "prior_treads": 265,
+  "prior_route": 417,
+  "prior_route_loss": [],
+  "visual": "Documentary-proportioned first floor glazing and deeper fascia retained with no obvious break or new floating geometry; second and summit more continuous. Independent translated view, not pixel-matched to baseline. Foreground still schematic and thin lattice sparse. No claim of surveyed interior or night lighting."
+}
