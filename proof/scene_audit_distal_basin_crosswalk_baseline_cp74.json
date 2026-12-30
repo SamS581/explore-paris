@@ -1,0 +1,46 @@
+{
+  "camera": "distal_basin",
+  "actual_source_crossing_camera_xyz": [
+    -263.4652099609375,
+    303.7691955566406,
+    5.537800312042236
+  ],
+  "actual_source_crossing_camera_rotation": [
+    1.3545935153961182,
+    -5.016509874167241e-08,
+    -0.7776423692703247
+  ],
+  "actual_camera_target_xyz": [
+    -259.03204345703125,
+    308.27166748046875,
+    4.150000095367432
+  ],
+  "actual_source_eye_support": {
+    "camera": "distal_basin",
+    "old_support": {
+      "object": "paving",
+      "z_m": 3.8297951221466064,
+      "face": 7062
+    },
+    "new_support": {
+      "object": "IGN terrain, 25 m grid, ground datum at tower",
+      "z_m": 3.8878002166748047,
+      "face": 364211
+    },
+    "source_tin_ground_m": 3.871217678116378,
+    "old_source_error_m": 0.0414225559697714,
+    "new_source_error_m": 0.01658253855842684,
+    "old_exact_eye_xyz_m": [
+      -263.4652099609375,
+      303.7691955566406,
+      5.479795932769775
+    ],
+    "fixed_eye_new_clearance_m": 1.5919957160949707,
+    "requalified_1p65m_eye_xyz_m": [
+      -263.4652099609375,
+      303.7691955566406,
+      5.537800216674805
+    ]
+  },
+  "limits": "Exact CP73 baseline (actual prior physical preflight), separate source-requalified eye1.65m, no stripe/proxy clip. Source directed look along real mapped crossing."
+}
