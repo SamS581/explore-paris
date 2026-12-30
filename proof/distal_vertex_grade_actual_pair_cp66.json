@@ -1,0 +1,189 @@
+{
+  "distal_basin": {
+    "exact_baseline_raw": "distal_basin_day_raw_candidate_cp62.png",
+    "baseline_sha256": "4c5f6d14a69770c43e4f92c459fc790d67400d0aad0e531cca3c05227b515845",
+    "candidate_raw": "distal_basin_day_raw_cp66.png",
+    "candidate_sha256": "33f784ae9f8382b0b860b4976cbd6fd427d6b2ad697f90e0edf46d1b00cfb179",
+    "metrics": {
+      "right_strip": {
+        "roi_xyxy": [
+          285,
+          210,
+          640,
+          246
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 4370,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 16,
+        "prior_mask_mean_rgb": [
+          0.06355005159958763,
+          0.060065509041145534,
+          0.04605465069322971
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.7855216045228729,
+          0.7718248306187767,
+          0.75765513528065
+        ],
+        "same_mask_mean_abs_RGB_change": 0.7151487414187642
+      },
+      "left_patch": {
+        "roi_xyxy": [
+          0,
+          159,
+          48,
+          184
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 161,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 160,
+        "prior_mask_mean_rgb": [
+          0.06997929606625251,
+          0.06101571063207889,
+          0.0658385093167701
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.07134331993667024,
+          0.06216051638046519,
+          0.0668615272195834
+        ],
+        "same_mask_mean_abs_RGB_change": 0.00133966630130313
+      },
+      "right_control": {
+        "roi_xyxy": [
+          290,
+          252,
+          640,
+          280
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 0,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 0,
+        "prior_mask_mean_rgb": [
+          0.7983377350941617,
+          0.7835766306523777,
+          0.7701384553822569
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.8104997999200892,
+          0.796080432172998,
+          0.7831048419369029
+        ],
+        "same_mask_mean_abs_RGB_change": 0.013677871148459383
+      },
+      "left_control": {
+        "roi_xyxy": [
+          0,
+          196,
+          70,
+          238
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 0,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 0,
+        "prior_mask_mean_rgb": [
+          0.8681605975724122,
+          0.8482406295851814,
+          0.8303334667200091
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.8689249032947016,
+          0.849043617446998,
+          0.8310871015072573
+        ],
+        "same_mask_mean_abs_RGB_change": 0.0010084033613445378
+      }
+    },
+    "all_physical_gates_passed": true
+  },
+  "distal_basin_translate2m": {
+    "exact_baseline_raw": "distal_basin_translate2m_day_raw_candidate_cp62.png",
+    "baseline_sha256": "7f13545eb13b85e8a5501627a20df450ca9be8e3a97a4b4f2a6b8b7deca988f6",
+    "candidate_raw": "distal_basin_translate2m_day_raw_cp66.png",
+    "candidate_sha256": "0fa7913094ecac3128970f0ecaa16cea4bcf8e1f8eea6f916bf3919a509ddd74",
+    "metrics": {
+      "right_strip": {
+        "roi_xyxy": [
+          285,
+          195,
+          640,
+          234
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 4241,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 47,
+        "prior_mask_mean_rgb": [
+          0.05874585627696088,
+          0.05767230259234141,
+          0.046230310091497556
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.7796662829244494,
+          0.7668927509698075,
+          0.7549588286151921
+        ],
+        "same_mask_mean_abs_RGB_change": 0.7132030458965006
+      },
+      "left_patch": {
+        "roi_xyxy": [
+          0,
+          159,
+          65,
+          185
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 137,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 137,
+        "prior_mask_mean_rgb": [
+          0.06337483898668954,
+          0.056018319736653756,
+          0.06119937025905249
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.063346214398168,
+          0.056018319736653756,
+          0.06119937025905249
+        ],
+        "same_mask_mean_abs_RGB_change": 9.541529507179967e-06
+      },
+      "right_control": {
+        "roi_xyxy": [
+          290,
+          242,
+          640,
+          270
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 0,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 0,
+        "prior_mask_mean_rgb": [
+          0.798311324529939,
+          0.7856250500201378,
+          0.7746350540217334
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.8102124849941189,
+          0.7979055622250173,
+          0.78718087234907
+        ],
+        "same_mask_mean_abs_RGB_change": 0.012474589835934373
+      },
+      "left_control": {
+        "roi_xyxy": [
+          0,
+          196,
+          70,
+          238
+        ],
+        "prior_dark_pixel_count_mean_RGB8_lt45": 0,
+        "candidate_dark_pixel_count_mean_RGB8_lt45": 0,
+        "prior_mask_mean_rgb": [
+          0.8774936641323687,
+          0.8584420434840749,
+          0.8388675470187983
+        ],
+        "candidate_same_mask_mean_rgb": [
+          0.8782713085234592,
+          0.859294384420453,
+          0.8396838735494103
+        ],
+        "same_mask_mean_abs_RGB_change": 0.000929260593126139
+      }
+    },
+    "all_physical_gates_passed": true
+  },
+  "selection": "Scoped optional right exterior terrain grade component, exact two views passed. CP62 prior preserved and CP2 main untouched; no claim photorealism. Left dark patch remains explicit. Material/sky/architecture unchanged. Threshold-dark pixel comparison is an appearance defect proxy, not source photographic error; geometry and independently qualified grades are validated separately."
+}
