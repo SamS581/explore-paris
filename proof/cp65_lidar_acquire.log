@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/acquire_distal_exterior_lidar_cp65.py", line 9, in <module>
+    from laspy import CopcReader,Bounds
+ModuleNotFoundError: No module named 'laspy'
