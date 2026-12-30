@@ -1,0 +1,141 @@
+{
+  "actual_matched_views": {
+    "right_palace_roof": {
+      "actual_mean_abs_delta_rgb8": 0.17146412037037037,
+      "actual_fraction_pixel_max_delta_gt5": 0.0052126736111111115,
+      "approximate_fixed_regions": {
+        "right": {
+          "glazing_xyxy": [
+            330,
+            159,
+            344,
+            199
+          ],
+          "stone_xyxy": [
+            312,
+            159,
+            324,
+            199
+          ],
+          "cp42": {
+            "median_linear_glass": [
+              0.35153259950043936,
+              0.37626212299090644,
+              0.3467040563550296
+            ],
+            "median_linear_stone": [
+              0.799102738014409,
+              0.7379104087727308,
+              0.6724431569576875
+            ],
+            "relative_linear_luma": 0.4943365236757425
+          },
+          "cp44": {
+            "median_linear_glass": [
+              0.17464740365558504,
+              0.21223075741405523,
+              0.23074004852434915
+            ],
+            "median_linear_stone": [
+              0.799102738014409,
+              0.7379104087727308,
+              0.6724431569576875
+            ],
+            "relative_linear_luma": 0.2755009260137727
+          }
+        }
+      }
+    },
+    "palace_glazing_center": {
+      "actual_mean_abs_delta_rgb8": 0.10278501157407408,
+      "actual_fraction_pixel_max_delta_gt5": 0.0033116319444444443,
+      "approximate_fixed_regions": {
+        "left": {
+          "glazing_xyxy": [
+            212,
+            164,
+            218,
+            187
+          ],
+          "stone_xyxy": [
+            203,
+            164,
+            209,
+            187
+          ],
+          "cp42": {
+            "median_linear_glass": [
+              0.2961382707983211,
+              0.32314320911295075,
+              0.2874408377269175
+            ],
+            "median_linear_stone": [
+              0.799102738014409,
+              0.7379104087727308,
+              0.6724431569576875
+            ],
+            "relative_linear_luma": 0.4219071734796901
+          },
+          "cp44": {
+            "median_linear_glass": [
+              0.14412847085805777,
+              0.18116424424986022,
+              0.20155625379439707
+            ],
+            "median_linear_stone": [
+              0.799102738014409,
+              0.7379104087727308,
+              0.6724431569576875
+            ],
+            "relative_linear_luma": 0.23420576698463194
+          }
+        },
+        "right": {
+          "glazing_xyxy": [
+            441,
+            151,
+            447,
+            183
+          ],
+          "stone_xyxy": [
+            433,
+            151,
+            439,
+            183
+          ],
+          "cp42": {
+            "median_linear_glass": [
+              0.3208449936190213,
+              0.3467040563550296,
+              0.3005437944157765
+            ],
+            "median_linear_stone": [
+              0.7835377915261935,
+              0.7156935005064807,
+              0.6444796819705821
+            ],
+            "relative_linear_luma": 0.46604833014588803
+          },
+          "cp44": {
+            "median_linear_glass": [
+              0.16670079734567916,
+              0.20507873639031693,
+              0.20507873639031693
+            ],
+            "median_linear_stone": [
+              0.7835377915261935,
+              0.7156935005064807,
+              0.6444796819705821
+            ],
+            "relative_linear_luma": 0.2716223796559386
+          }
+        }
+      }
+    }
+  },
+  "source_documentary_held_relative_linear_luma": {
+    "right": 0.211,
+    "left": 0.31
+  },
+  "limits": "Fixed approximate native render ROIs, relative luma only; independent source photograph view and lighting differ, no calibrated albedo or pixel-error claim."
+}
