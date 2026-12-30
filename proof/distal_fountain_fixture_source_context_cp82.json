@@ -1,0 +1,58 @@
+{
+  "objective": "Separate permanent fountain hardware and optional historically documented active fountain appearance from actual CP80 basin/terrain issue; no current-operation or exact fluid dynamics claims.",
+  "primary_sources": [
+    {
+      "url": "https://www.paris.fr/lieux/jardins-du-trocadero-1789",
+      "facts": "Municipal garden description: 1937 Warsaw Fountain, 20 oblique water cannons, stated reach 50m. Documented public feature, not present operating status."
+    },
+    {
+      "url": "https://cdn.paris.fr/paris/2023/02/09/carnet-balade-urbaine-climat_ma16_031222_compressed-fWgJ.pdf#page=7",
+      "facts": "Municipal garden guide describes cascading basins and 20 cannons at stated aggregate discharge 8240 cubic metres/hour. No individual nozzle position or operating pressure."
+    }
+  ],
+  "existing_orthophoto_source": [
+    {
+      "file": "references/main_basin_ortho_2017_cp62.jpg",
+      "sha256": "7540ddf02f80bebd62578c3878ecdcd9b974527db345456bf4ef4e30bf491fcd",
+      "license": "IGN Licence Ouverte 2.0",
+      "role": "Dry basin training, actual permanent hardware alignment visible. Requested 9cm; native accuracy not asserted."
+    },
+    {
+      "file": "references/main_basin_ortho_2016-2020_cp62.jpg",
+      "sha256": "27a34498bfc7d6d7d9ce827cd1a92c086d0e1ceb9d9d7800e81ec7bb9dc12e2e",
+      "license": "IGN Licence Ouverte 2.0",
+      "role": "Wet basin held epoch, circular and elongated fixture context visible; different epoch imagery, exact dates uncertain."
+    },
+    {
+      "file": "references/main_basin_ortho_2024_cp62.jpg",
+      "sha256": "22af1e3cececc895d2aed6f9b365c67bcaeb4649482d55c5876a176a06dcf823",
+      "license": "IGN Licence Ouverte 2.0",
+      "role": "Temporary-event context only; not permanent source fixture location."
+    }
+  ],
+  "documentary_reference_only": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Twenty_water_cannons_towards_the_Eiffel_Tower.jpg",
+      "author": "Eutouring",
+      "date": "2016-06-17",
+      "license": "CC BY-SA 4.0",
+      "role": "Physical cannon arrangement/form reference; claimed file location not used for calibration. No reproduced pixels or texture."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Trocad%C3%A9ro_canons_%C3%A0_eau.jpg",
+      "author": "Siren-Com",
+      "date": "2011-08-21",
+      "license": "CC BY-SA 3.0",
+      "role": "Historical operating appearance, visual water plumes; no exact current operation, timing, or hydraulic claim. No copied pixels."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Trocad%C3%A9ro_canons_%C3%A0_eau_2.jpg",
+      "author": "Siren-Com",
+      "date": "2011-08-21",
+      "license": "CC BY-SA 3.0",
+      "role": "Independent second angle same historical date; operation contextual only, no copied pixels."
+    }
+  ],
+  "qualification": "Rectify archived dry and wet orthophotos into fixed existing world station/cross coordinates using their recorded bounds (no arbitrary perspective warp). Declare dry fixture centers and dimensions before wet check. Keep only source geometry where dry and wet physical positions agree within predeclared native image scale tolerance and actual source-ground water/basin support. Distinguish large water cannon fixtures from smaller circular discs and other unknown hardware. Do not map 0.1m municipal MUR-CLOTURE rings to nozzles; those are documented perimeter fence posts. Official 20 cannons is count/feature corroboration, not coordinates. If all positions are not independently observed, model only qualified subset with uncertainty; never fill a missing pattern merely to reach 20. Historical active fountain water should be optional and visually modeled, no precise flow/schedule/jet physics claim. Preserve nonwalkable basin and proven paths.",
+  "status": "Source plan/documentation only. No new downloads, fixture selection, scene mutation, or render. CP82 actual pale/triangle surface identity remains pending."
+}
