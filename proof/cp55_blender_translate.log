@@ -1,0 +1,38 @@
+{
+  "actual_confirmed": 196,
+  "actual_control": 0,
+  "contact_n": 42,
+  "max_face_residual": 1.6842499899638597e-05,
+  "actual_floor_support_count": 42,
+  "actual_cap_support_count": 42,
+  "camera_support_count": 11
+}
+{
+  "actual_overheads_removed": 81,
+  "actual_predicted_checks": 81,
+  "prior_mean_sky_open": 0.04938271604938271,
+  "after_mean_sky_open": 14.777777777777779,
+  "actual_route_support_n": 417,
+  "route_lost": 0,
+  "route_changed": 0,
+  "supported_eyes": 11,
+  "old_unchanged_paving_faces": 8163,
+  "new_residual_faces": 51
+}
+{
+  "all_geometry_hashes": 67,
+  "unchanged_materials": 65,
+  "actual_aperture_rays": 28,
+  "max_recess_residual_m": 4.315837287515549e-05,
+  "actual_route_clear": true,
+  "actual_overheads_removed": 81
+}
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/render_upper_flank_stair_cp55.py", line 96, in <module>
+    p=Vector(q['position_m']);h=ray(p,(0,0,-1),6);assert h and abs(h['point'][2]-q['actual_support_m'])<.001,(q['name'],h)
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('stair_mid', {'object': 'cp55_upper_flank_stair', 'face': 55, 'point': [-395.9122009277344, 423.5159912109375, 15.213356018066406], 'normal': [-0.00022501838975585997, 0.0002235344727523625, 1.0], 'distance_m': 1.677869797948699})
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp42.blend"
+
+Blender quit
