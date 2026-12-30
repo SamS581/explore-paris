@@ -1,0 +1,27 @@
+{
+  "baseline_cp40": "04f3d205122098cac604a47ad5feefec55d3b208",
+  "actual_matched_right": {
+    "baseline": "right_palace_roof_day_raw_cp40.png",
+    "candidate": "right_palace_roof_day_raw_cp42.png",
+    "mean_abs_rgb8_change": 0.3592925347222222,
+    "pixels_gt5_fraction": 0.006896701388888889,
+    "right_aperture_roi_xyxy": [
+      320,
+      148,
+      352,
+      222
+    ],
+    "roi_mean_abs_rgb8_change": 30.522381756756758,
+    "roi_pixels_gt5_fraction": 0.5316722972972973,
+    "limit": "Actual image change, not photo error."
+  },
+  "actual_wider": "palace_glazing_center_day_raw_cp42.png (new mapped support view, not matched baseline)",
+  "actual_glazing_rays": 28,
+  "rays_by_side": {
+    "right": 12,
+    "left": 16
+  },
+  "max_actual_recess_error_m": 4.315837287515549e-05,
+  "actual_cut_source_segments": 7,
+  "visual_selection": "Scoped source-mapped glazing aperture component qualified: matched right view adds distinctive vertical central window; wider actual confirms both source-supported openings. Glazing remains unusually pale, architecture simplified and roof experimental asymmetry visible. No CP40 broader mass or CP42 overall prototype promotion; CP41 optional remains, no global realism claim."
+}
