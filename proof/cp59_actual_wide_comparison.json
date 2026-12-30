@@ -1,0 +1,122 @@
+{
+  "exact_camera_geometry_exposure_equal": true,
+  "region_definition": "Derived only from pre-existing fixed camera/physical bands in candidate source study, projected envelope+2px, no source photograph registration. Dark occupancy is visual silhouette proxy not real-photo error.",
+  "regions": {
+    "first": {
+      "physical_source_extent_m": [
+        68.93,
+        51.4,
+        64.4
+      ],
+      "projected_roi_xyxy": [
+        284,
+        229,
+        355,
+        249
+      ],
+      "mean_RGB_delta": 0.13954892755224155,
+      "dark_silhouette_occupancy_prior": 839,
+      "dark_silhouette_occupancy_candidate": 1107,
+      "threshold_luma": 0.7368572549019609
+    },
+    "second": {
+      "physical_source_extent_m": [
+        40.17,
+        110.1,
+        115
+      ],
+      "projected_roi_xyxy": [
+        299,
+        184,
+        341,
+        198
+      ],
+      "mean_RGB_delta": 0.07234449335289671,
+      "dark_silhouette_occupancy_prior": 400,
+      "dark_silhouette_occupancy_candidate": 427,
+      "threshold_luma": 0.7111411764705883
+    },
+    "summit": {
+      "physical_source_extent_m": [
+        16.59,
+        276.35,
+        281.09
+      ],
+      "projected_roi_xyxy": [
+        310,
+        44,
+        330,
+        58
+      ],
+      "mean_RGB_delta": 0.056069094304388424,
+      "dark_silhouette_occupancy_prior": 168,
+      "dark_silhouette_occupancy_candidate": 196,
+      "threshold_luma": 0.6441047058823529
+    }
+  },
+  "outside_all_band_roi_rgb_mean_abs_delta": 6.374577606872165e-05,
+  "whole_frame_mean_abs_delta": 0.0011759486201888161,
+  "prior_mesh_count": 71,
+  "new_objects": [
+    {
+      "name": "cp59_first_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 51.400001525878906,
+      "z_max": 53.81800079345703
+    },
+    {
+      "name": "cp59_first_fascia_rib_relief",
+      "faces": 464,
+      "vertices": 640,
+      "z_min": 51.43000030517578,
+      "z_max": 57.060001373291016
+    },
+    {
+      "name": "cp59_second_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 110.0999984741211,
+      "z_max": 112.01799774169922
+    },
+    {
+      "name": "cp59_second_fascia_rib_relief",
+      "faces": 344,
+      "vertices": 480,
+      "z_min": 110.12999725341797,
+      "z_max": 115.05999755859375
+    },
+    {
+      "name": "cp59_first_documented_upper_glass",
+      "faces": 1,
+      "vertices": 4,
+      "z_min": 60.20000076293945,
+      "z_max": 64.19999694824219
+    },
+    {
+      "name": "cp59_first_documented_upper_frame",
+      "faces": 145,
+      "vertices": 196,
+      "z_min": 60.18000030517578,
+      "z_max": 64.4000015258789
+    },
+    {
+      "name": "cp59_summit_enclosed_exterior",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 276.3500061035156,
+      "z_max": 280.8500061035156
+    },
+    {
+      "name": "cp59_summit_enclosed_frames",
+      "faces": 220,
+      "vertices": 304,
+      "z_min": 276.3500061035156,
+      "z_max": 281.0899963378906
+    }
+  ],
+  "new_actual_fascia_rays": 24,
+  "prior_route_support": 417,
+  "prior_route_loss": [],
+  "visual": "First observation band is more continuous and clearly presents a dark lower metal fascia/blue upper glass. Second fascia thicker; summit slight. Still simplified thin lattice and schematic terrain/context."
+}
