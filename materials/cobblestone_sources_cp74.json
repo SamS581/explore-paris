@@ -1,0 +1,36 @@
+{
+  "asset": "cobblestone_pavement",
+  "author": "Charlotte Baglioni",
+  "license": "CC0 1.0",
+  "asset_url": "https://polyhaven.com/a/cobblestone_pavement",
+  "provider_license": "https://polyhaven.com/license",
+  "manifest_url": "https://api.polyhaven.com/files/cobblestone_pavement",
+  "scale_m": 2.5,
+  "files": [
+    {
+      "path": "cobblestone_pavement_diff_1k.jpg",
+      "role": "diff",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_diff_1k.jpg",
+      "size": 811243,
+      "source_md5": "a1b10c497b682a04084316527efb497d",
+      "sha256": "23836906f541944eac09108d94d232a4f80d0c22f52aa5b2f849c22f1dda3a25"
+    },
+    {
+      "path": "cobblestone_pavement_normal_1k.jpg",
+      "role": "normal",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_nor_gl_1k.jpg",
+      "size": 606222,
+      "source_md5": "fdf410896de8bcf6a78cc968fa361a2d",
+      "sha256": "46695fa2e50044144d866c4305bf9e391dce7ecfa6fb4e24f7770fe849b60276"
+    },
+    {
+      "path": "cobblestone_pavement_rough_1k.jpg",
+      "role": "rough",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_rough_1k.jpg",
+      "size": 239176,
+      "source_md5": "af95a84e9c0047fd630bcaf6d5ebd331",
+      "sha256": "20548051a9d0e6e0a570c370cf4e7e95ab62cf9af3c48f5eb8536b7ab0e8b836"
+    }
+  ],
+  "limits": "Generic scanned sett analogue; source actual Paris road color and sett details are not directly measured by this asset. No provider sample render reused. Powered by Poly Haven."
+}
