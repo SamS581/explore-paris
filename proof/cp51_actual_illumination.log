@@ -1,0 +1,555 @@
+{
+  "actual_confirmed": 196,
+  "actual_control": 0,
+  "contact_n": 42,
+  "max_face_residual": 1.6842499899638597e-05,
+  "actual_floor_support_count": 42,
+  "actual_cap_support_count": 42,
+  "camera_support_count": 11
+}
+[
+  {
+    "camera": "palace_glazing_center",
+    "roi": "left_residual_top",
+    "material": "Generic bark",
+    "sample_count": 1,
+    "sun_obstructors": {
+      "trunk": 1
+    },
+    "up_obstructors": {
+      "open": 1
+    },
+    "open_sky_mean_of_16": 6.0,
+    "mesh_normal_z_mean": 0.006443817634135485,
+    "top_down_delta_median": -0.0007171630859375
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "left_residual_top",
+    "material": "Stone paving approximation",
+    "sample_count": 13,
+    "sun_obstructors": {
+      "open": 12,
+      "leaf1": 1
+    },
+    "up_obstructors": {
+      "open": 13
+    },
+    "open_sky_mean_of_16": 14.461538461538462,
+    "mesh_normal_z_mean": 0.9969101823293246,
+    "top_down_delta_median": -5.7220458984375e-06
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "left_residual_top",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 28,
+    "sun_obstructors": {
+      "open": 17,
+      "terrace_retaining_walls": 5,
+      "city_brick": 6
+    },
+    "up_obstructors": {
+      "open": 27,
+      "leaf2": 1
+    },
+    "open_sky_mean_of_16": 10.071428571428571,
+    "mesh_normal_z_mean": 0.9607736276728767,
+    "top_down_delta_median": -3.814697265625e-06
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "left_residual_top",
+    "material": "Pale weathered ashlar, original generic limestone",
+    "sample_count": 19,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 18,
+      "palace_stone": 1
+    },
+    "up_obstructors": {
+      "palace_stone": 19
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 13.777441024780273
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "left_residual_top",
+    "material": "city_brick generic structural appearance",
+    "sample_count": 16,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 7,
+      "city_brick": 9
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 16
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 7.335361480712891
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "left_residual_top",
+    "material": "Paris limestone and plaster, generic context",
+    "sample_count": 14,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 2,
+      "wall": 10,
+      "city_brick": 1,
+      "open": 1
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 13,
+      "open": 1
+    },
+    "open_sky_mean_of_16": 0.7142857142857143,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 23.408218383789062
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "right_wall_base",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 26,
+    "sun_obstructors": {
+      "limestone": 5,
+      "cp47_right_source_flank_wall": 3,
+      "window": 3,
+      "open": 3,
+      "IGN terrain, 25 m grid, ground datum at tower": 2,
+      "city_millstone": 3,
+      "trunk": 1,
+      "leaf1": 2,
+      "city_stone": 4
+    },
+    "up_obstructors": {
+      "open": 24,
+      "leaf1": 2
+    },
+    "open_sky_mean_of_16": 10.038461538461538,
+    "mesh_normal_z_mean": 0.9727874604555277,
+    "top_down_delta_median": 3.814697265625e-06
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "right_wall_base",
+    "material": "Warm limestone approximation",
+    "sample_count": 3,
+    "sun_obstructors": {
+      "cp47_right_source_flank_wall": 3
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 3
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0012360600909839075,
+    "top_down_delta_median": 0.2100210189819336
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "right_wall_base",
+    "material": "Generic bark",
+    "sample_count": 1,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 1
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 1
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.020221341401338577,
+    "top_down_delta_median": 9.64215087890625
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "right_wall_base",
+    "material": "Stone paving approximation",
+    "sample_count": 4,
+    "sun_obstructors": {
+      "open": 4
+    },
+    "up_obstructors": {
+      "open": 4
+    },
+    "open_sky_mean_of_16": 16.0,
+    "mesh_normal_z_mean": 0.9846716672182083,
+    "top_down_delta_median": 5.7220458984375e-06
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "wall_stone_control",
+    "material": "Pale weathered ashlar, original generic limestone",
+    "sample_count": 5,
+    "sun_obstructors": {
+      "palace_stone": 5
+    },
+    "up_obstructors": {
+      "limestone": 5
+    },
+    "open_sky_mean_of_16": 5.4,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 2.5257568359375
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "wall_stone_control",
+    "material": "Warm limestone approximation",
+    "sample_count": 30,
+    "sun_obstructors": {
+      "limestone": 10,
+      "cp47_right_source_flank_wall": 20
+    },
+    "up_obstructors": {
+      "limestone": 12,
+      "open": 18
+    },
+    "open_sky_mean_of_16": 8.2,
+    "mesh_normal_z_mean": 0.000995130662340671,
+    "top_down_delta_median": 0.0107269287109375
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "wall_stone_control",
+    "material": "Generic recessed dark window",
+    "sample_count": 1,
+    "sun_obstructors": {
+      "window": 1
+    },
+    "up_obstructors": {
+      "limestone": 1
+    },
+    "open_sky_mean_of_16": 4.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 4.348114013671875
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "wall_stone_control",
+    "material": "Weathered dark window mullions",
+    "sample_count": 1,
+    "sun_obstructors": {
+      "window": 1
+    },
+    "up_obstructors": {
+      "window_frame": 1
+    },
+    "open_sky_mean_of_16": 4.0,
+    "mesh_normal_z_mean": 0.7072338461875916,
+    "top_down_delta_median": 7.070659637451172
+  },
+  {
+    "camera": "palace_glazing_center",
+    "roi": "walkway_control",
+    "material": "Mapped garden asphalt, scanned generic analogue",
+    "sample_count": 30,
+    "sun_obstructors": {
+      "open": 30
+    },
+    "up_obstructors": {
+      "open": 30
+    },
+    "open_sky_mean_of_16": 15.666666666666666,
+    "mesh_normal_z_mean": 0.9933201332887014,
+    "top_down_delta_median": 1.430511474609375e-06
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_triangle",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 28,
+    "sun_obstructors": {
+      "limestone": 9,
+      "palace_stone": 3,
+      "cp47_right_source_flank_wall": 3,
+      "window": 2,
+      "open": 2,
+      "IGN terrain, 25 m grid, ground datum at tower": 2,
+      "city_millstone": 2,
+      "city_stone": 4,
+      "wall": 1
+    },
+    "up_obstructors": {
+      "open": 26,
+      "city_slate_zinc": 1,
+      "roof": 1
+    },
+    "open_sky_mean_of_16": 9.5,
+    "mesh_normal_z_mean": 0.9642684246812548,
+    "top_down_delta_median": 1.9073486328125e-06
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_triangle",
+    "material": "city_stone generic structural appearance",
+    "sample_count": 2,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 2
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 2
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 20.726768493652344
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_triangle",
+    "material": "Stone paving approximation",
+    "sample_count": 2,
+    "sun_obstructors": {
+      "city_stone": 1,
+      "open": 1
+    },
+    "up_obstructors": {
+      "open": 2
+    },
+    "open_sky_mean_of_16": 11.0,
+    "mesh_normal_z_mean": 0.8875842988491058,
+    "top_down_delta_median": 0.011922836303710938
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_triangle",
+    "material": "Warm limestone approximation",
+    "sample_count": 2,
+    "sun_obstructors": {
+      "cp47_right_source_flank_wall": 2
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 2
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0012369611067697406,
+    "top_down_delta_median": 0.20828819274902344
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_triangle",
+    "material": "Paris limestone and plaster, generic context",
+    "sample_count": 3,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 1,
+      "wall": 2
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 2,
+      "roof": 1
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 21.835214614868164
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_triangle",
+    "material": "city_stone_brick generic structural appearance",
+    "sample_count": 4,
+    "sun_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 1,
+      "city_stone_brick": 3
+    },
+    "up_obstructors": {
+      "IGN terrain, 25 m grid, ground datum at tower": 4
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 0.2339763641357422
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_stone_control",
+    "material": "Warm limestone approximation",
+    "sample_count": 29,
+    "sun_obstructors": {
+      "limestone": 5,
+      "cp47_right_source_flank_wall": 24
+    },
+    "up_obstructors": {
+      "limestone": 8,
+      "open": 21
+    },
+    "open_sky_mean_of_16": 7.758620689655173,
+    "mesh_normal_z_mean": 0.0011118305786833938,
+    "top_down_delta_median": 0.0052852630615234375
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "right_wall_base_stone_control",
+    "material": "Stone paving approximation",
+    "sample_count": 2,
+    "sun_obstructors": {
+      "open": 2
+    },
+    "up_obstructors": {
+      "open": 2
+    },
+    "open_sky_mean_of_16": 13.5,
+    "mesh_normal_z_mean": 0.9880547523498535,
+    "top_down_delta_median": 0.0
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "foreground_ground_crack",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 31,
+    "sun_obstructors": {
+      "paving": 30,
+      "open": 1
+    },
+    "up_obstructors": {
+      "paving": 31
+    },
+    "open_sky_mean_of_16": 0.12903225806451613,
+    "mesh_normal_z_mean": 0.9989497930772843,
+    "top_down_delta_median": 0.094970703125
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "foreground_ground_control",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 28,
+    "sun_obstructors": {
+      "open": 28
+    },
+    "up_obstructors": {
+      "open": 28
+    },
+    "open_sky_mean_of_16": 15.178571428571429,
+    "mesh_normal_z_mean": 0.9863565649305072,
+    "top_down_delta_median": -2.86102294921875e-06
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "foreground_ground_control",
+    "material": "Mapped garden asphalt, scanned generic analogue",
+    "sample_count": 14,
+    "sun_obstructors": {
+      "open": 14
+    },
+    "up_obstructors": {
+      "open": 14
+    },
+    "open_sky_mean_of_16": 14.285714285714286,
+    "mesh_normal_z_mean": 0.9946417340210506,
+    "top_down_delta_median": 9.5367431640625e-07
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "foreground_ground_control",
+    "material": "Stone paving approximation",
+    "sample_count": 18,
+    "sun_obstructors": {
+      "open": 18
+    },
+    "up_obstructors": {
+      "open": 18
+    },
+    "open_sky_mean_of_16": 16.0,
+    "mesh_normal_z_mean": 0.9987227916717529,
+    "top_down_delta_median": 0.0
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "near_step_ground_crack",
+    "material": "Stone paving approximation",
+    "sample_count": 30,
+    "sun_obstructors": {
+      "open": 7,
+      "paving": 23
+    },
+    "up_obstructors": {
+      "open": 7,
+      "paving": 23
+    },
+    "open_sky_mean_of_16": 2.6666666666666665,
+    "mesh_normal_z_mean": 0.8322689930597941,
+    "top_down_delta_median": 0.07501220703125
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "near_step_ground_crack",
+    "material": "Warm limestone approximation",
+    "sample_count": 4,
+    "sun_obstructors": {
+      "open": 2,
+      "paving": 2
+    },
+    "up_obstructors": {
+      "open": 2,
+      "paving": 2
+    },
+    "open_sky_mean_of_16": 5.0,
+    "mesh_normal_z_mean": 0.0,
+    "top_down_delta_median": 0.0813751220703125
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "near_step_ground_crack",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 28,
+    "sun_obstructors": {
+      "paving": 28
+    },
+    "up_obstructors": {
+      "paving": 28
+    },
+    "open_sky_mean_of_16": 0.0,
+    "mesh_normal_z_mean": 0.9964994447571891,
+    "top_down_delta_median": 0.11363029479980469
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "near_step_ground_control",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "sample_count": 34,
+    "sun_obstructors": {
+      "limestone": 2,
+      "open": 30,
+      "IGN terrain, 25 m grid, ground datum at tower": 2
+    },
+    "up_obstructors": {
+      "open": 32,
+      "leaf0": 2
+    },
+    "open_sky_mean_of_16": 13.411764705882353,
+    "mesh_normal_z_mean": 0.9451368714080137,
+    "top_down_delta_median": -9.5367431640625e-07
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "near_step_ground_control",
+    "material": "Stone paving approximation",
+    "sample_count": 4,
+    "sun_obstructors": {
+      "open": 4
+    },
+    "up_obstructors": {
+      "open": 4
+    },
+    "open_sky_mean_of_16": 14.0,
+    "mesh_normal_z_mean": 0.9259786605834961,
+    "top_down_delta_median": 6.67572021484375e-06
+  },
+  {
+    "camera": "right_palace_roof_translate2m",
+    "roi": "near_step_ground_control",
+    "material": "Mapped garden asphalt, scanned generic analogue",
+    "sample_count": 24,
+    "sun_obstructors": {
+      "open": 24
+    },
+    "up_obstructors": {
+      "open": 24
+    },
+    "open_sky_mean_of_16": 14.625,
+    "mesh_normal_z_mean": 0.9933090855677923,
+    "top_down_delta_median": -1.9073486328125e-06
+  }
+]
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp42.blend"
+
+Blender quit
