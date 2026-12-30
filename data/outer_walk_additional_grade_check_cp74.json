@@ -1,0 +1,104 @@
+{
+  "additional_independent_source_labels": [
+    {
+      "new_independent_municipal_source_id": 1245682,
+      "station_cross_m": [
+        194.80767885894755,
+        41.68199521130148
+      ],
+      "source_z_m": 3.9099999999999966,
+      "old_root_grade_m": 3.828714889594842,
+      "candidate_root_grade_m": 3.8292127423430387,
+      "old_abs_error_m": 0.08128511040515463,
+      "candidate_abs_error_m": 0.08078725765695793
+    },
+    {
+      "new_independent_municipal_source_id": 1245689,
+      "station_cross_m": [
+        193.2527644464777,
+        35.73785495220358
+      ],
+      "source_z_m": 4.049999999999997,
+      "old_root_grade_m": 3.787462259667574,
+      "candidate_root_grade_m": 3.9590479523109194,
+      "old_abs_error_m": 0.26253774033242294,
+      "candidate_abs_error_m": 0.09095204768907772
+    },
+    {
+      "new_independent_municipal_source_id": 1245690,
+      "station_cross_m": [
+        193.3270231002768,
+        40.082063103859824
+      ],
+      "source_z_m": 4.019999999999996,
+      "old_root_grade_m": 3.8581151684303077,
+      "candidate_root_grade_m": 3.917400133515973,
+      "old_abs_error_m": 0.16188483156968836,
+      "candidate_abs_error_m": 0.10259986648402286
+    },
+    {
+      "new_independent_municipal_source_id": 1245704,
+      "station_cross_m": [
+        205.41206181299538,
+        35.71599577031829
+      ],
+      "source_z_m": 3.469999999999999,
+      "old_root_grade_m": 3.2970158451146556,
+      "candidate_root_grade_m": 3.3638696864014888,
+      "old_abs_error_m": 0.17298415488534324,
+      "candidate_abs_error_m": 0.1061303135985101
+    },
+    {
+      "new_independent_municipal_source_id": 1246987,
+      "station_cross_m": [
+        191.49401787934102,
+        40.06422189892828
+      ],
+      "source_z_m": 4.099999999999994,
+      "old_root_grade_m": 3.935269045292772,
+      "candidate_root_grade_m": 3.9429327043579088,
+      "old_abs_error_m": 0.1647309547072222,
+      "candidate_abs_error_m": 0.15706729564208555
+    },
+    {
+      "new_independent_municipal_source_id": 1250642,
+      "station_cross_m": [
+        191.4940813242386,
+        40.15474341579659
+      ],
+      "source_z_m": 4.25,
+      "old_root_grade_m": 3.9368395636769353,
+      "candidate_root_grade_m": 3.9418800085859713,
+      "old_abs_error_m": 0.3131604363230647,
+      "candidate_abs_error_m": 0.3081199914140287
+    },
+    {
+      "new_independent_municipal_source_id": 1250643,
+      "station_cross_m": [
+        193.32567215904754,
+        40.17258552803479
+      ],
+      "source_z_m": 4.169999999999995,
+      "old_root_grade_m": 3.8597454754230274,
+      "candidate_root_grade_m": 3.9163669687182683,
+      "old_abs_error_m": 0.3102545245769672,
+      "candidate_abs_error_m": 0.2536330312817263
+    },
+    {
+      "new_independent_municipal_source_id": 1250644,
+      "station_cross_m": [
+        194.7164485643338,
+        41.679932513641944
+      ],
+      "source_z_m": 4.07,
+      "old_root_grade_m": 3.8320185512235465,
+      "candidate_root_grade_m": 3.83522064864621,
+      "old_abs_error_m": 0.23798144877645377,
+      "candidate_abs_error_m": 0.23477935135379013
+    }
+  ],
+  "prior_median_abs_error_m": 0.2054828018308985,
+  "candidate_median_abs_error_m": 0.13159880462029783,
+  "improved_count": 8,
+  "limits": "Independent new municipal labels not in original CP62 set, not used in LiDAR training or grade adjustment. Source grade comparison offline only, actual support/clearance requalification pending. Far errors remain; do not claim curb geometry."
+}
