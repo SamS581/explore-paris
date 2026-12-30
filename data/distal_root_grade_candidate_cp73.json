@@ -1,0 +1,1170 @@
+{
+  "source_mesh_snapshot_sha256": "4da515d006a6a0401d59802f01dba3b0bc95585ea37b42a7083d4269af3fd6c0",
+  "source_adjacent_training_sha256": "f8e94c9ff0435512316ba3ae1a5449e1e545aaefed40bc9f41e1a509c472330f",
+  "source_per_side_training_sha256": "563ffe9b253d3e13de81a4a3c7ea48c23d662b33484ac3b8d95c91f2eb77bcd2",
+  "source_supported_original_groups": [
+    {
+      "original_vertex_ids": [
+        219363
+      ],
+      "source_old_xyz_m": [
+        -276.63580322265625,
+        294.4071960449219,
+        2.369999885559082
+      ],
+      "source_station_cross_m": [
+        189.34127168948683,
+        16.375155805977926
+      ],
+      "source_target_z_m": 2.412917181110579,
+      "source_delta_m": 0.04291729555149715,
+      "source_incident_face_ids": [
+        207901,
+        246165,
+        250416,
+        282430,
+        282433
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.010309153825990859,
+      "source_prior_max_slope": 0.3818021216746752
+    },
+    {
+      "original_vertex_ids": [
+        219562
+      ],
+      "source_old_xyz_m": [
+        -276.4556884765625,
+        293.2886657714844,
+        2.3399999141693115
+      ],
+      "source_station_cross_m": [
+        190.25310493871183,
+        15.70276349492407
+      ],
+      "source_target_z_m": 2.4019911810359815,
+      "source_delta_m": 0.06199126686667,
+      "source_incident_face_ids": [
+        202526,
+        202549,
+        282438,
+        282439,
+        282452,
+        309351,
+        309352
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.297075943876043
+    },
+    {
+      "original_vertex_ids": [
+        219949
+      ],
+      "source_old_xyz_m": [
+        -275.7744445800781,
+        293.1647644042969,
+        2.490000009536743
+      ],
+      "source_station_cross_m": [
+        190.8262059510493,
+        16.091350711576794
+      ],
+      "source_target_z_m": 2.533234986747459,
+      "source_delta_m": 0.0432349772107159,
+      "source_incident_face_ids": [
+        282450,
+        282451,
+        282452,
+        282453,
+        309352,
+        309355
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.297075943876043
+    },
+    {
+      "original_vertex_ids": [
+        220160
+      ],
+      "source_old_xyz_m": [
+        -275.7310791015625,
+        295.0154113769531,
+        2.5899999141693115
+      ],
+      "source_station_cross_m": [
+        189.56125109333976,
+        17.44289205022895
+      ],
+      "source_target_z_m": 2.650452144761836,
+      "source_delta_m": 0.06045223059252436,
+      "source_incident_face_ids": [
+        309341,
+        309342,
+        309343,
+        309344,
+        309345
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.4148743412790818
+    },
+    {
+      "original_vertex_ids": [
+        220155
+      ],
+      "source_old_xyz_m": [
+        -275.6635437011719,
+        291.9555969238281,
+        2.569999933242798
+      ],
+      "source_station_cross_m": [
+        191.7520961017122,
+        15.305785673103983
+      ],
+      "source_target_z_m": 2.51288974557896,
+      "source_delta_m": -0.05711018766383802,
+      "source_incident_face_ids": [
+        121093,
+        202515,
+        202516,
+        202568,
+        202570
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.37199957707303855
+    },
+    {
+      "original_vertex_ids": [
+        220358
+      ],
+      "source_old_xyz_m": [
+        -275.49609375,
+        295.5776062011719,
+        2.6700000762939453
+      ],
+      "source_station_cross_m": [
+        189.3353305798232,
+        18.00879050171976
+      ],
+      "source_target_z_m": 2.720069553282869,
+      "source_delta_m": 0.05006947698892361,
+      "source_incident_face_ids": [
+        164826,
+        164827,
+        207866,
+        207867,
+        246214,
+        282426,
+        282429
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.43594101436726007
+    },
+    {
+      "original_vertex_ids": [
+        220359
+      ],
+      "source_old_xyz_m": [
+        -275.3309326171875,
+        296.11920166015625,
+        2.755000114440918
+      ],
+      "source_station_cross_m": [
+        189.07398732000678,
+        18.511088761255806
+      ],
+      "source_target_z_m": 2.7970691528472926,
+      "source_delta_m": 0.04206903840637466,
+      "source_incident_face_ids": [
+        207863,
+        207864,
+        207865,
+        207866,
+        207867
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.3607015411817158
+    },
+    {
+      "original_vertex_ids": [
+        220565
+      ],
+      "source_old_xyz_m": [
+        -275.2113952636719,
+        292.83978271484375,
+        2.5799999237060547
+      ],
+      "source_station_cross_m": [
+        191.45573425600645,
+        16.253621301774643
+      ],
+      "source_target_z_m": 2.6334263264249884,
+      "source_delta_m": 0.05342640271893373,
+      "source_incident_face_ids": [
+        202547,
+        202548,
+        246184,
+        246187,
+        246188,
+        282446,
+        282448
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.3821461915486195
+    },
+    {
+      "original_vertex_ids": [
+        10750
+      ],
+      "source_old_xyz_m": [
+        -265.0,
+        300.0,
+        3.609999895095825
+      ],
+      "source_station_cross_m": [
+        193.73170345675956,
+        28.515809891044242
+      ],
+      "source_target_z_m": 3.808061458137825,
+      "source_delta_m": 0.19806156304199973,
+      "source_incident_face_ids": [
+        20064,
+        20065,
+        20067,
+        20408,
+        20410,
+        20411
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.100093293332271
+    },
+    {
+      "original_vertex_ids": [
+        10249
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        290.0,
+        3.2200000286102295
+      ],
+      "source_station_cross_m": [
+        204.30368615836701,
+        24.878065843298074
+      ],
+      "source_target_z_m": 3.3137849605785448,
+      "source_delta_m": 0.09378493196831528,
+      "source_incident_face_ids": [
+        19378,
+        19379,
+        19381,
+        19722,
+        19724,
+        19725
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.032802407650869926
+    },
+    {
+      "original_vertex_ids": [
+        10500
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        295.0,
+        3.3499999046325684
+      ],
+      "source_station_cross_m": [
+        200.8024418872733,
+        28.447560002718035
+      ],
+      "source_target_z_m": 3.464783322685024,
+      "source_delta_m": 0.11478341805245584,
+      "source_incident_face_ids": [
+        19722,
+        19723,
+        19725,
+        20066,
+        20068,
+        20069
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.03847079588768125
+    },
+    {
+      "original_vertex_ids": [
+        10751
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        300.0,
+        3.5199999809265137
+      ],
+      "source_station_cross_m": [
+        197.30119761617954,
+        32.017054162137995
+      ],
+      "source_target_z_m": 3.6772719412146104,
+      "source_delta_m": 0.15727196028809676,
+      "source_incident_face_ids": [
+        20066,
+        20067,
+        20069,
+        20410,
+        20412,
+        20413
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.05126401823038076
+    },
+    {
+      "original_vertex_ids": [
+        11002
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        305.0,
+        3.759999990463257
+      ],
+      "source_station_cross_m": [
+        193.79995334508578,
+        35.586548321557956
+      ],
+      "source_target_z_m": 3.9631017595210927,
+      "source_delta_m": 0.20310176905783583,
+      "source_incident_face_ids": [
+        20410,
+        20411,
+        20413,
+        20754,
+        20756,
+        20757
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.018350160390976367,
+      "source_prior_max_slope": 0.05909319696921203
+    },
+    {
+      "original_vertex_ids": [
+        10250
+      ],
+      "source_old_xyz_m": [
+        -255.0,
+        290.0,
+        3.2100000381469727
+      ],
+      "source_station_cross_m": [
+        207.873180317787,
+        28.379310114391828
+      ],
+      "source_target_z_m": 3.3393247824192116,
+      "source_delta_m": 0.12932474427223895,
+      "source_incident_face_ids": [
+        19380,
+        19381,
+        19383,
+        19724,
+        19726,
+        19727
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.03538357828146625
+    },
+    {
+      "original_vertex_ids": [
+        10501
+      ],
+      "source_old_xyz_m": [
+        -255.0,
+        295.0,
+        3.3299999237060547
+      ],
+      "source_station_cross_m": [
+        204.37193604669324,
+        31.94880427381179
+      ],
+      "source_target_z_m": 3.420991104480205,
+      "source_delta_m": 0.09099118077415014,
+      "source_incident_face_ids": [
+        19724,
+        19725,
+        19727,
+        20068,
+        20070,
+        20071
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.04386344996740054
+    },
+    {
+      "original_vertex_ids": [
+        10752
+      ],
+      "source_old_xyz_m": [
+        -255.0,
+        300.0,
+        3.490000009536743
+      ],
+      "source_station_cross_m": [
+        200.87069177559948,
+        35.51829843323175
+      ],
+      "source_target_z_m": 3.615777078344708,
+      "source_delta_m": 0.1257770688079649,
+      "source_incident_face_ids": [
+        20068,
+        20069,
+        20071,
+        20412,
+        20414,
+        20415
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.05800001210179825
+    },
+    {
+      "original_vertex_ids": [
+        10251
+      ],
+      "source_old_xyz_m": [
+        -250.0,
+        290.0,
+        3.0899999141693115
+      ],
+      "source_station_cross_m": [
+        211.44267447720694,
+        31.880554385485567
+      ],
+      "source_target_z_m": 3.191872338400689,
+      "source_delta_m": 0.10187242423137732,
+      "source_incident_face_ids": [
+        19382,
+        19383,
+        19385,
+        19726,
+        19728,
+        19729
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.03394116056313224
+    },
+    {
+      "original_vertex_ids": [
+        10502
+      ],
+      "source_old_xyz_m": [
+        -250.0,
+        295.0,
+        3.200000047683716
+      ],
+      "source_station_cross_m": [
+        207.94143020611318,
+        35.45004854490553
+      ],
+      "source_target_z_m": 3.331676315671352,
+      "source_delta_m": 0.1316762679876362,
+      "source_incident_face_ids": [
+        19726,
+        19727,
+        19729,
+        20070,
+        20072,
+        20073
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.010329406183013473,
+      "source_prior_max_slope": 0.038209909909241134
+    }
+  ],
+  "source_rejected_unsupported_groups": [
+    {
+      "original_vertex_ids": [
+        219759
+      ],
+      "source_old_xyz_m": [
+        -276.1259765625,
+        295.55194091796875,
+        2.6600000858306885
+      ],
+      "source_station_cross_m": [
+        188.90363006091184,
+        17.549393368275872
+      ],
+      "source_target_z_m": 2.606417788062288,
+      "source_delta_m": -0.05358229776840062,
+      "source_incident_face_ids": [
+        126865,
+        126866,
+        164825,
+        164828,
+        282427,
+        282428
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.036965652822007054,
+      "source_prior_max_slope": 0.4753148299134301
+    },
+    {
+      "original_vertex_ids": [
+        10247,
+        62806,
+        62808,
+        62811,
+        62823
+      ],
+      "source_old_xyz_m": [
+        -270.0,
+        290.0,
+        3.4800000190734863
+      ],
+      "source_station_cross_m": [
+        197.1646978395271,
+        17.87557730111058
+      ],
+      "source_target_z_m": 3.632146590380506,
+      "source_delta_m": 0.15214657130701958,
+      "source_incident_face_ids": [
+        19373,
+        19374,
+        19375,
+        19377,
+        19717,
+        19720,
+        19721
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.41683641447636394,
+      "source_prior_max_slope": 0.19118098812748738
+    },
+    {
+      "original_vertex_ids": [
+        9997
+      ],
+      "source_old_xyz_m": [
+        -265.0,
+        285.0,
+        3.200000047683716
+      ],
+      "source_station_cross_m": [
+        204.2354362700408,
+        17.80732741278436
+      ],
+      "source_target_z_m": 3.2980750246064865,
+      "source_delta_m": 0.09807497692277067,
+      "source_incident_face_ids": [
+        19032,
+        19033,
+        19035,
+        19376,
+        19378,
+        19379
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.33080343044613497,
+      "source_prior_max_slope": 0.038209909909241134
+    },
+    {
+      "original_vertex_ids": [
+        10248
+      ],
+      "source_old_xyz_m": [
+        -265.0,
+        290.0,
+        3.319999933242798
+      ],
+      "source_station_cross_m": [
+        200.73419199894704,
+        21.37682157220432
+      ],
+      "source_target_z_m": 3.41262706705286,
+      "source_delta_m": 0.09262713381006193,
+      "source_incident_face_ids": [
+        19376,
+        19377,
+        19379,
+        19720,
+        19722,
+        19723
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.06497759790708066,
+      "source_prior_max_slope": 0.0425206099857505
+    },
+    {
+      "original_vertex_ids": [
+        11001
+      ],
+      "source_old_xyz_m": [
+        -265.0,
+        305.0,
+        3.880000114440918
+      ],
+      "source_station_cross_m": [
+        190.23045918566584,
+        32.0853040504642
+      ],
+      "source_target_z_m": 3.9905110582109398,
+      "source_delta_m": 0.1105109437700218,
+      "source_incident_face_ids": [
+        20408,
+        20409,
+        20411,
+        20752,
+        20754,
+        20755
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.28758853079804614,
+      "source_prior_max_slope": 0.11274888607523613
+    },
+    {
+      "original_vertex_ids": [
+        9747
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        280.0,
+        3.0199999809265137
+      ],
+      "source_station_cross_m": [
+        211.30617470055452,
+        17.739077524458168
+      ],
+      "source_target_z_m": 3.1332600863374616,
+      "source_delta_m": 0.11326010541094789,
+      "source_incident_face_ids": [
+        18690,
+        18691,
+        18693,
+        19034,
+        19036,
+        19037
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.9326474679552131,
+      "source_prior_max_slope": 0.025612472523750873
+    },
+    {
+      "original_vertex_ids": [
+        9998
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        285.0,
+        3.119999885559082
+      ],
+      "source_station_cross_m": [
+        207.80493042946077,
+        21.308571683878114
+      ],
+      "source_target_z_m": 3.1981696687246295,
+      "source_delta_m": 0.07816978316554746,
+      "source_incident_face_ids": [
+        19034,
+        19035,
+        19037,
+        19378,
+        19380,
+        19381
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.3501871775145762,
+      "source_prior_max_slope": 0.025612539546259482
+    },
+    {
+      "original_vertex_ids": [
+        11253
+      ],
+      "source_old_xyz_m": [
+        -260.0,
+        310.0,
+        3.9700000286102295
+      ],
+      "source_station_cross_m": [
+        190.29870907399203,
+        39.156042480977916
+      ],
+      "source_target_z_m": 4.153119376435837,
+      "source_delta_m": 0.1831193478256079,
+      "source_incident_face_ids": [
+        20754,
+        20755,
+        20757,
+        21098,
+        21100,
+        21101
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.6010339301464765,
+      "source_prior_max_slope": 0.11343719327690943
+    },
+    {
+      "original_vertex_ids": [
+        11003
+      ],
+      "source_old_xyz_m": [
+        -255.0,
+        305.0,
+        3.690000057220459
+      ],
+      "source_station_cross_m": [
+        197.36944750450573,
+        39.08779259265171
+      ],
+      "source_target_z_m": 3.8229383635845693,
+      "source_delta_m": 0.1329383063641103,
+      "source_incident_face_ids": [
+        20412,
+        20413,
+        20415,
+        20756,
+        20758,
+        20759
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.31997678035723415,
+      "source_prior_max_slope": 0.06767573841089508
+    },
+    {
+      "original_vertex_ids": [
+        10753
+      ],
+      "source_old_xyz_m": [
+        -250.0,
+        300.0,
+        3.3399999141693115
+      ],
+      "source_station_cross_m": [
+        204.44018593501943,
+        39.01954270432549
+      ],
+      "source_target_z_m": 3.4378427267843374,
+      "source_delta_m": 0.09784281261502592,
+      "source_incident_face_ids": [
+        20070,
+        20071,
+        20073,
+        20414,
+        20416,
+        20417
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.15783935024921594,
+      "source_prior_max_slope": 0.04386344996740054
+    },
+    {
+      "original_vertex_ids": [
+        10503
+      ],
+      "source_old_xyz_m": [
+        -245.0,
+        295.0,
+        3.0999999046325684
+      ],
+      "source_station_cross_m": [
+        211.51092436553313,
+        38.95129281599928
+      ],
+      "source_target_z_m": 3.1555629807081225,
+      "source_delta_m": 0.05556307607555411,
+      "source_incident_face_ids": [
+        19728,
+        19729,
+        19731,
+        20072,
+        20074,
+        20075
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.40370773291305295,
+      "source_prior_max_slope": 0.05215363533318909
+    }
+  ],
+  "original_changed_vertex_count": 18,
+  "all_affected_root_faces": [
+    19378,
+    19379,
+    19380,
+    19381,
+    19382,
+    19383,
+    19385,
+    19722,
+    19723,
+    19724,
+    19725,
+    19726,
+    19727,
+    19728,
+    19729,
+    20064,
+    20065,
+    20066,
+    20067,
+    20068,
+    20069,
+    20070,
+    20071,
+    20072,
+    20073,
+    20408,
+    20410,
+    20411,
+    20412,
+    20413,
+    20414,
+    20415,
+    20754,
+    20756,
+    20757,
+    121093,
+    164826,
+    164827,
+    202515,
+    202516,
+    202526,
+    202547,
+    202548,
+    202549,
+    202568,
+    202570,
+    207863,
+    207864,
+    207865,
+    207866,
+    207867,
+    207901,
+    246165,
+    246184,
+    246187,
+    246188,
+    246214,
+    250416,
+    282426,
+    282429,
+    282430,
+    282433,
+    282438,
+    282439,
+    282446,
+    282448,
+    282450,
+    282451,
+    282452,
+    282453,
+    309341,
+    309342,
+    309343,
+    309344,
+    309345,
+    309351,
+    309352,
+    309355
+  ],
+  "affected_area_m2": 440.5523187108338,
+  "prior_max_slope": 0.43594101436726007,
+  "candidate_max_slope": 0.38732782228119467,
+  "source_independent_held_metrics": {
+    "n": 294,
+    "old_median_m": 0.11238096199085756,
+    "new_median_m": 0.04153965953664773,
+    "old_p90_m": 0.18252104181010365,
+    "new_p90_m": 0.11562509150870107,
+    "improved_count": 279,
+    "worsened_gt_005m_count": 2
+  },
+  "old_root_changes_z": {
+    "219363": 2.412917137145996,
+    "219562": 2.401991128921509,
+    "219949": 2.5332350730895996,
+    "220160": 2.650452136993408,
+    "220155": 2.512889862060547,
+    "220358": 2.720069646835327,
+    "220359": 2.7970690727233887,
+    "220565": 2.6334264278411865,
+    "10750": 3.808061361312866,
+    "10249": 3.3137850761413574,
+    "10500": 3.4647834300994873,
+    "10751": 3.677271842956543,
+    "11002": 3.963101863861084,
+    "10250": 3.339324712753296,
+    "10501": 3.4209911823272705,
+    "10752": 3.615777015686035,
+    "10251": 3.1918723583221436,
+    "10502": 3.3316762447357178
+  },
+  "candidate_final_vertex_changes_z": {
+    "10249": 3.3137850761413574,
+    "10250": 3.339324712753296,
+    "10251": 3.1918723583221436,
+    "10501": 3.4209911823272705,
+    "10500": 3.4647834300994873,
+    "10502": 3.3316762447357178,
+    "10752": 3.615777015686035,
+    "10751": 3.677271842956543,
+    "11002": 3.963101863861084,
+    "220155": 2.512889862060547,
+    "220358": 2.720069646835327,
+    "219562": 2.401991128921509,
+    "220565": 2.6334264278411865,
+    "220359": 2.7970690727233887,
+    "219363": 2.412917137145996,
+    "219949": 2.5332350730895996,
+    "220160": 2.650452136993408,
+    "228187": 3.774298667907715,
+    "228188": 3.8088479042053223,
+    "228189": 3.9955499172210693,
+    "228194": 3.9511215686798096,
+    "228452": 3.304612398147583,
+    "228453": 3.319105863571167,
+    "228454": 3.2238755226135254,
+    "228455": 3.2353708744049072,
+    "228456": 3.339484214782715,
+    "228457": 3.377476215362549,
+    "228458": 3.4406540393829346,
+    "228459": 3.445406198501587,
+    "228460": 3.446730375289917,
+    "228461": 3.4919490814208984,
+    "10750": 3.808061361312866,
+    "228462": 3.712373971939087,
+    "228463": 3.7714836597442627,
+    "228464": 3.707559108734131,
+    "228465": 3.704705238342285,
+    "228466": 3.8531408309936523,
+    "228467": 3.861062526702881,
+    "228468": 3.864809513092041,
+    "228469": 3.845268964767456,
+    "228470": 3.829923629760742,
+    "228471": 3.837541341781616,
+    "228472": 3.8155062198638916,
+    "228473": 3.8225600719451904,
+    "228474": 3.8024215698242188,
+    "228475": 3.8087642192840576,
+    "228476": 3.7910454273223877,
+    "228477": 3.7965052127838135,
+    "228478": 3.7817602157592773,
+    "228479": 3.7861039638519287,
+    "228480": 3.862450122833252,
+    "228481": 3.861819267272949,
+    "228482": 3.8657679557800293,
+    "228483": 3.8628149032592773,
+    "228484": 3.86515474319458,
+    "228485": 3.8655858039855957,
+    "228571": 3.7169301509857178,
+    "228572": 3.77923846244812,
+    "228573": 3.7035768032073975,
+    "228574": 3.700191020965576,
+    "228575": 3.636683464050293,
+    "228576": 3.6956915855407715,
+    "228577": 3.647639751434326,
+    "228578": 3.690112829208374,
+    "228579": 3.657864570617676,
+    "228580": 3.667304754257202,
+    "228581": 3.6835033893585205,
+    "228582": 3.675874948501587,
+    "228583": 3.80873703956604,
+    "228584": 3.948566436767578,
+    "228585": 3.93319034576416,
+    "228586": 3.8459103107452393,
+    "228591": 3.917294979095459,
+    "228592": 3.8946847915649414,
+    "228595": 3.9393372535705566,
+    "228596": 3.906754970550537
+  },
+  "candidate_final_vertex_count": 76,
+  "max_split_parent_displacement_disagreement_m": 2.8956004261004864e-14,
+  "split_parent_conflicts": [],
+  "independent_older_municipal_label_checks": [
+    {
+      "id": 1245547,
+      "source_z_m": 3.960000000000001,
+      "old_grade_z_m": 3.6964531995890937,
+      "candidate_grade_z_m": 3.8459442436765956,
+      "old_error_m": 0.26354680041090717,
+      "new_error_m": 0.11405575632340526
+    },
+    {
+      "id": 1245763,
+      "source_z_m": 3.789999999999999,
+      "old_grade_z_m": 3.6816548747165143,
+      "candidate_grade_z_m": 3.8656506752427218,
+      "old_error_m": 0.10834512528348483,
+      "new_error_m": 0.07565067524272262
+    },
+    {
+      "id": 1245764,
+      "source_z_m": 3.6099999999999994,
+      "old_grade_z_m": 3.5649964371613283,
+      "candidate_grade_z_m": 3.712374111895066,
+      "old_error_m": 0.04500356283867113,
+      "new_error_m": 0.10237411189506673
+    },
+    {
+      "id": 1245765,
+      "source_z_m": 3.710000000000001,
+      "old_grade_z_m": 3.5947928484176632,
+      "candidate_grade_z_m": 3.7817603672457913,
+      "old_error_m": 0.11520715158233763,
+      "new_error_m": 0.07176036724579049
+    },
+    {
+      "id": 1245766,
+      "source_z_m": 3.9099999999999966,
+      "old_grade_z_m": 3.9147326642969347,
+      "candidate_grade_z_m": 3.9344732848406814,
+      "old_error_m": 0.004732664296938083,
+      "new_error_m": 0.024473284840684784
+    },
+    {
+      "id": 1245767,
+      "source_z_m": 3.559999999999995,
+      "old_grade_z_m": 3.5243421399870165,
+      "candidate_grade_z_m": 3.603360607053908,
+      "old_error_m": 0.03565786001297866,
+      "new_error_m": 0.04336060705391276
+    },
+    {
+      "id": 1245768,
+      "source_z_m": 3.3699999999999974,
+      "old_grade_z_m": 3.282190880108475,
+      "candidate_grade_z_m": 3.296633974365313,
+      "old_error_m": 0.08780911989152251,
+      "new_error_m": 0.07336602563468464
+    },
+    {
+      "id": 1246013,
+      "source_z_m": 4.029999999999994,
+      "old_grade_z_m": 3.8378213064131472,
+      "candidate_grade_z_m": 3.906589759174958,
+      "old_error_m": 0.1921786935868468,
+      "new_error_m": 0.12341024082503615
+    },
+    {
+      "id": 1246990,
+      "source_z_m": 3.8699999999999974,
+      "old_grade_z_m": 3.7817750972807396,
+      "candidate_grade_z_m": 3.8628149841653325,
+      "old_error_m": 0.08822490271925787,
+      "new_error_m": 0.0071850158346649096
+    },
+    {
+      "id": 1250963,
+      "source_z_m": 3.4499999999999957,
+      "old_grade_z_m": 3.2839958688444923,
+      "candidate_grade_z_m": 3.2967504683875983,
+      "old_error_m": 0.1660041311555034,
+      "new_error_m": 0.1532495316123974
+    },
+    {
+      "id": 1250964,
+      "source_z_m": 3.6699999999999946,
+      "old_grade_z_m": 3.5295827001927655,
+      "candidate_grade_z_m": 3.607896408017325,
+      "old_error_m": 0.14041729980722906,
+      "new_error_m": 0.06210359198266957
+    },
+    {
+      "id": 1250965,
+      "source_z_m": 3.739999999999995,
+      "old_grade_z_m": 3.5683155113146316,
+      "candidate_grade_z_m": 3.7187326224678117,
+      "old_error_m": 0.17168448868536323,
+      "new_error_m": 0.021267377532183218
+    },
+    {
+      "id": 1250966,
+      "source_z_m": 3.8499999999999943,
+      "old_grade_z_m": 3.5989645252064246,
+      "candidate_grade_z_m": 3.7870382074064857,
+      "old_error_m": 0.2510354747935697,
+      "new_error_m": 0.06296179259350865
+    },
+    {
+      "id": 1250967,
+      "source_z_m": 3.9499999999999957,
+      "old_grade_z_m": 3.679690002316317,
+      "candidate_grade_z_m": 3.8636672565725645,
+      "old_error_m": 0.2703099976836789,
+      "new_error_m": 0.08633274342743125
+    },
+    {
+      "id": 1250968,
+      "source_z_m": 4.029999999999994,
+      "old_grade_z_m": 3.779786705919392,
+      "candidate_grade_z_m": 3.86084831679329,
+      "old_error_m": 0.2502132940806021,
+      "new_error_m": 0.16915168320670393
+    }
+  ],
+  "requalified_camera_support_diagnostic": [
+    {
+      "camera": "distal_basin",
+      "old_exact_eye_xyz_m": [
+        -263.4652099609375,
+        303.7691955566406,
+        5.479795932769775
+      ],
+      "old_original_ground_z_m": 3.7767016215118936,
+      "candidate_predicted_ground_z_m": 3.887800354488718,
+      "old_eye_height_above_candidate_m": 1.5919955782810575,
+      "candidate_requalified_eye_xyz_m": [
+        -263.4652099609375,
+        303.7691955566406,
+        5.537800354488718
+      ]
+    },
+    {
+      "camera": "distal_basin_translate2m",
+      "old_exact_eye_xyz_m": [
+        -262.07562255859375,
+        305.2076110839844,
+        5.5437493324279785
+      ],
+      "old_original_ground_z_m": 3.8185346504469635,
+      "candidate_predicted_ground_z_m": 3.9288907178022776,
+      "old_eye_height_above_candidate_m": 1.614858614625701,
+      "candidate_requalified_eye_xyz_m": [
+        -262.07562255859375,
+        305.2076110839844,
+        5.5788907178022775
+      ]
+    }
+  ],
+  "source_fence_post_support_diagnostic": [
+    {
+      "source_post_id": 4122848,
+      "old_ground_m": 3.8695363074903284,
+      "candidate_ground_m": 3.8946186922377706,
+      "source_ground_target_m": 3.8584576725799877,
+      "candidate_ground_delta_m": 0.025082384747442177
+    },
+    {
+      "source_post_id": 4132743,
+      "old_ground_m": 4.053775261071586,
+      "candidate_ground_m": 4.053775261071586,
+      "source_ground_target_m": 4.171199264373762,
+      "candidate_ground_delta_m": 0.0
+    },
+    {
+      "source_post_id": 4133492,
+      "old_ground_m": 4.275597273007733,
+      "candidate_ground_m": 4.275597273007733,
+      "source_ground_target_m": 4.29745565804244,
+      "candidate_ground_delta_m": 0.0
+    },
+    {
+      "source_post_id": 4195353,
+      "old_ground_m": 3.8364382634709457,
+      "candidate_ground_m": 3.904998531071824,
+      "source_ground_target_m": 4.003728139636792,
+      "candidate_ground_delta_m": 0.06856026760087808
+    },
+    {
+      "source_post_id": 4198170,
+      "old_ground_m": 3.9094410020635735,
+      "candidate_ground_m": 3.934705421532307,
+      "source_ground_target_m": 3.8804045178241253,
+      "candidate_ground_delta_m": 0.02526441946873348
+    },
+    {
+      "source_post_id": 4212359,
+      "old_ground_m": 4.3395824438003245,
+      "candidate_ground_m": 4.3395824438003245,
+      "source_ground_target_m": 4.476169249588061,
+      "candidate_ground_delta_m": 0.0
+    },
+    {
+      "source_post_id": 4223813,
+      "old_ground_m": 3.871459533794443,
+      "candidate_ground_m": 3.944471994327378,
+      "source_ground_target_m": 3.923991959207818,
+      "candidate_ground_delta_m": 0.07301246053293475
+    }
+  ],
+  "qualified_offline_gate": true,
+  "limits": "Source-supported original CP66 roots, smooth basal grade only (real curb later exact physical breakline), full incident coverage \u226598%, per-side target training, broader adjacent ground training coverage and independent held evaluation. Every material descendant follows root displacement, no topology/UV/material change. Actual root/descendant, fence, route, old/frozen and requalified eye gate required; no new walk claim."
+}

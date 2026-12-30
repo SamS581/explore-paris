@@ -1,0 +1,5897 @@
+{
+  "source_only": true,
+  "results": {
+    "road": {
+      "records": [
+        {
+          "type": "outer_other",
+          "length_m": 0.6612129211425781,
+          "source_vertex_ids": [
+            1420,
+            1437
+          ],
+          "source_midpoint_xyz_m": [
+            -244.04840087890625,
+            295.6549072265625,
+            3.1500000953674316
+          ],
+          "source_edge_arc_m": 19.83453258498309,
+          "source_edge_distance_m": 19.689555384105166,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5622459053993225,
+          "source_vertex_ids": [
+            1387,
+            1388
+          ],
+          "source_midpoint_xyz_m": [
+            -261.85638427734375,
+            277.78240966796875,
+            3.0199999809265137
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.61378294591921,
+          "actual_old_ground_z_m": 3.007517570955679,
+          "source_minus_actual_ground_m": 0.012482404708862305
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.031010627746582,
+          "source_vertex_ids": [
+            1387,
+            1421
+          ],
+          "source_midpoint_xyz_m": [
+            -261.5941467285156,
+            277.8172607421875,
+            3.0425000190734863
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.660140322039819,
+          "actual_old_ground_z_m": 3.00538311254204,
+          "source_minus_actual_ground_m": 0.03711700439453125
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8151277303695679,
+          "source_vertex_ids": [
+            7,
+            9
+          ],
+          "source_midpoint_xyz_m": [
+            -261.4906005859375,
+            311.6630859375,
+            4.267499923706055
+          ],
+          "source_edge_arc_m": 13.121668790373517,
+          "source_edge_distance_m": 8.130979070108348,
+          "actual_old_ground_z_m": 4.16210456727422,
+          "source_minus_actual_ground_m": 0.10539531707763672
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.34951019287109375,
+          "source_vertex_ids": [
+            9,
+            21
+          ],
+          "source_midpoint_xyz_m": [
+            -261.06640625,
+            311.764404296875,
+            4.255000114440918
+          ],
+          "source_edge_arc_m": 13.355875009266006,
+          "source_edge_distance_m": 8.498873298170055,
+          "actual_old_ground_z_m": 4.161447819054594,
+          "source_minus_actual_ground_m": 0.0935521125793457
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.242990493774414,
+          "source_vertex_ids": [
+            1329,
+            1420
+          ],
+          "source_midpoint_xyz_m": [
+            -244.13607788085938,
+            296.50927734375,
+            3.202500104904175
+          ],
+          "source_edge_arc_m": 19.83453258498309,
+          "source_edge_distance_m": 19.39864702135983,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7535310387611389,
+          "source_vertex_ids": [
+            1408,
+            1432
+          ],
+          "source_midpoint_xyz_m": [
+            -250.42425537109375,
+            289.17889404296875,
+            3.180000066757202
+          ],
+          "source_edge_arc_m": 32.15558965397688,
+          "source_edge_distance_m": 13.81656234548014,
+          "actual_old_ground_z_m": 3.0836503108497704,
+          "source_minus_actual_ground_m": 0.09634971618652344
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.29352298378944397,
+          "source_vertex_ids": [
+            10,
+            22
+          ],
+          "source_midpoint_xyz_m": [
+            -266.7193603515625,
+            305.56524658203125,
+            4.017499923706055
+          ],
+          "source_edge_arc_m": 13.608121796776993,
+          "source_edge_distance_m": 0.1130675734619483,
+          "actual_old_ground_z_m": 4.0643521818817305,
+          "source_minus_actual_ground_m": -0.04685211181640625
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7561483979225159,
+          "source_vertex_ids": [
+            0,
+            10
+          ],
+          "source_midpoint_xyz_m": [
+            -266.69793701171875,
+            305.9654846191406,
+            4.052499771118164
+          ],
+          "source_edge_arc_m": 13.345062002288858,
+          "source_edge_distance_m": 0.41546678640781215,
+          "actual_old_ground_z_m": 4.079160950365903,
+          "source_minus_actual_ground_m": -0.026661396026611328
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6148225665092468,
+          "source_vertex_ids": [
+            213,
+            228
+          ],
+          "source_midpoint_xyz_m": [
+            -262.89971923828125,
+            300.41363525390625,
+            3.6725001335144043
+          ],
+          "source_edge_arc_m": 20.102439017912424,
+          "source_edge_distance_m": 0.27829233817868815,
+          "actual_old_ground_z_m": 3.592049370415042,
+          "source_minus_actual_ground_m": 0.08045077323913574
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2324504852294922,
+          "source_vertex_ids": [
+            228,
+            269
+          ],
+          "source_midpoint_xyz_m": [
+            -262.433349609375,
+            299.98046875,
+            3.6675000190734863
+          ],
+          "source_edge_arc_m": 20.213390952014333,
+          "source_edge_distance_m": 0.8924321364795288,
+          "actual_old_ground_z_m": 3.563136170257348,
+          "source_minus_actual_ground_m": 0.10436391830444336
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7740648984909058,
+          "source_vertex_ids": [
+            1388,
+            1389
+          ],
+          "source_midpoint_xyz_m": [
+            -261.4158020019531,
+            278.283935546875,
+            3.057499885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.280394851806886,
+          "actual_old_ground_z_m": 3.010133108012087,
+          "source_minus_actual_ground_m": 0.04736685752868652
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0611997842788696,
+          "source_vertex_ids": [
+            1004,
+            1064
+          ],
+          "source_midpoint_xyz_m": [
+            -265.0526123046875,
+            280.34881591796875,
+            3.182499885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.723734464551828,
+          "actual_old_ground_z_m": 3.1081337050796716,
+          "source_minus_actual_ground_m": 0.07436609268188477
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5194751620292664,
+          "source_vertex_ids": [
+            1064,
+            1131
+          ],
+          "source_midpoint_xyz_m": [
+            -264.8719177246094,
+            279.655517578125,
+            3.174999952316284
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 6.394892547941714,
+          "actual_old_ground_z_m": 3.091060948313679,
+          "source_minus_actual_ground_m": 0.0839390754699707
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3395293056964874,
+          "source_vertex_ids": [
+            1131,
+            1132
+          ],
+          "source_midpoint_xyz_m": [
+            -264.54833984375,
+            279.61102294921875,
+            3.1575000286102295
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 6.4208844961511895,
+          "actual_old_ground_z_m": 3.084993815427879,
+          "source_minus_actual_ground_m": 0.07250618934631348
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0290563106536865,
+          "source_vertex_ids": [
+            1418,
+            1437
+          ],
+          "source_midpoint_xyz_m": [
+            -244.61279296875,
+            295.0440979003906,
+            3.1449999809265137
+          ],
+          "source_edge_arc_m": 19.932907150086358,
+          "source_edge_distance_m": 19.31783141558698,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7104155421257019,
+          "source_vertex_ids": [
+            1423,
+            1424
+          ],
+          "source_midpoint_xyz_m": [
+            -258.17242431640625,
+            281.04095458984375,
+            3.119999885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.936302332223858,
+          "actual_old_ground_z_m": 3.0298536092246646,
+          "source_minus_actual_ground_m": 0.09014630317687988
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.113273024559021,
+          "source_vertex_ids": [
+            1430,
+            1431
+          ],
+          "source_midpoint_xyz_m": [
+            -251.6705322265625,
+            287.6528015136719,
+            3.195000171661377
+          ],
+          "source_edge_arc_m": 33.66107524571874,
+          "source_edge_distance_m": 12.599549749362584,
+          "actual_old_ground_z_m": 3.079173264338169,
+          "source_minus_actual_ground_m": 0.11582684516906738
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7739360928535461,
+          "source_vertex_ids": [
+            1399,
+            1400
+          ],
+          "source_midpoint_xyz_m": [
+            -254.12405395507812,
+            285.48797607421875,
+            3.180000066757202
+          ],
+          "source_edge_arc_m": 35.044025817222725,
+          "source_edge_distance_m": 10.221358843459456,
+          "actual_old_ground_z_m": 3.0837924005580133,
+          "source_minus_actual_ground_m": 0.0962076187133789
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1138684749603271,
+          "source_vertex_ids": [
+            1408,
+            1431
+          ],
+          "source_midpoint_xyz_m": [
+            -250.98789978027344,
+            288.48907470703125,
+            3.180000066757202
+          ],
+          "source_edge_arc_m": 32.81192770761522,
+          "source_edge_distance_m": 13.266101949025092,
+          "actual_old_ground_z_m": 3.081631513946923,
+          "source_minus_actual_ground_m": 0.09836864471435547
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9093279242515564,
+          "source_vertex_ids": [
+            119,
+            151
+          ],
+          "source_midpoint_xyz_m": [
+            -258.200927734375,
+            309.269775390625,
+            4.015000343322754
+          ],
+          "source_edge_arc_m": 17.04069371956434,
+          "source_edge_distance_m": 8.713031782243212,
+          "actual_old_ground_z_m": 3.9069473195471804,
+          "source_minus_actual_ground_m": 0.10805296897888184
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7673048973083496,
+          "source_vertex_ids": [
+            119,
+            130
+          ],
+          "source_midpoint_xyz_m": [
+            -258.7047119140625,
+            309.12274169921875,
+            4.0425004959106445
+          ],
+          "source_edge_arc_m": 16.78683508618427,
+          "source_edge_distance_m": 8.253702293210786,
+          "actual_old_ground_z_m": 3.9098400099726884,
+          "source_minus_actual_ground_m": 0.1326603889465332
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.073960781097412,
+          "source_vertex_ids": [
+            266,
+            317
+          ],
+          "source_midpoint_xyz_m": [
+            -263.9440612792969,
+            296.7117919921875,
+            3.5824999809265137
+          ],
+          "source_edge_arc_m": 25.00810577712251,
+          "source_edge_distance_m": 1.2278599576815274,
+          "actual_old_ground_z_m": 3.4791940506038355,
+          "source_minus_actual_ground_m": 0.10330581665039062
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0051655769348145,
+          "source_vertex_ids": [
+            257,
+            286
+          ],
+          "source_midpoint_xyz_m": [
+            -262.482421875,
+            299.0423583984375,
+            3.612499952316284
+          ],
+          "source_edge_arc_m": 20.692921286406026,
+          "source_edge_distance_m": 1.4680960837893449,
+          "actual_old_ground_z_m": 3.5321237486612507,
+          "source_minus_actual_ground_m": 0.08037614822387695
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2671175003051758,
+          "source_vertex_ids": [
+            349,
+            386
+          ],
+          "source_midpoint_xyz_m": [
+            -262.8001708984375,
+            295.72161865234375,
+            3.5299999713897705
+          ],
+          "source_edge_arc_m": 26.197567645355054,
+          "source_edge_distance_m": 2.16278085854523,
+          "actual_old_ground_z_m": 3.424938111449592,
+          "source_minus_actual_ground_m": 0.10506176948547363
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6965216994285583,
+          "source_vertex_ids": [
+            1390,
+            1421
+          ],
+          "source_midpoint_xyz_m": [
+            -260.96636962890625,
+            278.35797119140625,
+            3.0774998664855957
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.382060592539531,
+          "actual_old_ground_z_m": 3.006675286602695,
+          "source_minus_actual_ground_m": 0.07082462310791016
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6688949465751648,
+          "source_vertex_ids": [
+            1358,
+            1389
+          ],
+          "source_midpoint_xyz_m": [
+            -261.0791320800781,
+            278.9052734375,
+            3.1050000190734863
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.836615593537238,
+          "actual_old_ground_z_m": 3.0154651341770657,
+          "source_minus_actual_ground_m": 0.08953499794006348
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9889875650405884,
+          "source_vertex_ids": [
+            1272,
+            1330
+          ],
+          "source_midpoint_xyz_m": [
+            -260.7883605957031,
+            280.2548828125,
+            3.1575000286102295
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 6.7816306615145345,
+          "actual_old_ground_z_m": 3.037711389816833,
+          "source_minus_actual_ground_m": 0.11978864669799805
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8367636203765869,
+          "source_vertex_ids": [
+            1098,
+            1132
+          ],
+          "source_midpoint_xyz_m": [
+            -264.3079528808594,
+            280.1307373046875,
+            3.1525001525878906
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.898084522105206,
+          "actual_old_ground_z_m": 3.0915419048862542,
+          "source_minus_actual_ground_m": 0.060958147048950195
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3027189075946808,
+          "source_vertex_ids": [
+            1296,
+            1329
+          ],
+          "source_midpoint_xyz_m": [
+            -244.51943969726562,
+            297.1534118652344,
+            3.2175002098083496
+          ],
+          "source_edge_arc_m": 19.70837244192043,
+          "source_edge_distance_m": 18.888147239630307,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2482668161392212,
+          "source_vertex_ids": [
+            974,
+            1097
+          ],
+          "source_midpoint_xyz_m": [
+            -246.9601593017578,
+            299.40679931640625,
+            3.3975000381469727
+          ],
+          "source_edge_arc_m": 19.58222197817428,
+          "source_edge_distance_m": 16.136280832433435,
+          "actual_old_ground_z_m": 3.2625935548843703,
+          "source_minus_actual_ground_m": 0.13490653038024902
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9156792163848877,
+          "source_vertex_ids": [
+            854,
+            880
+          ],
+          "source_midpoint_xyz_m": [
+            -264.4405822753906,
+            283.76007080078125,
+            3.2325000762939453
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 2.2706263587223634,
+          "actual_old_ground_z_m": 3.166250726491854,
+          "source_minus_actual_ground_m": 0.06624937057495117
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.106513500213623,
+          "source_vertex_ids": [
+            1425,
+            1426
+          ],
+          "source_midpoint_xyz_m": [
+            -256.3487548828125,
+            282.8976135253906,
+            3.117500066757202
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.587919583118362,
+          "actual_old_ground_z_m": 3.056044746356201,
+          "source_minus_actual_ground_m": 0.06145524978637695
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5837069749832153,
+          "source_vertex_ids": [
+            1099,
+            1133
+          ],
+          "source_midpoint_xyz_m": [
+            -262.3370361328125,
+            282.021240234375,
+            3.2725000381469727
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.482618168071033,
+          "actual_old_ground_z_m": 3.0978172895265743,
+          "source_minus_actual_ground_m": 0.1746828556060791
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1462881565093994,
+          "source_vertex_ids": [
+            1133,
+            1216
+          ],
+          "source_midpoint_xyz_m": [
+            -261.54473876953125,
+            281.7807922363281,
+            3.2125000953674316
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.088150879543757,
+          "actual_old_ground_z_m": 3.080331588428818,
+          "source_minus_actual_ground_m": 0.13216853141784668
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1445300579071045,
+          "source_vertex_ids": [
+            448,
+            519
+          ],
+          "source_midpoint_xyz_m": [
+            -264.24493408203125,
+            291.4879455566406,
+            3.4149999618530273
+          ],
+          "source_edge_arc_m": 30.070490448500358,
+          "source_edge_distance_m": 0.13818993302113966,
+          "actual_old_ground_z_m": 3.342119453930353,
+          "source_minus_actual_ground_m": 0.07288050651550293
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9822482466697693,
+          "source_vertex_ids": [
+            1428,
+            1430
+          ],
+          "source_midpoint_xyz_m": [
+            -252.434326171875,
+            286.94586181640625,
+            3.2150001525878906
+          ],
+          "source_edge_arc_m": 34.382443854789656,
+          "source_edge_distance_m": 11.849369537245165,
+          "actual_old_ground_z_m": 3.0800829314393914,
+          "source_minus_actual_ground_m": 0.1349172592163086
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7614868879318237,
+          "source_vertex_ids": [
+            1418,
+            1436
+          ],
+          "source_midpoint_xyz_m": [
+            -245.20455932617188,
+            294.39117431640625,
+            3.1525001525878906
+          ],
+          "source_edge_arc_m": 19.96038902904032,
+          "source_edge_distance_m": 18.95865600947738,
+          "actual_old_ground_z_m": 3.0931225308202563,
+          "source_minus_actual_ground_m": 0.05937767028808594
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7823894023895264,
+          "source_vertex_ids": [
+            1417,
+            1436
+          ],
+          "source_midpoint_xyz_m": [
+            -245.7476806640625,
+            293.8894958496094,
+            3.1700000762939453
+          ],
+          "source_edge_arc_m": 19.96038902904032,
+          "source_edge_distance_m": 18.623805664035057,
+          "actual_old_ground_z_m": 3.0926993744855285,
+          "source_minus_actual_ground_m": 0.0773007869720459
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.1386085748672485,
+          "source_vertex_ids": [
+            22,
+            56
+          ],
+          "source_midpoint_xyz_m": [
+            -266.18011474609375,
+            305.1075439453125,
+            3.9800000190734863
+          ],
+          "source_edge_arc_m": 14.313904469420367,
+          "source_edge_distance_m": 0.15945806511077068,
+          "actual_old_ground_z_m": 3.9947557734855224,
+          "source_minus_actual_ground_m": -0.014755725860595703
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6792788505554199,
+          "source_vertex_ids": [
+            0,
+            1
+          ],
+          "source_midpoint_xyz_m": [
+            -266.3106994628906,
+            306.55908203125,
+            4.122499942779541
+          ],
+          "source_edge_arc_m": 13.21025814425499,
+          "source_edge_distance_m": 1.1112651396481075,
+          "actual_old_ground_z_m": 4.067918777724394,
+          "source_minus_actual_ground_m": 0.0545811653137207
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0592131614685059,
+          "source_vertex_ids": [
+            3,
+            5
+          ],
+          "source_midpoint_xyz_m": [
+            -263.00555419921875,
+            309.95672607421875,
+            4.28249979019165
+          ],
+          "source_edge_arc_m": 13.220596681376458,
+          "source_edge_distance_m": 5.851292535791908,
+          "actual_old_ground_z_m": 4.040315898702829,
+          "source_minus_actual_ground_m": 0.24218368530273438
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7556784152984619,
+          "source_vertex_ids": [
+            279,
+            311
+          ],
+          "source_midpoint_xyz_m": [
+            -256.6033630371094,
+            304.52813720703125,
+            3.8350000381469727
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 7.094267293799491,
+          "actual_old_ground_z_m": 3.689797703370278,
+          "source_minus_actual_ground_m": 0.1452023983001709
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.49245017766952515,
+          "source_vertex_ids": [
+            210,
+            211
+          ],
+          "source_midpoint_xyz_m": [
+            -256.2608947753906,
+            307.9145202636719,
+            3.9650001525878906
+          ],
+          "source_edge_arc_m": 18.44593979148736,
+          "source_edge_distance_m": 9.165388878873989,
+          "actual_old_ground_z_m": 3.8184043706147346,
+          "source_minus_actual_ground_m": 0.14659571647644043
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7357242107391357,
+          "source_vertex_ids": [
+            211,
+            240
+          ],
+          "source_midpoint_xyz_m": [
+            -255.70108032226562,
+            307.9470520019531,
+            3.9650001525878906
+          ],
+          "source_edge_arc_m": 18.44593979148736,
+          "source_edge_distance_m": 9.624301966451917,
+          "actual_old_ground_z_m": 3.811803182172298,
+          "source_minus_actual_ground_m": 0.1531970500946045
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3757113516330719,
+          "source_vertex_ids": [
+            240,
+            253
+          ],
+          "source_midpoint_xyz_m": [
+            -255.3134307861328,
+            307.6604919433594,
+            3.950000047683716
+          ],
+          "source_edge_arc_m": 18.57175677665369,
+          "source_edge_distance_m": 9.76448274995531,
+          "actual_old_ground_z_m": 3.795486808336136,
+          "source_minus_actual_ground_m": 0.15451312065124512
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7842469811439514,
+          "source_vertex_ids": [
+            280,
+            312
+          ],
+          "source_midpoint_xyz_m": [
+            -255.54298400878906,
+            305.6781005859375,
+            3.9600000381469727
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 8.542289390872831,
+          "actual_old_ground_z_m": 3.7233696561197576,
+          "source_minus_actual_ground_m": 0.23663043975830078
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.155171275138855,
+          "source_vertex_ids": [
+            313,
+            367
+          ],
+          "source_midpoint_xyz_m": [
+            -254.91506958007812,
+            305.06866455078125,
+            3.8274998664855957
+          ],
+          "source_edge_arc_m": 18.91714076061405,
+          "source_edge_distance_m": 8.86096759583053,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.149372935295105,
+          "source_vertex_ids": [
+            2,
+            15
+          ],
+          "source_midpoint_xyz_m": [
+            -264.53533935546875,
+            308.2302551269531,
+            4.207499980926514
+          ],
+          "source_edge_arc_m": 13.322846875677104,
+          "source_edge_distance_m": 3.54684234683848,
+          "actual_old_ground_z_m": 4.004518987427584,
+          "source_minus_actual_ground_m": 0.20298099517822266
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.0634838342666626,
+          "source_vertex_ids": [
+            187,
+            213
+          ],
+          "source_midpoint_xyz_m": [
+            -262.8144836425781,
+            301.2220153808594,
+            3.7150001525878906
+          ],
+          "source_edge_arc_m": 19.408857537527705,
+          "source_edge_distance_m": 0.19588121975747402,
+          "actual_old_ground_z_m": 3.6293173787911623,
+          "source_minus_actual_ground_m": 0.08568286895751953
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7626171112060547,
+          "source_vertex_ids": [
+            1390,
+            1391
+          ],
+          "source_midpoint_xyz_m": [
+            -260.5516357421875,
+            278.95428466796875,
+            3.0974998474121094
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.027524509685106,
+          "actual_old_ground_z_m": 3.010876332400949,
+          "source_minus_actual_ground_m": 0.0866234302520752
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6120404601097107,
+          "source_vertex_ids": [
+            1330,
+            1358
+          ],
+          "source_midpoint_xyz_m": [
+            -260.8443908691406,
+            279.4974670410156,
+            3.114999771118164
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.4104617427210675,
+          "actual_old_ground_z_m": 3.023459572353749,
+          "source_minus_actual_ground_m": 0.09154009819030762
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.295872449874878,
+          "source_vertex_ids": [
+            1392,
+            1423
+          ],
+          "source_midpoint_xyz_m": [
+            -258.9544677734375,
+            280.41387939453125,
+            3.1399998664855957
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.783950458332073,
+          "actual_old_ground_z_m": 3.022004373546224,
+          "source_minus_actual_ground_m": 0.1179955005645752
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7237862348556519,
+          "source_vertex_ids": [
+            1391,
+            1422
+          ],
+          "source_midpoint_xyz_m": [
+            -259.97015380859375,
+            279.37957763671875,
+            3.1050000190734863
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.95956421342515,
+          "actual_old_ground_z_m": 3.011134999146452,
+          "source_minus_actual_ground_m": 0.09386491775512695
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5162274241447449,
+          "source_vertex_ids": [
+            1392,
+            1422
+          ],
+          "source_midpoint_xyz_m": [
+            -259.54095458984375,
+            279.75347900390625,
+            3.127500057220459
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.9033140617558715,
+          "actual_old_ground_z_m": 3.0137944204383533,
+          "source_minus_actual_ground_m": 0.11370563507080078
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1899935007095337,
+          "source_vertex_ids": [
+            1034,
+            1098
+          ],
+          "source_midpoint_xyz_m": [
+            -264.0187072753906,
+            281.1019592285156,
+            3.1725001335144043
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.937574081932536,
+          "actual_old_ground_z_m": 3.106338405318094,
+          "source_minus_actual_ground_m": 0.0661616325378418
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7555271983146667,
+          "source_vertex_ids": [
+            1066,
+            1099
+          ],
+          "source_midpoint_xyz_m": [
+            -262.9987487792969,
+            281.9202575683594,
+            3.2774999141693115
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.323560396835627,
+          "actual_old_ground_z_m": 3.1063850303791707,
+          "source_minus_actual_ground_m": 0.17111492156982422
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5112816691398621,
+          "source_vertex_ids": [
+            1034,
+            1066
+          ],
+          "source_midpoint_xyz_m": [
+            -263.60955810546875,
+            281.76324462890625,
+            3.2100000381469727
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.328486416372365,
+          "actual_old_ground_z_m": 3.113017732260052,
+          "source_minus_actual_ground_m": 0.09698224067687988
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6755632758140564,
+          "source_vertex_ids": [
+            1243,
+            1296
+          ],
+          "source_midpoint_xyz_m": [
+            -244.92941284179688,
+            297.41973876953125,
+            3.2150001525878906
+          ],
+          "source_edge_arc_m": 19.70837244192043,
+          "source_edge_distance_m": 18.434230920715347,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1873419284820557,
+          "source_vertex_ids": [
+            879,
+            974
+          ],
+          "source_midpoint_xyz_m": [
+            -247.80320739746094,
+            300.28436279296875,
+            3.427500009536743
+          ],
+          "source_edge_arc_m": 19.58222197817428,
+          "source_edge_distance_m": 15.229167238643411,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4713117778301239,
+          "source_vertex_ids": [
+            1130,
+            1163
+          ],
+          "source_midpoint_xyz_m": [
+            -246.16146850585938,
+            298.45635986328125,
+            3.2825000286102295
+          ],
+          "source_edge_arc_m": 19.70837244192043,
+          "source_edge_distance_m": 17.04605866392767,
+          "actual_old_ground_z_m": 3.220007456668828,
+          "source_minus_actual_ground_m": 0.06249260902404785
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.078366994857788,
+          "source_vertex_ids": [
+            1163,
+            1243
+          ],
+          "source_midpoint_xyz_m": [
+            -245.64906311035156,
+            297.9208679199219,
+            3.242500066757202
+          ],
+          "source_edge_arc_m": 19.70837244192043,
+          "source_edge_distance_m": 17.636216954010784,
+          "actual_old_ground_z_m": 3.1947655484495048,
+          "source_minus_actual_ground_m": 0.04773449897766113
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3453603684902191,
+          "source_vertex_ids": [
+            794,
+            824
+          ],
+          "source_midpoint_xyz_m": [
+            -248.7102813720703,
+            301.3313903808594,
+            3.447499990463257
+          ],
+          "source_edge_arc_m": 19.456014572206083,
+          "source_edge_distance_m": 14.298476952864101,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1767194271087646,
+          "source_vertex_ids": [
+            606,
+            681
+          ],
+          "source_midpoint_xyz_m": [
+            -250.24053955078125,
+            302.76275634765625,
+            3.572499990463257
+          ],
+          "source_edge_arc_m": 19.32989829638101,
+          "source_edge_distance_m": 12.85797404563842,
+          "actual_old_ground_z_m": 3.424573340979988,
+          "source_minus_actual_ground_m": 0.14792656898498535
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8417167663574219,
+          "source_vertex_ids": [
+            681,
+            732
+          ],
+          "source_midpoint_xyz_m": [
+            -249.62449645996094,
+            302.0582580566406,
+            3.5199999809265137
+          ],
+          "source_edge_arc_m": 19.32989829638101,
+          "source_edge_distance_m": 13.411482654526322,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8668971657752991,
+          "source_vertex_ids": [
+            762,
+            763
+          ],
+          "source_midpoint_xyz_m": [
+            -263.93853759765625,
+            286.0523986816406,
+            3.254999876022339
+          ],
+          "source_edge_arc_m": 35.46168644993429,
+          "source_edge_distance_m": 0.40219351667826775,
+          "actual_old_ground_z_m": 3.2040646185705555,
+          "source_minus_actual_ground_m": 0.05093526840209961
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4269169270992279,
+          "source_vertex_ids": [
+            825,
+            854
+          ],
+          "source_midpoint_xyz_m": [
+            -264.388916015625,
+            284.4131164550781,
+            3.255000114440918
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 1.6161727020218772,
+          "actual_old_ground_z_m": 3.1784849964300532,
+          "source_minus_actual_ground_m": 0.07651519775390625
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7816143035888672,
+          "source_vertex_ids": [
+            1216,
+            1272
+          ],
+          "source_midpoint_xyz_m": [
+            -260.9587097167969,
+            281.12347412109375,
+            3.200000047683716
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.960861122895691,
+          "actual_old_ground_z_m": 3.057808782759823,
+          "source_minus_actual_ground_m": 0.14219117164611816
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6847822666168213,
+          "source_vertex_ids": [
+            1368,
+            1427
+          ],
+          "source_midpoint_xyz_m": [
+            -255.38412475585938,
+            284.3696594238281,
+            3.1424999237060547
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 9.113694071284916,
+          "actual_old_ground_z_m": 3.079697861005843,
+          "source_minus_actual_ground_m": 0.06280207633972168
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.107042670249939,
+          "source_vertex_ids": [
+            1399,
+            1427
+          ],
+          "source_midpoint_xyz_m": [
+            -254.6924591064453,
+            284.740234375,
+            3.1624999046325684
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 9.738681866702661,
+          "actual_old_ground_z_m": 3.079883957019775,
+          "source_minus_actual_ground_m": 0.08261585235595703
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1821691989898682,
+          "source_vertex_ids": [
+            1368,
+            1426
+          ],
+          "source_midpoint_xyz_m": [
+            -255.8269805908203,
+            283.8431091308594,
+            3.135000228881836
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.79447858047268,
+          "actual_old_ground_z_m": 3.0718239976653416,
+          "source_minus_actual_ground_m": 0.06317615509033203
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1032824516296387,
+          "source_vertex_ids": [
+            607,
+            658
+          ],
+          "source_midpoint_xyz_m": [
+            -264.06463623046875,
+            288.39410400390625,
+            3.304999828338623
+          ],
+          "source_edge_arc_m": 33.15625098627112,
+          "source_edge_distance_m": 0.19356295069035617,
+          "actual_old_ground_z_m": 3.262751208542614,
+          "source_minus_actual_ground_m": 0.04224872589111328
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7604274749755859,
+          "source_vertex_ids": [
+            519,
+            561
+          ],
+          "source_midpoint_xyz_m": [
+            -263.89910888671875,
+            290.6212158203125,
+            3.365000009536743
+          ],
+          "source_edge_arc_m": 30.958979324627848,
+          "source_edge_distance_m": 0.42344212819480503,
+          "actual_old_ground_z_m": 3.314133727899753,
+          "source_minus_actual_ground_m": 0.05086636543273926
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.923065185546875,
+          "source_vertex_ids": [
+            1400,
+            1402
+          ],
+          "source_midpoint_xyz_m": [
+            -253.57974243164062,
+            286.1329345703125,
+            3.197500228881836
+          ],
+          "source_edge_arc_m": 35.044025817222725,
+          "source_edge_distance_m": 10.721072474704851,
+          "actual_old_ground_z_m": 3.0854027505847617,
+          "source_minus_actual_ground_m": 0.11209750175476074
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5120508074760437,
+          "source_vertex_ids": [
+            1402,
+            1428
+          ],
+          "source_midpoint_xyz_m": [
+            -253.00054931640625,
+            286.5132141113281,
+            3.2125000953674316
+          ],
+          "source_edge_arc_m": 34.82581857647188,
+          "source_edge_distance_m": 11.291502190517434,
+          "actual_old_ground_z_m": 3.0822201364324426,
+          "source_minus_actual_ground_m": 0.1302800178527832
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6978709101676941,
+          "source_vertex_ids": [
+            11,
+            23
+          ],
+          "source_midpoint_xyz_m": [
+            -266.1212463378906,
+            306.06817626953125,
+            4.067500114440918
+          ],
+          "source_edge_arc_m": 13.687858474771733,
+          "source_edge_distance_m": 0.8904485530472728,
+          "actual_old_ground_z_m": 4.0296032262167785,
+          "source_minus_actual_ground_m": 0.03789710998535156
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.47177737951278687,
+          "source_vertex_ids": [
+            1,
+            12
+          ],
+          "source_midpoint_xyz_m": [
+            -265.8611145019531,
+            306.8956604003906,
+            4.170000076293945
+          ],
+          "source_edge_arc_m": 13.299021367188262,
+          "source_edge_distance_m": 1.665813820335451,
+          "actual_old_ground_z_m": 4.0400577046883726,
+          "source_minus_actual_ground_m": 0.1299424171447754
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.32527610659599304,
+          "source_vertex_ids": [
+            11,
+            24
+          ],
+          "source_midpoint_xyz_m": [
+            -265.91070556640625,
+            306.29010009765625,
+            4.190000057220459
+          ],
+          "source_edge_arc_m": 13.684713672610876,
+          "source_edge_distance_m": 1.1963370174894472,
+          "actual_old_ground_z_m": 4.0192566491312505,
+          "source_minus_actual_ground_m": 0.17074346542358398
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6108489632606506,
+          "source_vertex_ids": [
+            116,
+            117
+          ],
+          "source_midpoint_xyz_m": [
+            -259.67938232421875,
+            308.4510498046875,
+            4.09250020980835
+          ],
+          "source_edge_arc_m": 16.60791827396957,
+          "source_edge_distance_m": 7.090710039644228,
+          "actual_old_ground_z_m": 3.899172995929261,
+          "source_minus_actual_ground_m": 0.1933271884918213
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.347065269947052,
+          "source_vertex_ids": [
+            117,
+            118
+          ],
+          "source_midpoint_xyz_m": [
+            -259.34185791015625,
+            308.7869873046875,
+            4.087500095367432
+          ],
+          "source_edge_arc_m": 16.613333449262292,
+          "source_edge_distance_m": 7.566887029208398,
+          "actual_old_ground_z_m": 3.9072069398331255,
+          "source_minus_actual_ground_m": 0.18029308319091797
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.41446197032928467,
+          "source_vertex_ids": [
+            118,
+            130
+          ],
+          "source_midpoint_xyz_m": [
+            -259.007080078125,
+            308.8224792480469,
+            4.067500114440918
+          ],
+          "source_edge_arc_m": 16.783874219259772,
+          "source_edge_distance_m": 7.827581727115037,
+          "actual_old_ground_z_m": 3.9026716064952804,
+          "source_minus_actual_ground_m": 0.16482853889465332
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.46745195984840393,
+          "source_vertex_ids": [
+            95,
+            96
+          ],
+          "source_midpoint_xyz_m": [
+            -259.9593505859375,
+            309.054443359375,
+            4.125
+          ],
+          "source_edge_arc_m": 16.0107508847874,
+          "source_edge_distance_m": 7.326600054148652,
+          "actual_old_ground_z_m": 3.929554953734625,
+          "source_minus_actual_ground_m": 0.19544506072998047
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3843275308609009,
+          "source_vertex_ids": [
+            94,
+            95
+          ],
+          "source_midpoint_xyz_m": [
+            -260.28448486328125,
+            308.78350830078125,
+            4.117500305175781
+          ],
+          "source_edge_arc_m": 15.967174957564161,
+          "source_edge_distance_m": 6.905624431079721,
+          "actual_old_ground_z_m": 3.925735011734652,
+          "source_minus_actual_ground_m": 0.19176530838012695
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2918148040771484,
+          "source_vertex_ids": [
+            55,
+            64
+          ],
+          "source_midpoint_xyz_m": [
+            -260.29473876953125,
+            310.503173828125,
+            4.177499771118164
+          ],
+          "source_edge_arc_m": 14.787649114691376,
+          "source_edge_distance_m": 8.129770878148422,
+          "actual_old_ground_z_m": 4.024372109110118,
+          "source_minus_actual_ground_m": 0.15312767028808594
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.637178897857666,
+          "source_vertex_ids": [
+            55,
+            76
+          ],
+          "source_midpoint_xyz_m": [
+            -259.8197021484375,
+            310.75030517578125,
+            4.152500152587891
+          ],
+          "source_edge_arc_m": 14.926614534672474,
+          "source_edge_distance_m": 8.638133403874587,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7221267223358154,
+          "source_vertex_ids": [
+            96,
+            107
+          ],
+          "source_midpoint_xyz_m": [
+            -259.45599365234375,
+            309.3434753417969,
+            4.105000019073486
+          ],
+          "source_edge_arc_m": 16.169277629372527,
+          "source_edge_distance_m": 7.8849779775712205,
+          "actual_old_ground_z_m": 3.932633883037491,
+          "source_minus_actual_ground_m": 0.17236614227294922
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6694535613059998,
+          "source_vertex_ids": [
+            98,
+            107
+          ],
+          "source_midpoint_xyz_m": [
+            -258.99456787109375,
+            309.7773742675781,
+            4.105000019073486
+          ],
+          "source_edge_arc_m": 16.19663549069097,
+          "source_edge_distance_m": 8.517776898726542,
+          "actual_old_ground_z_m": 3.9425519850890876,
+          "source_minus_actual_ground_m": 0.16244792938232422
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9022230505943298,
+          "source_vertex_ids": [
+            76,
+            98
+          ],
+          "source_midpoint_xyz_m": [
+            -259.28509521484375,
+            310.272705078125,
+            4.130000114440918
+          ],
+          "source_edge_arc_m": 15.642800805373707,
+          "source_edge_distance_m": 8.669508276016769,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.186188817024231,
+          "source_vertex_ids": [
+            207,
+            221
+          ],
+          "source_midpoint_xyz_m": [
+            -257.964599609375,
+            305.96710205078125,
+            3.990000009536743
+          ],
+          "source_edge_arc_m": 18.57175677665369,
+          "source_edge_distance_m": 6.6245200936303155,
+          "actual_old_ground_z_m": 3.7682543011673264,
+          "source_minus_actual_ground_m": 0.22174572944641113
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2821394205093384,
+          "source_vertex_ids": [
+            311,
+            312
+          ],
+          "source_midpoint_xyz_m": [
+            -255.8384552001953,
+            304.83258056640625,
+            3.8424999713897705
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 7.917397923108747,
+          "actual_old_ground_z_m": 3.69370228569678,
+          "source_minus_actual_ground_m": 0.14879775047302246
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7634602785110474,
+          "source_vertex_ids": [
+            251,
+            280
+          ],
+          "source_midpoint_xyz_m": [
+            -256.05438232421875,
+            306.09857177734375,
+            4.070000171661377
+          ],
+          "source_edge_arc_m": 18.698256659714083,
+          "source_edge_distance_m": 8.29363645887512,
+          "actual_old_ground_z_m": 3.746507135793218,
+          "source_minus_actual_ground_m": 0.32349300384521484
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6140722036361694,
+          "source_vertex_ids": [
+            186,
+            210
+          ],
+          "source_midpoint_xyz_m": [
+            -256.6544494628906,
+            308.02349853515625,
+            3.9724998474121094
+          ],
+          "source_edge_arc_m": 18.44593979148736,
+          "source_edge_distance_m": 8.936682436836271,
+          "actual_old_ground_z_m": 3.8280553065487766,
+          "source_minus_actual_ground_m": 0.14444446563720703
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6552346348762512,
+          "source_vertex_ids": [
+            151,
+            163
+          ],
+          "source_midpoint_xyz_m": [
+            -257.7110595703125,
+            308.734130859375,
+            3.9850001335144043
+          ],
+          "source_edge_arc_m": 17.765716168529703,
+          "source_edge_distance_m": 8.678146213622343,
+          "actual_old_ground_z_m": 3.875632626604057,
+          "source_minus_actual_ground_m": 0.10936760902404785
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7914939522743225,
+          "source_vertex_ids": [
+            163,
+            186
+          ],
+          "source_midpoint_xyz_m": [
+            -257.2299499511719,
+            308.3433837890625,
+            3.9825000762939453
+          ],
+          "source_edge_arc_m": 18.382441397818145,
+          "source_edge_distance_m": 8.739912319684652,
+          "actual_old_ground_z_m": 3.8505612817840333,
+          "source_minus_actual_ground_m": 0.13193869590759277
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6458944082260132,
+          "source_vertex_ids": [
+            111,
+            112
+          ],
+          "source_midpoint_xyz_m": [
+            -262.01165771484375,
+            305.9265441894531,
+            4.050000190734863
+          ],
+          "source_edge_arc_m": 16.692615692322267,
+          "source_edge_distance_m": 3.6555803010387837,
+          "actual_old_ground_z_m": 3.847194688525633,
+          "source_minus_actual_ground_m": 0.2028055191040039
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1514208316802979,
+          "source_vertex_ids": [
+            318,
+            350
+          ],
+          "source_midpoint_xyz_m": [
+            -262.0697937011719,
+            297.3658142089844,
+            3.5850000381469727
+          ],
+          "source_edge_arc_m": 21.58046776968475,
+          "source_edge_distance_m": 2.9490794640349187,
+          "actual_old_ground_z_m": 3.467693973623682,
+          "source_minus_actual_ground_m": 0.11730599403381348
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2081918716430664,
+          "source_vertex_ids": [
+            268,
+            318
+          ],
+          "source_midpoint_xyz_m": [
+            -262.52545166015625,
+            298.2618713378906,
+            3.5949997901916504
+          ],
+          "source_edge_arc_m": 21.27304965409443,
+          "source_edge_distance_m": 1.9919927788261789,
+          "actual_old_ground_z_m": 3.50636174930405,
+          "source_minus_actual_ground_m": 0.0886380672454834
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9373189806938171,
+          "source_vertex_ids": [
+            350,
+            386
+          ],
+          "source_midpoint_xyz_m": [
+            -262.1529541015625,
+            296.3249206542969,
+            3.559999942779541
+          ],
+          "source_edge_arc_m": 25.728225784362458,
+          "source_edge_distance_m": 2.912846511056227,
+          "actual_old_ground_z_m": 3.4338004666264155,
+          "source_minus_actual_ground_m": 0.12619948387145996
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7057349681854248,
+          "source_vertex_ids": [
+            317,
+            349
+          ],
+          "source_midpoint_xyz_m": [
+            -263.55950927734375,
+            295.9097900390625,
+            3.5625
+          ],
+          "source_edge_arc_m": 25.86854955853513,
+          "source_edge_distance_m": 1.4530294065173568,
+          "actual_old_ground_z_m": 3.4450040554627783,
+          "source_minus_actual_ground_m": 0.11749601364135742
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6571878790855408,
+          "source_vertex_ids": [
+            283,
+            315
+          ],
+          "source_midpoint_xyz_m": [
+            -264.84161376953125,
+            295.80303955078125,
+            3.497499942779541
+          ],
+          "source_edge_arc_m": 25.729774774217592,
+          "source_edge_distance_m": 0.17399779440950963,
+          "actual_old_ground_z_m": 3.464452426478964,
+          "source_minus_actual_ground_m": 0.03304743766784668
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1700018644332886,
+          "source_vertex_ids": [
+            975,
+            1004
+          ],
+          "source_midpoint_xyz_m": [
+            -264.7589416503906,
+            281.39678955078125,
+            3.200000047683716
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.650335539863865,
+          "actual_old_ground_z_m": 3.1240787942006145,
+          "source_minus_actual_ground_m": 0.07592129707336426
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7165606021881104,
+          "source_vertex_ids": [
+            880,
+            914
+          ],
+          "source_midpoint_xyz_m": [
+            -264.6460266113281,
+            282.9706115722656,
+            3.2125000953674316
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 3.0728288692211843,
+          "actual_old_ground_z_m": 3.153748635371451,
+          "source_minus_actual_ground_m": 0.05875134468078613
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7589020729064941,
+          "source_vertex_ids": [
+            914,
+            975
+          ],
+          "source_midpoint_xyz_m": [
+            -264.6173400878906,
+            282.2708740234375,
+            3.2175002098083496
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 3.7676545249969338,
+          "actual_old_ground_z_m": 3.1392948790700776,
+          "source_minus_actual_ground_m": 0.07820534706115723
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.699036717414856,
+          "source_vertex_ids": [
+            732,
+            794
+          ],
+          "source_midpoint_xyz_m": [
+            -249.18475341796875,
+            301.5396423339844,
+            3.4749999046325684
+          ],
+          "source_edge_arc_m": 19.456014572206083,
+          "source_edge_distance_m": 13.828099868457578,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.543505072593689,
+          "source_vertex_ids": [
+            795,
+            825
+          ],
+          "source_midpoint_xyz_m": [
+            -264.4014587402344,
+            284.8890686035156,
+            3.262500047683716
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 1.1410027862878531,
+          "actual_old_ground_z_m": 3.18820473701635,
+          "source_minus_actual_ground_m": 0.0742952823638916
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5891158580780029,
+          "source_vertex_ids": [
+            762,
+            795
+          ],
+          "source_midpoint_xyz_m": [
+            -264.29644775390625,
+            285.4450988769531,
+            3.247499942779541
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 0.5856739687790413,
+          "actual_old_ground_z_m": 3.1976451792070293,
+          "source_minus_actual_ground_m": 0.04985475540161133
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0857434272766113,
+          "source_vertex_ids": [
+            1396,
+            1425
+          ],
+          "source_midpoint_xyz_m": [
+            -257.22808837890625,
+            282.2496337890625,
+            3.117500066757202
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 8.058503646681197,
+          "actual_old_ground_z_m": 3.0483611599338474,
+          "source_minus_actual_ground_m": 0.06913900375366211
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.72682785987854,
+          "source_vertex_ids": [
+            561,
+            585
+          ],
+          "source_midpoint_xyz_m": [
+            -263.793212890625,
+            289.9696044921875,
+            3.3125
+          ],
+          "source_edge_arc_m": 31.616339907616624,
+          "source_edge_distance_m": 0.4841786028657329,
+          "actual_old_ground_z_m": 3.2951347225811336,
+          "source_minus_actual_ground_m": 0.017365217208862305
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7292791604995728,
+          "source_vertex_ids": [
+            585,
+            607
+          ],
+          "source_midpoint_xyz_m": [
+            -264.0325927734375,
+            289.28204345703125,
+            3.307499885559082
+          ],
+          "source_edge_arc_m": 32.26785567306238,
+          "source_edge_distance_m": 0.20866790943018543,
+          "actual_old_ground_z_m": 3.283420866564848,
+          "source_minus_actual_ground_m": 0.024079084396362305
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0172425508499146,
+          "source_vertex_ids": [
+            682,
+            763
+          ],
+          "source_midpoint_xyz_m": [
+            -263.91778564453125,
+            286.8027038574219,
+            3.2824997901916504
+          ],
+          "source_edge_arc_m": 34.744561813604825,
+          "source_edge_distance_m": 0.3707263720101766,
+          "actual_old_ground_z_m": 3.2216206325334493,
+          "source_minus_actual_ground_m": 0.06087923049926758
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3046562671661377,
+          "source_vertex_ids": [
+            23,
+            33
+          ],
+          "source_midpoint_xyz_m": [
+            -266.15447998046875,
+            305.59283447265625,
+            3.990000009536743
+          ],
+          "source_edge_arc_m": 13.99468452536635,
+          "source_edge_distance_m": 0.5258813821264828,
+          "actual_old_ground_z_m": 4.0127433426020716,
+          "source_minus_actual_ground_m": -0.02274346351623535
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1345350742340088,
+          "source_vertex_ids": [
+            2,
+            12
+          ],
+          "source_midpoint_xyz_m": [
+            -265.3360900878906,
+            307.46044921875,
+            4.1875
+          ],
+          "source_edge_arc_m": 13.283226070653432,
+          "source_edge_distance_m": 2.4367880264702646,
+          "actual_old_ground_z_m": 4.0147343984424,
+          "source_minus_actual_ground_m": 0.17276573181152344
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7820119261741638,
+          "source_vertex_ids": [
+            24,
+            33
+          ],
+          "source_midpoint_xyz_m": [
+            -265.9439697265625,
+            305.81475830078125,
+            4.112500190734863
+          ],
+          "source_edge_arc_m": 13.991509061344434,
+          "source_edge_distance_m": 0.8317471520362925,
+          "actual_old_ground_z_m": 4.002399616274559,
+          "source_minus_actual_ground_m": 0.11010074615478516
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.603511393070221,
+          "source_vertex_ids": [
+            131,
+            152
+          ],
+          "source_midpoint_xyz_m": [
+            -263.728759765625,
+            302.72943115234375,
+            3.7849998474121094
+          ],
+          "source_edge_arc_m": 17.727118834368273,
+          "source_edge_distance_m": 0.17710324532434582,
+          "actual_old_ground_z_m": 3.7268794999137747,
+          "source_minus_actual_ground_m": 0.0581202507019043
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.47493594884872437,
+          "source_vertex_ids": [
+            108,
+            120
+          ],
+          "source_midpoint_xyz_m": [
+            -264.28973388671875,
+            303.55389404296875,
+            3.8449997901916504
+          ],
+          "source_edge_arc_m": 16.74812662887328,
+          "source_edge_distance_m": 0.36681378757149397,
+          "actual_old_ground_z_m": 3.7848639249918037,
+          "source_minus_actual_ground_m": 0.060135841369628906
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.8628886342048645,
+          "source_vertex_ids": [
+            108,
+            131
+          ],
+          "source_midpoint_xyz_m": [
+            -264.2232360839844,
+            303.26983642578125,
+            3.819999933242798
+          ],
+          "source_edge_arc_m": 16.995473158410395,
+          "source_edge_distance_m": 0.21211564229186333,
+          "actual_old_ground_z_m": 3.767928852287877,
+          "source_minus_actual_ground_m": 0.05207109451293945
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.40568000078201294,
+          "source_vertex_ids": [
+            152,
+            164
+          ],
+          "source_midpoint_xyz_m": [
+            -263.3804931640625,
+            302.36749267578125,
+            3.7725000381469727
+          ],
+          "source_edge_arc_m": 18.2292742741476,
+          "source_edge_distance_m": 0.16570200350294514,
+          "actual_old_ground_z_m": 3.6989763992285596,
+          "source_minus_actual_ground_m": 0.07352352142333984
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6081117391586304,
+          "source_vertex_ids": [
+            164,
+            187
+          ],
+          "source_midpoint_xyz_m": [
+            -263.04156494140625,
+            301.9952392578125,
+            3.757499933242798
+          ],
+          "source_edge_arc_m": 18.692863050226563,
+          "source_edge_distance_m": 0.19087993359350974,
+          "actual_old_ground_z_m": 3.670740412580198,
+          "source_minus_actual_ground_m": 0.08675956726074219
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6266986727714539,
+          "source_vertex_ids": [
+            227,
+            228
+          ],
+          "source_midpoint_xyz_m": [
+            -263.23779296875,
+            299.9007263183594,
+            3.6525001525878906
+          ],
+          "source_edge_arc_m": 20.62486082053299,
+          "source_edge_distance_m": 0.32671055633453455,
+          "actual_old_ground_z_m": 3.5749048968267747,
+          "source_minus_actual_ground_m": 0.07759523391723633
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.0957050323486328,
+          "source_vertex_ids": [
+            228,
+            257
+          ],
+          "source_midpoint_xyz_m": [
+            -263.0074462890625,
+            299.5877380371094,
+            3.6399998664855957
+          ],
+          "source_edge_arc_m": 20.681690781384034,
+          "source_edge_distance_m": 0.7111545036987447,
+          "actual_old_ground_z_m": 3.5601170691326836,
+          "source_minus_actual_ground_m": 0.07988286018371582
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1468079090118408,
+          "source_vertex_ids": [
+            267,
+            268
+          ],
+          "source_midpoint_xyz_m": [
+            -263.4503173828125,
+            298.1885070800781,
+            3.5949997901916504
+          ],
+          "source_edge_arc_m": 21.981415867464552,
+          "source_edge_distance_m": 1.3928455231213897,
+          "actual_old_ground_z_m": 3.5205149340486965,
+          "source_minus_actual_ground_m": 0.07448482513427734
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.5630082488059998,
+          "source_vertex_ids": [
+            226,
+            227
+          ],
+          "source_midpoint_xyz_m": [
+            -263.65191650390625,
+            299.47467041015625,
+            3.630000114440918
+          ],
+          "source_edge_arc_m": 21.218913161324565,
+          "source_edge_distance_m": 0.3376434613457345,
+          "actual_old_ground_z_m": 3.5678732262866095,
+          "source_minus_actual_ground_m": 0.062126874923706055
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6217105984687805,
+          "source_vertex_ids": [
+            6,
+            7
+          ],
+          "source_midpoint_xyz_m": [
+            -261.9534912109375,
+            311.13885498046875,
+            4.242500305175781
+          ],
+          "source_edge_arc_m": 13.153883244560964,
+          "source_edge_distance_m": 7.4323739907098805,
+          "actual_old_ground_z_m": 4.123936240791224,
+          "source_minus_actual_ground_m": 0.11856412887573242
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0294759273529053,
+          "source_vertex_ids": [
+            20,
+            21
+          ],
+          "source_midpoint_xyz_m": [
+            -261.3167724609375,
+            311.2420654296875,
+            4.247499942779541
+          ],
+          "source_edge_arc_m": 13.539443034162241,
+          "source_edge_distance_m": 7.949490061769512,
+          "actual_old_ground_z_m": 4.118356757820585,
+          "source_minus_actual_ground_m": 0.12914323806762695
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7653514742851257,
+          "source_vertex_ids": [
+            5,
+            6
+          ],
+          "source_midpoint_xyz_m": [
+            -262.388916015625,
+            310.619873046875,
+            4.272500038146973
+          ],
+          "source_edge_arc_m": 13.202173029344,
+          "source_edge_distance_m": 6.756647340636306,
+          "actual_old_ground_z_m": 4.085602142172867,
+          "source_minus_actual_ground_m": 0.18689775466918945
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6507598757743835,
+          "source_vertex_ids": [
+            20,
+            40
+          ],
+          "source_midpoint_xyz_m": [
+            -261.51544189453125,
+            310.575439453125,
+            4.252500057220459
+          ],
+          "source_edge_arc_m": 13.860524752961553,
+          "source_edge_distance_m": 7.332416696442664,
+          "actual_old_ground_z_m": 4.060461983541607,
+          "source_minus_actual_ground_m": 0.19203805923461914
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7058530449867249,
+          "source_vertex_ids": [
+            116,
+            128
+          ],
+          "source_midpoint_xyz_m": [
+            -260.02447509765625,
+            307.8978576660156,
+            4.070000171661377
+          ],
+          "source_edge_arc_m": 16.713518928442472,
+          "source_edge_distance_m": 6.454606832982267,
+          "actual_old_ground_z_m": 3.8822974374954384,
+          "source_minus_actual_ground_m": 0.18770265579223633
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6011238694190979,
+          "source_vertex_ids": [
+            92,
+            106
+          ],
+          "source_midpoint_xyz_m": [
+            -261.50146484375,
+            307.307373046875,
+            4.117500305175781
+          ],
+          "source_edge_arc_m": 16.126656762580343,
+          "source_edge_distance_m": 4.999169004607299,
+          "actual_old_ground_z_m": 3.892944869515489,
+          "source_minus_actual_ground_m": 0.22455549240112305
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8281761407852173,
+          "source_vertex_ids": [
+            93,
+            106
+          ],
+          "source_midpoint_xyz_m": [
+            -261.115478515625,
+            307.79949951171875,
+            4.110000133514404
+          ],
+          "source_edge_arc_m": 16.05934826412955,
+          "source_edge_distance_m": 5.6209814138659,
+          "actual_old_ground_z_m": 3.904350503347814,
+          "source_minus_actual_ground_m": 0.20564961433410645
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7877771258354187,
+          "source_vertex_ids": [
+            40,
+            64
+          ],
+          "source_midpoint_xyz_m": [
+            -261.006103515625,
+            310.12445068359375,
+            4.220000267028809
+          ],
+          "source_edge_arc_m": 14.540143688937002,
+          "source_edge_distance_m": 7.362821069987599,
+          "actual_old_ground_z_m": 4.005844902902027,
+          "source_minus_actual_ground_m": 0.2141551971435547
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5520411729812622,
+          "source_vertex_ids": [
+            112,
+            125
+          ],
+          "source_midpoint_xyz_m": [
+            -261.5040283203125,
+            306.1778564453125,
+            4.050000190734863
+          ],
+          "source_edge_arc_m": 16.875731227645854,
+          "source_edge_distance_m": 4.191606294460353,
+          "actual_old_ground_z_m": 3.8455666871333953,
+          "source_minus_actual_ground_m": 0.20443344116210938
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.015636682510376,
+          "source_vertex_ids": [
+            208,
+            251
+          ],
+          "source_midpoint_xyz_m": [
+            -256.86505126953125,
+            306.4163818359375,
+            4.03000020980835
+          ],
+          "source_edge_arc_m": 18.57175677665369,
+          "source_edge_distance_m": 7.779742077564893,
+          "actual_old_ground_z_m": 3.7699332760676043,
+          "source_minus_actual_ground_m": 0.2600669860839844
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.641379714012146,
+          "source_vertex_ids": [
+            447,
+            492
+          ],
+          "source_midpoint_xyz_m": [
+            -252.10751342773438,
+            304.62628173828125,
+            3.690000057220459
+          ],
+          "source_edge_arc_m": 19.077263997099152,
+          "source_edge_distance_m": 11.376434472148405,
+          "actual_old_ground_z_m": 3.5535668650845764,
+          "source_minus_actual_ground_m": 0.13643312454223633
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1798118352890015,
+          "source_vertex_ids": [
+            347,
+            382
+          ],
+          "source_midpoint_xyz_m": [
+            -253.80780029296875,
+            305.39617919921875,
+            3.8400001525878906
+          ],
+          "source_edge_arc_m": 18.95097991099477,
+          "source_edge_distance_m": 10.009853679984712,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.32337766885757446,
+          "source_vertex_ids": [
+            313,
+            314
+          ],
+          "source_midpoint_xyz_m": [
+            -255.11566162109375,
+            305.6869812011719,
+            3.872499942779541
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 8.928469822944104,
+          "actual_old_ground_z_m": 3.71772461187793,
+          "source_minus_actual_ground_m": 0.15477538108825684
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5510948896408081,
+          "source_vertex_ids": [
+            281,
+            297
+          ],
+          "source_midpoint_xyz_m": [
+            -255.01173400878906,
+            306.3655090332031,
+            4.020000457763672
+          ],
+          "source_edge_arc_m": 18.698256659714083,
+          "source_edge_distance_m": 9.332296535717381,
+          "actual_old_ground_z_m": 3.7420536920755687,
+          "source_minus_actual_ground_m": 0.27794671058654785
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0412020683288574,
+          "source_vertex_ids": [
+            253,
+            298
+          ],
+          "source_midpoint_xyz_m": [
+            -254.96795654296875,
+            307.0585021972656,
+            3.945000171661377
+          ],
+          "source_edge_arc_m": 18.672186189333797,
+          "source_edge_distance_m": 9.720792665792345,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5864210724830627,
+          "source_vertex_ids": [
+            282,
+            297
+          ],
+          "source_midpoint_xyz_m": [
+            -254.84783935546875,
+            306.49200439453125,
+            3.93500018119812
+          ],
+          "source_edge_arc_m": 18.698256659714083,
+          "source_edge_distance_m": 9.53684540770224,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7605401277542114,
+          "source_vertex_ids": [
+            252,
+            282
+          ],
+          "source_midpoint_xyz_m": [
+            -255.27633666992188,
+            306.8731994628906,
+            3.9775002002716064
+          ],
+          "source_edge_arc_m": 18.666109863507575,
+          "source_edge_distance_m": 9.36107466331706,
+          "actual_old_ground_z_m": 3.7650503679367837,
+          "source_minus_actual_ground_m": 0.2124497890472412
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6017932891845703,
+          "source_vertex_ids": [
+            252,
+            281
+          ],
+          "source_midpoint_xyz_m": [
+            -255.44024658203125,
+            306.7467041015625,
+            4.0625
+          ],
+          "source_edge_arc_m": 18.686631447247095,
+          "source_edge_distance_m": 9.155045538200127,
+          "actual_old_ground_z_m": 3.762538279339788,
+          "source_minus_actual_ground_m": 0.29996180534362793
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6966661810874939,
+          "source_vertex_ids": [
+            111,
+            124
+          ],
+          "source_midpoint_xyz_m": [
+            -262.37933349609375,
+            305.3816833496094,
+            4.03000020980835
+          ],
+          "source_edge_arc_m": 16.815681438593096,
+          "source_edge_distance_m": 3.0098915224258533,
+          "actual_old_ground_z_m": 3.833134756961954,
+          "source_minus_actual_ground_m": 0.19686555862426758
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6693236827850342,
+          "source_vertex_ids": [
+            104,
+            105
+          ],
+          "source_midpoint_xyz_m": [
+            -262.18365478515625,
+            306.4261169433594,
+            4.090000152587891
+          ],
+          "source_edge_arc_m": 16.25361699438473,
+          "source_edge_distance_m": 3.8919798888999235,
+          "actual_old_ground_z_m": 3.8723046819533913,
+          "source_minus_actual_ground_m": 0.2176954746246338
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6429161429405212,
+          "source_vertex_ids": [
+            89,
+            102
+          ],
+          "source_midpoint_xyz_m": [
+            -263.4312744140625,
+            305.4118957519531,
+            4.029999732971191
+          ],
+          "source_edge_arc_m": 16.068647703890743,
+          "source_edge_distance_m": 2.2948006203348656,
+          "actual_old_ground_z_m": 3.8596502862055786,
+          "source_minus_actual_ground_m": 0.1703493595123291
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5876752734184265,
+          "source_vertex_ids": [
+            103,
+            104
+          ],
+          "source_midpoint_xyz_m": [
+            -262.53912353515625,
+            305.912841796875,
+            4.0625
+          ],
+          "source_edge_arc_m": 16.357533625677156,
+          "source_edge_distance_m": 3.27634328818738,
+          "actual_old_ground_z_m": 3.859278380699106,
+          "source_minus_actual_ground_m": 0.20322155952453613
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.43332141637802124,
+          "source_vertex_ids": [
+            102,
+            103
+          ],
+          "source_midpoint_xyz_m": [
+            -262.9282531738281,
+            305.5961608886719,
+            4.047500133514404
+          ],
+          "source_edge_arc_m": 16.300082731936996,
+          "source_edge_distance_m": 2.7779376024145273,
+          "actual_old_ground_z_m": 3.8553169011152946,
+          "source_minus_actual_ground_m": 0.192183256149292
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.145429253578186,
+          "source_vertex_ids": [
+            332,
+            384
+          ],
+          "source_midpoint_xyz_m": [
+            -264.27899169921875,
+            294.3984680175781,
+            3.4700000286102295
+          ],
+          "source_edge_arc_m": 27.19934783736526,
+          "source_edge_distance_m": 0.48798425693707287,
+          "actual_old_ground_z_m": 3.4125851033095387,
+          "source_minus_actual_ground_m": 0.057415008544921875
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.635842502117157,
+          "source_vertex_ids": [
+            315,
+            332
+          ],
+          "source_midpoint_xyz_m": [
+            -264.5859375,
+            295.2201232910156,
+            3.4875001907348633
+          ],
+          "source_edge_arc_m": 26.35065048265586,
+          "source_edge_distance_m": 0.3142661209436915,
+          "actual_old_ground_z_m": 3.4400311148376215,
+          "source_minus_actual_ground_m": 0.047469139099121094
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5151757001876831,
+          "source_vertex_ids": [
+            384,
+            406
+          ],
+          "source_midpoint_xyz_m": [
+            -264.261962890625,
+            293.60882568359375,
+            3.442500114440918
+          ],
+          "source_edge_arc_m": 27.981960312091815,
+          "source_edge_distance_m": 0.3815525064744801,
+          "actual_old_ground_z_m": 3.393327148639946,
+          "source_minus_actual_ground_m": 0.04917287826538086
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.627252995967865,
+          "source_vertex_ids": [
+            824,
+            879
+          ],
+          "source_midpoint_xyz_m": [
+            -248.382080078125,
+            300.9817810058594,
+            3.440000057220459
+          ],
+          "source_edge_arc_m": 19.456014572206083,
+          "source_edge_distance_m": 14.626866910704756,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4033440351486206,
+          "source_vertex_ids": [
+            1097,
+            1130
+          ],
+          "source_midpoint_xyz_m": [
+            -246.37232971191406,
+            298.8269958496094,
+            3.3450000286102295
+          ],
+          "source_edge_arc_m": 19.695451625238483,
+          "source_edge_distance_m": 16.787335189573934,
+          "actual_old_ground_z_m": 3.2346024927115664,
+          "source_minus_actual_ground_m": 0.1103975772857666
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1394835710525513,
+          "source_vertex_ids": [
+            541,
+            606
+          ],
+          "source_midpoint_xyz_m": [
+            -251.14703369140625,
+            303.46722412109375,
+            3.6399998664855957
+          ],
+          "source_edge_arc_m": 19.202995299310867,
+          "source_edge_distance_m": 12.058683041843459,
+          "actual_old_ground_z_m": 3.4714932949253132,
+          "source_minus_actual_ground_m": 0.16850662231445312
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7425038814544678,
+          "source_vertex_ids": [
+            1396,
+            1424
+          ],
+          "source_midpoint_xyz_m": [
+            -257.78741455078125,
+            281.60699462890625,
+            3.117500066757202
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.909519687581384,
+          "actual_old_ground_z_m": 3.0388643428188518,
+          "source_minus_actual_ground_m": 0.07863569259643555
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6532189846038818,
+          "source_vertex_ids": [
+            658,
+            682
+          ],
+          "source_midpoint_xyz_m": [
+            -264.08197021484375,
+            287.5413513183594,
+            3.2899999618530273
+          ],
+          "source_edge_arc_m": 34.00917866287165,
+          "source_edge_distance_m": 0.192491293741622,
+          "actual_old_ground_z_m": 3.242631842964329,
+          "source_minus_actual_ground_m": 0.04736804962158203
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.071366786956787,
+          "source_vertex_ids": [
+            405,
+            448
+          ],
+          "source_midpoint_xyz_m": [
+            -264.44976806640625,
+            292.5762634277344,
+            3.447499990463257
+          ],
+          "source_edge_arc_m": 28.972562456056956,
+          "source_edge_distance_m": 0.034893260971696836,
+          "actual_old_ground_z_m": 3.371926127791813,
+          "source_minus_actual_ground_m": 0.07557392120361328
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3139249384403229,
+          "source_vertex_ids": [
+            405,
+            406
+          ],
+          "source_midpoint_xyz_m": [
+            -264.4532470703125,
+            293.2413330078125,
+            3.4549999237060547
+          ],
+          "source_edge_arc_m": 28.315097291108934,
+          "source_edge_distance_m": 0.13526348502618887,
+          "actual_old_ground_z_m": 3.3879504363809243,
+          "source_minus_actual_ground_m": 0.06704950332641602
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1174983978271484,
+          "source_vertex_ids": [
+            1412,
+            1414
+          ],
+          "source_midpoint_xyz_m": [
+            -248.23553466796875,
+            291.5978088378906,
+            3.190000057220459
+          ],
+          "source_edge_arc_m": 31.064269847141766,
+          "source_edge_distance_m": 16.1170797534901,
+          "actual_old_ground_z_m": 3.0908623401046498,
+          "source_minus_actual_ground_m": 0.09913778305053711
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1171460151672363,
+          "source_vertex_ids": [
+            1432,
+            1433
+          ],
+          "source_midpoint_xyz_m": [
+            -249.67910766601562,
+            289.7356872558594,
+            3.1750001907348633
+          ],
+          "source_edge_arc_m": 32.15558965397688,
+          "source_edge_distance_m": 14.56387150588205,
+          "actual_old_ground_z_m": 3.0812784259047463,
+          "source_minus_actual_ground_m": 0.09372186660766602
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7065503597259521,
+          "source_vertex_ids": [
+            1412,
+            1434
+          ],
+          "source_midpoint_xyz_m": [
+            -248.72686767578125,
+            290.90081787109375,
+            3.192500114440918
+          ],
+          "source_edge_arc_m": 31.725746678031612,
+          "source_edge_distance_m": 15.578882989079023,
+          "actual_old_ground_z_m": 3.08658915082051,
+          "source_minus_actual_ground_m": 0.1059110164642334
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6549354791641235,
+          "source_vertex_ids": [
+            1433,
+            1434
+          ],
+          "source_midpoint_xyz_m": [
+            -249.02154541015625,
+            290.3294982910156,
+            3.1875
+          ],
+          "source_edge_arc_m": 32.15558965397688,
+          "source_edge_distance_m": 15.246001509598623,
+          "actual_old_ground_z_m": 3.081573530603782,
+          "source_minus_actual_ground_m": 0.105926513671875
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.29607704281806946,
+          "source_vertex_ids": [
+            88,
+            101
+          ],
+          "source_midpoint_xyz_m": [
+            -263.9798583984375,
+            304.8472595214844,
+            3.9625000953674316
+          ],
+          "source_edge_arc_m": 16.070181922633576,
+          "source_edge_distance_m": 1.507554091668233,
+          "actual_old_ground_z_m": 3.847268698168044,
+          "source_minus_actual_ground_m": 0.11523151397705078
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5253607034683228,
+          "source_vertex_ids": [
+            89,
+            101
+          ],
+          "source_midpoint_xyz_m": [
+            -263.78887939453125,
+            305.0667724609375,
+            3.990000009536743
+          ],
+          "source_edge_arc_m": 16.053636324031363,
+          "source_edge_distance_m": 1.7980453127998282,
+          "actual_old_ground_z_m": 3.8537376337480964,
+          "source_minus_actual_ground_m": 0.1362624168395996
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.4911740720272064,
+          "source_vertex_ids": [
+            86,
+            100
+          ],
+          "source_midpoint_xyz_m": [
+            -264.50225830078125,
+            304.1962585449219,
+            3.9149999618530273
+          ],
+          "source_edge_arc_m": 16.150756295103555,
+          "source_edge_distance_m": 0.6767648533855973,
+          "actual_old_ground_z_m": 3.8246522274843286,
+          "source_minus_actual_ground_m": 0.0903477668762207
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7492514848709106,
+          "source_vertex_ids": [
+            88,
+            100
+          ],
+          "source_midpoint_xyz_m": [
+            -264.19195556640625,
+            304.517822265625,
+            3.9375
+          ],
+          "source_edge_arc_m": 16.14838451251794,
+          "source_edge_distance_m": 1.1236269536222132,
+          "actual_old_ground_z_m": 3.834569409189861,
+          "source_minus_actual_ground_m": 0.10293054580688477
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.7331521511077881,
+          "source_vertex_ids": [
+            212,
+            226
+          ],
+          "source_midpoint_xyz_m": [
+            -264.18634033203125,
+            299.11981201171875,
+            3.622499942779541
+          ],
+          "source_edge_arc_m": 21.848256802359213,
+          "source_edge_distance_m": 0.21327880310684,
+          "actual_old_ground_z_m": 3.5654276719782505,
+          "source_minus_actual_ground_m": 0.05707216262817383
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.7008799910545349,
+          "source_vertex_ids": [
+            223,
+            224
+          ],
+          "source_midpoint_xyz_m": [
+            -264.89617919921875,
+            298.0273742675781,
+            3.565000057220459
+          ],
+          "source_edge_arc_m": 23.311439847173954,
+          "source_edge_distance_m": 0.37248525468275884,
+          "actual_old_ground_z_m": 3.5410619115238653,
+          "source_minus_actual_ground_m": 0.02393817901611328
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.683465838432312,
+          "source_vertex_ids": [
+            266,
+            267
+          ],
+          "source_midpoint_xyz_m": [
+            -264.02642822265625,
+            297.49114990234375,
+            3.5749998092651367
+          ],
+          "source_edge_arc_m": 24.22728564876232,
+          "source_edge_distance_m": 1.295067256130853,
+          "actual_old_ground_z_m": 3.5071747978450727,
+          "source_minus_actual_ground_m": 0.0678250789642334
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6586739420890808,
+          "source_vertex_ids": [
+            254,
+            283
+          ],
+          "source_midpoint_xyz_m": [
+            -265.05224609375,
+            296.4237365722656,
+            3.5250000953674316
+          ],
+          "source_edge_arc_m": 25.080367245228228,
+          "source_edge_distance_m": 0.08513759270267174,
+          "actual_old_ground_z_m": 3.491883166879788,
+          "source_minus_actual_ground_m": 0.033116817474365234
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.0110979080200195,
+          "source_vertex_ids": [
+            223,
+            254
+          ],
+          "source_midpoint_xyz_m": [
+            -265.1341552734375,
+            297.2283020019531,
+            3.549999952316284
+          ],
+          "source_edge_arc_m": 24.27488130220901,
+          "source_edge_distance_m": 0.15757372738779507,
+          "actual_old_ground_z_m": 3.524688064929581,
+          "source_minus_actual_ground_m": 0.025311946868896484
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2393428087234497,
+          "source_vertex_ids": [
+            3,
+            15
+          ],
+          "source_midpoint_xyz_m": [
+            -263.682373046875,
+            309.02801513671875,
+            4.227499961853027
+          ],
+          "source_edge_arc_m": 13.380540620802899,
+          "source_edge_distance_m": 4.7133095703137435,
+          "actual_old_ground_z_m": 4.017553701368161,
+          "source_minus_actual_ground_m": 0.2099461555480957
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7460088729858398,
+          "source_vertex_ids": [
+            93,
+            115
+          ],
+          "source_midpoint_xyz_m": [
+            -260.6556396484375,
+            308.10614013671875,
+            4.107500076293945
+          ],
+          "source_edge_arc_m": 16.174428702951527,
+          "source_edge_distance_m": 6.161575563905185,
+          "actual_old_ground_z_m": 3.9061932677228484,
+          "source_minus_actual_ground_m": 0.20130681991577148
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.685581386089325,
+          "source_vertex_ids": [
+            94,
+            115
+          ],
+          "source_midpoint_xyz_m": [
+            -260.3705749511719,
+            308.34515380859375,
+            4.100000381469727
+          ],
+          "source_edge_arc_m": 16.211605192597194,
+          "source_edge_distance_m": 6.531719112063574,
+          "actual_old_ground_z_m": 3.9093902839624235,
+          "source_minus_actual_ground_m": 0.19061017036437988
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4745267629623413,
+          "source_vertex_ids": [
+            114,
+            128
+          ],
+          "source_midpoint_xyz_m": [
+            -260.4058837890625,
+            307.542236328125,
+            4.065000057220459
+          ],
+          "source_edge_arc_m": 16.693491517959302,
+          "source_edge_distance_m": 5.933514852613332,
+          "actual_old_ground_z_m": 3.8765151566418368,
+          "source_minus_actual_ground_m": 0.18848490715026855
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7598488330841064,
+          "source_vertex_ids": [
+            113,
+            114
+          ],
+          "source_midpoint_xyz_m": [
+            -260.8925476074219,
+            307.2232666015625,
+            4.074999809265137
+          ],
+          "source_edge_arc_m": 16.602713478632243,
+          "source_edge_distance_m": 5.364670255217733,
+          "actual_old_ground_z_m": 3.8747983694003807,
+          "source_minus_actual_ground_m": 0.20020151138305664
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.738265872001648,
+          "source_vertex_ids": [
+            113,
+            125
+          ],
+          "source_midpoint_xyz_m": [
+            -261.18695068359375,
+            306.57220458984375,
+            4.060000419616699
+          ],
+          "source_edge_arc_m": 16.82282399865217,
+          "source_edge_distance_m": 4.694843564866615,
+          "actual_old_ground_z_m": 3.8545194410689874,
+          "source_minus_actual_ground_m": 0.20548105239868164
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.477656751871109,
+          "source_vertex_ids": [
+            207,
+            208
+          ],
+          "source_midpoint_xyz_m": [
+            -257.5218505859375,
+            306.60052490234375,
+            3.994999885559082
+          ],
+          "source_edge_arc_m": 18.44593979148736,
+          "source_edge_distance_m": 7.360123749331012,
+          "actual_old_ground_z_m": 3.786125896358863,
+          "source_minus_actual_ground_m": 0.20887398719787598
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6270955204963684,
+          "source_vertex_ids": [
+            492,
+            541
+          ],
+          "source_midpoint_xyz_m": [
+            -251.7080841064453,
+            304.14227294921875,
+            3.6725001335144043
+          ],
+          "source_edge_arc_m": 19.077263997099152,
+          "source_edge_distance_m": 11.643741126487699,
+          "actual_old_ground_z_m": 3.517430474364666,
+          "source_minus_actual_ground_m": 0.15506958961486816
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7539495825767517,
+          "source_vertex_ids": [
+            298,
+            331
+          ],
+          "source_midpoint_xyz_m": [
+            -254.32273864746094,
+            306.46624755859375,
+            3.884999990463257
+          ],
+          "source_edge_arc_m": 18.707343981682133,
+          "source_edge_distance_m": 9.988120674592828,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.131525993347168,
+          "source_vertex_ids": [
+            314,
+            331
+          ],
+          "source_midpoint_xyz_m": [
+            -254.50155639648438,
+            306.0521240234375,
+            3.8575000762939453
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 9.640641835393739,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.006131649017334,
+          "source_vertex_ids": [
+            331,
+            383
+          ],
+          "source_midpoint_xyz_m": [
+            -253.57839965820312,
+            306.0003662109375,
+            3.797499895095825
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 10.455058415272068,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.48425108194351196,
+          "source_vertex_ids": [
+            331,
+            347
+          ],
+          "source_midpoint_xyz_m": [
+            -253.81207275390625,
+            306.12579345703125,
+            3.8125
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 10.294084587853526,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.195917010307312,
+          "source_vertex_ids": [
+            383,
+            447
+          ],
+          "source_midpoint_xyz_m": [
+            -252.75650024414062,
+            305.2756042480469,
+            3.740000009536743
+          ],
+          "source_edge_arc_m": 18.95097991099477,
+          "source_edge_distance_m": 10.951815878216697,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3941298723220825,
+          "source_vertex_ids": [
+            123,
+            124
+          ],
+          "source_midpoint_xyz_m": [
+            -262.6729736328125,
+            304.9440002441406,
+            3.995000123977661
+          ],
+          "source_edge_arc_m": 16.915735839130623,
+          "source_edge_distance_m": 2.4924196164643706,
+          "actual_old_ground_z_m": 3.8211274346555015,
+          "source_minus_actual_ground_m": 0.173872709274292
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7943806052207947,
+          "source_vertex_ids": [
+            269,
+            286
+          ],
+          "source_midpoint_xyz_m": [
+            -261.9083557128906,
+            299.43505859375,
+            3.6399998664855957
+          ],
+          "source_edge_arc_m": 20.339288469818595,
+          "source_edge_distance_m": 1.6274032140549612,
+          "actual_old_ground_z_m": 3.5351423615051303,
+          "source_minus_actual_ground_m": 0.1048574447631836
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6707043647766113,
+          "source_vertex_ids": [
+            1417,
+            1435
+          ],
+          "source_midpoint_xyz_m": [
+            -246.21804809570312,
+            293.4031066894531,
+            3.182500123977661
+          ],
+          "source_edge_arc_m": 29.402322837285773,
+          "source_edge_distance_m": 18.254195267175596,
+          "actual_old_ground_z_m": 3.0915022931076237,
+          "source_minus_actual_ground_m": 0.09099793434143066
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6622499823570251,
+          "source_vertex_ids": [
+            212,
+            224
+          ],
+          "source_midpoint_xyz_m": [
+            -264.61163330078125,
+            298.6400146484375,
+            3.5974998474121094
+          ],
+          "source_edge_arc_m": 22.488082837150852,
+          "source_edge_distance_m": 0.25451074598428136,
+          "actual_old_ground_z_m": 3.5567698433209447,
+          "source_minus_actual_ground_m": 0.04072999954223633
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3552166819572449,
+          "source_vertex_ids": [
+            265,
+            279
+          ],
+          "source_midpoint_xyz_m": [
+            -257.04345703125,
+            304.84454345703125,
+            3.8575000762939453
+          ],
+          "source_edge_arc_m": 18.82487856020379,
+          "source_edge_distance_m": 6.82698423589593,
+          "actual_old_ground_z_m": 3.711146514015855,
+          "source_minus_actual_ground_m": 0.14635348320007324
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1203150749206543,
+          "source_vertex_ids": [
+            221,
+            265
+          ],
+          "source_midpoint_xyz_m": [
+            -257.6651611328125,
+            305.2021484375,
+            3.930000066757202
+          ],
+          "source_edge_arc_m": 18.698256659714083,
+          "source_edge_distance_m": 6.450930349425313,
+          "actual_old_ground_z_m": 3.7349939204344995,
+          "source_minus_actual_ground_m": 0.1950061321258545
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6825627088546753,
+          "source_vertex_ids": [
+            367,
+            382
+          ],
+          "source_midpoint_xyz_m": [
+            -254.2966766357422,
+            304.7041931152344,
+            3.8400001525878906
+          ],
+          "source_edge_arc_m": 18.95097991099477,
+          "source_edge_distance_m": 9.309395473014872,
+          "actual_old_ground_z_m": 3.648628192344038,
+          "source_minus_actual_ground_m": 0.19137191772460938
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6861351132392883,
+          "source_vertex_ids": [
+            109,
+            110
+          ],
+          "source_midpoint_xyz_m": [
+            -263.5862731933594,
+            304.458251953125,
+            3.932500123977661
+          ],
+          "source_edge_arc_m": 16.618339008964064,
+          "source_edge_distance_m": 1.5044576606794147,
+          "actual_old_ground_z_m": 3.816816217730228,
+          "source_minus_actual_ground_m": 0.11568379402160645
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5251484513282776,
+          "source_vertex_ids": [
+            110,
+            123
+          ],
+          "source_midpoint_xyz_m": [
+            -263.08642578125,
+            304.7627868652344,
+            3.9700000286102295
+          ],
+          "source_edge_arc_m": 16.75007474699781,
+          "source_edge_distance_m": 2.0725012679998764,
+          "actual_old_ground_z_m": 3.8212647660591763,
+          "source_minus_actual_ground_m": 0.14873528480529785
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6826798319816589,
+          "source_vertex_ids": [
+            1414,
+            1415
+          ],
+          "source_midpoint_xyz_m": [
+            -247.55288696289062,
+            292.1829528808594,
+            3.195000171661377
+          ],
+          "source_edge_arc_m": 30.527573067860196,
+          "source_edge_distance_m": 16.838442712925,
+          "actual_old_ground_z_m": 3.090667577106796,
+          "source_minus_actual_ground_m": 0.10433268547058105
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3766178488731384,
+          "source_vertex_ids": [
+            109,
+            121
+          ],
+          "source_midpoint_xyz_m": [
+            -263.7950134277344,
+            304.0338134765625,
+            3.887500047683716
+          ],
+          "source_edge_arc_m": 16.760963894157772,
+          "source_edge_distance_m": 1.055940020357745,
+          "actual_old_ground_z_m": 3.79890629217698,
+          "source_minus_actual_ground_m": 0.08859372138977051
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.43409961462020874,
+          "source_vertex_ids": [
+            120,
+            121
+          ],
+          "source_midpoint_xyz_m": [
+            -263.9058837890625,
+            303.68988037109375,
+            3.8550000190734863
+          ],
+          "source_edge_arc_m": 16.924659699193075,
+          "source_edge_distance_m": 0.733781793148922,
+          "actual_old_ground_z_m": 3.7829947808146223,
+          "source_minus_actual_ground_m": 0.0720052719116211
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.7467347979545593,
+          "source_vertex_ids": [
+            56,
+            77
+          ],
+          "source_midpoint_xyz_m": [
+            -265.41796875,
+            304.601806640625,
+            3.9524998664855957
+          ],
+          "source_edge_arc_m": 15.2120548667963,
+          "source_edge_distance_m": 0.3277100766933336,
+          "actual_old_ground_z_m": 3.893903624034415,
+          "source_minus_actual_ground_m": 0.058596134185791016
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6000642776489258,
+          "source_vertex_ids": [
+            86,
+            99
+          ],
+          "source_midpoint_xyz_m": [
+            -264.7675476074219,
+            303.94384765625,
+            3.9100000858306885
+          ],
+          "source_edge_arc_m": 16.13709031389853,
+          "source_edge_distance_m": 0.31083513016452563,
+          "actual_old_ground_z_m": 3.8173889783603947,
+          "source_minus_actual_ground_m": 0.09261107444763184
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.8937644362449646,
+          "source_vertex_ids": [
+            77,
+            99
+          ],
+          "source_midpoint_xyz_m": [
+            -264.92559814453125,
+            304.0711364746094,
+            3.927500009536743
+          ],
+          "source_edge_arc_m": 15.935069968084296,
+          "source_edge_distance_m": 0.2916063220014249,
+          "actual_old_ground_z_m": 3.82805579694541,
+          "source_minus_actual_ground_m": 0.09944415092468262
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1785757541656494,
+          "source_vertex_ids": [
+            1415,
+            1435
+          ],
+          "source_midpoint_xyz_m": [
+            -246.82254028320312,
+            292.7550048828125,
+            3.184999942779541
+          ],
+          "source_edge_arc_m": 30.007224012052024,
+          "source_edge_distance_m": 17.60647905897559,
+          "actual_old_ground_z_m": 3.089595556644781,
+          "source_minus_actual_ground_m": 0.09540438652038574
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5501476526260376,
+          "source_vertex_ids": [
+            92,
+            105
+          ],
+          "source_midpoint_xyz_m": [
+            -261.90594482421875,
+            306.96868896484375,
+            4.122500419616699
+          ],
+          "source_edge_arc_m": 16.073586845087778,
+          "source_edge_distance_m": 4.4742997517321035,
+          "actual_old_ground_z_m": 3.888427665046766,
+          "source_minus_actual_ground_m": 0.23407268524169922
+        }
+      ],
+      "summary": {
+        "qualified_curb_interface": {
+          "count": 22,
+          "boundary_length_m": 15.646533697843552,
+          "known_existing_count": 22,
+          "abs_height_delta_p50_p90_m": [
+            0.06113135814666748,
+            0.08998894691467287
+          ],
+          "known_boundary_compatibility_le_008m_m": 11.375112771987915,
+          "known_incompatible_boundary_gt_008m_m": 4.271420925855637,
+          "unknown_existing_length_m": 0
+        },
+        "outer_other": {
+          "count": 176,
+          "boundary_length_m": 136.99449163675308,
+          "known_existing_count": 155,
+          "abs_height_delta_p50_p90_m": [
+            0.11370563507080078,
+            0.20506200790405274
+          ],
+          "known_boundary_compatibility_le_008m_m": 34.75247433781624,
+          "known_incompatible_boundary_gt_008m_m": 84.55598309636116,
+          "unknown_existing_length_m": 17.686034202575684
+        }
+      }
+    },
+    "upper": {
+      "records": [
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.33609211444854736,
+          "source_vertex_ids": [
+            221,
+            242
+          ],
+          "source_midpoint_xyz_m": [
+            -264.4078369140625,
+            302.943115234375,
+            3.8949999809265137
+          ],
+          "source_edge_arc_m": 17.094716619505075,
+          "source_edge_distance_m": 0.14978731854313826,
+          "actual_old_ground_z_m": 3.7547163181181524,
+          "source_minus_actual_ground_m": 0.14028358459472656
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5999506115913391,
+          "source_vertex_ids": [
+            2,
+            13
+          ],
+          "source_midpoint_xyz_m": [
+            -273.6212158203125,
+            298.94232177734375,
+            3.5149998664855957
+          ],
+          "source_edge_arc_m": 23.68166578333045,
+          "source_edge_distance_m": 8.368598530840003,
+          "actual_old_ground_z_m": 3.5373877165066343,
+          "source_minus_actual_ground_m": -0.02238774299621582
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.248776912689209,
+          "source_vertex_ids": [
+            2,
+            11
+          ],
+          "source_midpoint_xyz_m": [
+            -274.14532470703125,
+            298.47216796875,
+            3.3350000381469727
+          ],
+          "source_edge_arc_m": 23.68166578333045,
+          "source_edge_distance_m": 8.839190748277726,
+          "actual_old_ground_z_m": 3.342754626391084,
+          "source_minus_actual_ground_m": -0.00775456428527832
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6092169284820557,
+          "source_vertex_ids": [
+            119,
+            160
+          ],
+          "source_midpoint_xyz_m": [
+            -265.49664306640625,
+            303.89849853515625,
+            4.005000114440918
+          ],
+          "source_edge_arc_m": 15.64682262521214,
+          "source_edge_distance_m": 0.23070017609392615,
+          "actual_old_ground_z_m": 3.8623747437573925,
+          "source_minus_actual_ground_m": 0.1426253318786621
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4372754991054535,
+          "source_vertex_ids": [
+            21,
+            39
+          ],
+          "source_midpoint_xyz_m": [
+            -267.1689453125,
+            304.98675537109375,
+            4.154999732971191
+          ],
+          "source_edge_arc_m": 13.687649671835741,
+          "source_edge_distance_m": 0.615256566024717,
+          "actual_old_ground_z_m": 4.081772970808494,
+          "source_minus_actual_ground_m": 0.0732269287109375
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7815328240394592,
+          "source_vertex_ids": [
+            21,
+            57
+          ],
+          "source_midpoint_xyz_m": [
+            -266.9248352050781,
+            305.0889892578125,
+            4.110000133514404
+          ],
+          "source_edge_arc_m": 13.791868146115062,
+          "source_edge_distance_m": 0.37199207761634684,
+          "actual_old_ground_z_m": 4.063543524360078,
+          "source_minus_actual_ground_m": 0.04645681381225586
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.35197725892066956,
+          "source_vertex_ids": [
+            39,
+            56
+          ],
+          "source_midpoint_xyz_m": [
+            -266.958740234375,
+            304.657958984375,
+            4.149999618530273
+          ],
+          "source_edge_arc_m": 14.067382726619444,
+          "source_edge_distance_m": 0.7051943250299771,
+          "actual_old_ground_z_m": 4.041377948393048,
+          "source_minus_actual_ground_m": 0.10862159729003906
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.2310082912445068,
+          "source_vertex_ids": [
+            57,
+            119
+          ],
+          "source_midpoint_xyz_m": [
+            -266.1129150390625,
+            304.58056640625,
+            4.039999961853027
+          ],
+          "source_edge_arc_m": 14.728804525889265,
+          "source_edge_distance_m": 0.17233772038679962,
+          "actual_old_ground_z_m": 3.957480054893253,
+          "source_minus_actual_ground_m": 0.0825200080871582
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6332350373268127,
+          "source_vertex_ids": [
+            316,
+            339
+          ],
+          "source_midpoint_xyz_m": [
+            -263.1952819824219,
+            301.5713195800781,
+            3.804999828338623
+          ],
+          "source_edge_arc_m": 19.006527118009682,
+          "source_edge_distance_m": 0.12262507587035383,
+          "actual_old_ground_z_m": 3.65293834460026,
+          "source_minus_actual_ground_m": 0.15206146240234375
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.0923856496810913,
+          "source_vertex_ids": [
+            349,
+            351
+          ],
+          "source_midpoint_xyz_m": [
+            -264.0522766113281,
+            299.82586669921875,
+            3.7274999618530273
+          ],
+          "source_edge_arc_m": 21.25589709278246,
+          "source_edge_distance_m": 0.1936494007045339,
+          "actual_old_ground_z_m": 3.5870203637881772,
+          "source_minus_actual_ground_m": 0.14047956466674805
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.078567385673523,
+          "source_vertex_ids": [
+            96,
+            117
+          ],
+          "source_midpoint_xyz_m": [
+            -266.99066162109375,
+            303.199951171875,
+            4.107500076293945
+          ],
+          "source_edge_arc_m": 15.065046401602459,
+          "source_edge_distance_m": 1.7739498610825544,
+          "actual_old_ground_z_m": 3.952306561064475,
+          "source_minus_actual_ground_m": 0.15519356727600098
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7391065359115601,
+          "source_vertex_ids": [
+            78,
+            117
+          ],
+          "source_midpoint_xyz_m": [
+            -266.67681884765625,
+            303.89288330078125,
+            4.152500152587891
+          ],
+          "source_edge_arc_m": 14.802174827229688,
+          "source_edge_distance_m": 1.058623175720243,
+          "actual_old_ground_z_m": 3.9667385656449383,
+          "source_minus_actual_ground_m": 0.1857616901397705
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.2711605131626129,
+          "source_vertex_ids": [
+            56,
+            78
+          ],
+          "source_midpoint_xyz_m": [
+            -266.8361511230469,
+            304.37152099609375,
+            4.172499656677246
+          ],
+          "source_edge_arc_m": 14.354727065416096,
+          "source_edge_distance_m": 0.8256604966683032,
+          "actual_old_ground_z_m": 4.011841806584471,
+          "source_minus_actual_ground_m": 0.1606578826904297
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.9824800491333008,
+          "source_vertex_ids": [
+            160,
+            221
+          ],
+          "source_midpoint_xyz_m": [
+            -264.919189453125,
+            303.35858154296875,
+            3.945000171661377
+          ],
+          "source_edge_arc_m": 16.437186504958788,
+          "source_edge_distance_m": 0.21402270824168962,
+          "actual_old_ground_z_m": 3.7894239906250746,
+          "source_minus_actual_ground_m": 0.15557622909545898
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8169603943824768,
+          "source_vertex_ids": [
+            4,
+            16
+          ],
+          "source_midpoint_xyz_m": [
+            -270.8892822265625,
+            301.8472900390625,
+            4.19249963760376
+          ],
+          "source_edge_arc_m": 13.199428358433368,
+          "source_edge_distance_m": 5.4586832047891845,
+          "actual_old_ground_z_m": 4.061220839459649,
+          "source_minus_actual_ground_m": 0.13127899169921875
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7691217064857483,
+          "source_vertex_ids": [
+            552,
+            568
+          ],
+          "source_midpoint_xyz_m": [
+            -264.5582580566406,
+            291.01507568359375,
+            3.430000066757202
+          ],
+          "source_edge_arc_m": 30.520622441249905,
+          "source_edge_distance_m": 0.20699373748974223,
+          "actual_old_ground_z_m": 3.336410406357027,
+          "source_minus_actual_ground_m": 0.09358954429626465
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6066172122955322,
+          "source_vertex_ids": [
+            339,
+            352
+          ],
+          "source_midpoint_xyz_m": [
+            -263.205322265625,
+            301.0186462402344,
+            3.7899999618530273
+          ],
+          "source_edge_arc_m": 19.626536543014648,
+          "source_edge_distance_m": 0.18759477526463672,
+          "actual_old_ground_z_m": 3.6265907481589235,
+          "source_minus_actual_ground_m": 0.16340923309326172
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1606603860855103,
+          "source_vertex_ids": [
+            568,
+            584
+          ],
+          "source_midpoint_xyz_m": [
+            -264.482177734375,
+            290.06060791015625,
+            3.3924999237060547
+          ],
+          "source_edge_arc_m": 31.478076732485267,
+          "source_edge_distance_m": 0.19687970601993715,
+          "actual_old_ground_z_m": 3.311219301968231,
+          "source_minus_actual_ground_m": 0.08128070831298828
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7067031264305115,
+          "source_vertex_ids": [
+            120,
+            142
+          ],
+          "source_midpoint_xyz_m": [
+            -276.71759033203125,
+            292.3460693359375,
+            2.317500114440918
+          ],
+          "source_edge_arc_m": 27.285126128057072,
+          "source_edge_distance_m": 12.118512228235637,
+          "actual_old_ground_z_m": 2.312713148358796,
+          "source_minus_actual_ground_m": 0.004786968231201172
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1810169219970703,
+          "source_vertex_ids": [
+            79,
+            142
+          ],
+          "source_midpoint_xyz_m": [
+            -276.9600524902344,
+            292.6139221191406,
+            2.297499895095825
+          ],
+          "source_edge_arc_m": 26.982710547088136,
+          "source_edge_distance_m": 12.316193063842503,
+          "actual_old_ground_z_m": 2.3078849152284384,
+          "source_minus_actual_ground_m": -0.01038503646850586
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6173766851425171,
+          "source_vertex_ids": [
+            351,
+            352
+          ],
+          "source_midpoint_xyz_m": [
+            -263.52569580078125,
+            300.4981994628906,
+            3.7725000381469727
+          ],
+          "source_edge_arc_m": 20.40858113283074,
+          "source_edge_distance_m": 0.300241939393161,
+          "actual_old_ground_z_m": 3.607376019986985,
+          "source_minus_actual_ground_m": 0.16512393951416016
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.4104478359222412,
+          "source_vertex_ids": [
+            242,
+            262
+          ],
+          "source_midpoint_xyz_m": [
+            -264.205078125,
+            302.639892578125,
+            3.9050002098083496
+          ],
+          "source_edge_arc_m": 17.452242019359147,
+          "source_edge_distance_m": 0.2220601602609884,
+          "actual_old_ground_z_m": 3.733476065413562,
+          "source_minus_actual_ground_m": 0.1715240478515625
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.9921368956565857,
+          "source_vertex_ids": [
+            262,
+            316
+          ],
+          "source_midpoint_xyz_m": [
+            -263.7281188964844,
+            302.15411376953125,
+            3.869999885559082
+          ],
+          "source_edge_arc_m": 18.132972363747264,
+          "source_edge_distance_m": 0.230653994729463,
+          "actual_old_ground_z_m": 3.6957969551280243,
+          "source_minus_actual_ground_m": 0.17420291900634766
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 1.0807576179504395,
+          "source_vertex_ids": [
+            347,
+            383
+          ],
+          "source_midpoint_xyz_m": [
+            -265.42755126953125,
+            297.9085693359375,
+            3.6075000762939453
+          ],
+          "source_edge_arc_m": 23.576091198108973,
+          "source_edge_distance_m": 0.1121714422863244,
+          "actual_old_ground_z_m": 3.5673377772594783,
+          "source_minus_actual_ground_m": 0.04016232490539551
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7692800760269165,
+          "source_vertex_ids": [
+            55,
+            96
+          ],
+          "source_midpoint_xyz_m": [
+            -267.7148742675781,
+            303.095947265625,
+            4.167500019073486
+          ],
+          "source_edge_arc_m": 14.610961282796694,
+          "source_edge_distance_m": 2.353268406794134,
+          "actual_old_ground_z_m": 4.013391473350531,
+          "source_minus_actual_ground_m": 0.15410852432250977
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.958838164806366,
+          "source_vertex_ids": [
+            5,
+            7
+          ],
+          "source_midpoint_xyz_m": [
+            -269.3988037109375,
+            303.498291015625,
+            4.239999771118164
+          ],
+          "source_edge_arc_m": 13.121442599775882,
+          "source_edge_distance_m": 3.2357938966618436,
+          "actual_old_ground_z_m": 4.196095962667165,
+          "source_minus_actual_ground_m": 0.04390382766723633
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0031129121780396,
+          "source_vertex_ids": [
+            4,
+            19
+          ],
+          "source_midpoint_xyz_m": [
+            -270.2525329589844,
+            302.44287109375,
+            4.192500114440918
+          ],
+          "source_edge_arc_m": 13.242478523596764,
+          "source_edge_distance_m": 4.58787505365612,
+          "actual_old_ground_z_m": 4.160972488228323,
+          "source_minus_actual_ground_m": 0.03152751922607422
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0060787200927734,
+          "source_vertex_ids": [
+            500,
+            532
+          ],
+          "source_midpoint_xyz_m": [
+            -270.9909362792969,
+            286.2166748046875,
+            3.815000057220459
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 6.648055757898763,
+          "actual_old_ground_z_m": 3.227408265408201,
+          "source_minus_actual_ground_m": 0.5875918865203857
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.5241066217422485,
+          "source_vertex_ids": [
+            438,
+            449
+          ],
+          "source_midpoint_xyz_m": [
+            -265.2098388671875,
+            295.63238525390625,
+            3.5625
+          ],
+          "source_edge_arc_m": 25.827357117586406,
+          "source_edge_distance_m": 0.21993340544242843,
+          "actual_old_ground_z_m": 3.4754624371206795,
+          "source_minus_actual_ground_m": 0.08703756332397461
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2282220125198364,
+          "source_vertex_ids": [
+            525,
+            552
+          ],
+          "source_midpoint_xyz_m": [
+            -264.757080078125,
+            291.9934387207031,
+            3.4625000953674316
+          ],
+          "source_edge_arc_m": 29.530890474397196,
+          "source_edge_distance_m": 0.3379061963074595,
+          "actual_old_ground_z_m": 3.3634699459609703,
+          "source_minus_actual_ground_m": 0.0990302562713623
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2637028694152832,
+          "source_vertex_ids": [
+            499,
+            525
+          ],
+          "source_midpoint_xyz_m": [
+            -264.82568359375,
+            293.2279968261719,
+            3.494999885559082
+          ],
+          "source_edge_arc_m": 28.270140186462285,
+          "source_edge_distance_m": 0.23469619738760647,
+          "actual_old_ground_z_m": 3.394334236478608,
+          "source_minus_actual_ground_m": 0.10066556930541992
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.46912434697151184,
+          "source_vertex_ids": [
+            201,
+            222
+          ],
+          "source_midpoint_xyz_m": [
+            -276.0595703125,
+            290.99969482421875,
+            2.3474998474121094
+          ],
+          "source_edge_arc_m": 28.71771306573048,
+          "source_edge_distance_m": 11.678696956590452,
+          "actual_old_ground_z_m": 2.333541269098353,
+          "source_minus_actual_ground_m": 0.01395869255065918
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0327157974243164,
+          "source_vertex_ids": [
+            201,
+            202
+          ],
+          "source_midpoint_xyz_m": [
+            -275.91021728515625,
+            291.3560791015625,
+            2.424999952316284
+          ],
+          "source_edge_arc_m": 28.388999176443768,
+          "source_edge_distance_m": 11.475552739860705,
+          "actual_old_ground_z_m": 2.382533149384514,
+          "source_minus_actual_ground_m": 0.04246687889099121
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1941030025482178,
+          "source_vertex_ids": [
+            222,
+            223
+          ],
+          "source_midpoint_xyz_m": [
+            -275.38360595703125,
+            291.390625,
+            2.5325000286102295
+          ],
+          "source_edge_arc_m": 28.437060966701374,
+          "source_edge_distance_m": 10.950007065058116,
+          "actual_old_ground_z_m": 2.5724264732933904,
+          "source_minus_actual_ground_m": -0.03992652893066406
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7041223645210266,
+          "source_vertex_ids": [
+            120,
+            143
+          ],
+          "source_midpoint_xyz_m": [
+            -276.2314758300781,
+            292.7879943847656,
+            2.4225001335144043
+          ],
+          "source_edge_arc_m": 26.92449409993951,
+          "source_edge_distance_m": 11.569376061424252,
+          "actual_old_ground_z_m": 2.43042501580301,
+          "source_minus_actual_ground_m": -0.007924795150756836
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9646227359771729,
+          "source_vertex_ids": [
+            10,
+            11
+          ],
+          "source_midpoint_xyz_m": [
+            -274.77520751953125,
+            297.60888671875,
+            3.077500104904175
+          ],
+          "source_edge_arc_m": 23.818039825317467,
+          "source_edge_distance_m": 9.43390210926429,
+          "actual_old_ground_z_m": 3.063705443904823,
+          "source_minus_actual_ground_m": 0.013794660568237305
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.824985146522522,
+          "source_vertex_ids": [
+            0,
+            22
+          ],
+          "source_midpoint_xyz_m": [
+            -277.2469787597656,
+            295.0491943359375,
+            2.317499876022339
+          ],
+          "source_edge_arc_m": 24.11293906594731,
+          "source_edge_distance_m": 12.148625369609537,
+          "actual_old_ground_z_m": 2.3565811990024415,
+          "source_minus_actual_ground_m": -0.03908133506774902
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7411901354789734,
+          "source_vertex_ids": [
+            0,
+            23
+          ],
+          "source_midpoint_xyz_m": [
+            -277.05859375,
+            295.2309265136719,
+            2.3450000286102295
+          ],
+          "source_edge_arc_m": 24.09071237962794,
+          "source_edge_distance_m": 11.92975363056865,
+          "actual_old_ground_z_m": 2.3701144456728933,
+          "source_minus_actual_ground_m": -0.02511429786682129
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9812748432159424,
+          "source_vertex_ids": [
+            22,
+            58
+          ],
+          "source_midpoint_xyz_m": [
+            -277.0740051269531,
+            294.1656188964844,
+            2.3324999809265137
+          ],
+          "source_edge_arc_m": 25.013279699501616,
+          "source_edge_distance_m": 12.146679892942702,
+          "actual_old_ground_z_m": 2.36225064655504,
+          "source_minus_actual_ground_m": -0.029750585556030273
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1739696264266968,
+          "source_vertex_ids": [
+            3,
+            13
+          ],
+          "source_midpoint_xyz_m": [
+            -273.11505126953125,
+            299.3794250488281,
+            3.694999933242798
+          ],
+          "source_edge_arc_m": 23.54487056964498,
+          "source_edge_distance_m": 7.937986216143041,
+          "actual_old_ground_z_m": 3.644878267253672,
+          "source_minus_actual_ground_m": 0.05012178421020508
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7724393606185913,
+          "source_vertex_ids": [
+            15,
+            16
+          ],
+          "source_midpoint_xyz_m": [
+            -271.33599853515625,
+            301.1956787109375,
+            4.15749979019165
+          ],
+          "source_edge_arc_m": 13.331890586711074,
+          "source_edge_distance_m": 6.237537246189697,
+          "actual_old_ground_z_m": 3.976479490969872,
+          "source_minus_actual_ground_m": 0.18102025985717773
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5844241380691528,
+          "source_vertex_ids": [
+            14,
+            15
+          ],
+          "source_midpoint_xyz_m": [
+            -271.75848388671875,
+            300.66571044921875,
+            4.072500228881836
+          ],
+          "source_edge_arc_m": 13.397109757184603,
+          "source_edge_distance_m": 6.912150342892513,
+          "actual_old_ground_z_m": 3.9017832624869824,
+          "source_minus_actual_ground_m": 0.1707170009613037
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.49495047330856323,
+          "source_vertex_ids": [
+            5,
+            19
+          ],
+          "source_midpoint_xyz_m": [
+            -269.7792663574219,
+            302.9246826171875,
+            4.210000038146973
+          ],
+          "source_edge_arc_m": 13.247211775110591,
+          "source_edge_distance_m": 3.9125145926824096,
+          "actual_old_ground_z_m": 4.195420826720273,
+          "source_minus_actual_ground_m": 0.014579296112060547
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.1710342913866043,
+          "source_vertex_ids": [
+            667,
+            668
+          ],
+          "source_midpoint_xyz_m": [
+            -265.41534423828125,
+            280.3733215332031,
+            3.2049999237060547
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.755682772400721,
+          "actual_old_ground_z_m": 3.1166039303105215,
+          "source_minus_actual_ground_m": 0.08839607238769531
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1969680786132812,
+          "source_vertex_ids": [
+            666,
+            668
+          ],
+          "source_midpoint_xyz_m": [
+            -265.2379150390625,
+            280.9425048828125,
+            3.2175002098083496
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.1638876257494735,
+          "actual_old_ground_z_m": 3.124084166466492,
+          "source_minus_actual_ground_m": 0.09341597557067871
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6903110146522522,
+          "source_vertex_ids": [
+            664,
+            666
+          ],
+          "source_midpoint_xyz_m": [
+            -265.0537109375,
+            281.8667907714844,
+            3.2274999618530273
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.221744602059709,
+          "actual_old_ground_z_m": 3.1385174155308047,
+          "source_minus_actual_ground_m": 0.08898258209228516
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8073415756225586,
+          "source_vertex_ids": [
+            660,
+            664
+          ],
+          "source_midpoint_xyz_m": [
+            -264.997802734375,
+            282.6024169921875,
+            3.2300000190734863
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 3.487816442726801,
+          "actual_old_ground_z_m": 3.15201316261082,
+          "source_minus_actual_ground_m": 0.0779869556427002
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9694831967353821,
+          "source_vertex_ids": [
+            656,
+            660
+          ],
+          "source_midpoint_xyz_m": [
+            -264.89056396484375,
+            283.468505859375,
+            3.242499828338623
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 2.6175667723071867,
+          "actual_old_ground_z_m": 3.167619140943864,
+          "source_minus_actual_ground_m": 0.07488059997558594
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0462592840194702,
+          "source_vertex_ids": [
+            599,
+            607
+          ],
+          "source_midpoint_xyz_m": [
+            -268.3486328125,
+            283.8225402832031,
+            3.4225001335144043
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.570765858873795,
+          "actual_old_ground_z_m": 3.2631477535745947,
+          "source_minus_actual_ground_m": 0.15935230255126953
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6566145420074463,
+          "source_vertex_ids": [
+            607,
+            624
+          ],
+          "source_midpoint_xyz_m": [
+            -268.4051513671875,
+            283.1191101074219,
+            3.3924999237060547
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.994611762001292,
+          "actual_old_ground_z_m": 3.24644110446825,
+          "source_minus_actual_ground_m": 0.1460587978363037
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1177409887313843,
+          "source_vertex_ids": [
+            645,
+            657
+          ],
+          "source_midpoint_xyz_m": [
+            -266.92388916015625,
+            281.75732421875,
+            3.3125
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.989244809476837,
+          "actual_old_ground_z_m": 3.1774720521818374,
+          "source_minus_actual_ground_m": 0.13502788543701172
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5804121494293213,
+          "source_vertex_ids": [
+            579,
+            585
+          ],
+          "source_midpoint_xyz_m": [
+            -269.3847961425781,
+            284.4007568359375,
+            3.807499885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.2956920995211485,
+          "actual_old_ground_z_m": 3.3071939151821432,
+          "source_minus_actual_ground_m": 0.5003058910369873
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.41105085611343384,
+          "source_vertex_ids": [
+            585,
+            586
+          ],
+          "source_midpoint_xyz_m": [
+            -269.2082824707031,
+            284.2348327636719,
+            3.809999942779541
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.183075894675739,
+          "actual_old_ground_z_m": 3.2979375153183366,
+          "source_minus_actual_ground_m": 0.5120623111724854
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.702588677406311,
+          "source_vertex_ids": [
+            630,
+            638
+          ],
+          "source_midpoint_xyz_m": [
+            -264.5188903808594,
+            286.34918212890625,
+            3.302499771118164
+          ],
+          "source_edge_arc_m": 35.22814009667553,
+          "source_edge_distance_m": 0.2063631139598306,
+          "actual_old_ground_z_m": 3.222758204690763,
+          "source_minus_actual_ground_m": 0.0797414779663086
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5785313248634338,
+          "source_vertex_ids": [
+            344,
+            360
+          ],
+          "source_midpoint_xyz_m": [
+            -269.18341064453125,
+            294.5490417480469,
+            3.742499828338623
+          ],
+          "source_edge_arc_m": 26.136009415765823,
+          "source_edge_distance_m": 4.3269654123826795,
+          "actual_old_ground_z_m": 3.6919406187600075,
+          "source_minus_actual_ground_m": 0.050559282302856445
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.518463671207428,
+          "source_vertex_ids": [
+            443,
+            456
+          ],
+          "source_midpoint_xyz_m": [
+            -267.8923645019531,
+            292.296142578125,
+            3.632500171661377
+          ],
+          "source_edge_arc_m": 28.71191358962851,
+          "source_edge_distance_m": 3.4092416418290563,
+          "actual_old_ground_z_m": 3.4741729205519505,
+          "source_minus_actual_ground_m": 0.15832734107971191
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7548359036445618,
+          "source_vertex_ids": [
+            377,
+            409
+          ],
+          "source_midpoint_xyz_m": [
+            -268.4881286621094,
+            293.9776916503906,
+            3.7024998664855957
+          ],
+          "source_edge_arc_m": 26.95798903799592,
+          "source_edge_distance_m": 3.7352403945271413,
+          "actual_old_ground_z_m": 3.6122380251203055,
+          "source_minus_actual_ground_m": 0.09026193618774414
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.48132675886154175,
+          "source_vertex_ids": [
+            58,
+            79
+          ],
+          "source_midpoint_xyz_m": [
+            -277.02996826171875,
+            293.43841552734375,
+            2.309999942779541
+          ],
+          "source_edge_arc_m": 25.735610517751343,
+          "source_edge_distance_m": 12.241613084904769,
+          "actual_old_ground_z_m": 2.315470295301374,
+          "source_minus_actual_ground_m": -0.00547027587890625
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5036992430686951,
+          "source_vertex_ids": [
+            223,
+            243
+          ],
+          "source_midpoint_xyz_m": [
+            -274.70782470703125,
+            291.88531494140625,
+            2.7300000190734863
+          ],
+          "source_edge_arc_m": 28.0539254333555,
+          "source_edge_distance_m": 10.20528978952695,
+          "actual_old_ground_z_m": 2.7129161760610288,
+          "source_minus_actual_ground_m": 0.01708388328552246
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6626607179641724,
+          "source_vertex_ids": [
+            1,
+            8
+          ],
+          "source_midpoint_xyz_m": [
+            -275.9580078125,
+            296.5589294433594,
+            2.684999942779541
+          ],
+          "source_edge_arc_m": 23.954068652425953,
+          "source_edge_distance_m": 10.662782926329584,
+          "actual_old_ground_z_m": 2.708368342224162,
+          "source_minus_actual_ground_m": -0.023368358612060547
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.006765604019165,
+          "source_vertex_ids": [
+            1,
+            41
+          ],
+          "source_midpoint_xyz_m": [
+            -276.09002685546875,
+            295.9476318359375,
+            2.642500162124634
+          ],
+          "source_edge_arc_m": 24.09071237962794,
+          "source_edge_distance_m": 10.860931006498715,
+          "actual_old_ground_z_m": 2.6562868642415225,
+          "source_minus_actual_ground_m": -0.013786792755126953
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6229862570762634,
+          "source_vertex_ids": [
+            386,
+            417
+          ],
+          "source_midpoint_xyz_m": [
+            -272.7469482421875,
+            289.021240234375,
+            3.8424999713897705
+          ],
+          "source_edge_arc_m": 32.69478554256892,
+          "source_edge_distance_m": 8.499132939106726,
+          "actual_old_ground_z_m": 2.985927927632005,
+          "source_minus_actual_ground_m": 0.856572151184082
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5155689120292664,
+          "source_vertex_ids": [
+            341,
+            353
+          ],
+          "source_midpoint_xyz_m": [
+            -272.8501281738281,
+            290.81768798828125,
+            3.049999952316284
+          ],
+          "source_edge_arc_m": 30.146059480801654,
+          "source_edge_distance_m": 8.492745179861712,
+          "actual_old_ground_z_m": 3.0091387279027657,
+          "source_minus_actual_ground_m": 0.04086112976074219
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.739119291305542,
+          "source_vertex_ids": [
+            663,
+            667
+          ],
+          "source_midpoint_xyz_m": [
+            -265.7579650878906,
+            280.65777587890625,
+            3.2249999046325684
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.553545473311211,
+          "actual_old_ground_z_m": 3.1298306932032585,
+          "source_minus_actual_ground_m": 0.0951693058013916
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6903533935546875,
+          "source_vertex_ids": [
+            657,
+            663
+          ],
+          "source_midpoint_xyz_m": [
+            -266.2353210449219,
+            281.1885986328125,
+            3.2624998092651367
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.195953192045392,
+          "actual_old_ground_z_m": 3.1509490072698103,
+          "source_minus_actual_ground_m": 0.11155080795288086
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0909335613250732,
+          "source_vertex_ids": [
+            426,
+            463
+          ],
+          "source_midpoint_xyz_m": [
+            -272.4201965332031,
+            287.7189636230469,
+            3.822499990463257
+          ],
+          "source_edge_arc_m": 33.99059832358446,
+          "source_edge_distance_m": 8.147608287260972,
+          "actual_old_ground_z_m": 3.0532103903812384,
+          "source_minus_actual_ground_m": 0.769289493560791
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6907423734664917,
+          "source_vertex_ids": [
+            417,
+            439
+          ],
+          "source_midpoint_xyz_m": [
+            -272.31732177734375,
+            288.5301208496094,
+            3.8249998092651367
+          ],
+          "source_edge_arc_m": 33.177633034050054,
+          "source_edge_distance_m": 8.060223483025833,
+          "actual_old_ground_z_m": 3.0670666640932964,
+          "source_minus_actual_ground_m": 0.7579331398010254
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.612832248210907,
+          "source_vertex_ids": [
+            463,
+            475
+          ],
+          "source_midpoint_xyz_m": [
+            -271.7598876953125,
+            287.41986083984375,
+            3.819999933242798
+          ],
+          "source_edge_arc_m": 34.277052120889365,
+          "source_edge_distance_m": 7.481724199395353,
+          "actual_old_ground_z_m": 3.14729269046709,
+          "source_minus_actual_ground_m": 0.6727073192596436
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.137796401977539,
+          "source_vertex_ids": [
+            624,
+            645
+          ],
+          "source_midpoint_xyz_m": [
+            -267.79541015625,
+            282.46209716796875,
+            3.3499999046325684
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.962088440364354,
+          "actual_old_ground_z_m": 3.2122860467090515,
+          "source_minus_actual_ground_m": 0.13771390914916992
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6121519804000854,
+          "source_vertex_ids": [
+            586,
+            587
+          ],
+          "source_midpoint_xyz_m": [
+            -268.8665771484375,
+            284.60797119140625,
+            3.799999952316284
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.739006118333275,
+          "actual_old_ground_z_m": 3.298071365288342,
+          "source_minus_actual_ground_m": 0.5019285678863525
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5446343421936035,
+          "source_vertex_ids": [
+            486,
+            503
+          ],
+          "source_midpoint_xyz_m": [
+            -270.5588684082031,
+            287.6131591796875,
+            3.7699999809265137
+          ],
+          "source_edge_arc_m": 34.06088712566084,
+          "source_edge_distance_m": 6.2846145040286245,
+          "actual_old_ground_z_m": 3.330455901904184,
+          "source_minus_actual_ground_m": 0.4395439624786377
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.31805965304374695,
+          "source_vertex_ids": [
+            606,
+            614
+          ],
+          "source_midpoint_xyz_m": [
+            -264.4339904785156,
+            287.75823974609375,
+            3.317499876022339
+          ],
+          "source_edge_arc_m": 33.79904349008022,
+          "source_edge_distance_m": 0.16360223088944317,
+          "actual_old_ground_z_m": 3.2548775588249566,
+          "source_minus_actual_ground_m": 0.0626223087310791
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.95008385181427,
+          "source_vertex_ids": [
+            614,
+            630
+          ],
+          "source_midpoint_xyz_m": [
+            -264.3761291503906,
+            287.1580810546875,
+            3.304999828338623
+          ],
+          "source_edge_arc_m": 34.39799460750592,
+          "source_edge_distance_m": 0.09429675018353986,
+          "actual_old_ground_z_m": 3.2393165385088647,
+          "source_minus_actual_ground_m": 0.06568336486816406
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6631016135215759,
+          "source_vertex_ids": [
+            326,
+            361
+          ],
+          "source_midpoint_xyz_m": [
+            -268.68896484375,
+            295.23883056640625,
+            3.7274999618530273
+          ],
+          "source_edge_arc_m": 25.552716656682843,
+          "source_edge_distance_m": 3.7104745986946357,
+          "actual_old_ground_z_m": 3.693559811458748,
+          "source_minus_actual_ground_m": 0.03394007682800293
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.6957289576530457,
+          "source_vertex_ids": [
+            415,
+            438
+          ],
+          "source_midpoint_xyz_m": [
+            -265.4324645996094,
+            296.1979675292969,
+            3.5824999809265137
+          ],
+          "source_edge_arc_m": 25.229788239998726,
+          "source_edge_distance_m": 0.3310541422837617,
+          "actual_old_ground_z_m": 3.509504272053963,
+          "source_minus_actual_ground_m": 0.07299566268920898
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6691173911094666,
+          "source_vertex_ids": [
+            474,
+            499
+          ],
+          "source_midpoint_xyz_m": [
+            -264.88421630859375,
+            294.1776123046875,
+            3.5149998664855957
+          ],
+          "source_edge_arc_m": 27.32302604474252,
+          "source_edge_distance_m": 0.14429570340212122,
+          "actual_old_ground_z_m": 3.418178622162669,
+          "source_minus_actual_ground_m": 0.09682130813598633
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3993145525455475,
+          "source_vertex_ids": [
+            292,
+            308
+          ],
+          "source_midpoint_xyz_m": [
+            -268.898681640625,
+            296.270751953125,
+            3.755000114440918
+          ],
+          "source_edge_arc_m": 24.499765144275344,
+          "source_edge_distance_m": 3.720305468547103,
+          "actual_old_ground_z_m": 3.745604697890279,
+          "source_minus_actual_ground_m": 0.009395360946655273
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6503276824951172,
+          "source_vertex_ids": [
+            306,
+            344
+          ],
+          "source_midpoint_xyz_m": [
+            -269.347412109375,
+            295.05548095703125,
+            3.755000114440918
+          ],
+          "source_edge_arc_m": 25.60763885634938,
+          "source_edge_distance_m": 4.391757257892456,
+          "actual_old_ground_z_m": 3.731134692616802,
+          "source_minus_actual_ground_m": 0.023865461349487305
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.42206424474716187,
+          "source_vertex_ids": [
+            360,
+            376
+          ],
+          "source_midpoint_xyz_m": [
+            -269.1268310546875,
+            294.0994873046875,
+            3.742499828338623
+          ],
+          "source_edge_arc_m": 26.73799082808241,
+          "source_edge_distance_m": 4.347104499756632,
+          "actual_old_ground_z_m": 3.6618622123232285,
+          "source_minus_actual_ground_m": 0.08063769340515137
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.26236316561698914,
+          "source_vertex_ids": [
+            451,
+            465
+          ],
+          "source_midpoint_xyz_m": [
+            -270.94775390625,
+            288.65032958984375,
+            3.432500123977661
+          ],
+          "source_edge_arc_m": 33.03132418720278,
+          "source_edge_distance_m": 6.693194633466897,
+          "actual_old_ground_z_m": 3.3019416416411076,
+          "source_minus_actual_ground_m": 0.13055849075317383
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1556181907653809,
+          "source_vertex_ids": [
+            243,
+            303
+          ],
+          "source_midpoint_xyz_m": [
+            -274.000732421875,
+            291.6463623046875,
+            2.8499999046325684
+          ],
+          "source_edge_arc_m": 28.400314017589785,
+          "source_edge_distance_m": 9.544158429953853,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.2687692642211914,
+          "source_vertex_ids": [
+            143,
+            202
+          ],
+          "source_midpoint_xyz_m": [
+            -275.71453857421875,
+            292.30755615234375,
+            2.5149998664855957
+          ],
+          "source_edge_arc_m": 27.47972057388676,
+          "source_edge_distance_m": 11.133763865003333,
+          "actual_old_ground_z_m": 2.527606210517213,
+          "source_minus_actual_ground_m": -0.012606382369995117
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7965876460075378,
+          "source_vertex_ids": [
+            8,
+            10
+          ],
+          "source_midpoint_xyz_m": [
+            -275.4092102050781,
+            297.00848388671875,
+            2.8425002098083496
+          ],
+          "source_edge_arc_m": 23.954068652425953,
+          "source_edge_distance_m": 10.08377666295939,
+          "actual_old_ground_z_m": 2.8580542702707064,
+          "source_minus_actual_ground_m": -0.015553951263427734
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.953072726726532,
+          "source_vertex_ids": [
+            23,
+            41
+          ],
+          "source_midpoint_xyz_m": [
+            -276.33856201171875,
+            295.244873046875,
+            2.5300002098083496
+          ],
+          "source_edge_arc_m": 24.093416711505846,
+          "source_edge_distance_m": 11.219581617121552,
+          "actual_old_ground_z_m": 2.5264934347632204,
+          "source_minus_actual_ground_m": 0.0035066604614257812
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1423063278198242,
+          "source_vertex_ids": [
+            384,
+            426
+          ],
+          "source_midpoint_xyz_m": [
+            -273.33941650390625,
+            288.165771484375,
+            3.822499990463257
+          ],
+          "source_edge_arc_m": 33.561404286767186,
+          "source_edge_distance_m": 9.075177039623131,
+          "actual_old_ground_z_m": 2.8832314940184887,
+          "source_minus_actual_ground_m": 0.9392685890197754
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1814755201339722,
+          "source_vertex_ids": [
+            340,
+            368
+          ],
+          "source_midpoint_xyz_m": [
+            -273.9461669921875,
+            289.4605407714844,
+            3.8349997997283936
+          ],
+          "source_edge_arc_m": 31.4244484297426,
+          "source_edge_distance_m": 9.6797065956078,
+          "actual_old_ground_z_m": null,
+          "source_minus_actual_ground_m": null
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0831708908081055,
+          "source_vertex_ids": [
+            340,
+            384
+          ],
+          "source_midpoint_xyz_m": [
+            -274.11669921875,
+            288.95892333984375,
+            3.8274998664855957
+          ],
+          "source_edge_arc_m": 32.783210777062465,
+          "source_edge_distance_m": 9.867457802324765,
+          "actual_old_ground_z_m": 3.8418921552556373,
+          "source_minus_actual_ground_m": -0.014392375946044922
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4491477310657501,
+          "source_vertex_ids": [
+            353,
+            370
+          ],
+          "source_midpoint_xyz_m": [
+            -272.68902587890625,
+            290.366943359375,
+            3.0799999237060547
+          ],
+          "source_edge_arc_m": 30.606840765838008,
+          "source_edge_distance_m": 8.363090717147305,
+          "actual_old_ground_z_m": 3.012075711693278,
+          "source_minus_actual_ground_m": 0.06792426109313965
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4866308569908142,
+          "source_vertex_ids": [
+            370,
+            387
+          ],
+          "source_midpoint_xyz_m": [
+            -272.41424560546875,
+            290.0619201660156,
+            3.1449999809265137
+          ],
+          "source_edge_arc_m": 30.9300809539109,
+          "source_edge_distance_m": 8.109987956170807,
+          "actual_old_ground_z_m": 3.044231668084521,
+          "source_minus_actual_ground_m": 0.1007683277130127
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.7144155502319336,
+          "source_vertex_ids": [
+            347,
+            348
+          ],
+          "source_midpoint_xyz_m": [
+            -265.19677734375,
+            298.71978759765625,
+            3.6700000762939453
+          ],
+          "source_edge_arc_m": 22.81974522401145,
+          "source_edge_distance_m": 0.23123183517190188,
+          "actual_old_ground_z_m": 3.5795649886076752,
+          "source_minus_actual_ground_m": 0.09043502807617188
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7649822235107422,
+          "source_vertex_ids": [
+            7,
+            38
+          ],
+          "source_midpoint_xyz_m": [
+            -268.7396240234375,
+            303.6016845703125,
+            4.227499961853027
+          ],
+          "source_edge_arc_m": 13.523002092535277,
+          "source_edge_distance_m": 2.7029249147887713,
+          "actual_old_ground_z_m": 4.141047480350409,
+          "source_minus_actual_ground_m": 0.08645248413085938
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.41309770941734314,
+          "source_vertex_ids": [
+            38,
+            55
+          ],
+          "source_midpoint_xyz_m": [
+            -268.22479248046875,
+            303.3539123535156,
+            4.217499732971191
+          ],
+          "source_edge_arc_m": 14.065199881751047,
+          "source_edge_distance_m": 2.522721808949898,
+          "actual_old_ground_z_m": 4.077311761128897,
+          "source_minus_actual_ground_m": 0.14018774032592773
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.35144802927970886,
+          "source_vertex_ids": [
+            485,
+            500
+          ],
+          "source_midpoint_xyz_m": [
+            -271.4901428222656,
+            286.6747741699219,
+            3.807499885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 7.173757002244475,
+          "actual_old_ground_z_m": 3.166352489147016,
+          "source_minus_actual_ground_m": 0.6411473751068115
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.33189383149147034,
+          "source_vertex_ids": [
+            475,
+            485
+          ],
+          "source_midpoint_xyz_m": [
+            -271.6258544921875,
+            286.97100830078125,
+            3.8125
+          ],
+          "source_edge_arc_m": 34.72327267345299,
+          "source_edge_distance_m": 7.339148948419657,
+          "actual_old_ground_z_m": 3.154561723948646,
+          "source_minus_actual_ground_m": 0.6579382419586182
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5599982142448425,
+          "source_vertex_ids": [
+            439,
+            450
+          ],
+          "source_midpoint_xyz_m": [
+            -271.83966064453125,
+            288.24188232421875,
+            3.8125
+          ],
+          "source_edge_arc_m": 33.45670487731442,
+          "source_edge_distance_m": 7.577159742238067,
+          "actual_old_ground_z_m": 3.1557304283230607,
+          "source_minus_actual_ground_m": 0.6567695140838623
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9263197183609009,
+          "source_vertex_ids": [
+            450,
+            486
+          ],
+          "source_midpoint_xyz_m": [
+            -271.19207763671875,
+            287.9550476074219,
+            3.802499771118164
+          ],
+          "source_edge_arc_m": 33.73113862721076,
+          "source_edge_distance_m": 6.9242068502906395,
+          "actual_old_ground_z_m": 3.2463138195637313,
+          "source_minus_actual_ground_m": 0.5561859607696533
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6916848421096802,
+          "source_vertex_ids": [
+            361,
+            377
+          ],
+          "source_midpoint_xyz_m": [
+            -268.5865478515625,
+            294.63690185546875,
+            3.7224998474121094
+          ],
+          "source_edge_arc_m": 26.16315286735839,
+          "source_edge_distance_m": 3.724280801281857,
+          "actual_old_ground_z_m": 3.6573720387072655,
+          "source_minus_actual_ground_m": 0.06512784957885742
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.8708696365356445,
+          "source_vertex_ids": [
+            383,
+            415
+          ],
+          "source_midpoint_xyz_m": [
+            -265.504150390625,
+            296.93994140625,
+            3.5749998092651367
+          ],
+          "source_edge_arc_m": 24.487697361526738,
+          "source_edge_distance_m": 0.2604674715212029,
+          "actual_old_ground_z_m": 3.5395008621190023,
+          "source_minus_actual_ground_m": 0.035498857498168945
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.8968969583511353,
+          "source_vertex_ids": [
+            449,
+            474
+          ],
+          "source_midpoint_xyz_m": [
+            -265.06109619140625,
+            294.9385986328125,
+            3.5374999046325684
+          ],
+          "source_edge_arc_m": 26.543755876955263,
+          "source_edge_distance_m": 0.2002186281014435,
+          "actual_old_ground_z_m": 3.4404815020592636,
+          "source_minus_actual_ground_m": 0.09701848030090332
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.0866584777832031,
+          "source_vertex_ids": [
+            3,
+            14
+          ],
+          "source_midpoint_xyz_m": [
+            -272.4092102050781,
+            300.1748046875,
+            3.9200000762939453
+          ],
+          "source_edge_arc_m": 23.40881778104087,
+          "source_edge_distance_m": 7.437572312460769,
+          "actual_old_ground_z_m": 3.8072762223443055,
+          "source_minus_actual_ground_m": 0.11272382736206055
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7057298421859741,
+          "source_vertex_ids": [
+            231,
+            270
+          ],
+          "source_midpoint_xyz_m": [
+            -269.4696350097656,
+            296.84722900390625,
+            3.8449997901916504
+          ],
+          "source_edge_arc_m": 24.09071237962794,
+          "source_edge_distance_m": 4.179771270416003,
+          "actual_old_ground_z_m": 3.823552281427567,
+          "source_minus_actual_ground_m": 0.021447420120239258
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5020791888237,
+          "source_vertex_ids": [
+            212,
+            231
+          ],
+          "source_midpoint_xyz_m": [
+            -269.78369140625,
+            297.33380126953125,
+            3.869999885559082
+          ],
+          "source_edge_arc_m": 23.954068652425953,
+          "source_edge_distance_m": 4.449197789828256,
+          "actual_old_ground_z_m": 3.8751972500763188,
+          "source_minus_actual_ground_m": -0.005197286605834961
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.695956826210022,
+          "source_vertex_ids": [
+            232,
+            271
+          ],
+          "source_midpoint_xyz_m": [
+            -269.11883544921875,
+            297.3653564453125,
+            3.807499885559082
+          ],
+          "source_edge_arc_m": 23.954068652425953,
+          "source_edge_distance_m": 3.783626610111776,
+          "actual_old_ground_z_m": 3.8207977451361046,
+          "source_minus_actual_ground_m": -0.013297796249389648
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6117175221443176,
+          "source_vertex_ids": [
+            271,
+            292
+          ],
+          "source_midpoint_xyz_m": [
+            -268.900634765625,
+            296.75115966796875,
+            3.7725000381469727
+          ],
+          "source_edge_arc_m": 24.09071237962794,
+          "source_edge_distance_m": 3.6315001132846776,
+          "actual_old_ground_z_m": 3.7706274552051795,
+          "source_minus_actual_ground_m": 0.0018725395202636719
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7204474806785583,
+          "source_vertex_ids": [
+            214,
+            232
+          ],
+          "source_midpoint_xyz_m": [
+            -269.11175537109375,
+            298.0125732421875,
+            3.822499990463257
+          ],
+          "source_edge_arc_m": 23.697232975792634,
+          "source_edge_distance_m": 3.7857164363066684,
+          "actual_old_ground_z_m": 3.853690555152326,
+          "source_minus_actual_ground_m": -0.03119063377380371
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7337445616722107,
+          "source_vertex_ids": [
+            306,
+            326
+          ],
+          "source_midpoint_xyz_m": [
+            -269.23236083984375,
+            295.39434814453125,
+            3.75
+          ],
+          "source_edge_arc_m": 25.296795969231955,
+          "source_edge_distance_m": 4.214426361638211,
+          "actual_old_ground_z_m": 3.735001409214913,
+          "source_minus_actual_ground_m": 0.014998674392700195
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5719513893127441,
+          "source_vertex_ids": [
+            270,
+            308
+          ],
+          "source_midpoint_xyz_m": [
+            -269.1646728515625,
+            296.29986572265625,
+            3.7899999618530273
+          ],
+          "source_edge_arc_m": 24.42064079157274,
+          "source_edge_distance_m": 3.9759208366346206,
+          "actual_old_ground_z_m": 3.769528188737027,
+          "source_minus_actual_ground_m": 0.020471811294555664
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.9731876254081726,
+          "source_vertex_ids": [
+            433,
+            456
+          ],
+          "source_midpoint_xyz_m": [
+            -268.3773193359375,
+            292.001708984375,
+            3.6600000858306885
+          ],
+          "source_edge_arc_m": 28.92704498069846,
+          "source_edge_distance_m": 3.934205341863422,
+          "actual_old_ground_z_m": 3.4892044206456845,
+          "source_minus_actual_ground_m": 0.17079567909240723
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.46613427996635437,
+          "source_vertex_ids": [
+            376,
+            393
+          ],
+          "source_midpoint_xyz_m": [
+            -268.9778137207031,
+            293.6986083984375,
+            3.744999885559082
+          ],
+          "source_edge_arc_m": 27.157217915443326,
+          "source_edge_distance_m": 4.262483891453799,
+          "actual_old_ground_z_m": 3.628482751765816,
+          "source_minus_actual_ground_m": 0.1165170669555664
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5598284006118774,
+          "source_vertex_ids": [
+            392,
+            393
+          ],
+          "source_midpoint_xyz_m": [
+            -269.1489562988281,
+            293.2645263671875,
+            3.737499952316284
+          ],
+          "source_edge_arc_m": 27.559272443489593,
+          "source_edge_distance_m": 4.499278354116815,
+          "actual_old_ground_z_m": 3.6144611382596707,
+          "source_minus_actual_ground_m": 0.12303876876831055
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5396323800086975,
+          "source_vertex_ids": [
+            408,
+            409
+          ],
+          "source_midpoint_xyz_m": [
+            -268.4406433105469,
+            293.42303466796875,
+            3.682499885559082
+          ],
+          "source_edge_arc_m": 27.513246206277554,
+          "source_edge_distance_m": 3.7749093791508725,
+          "actual_old_ground_z_m": 3.576612675632191,
+          "source_minus_actual_ground_m": 0.10588717460632324
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4904823303222656,
+          "source_vertex_ids": [
+            423,
+            434
+          ],
+          "source_midpoint_xyz_m": [
+            -268.4053955078125,
+            292.84075927734375,
+            3.6725001335144043
+          ],
+          "source_edge_arc_m": 28.093893407280103,
+          "source_edge_distance_m": 3.8309758437776344,
+          "actual_old_ground_z_m": 3.540184931707806,
+          "source_minus_actual_ground_m": 0.13231515884399414
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.3520558476448059,
+          "source_vertex_ids": [
+            408,
+            423
+          ],
+          "source_midpoint_xyz_m": [
+            -268.6170654296875,
+            293.0213928222656,
+            3.690000057220459
+          ],
+          "source_edge_arc_m": 27.88243508889414,
+          "source_edge_distance_m": 4.011863356820946,
+          "actual_old_ground_z_m": 3.564841164069904,
+          "source_minus_actual_ground_m": 0.12515878677368164
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6229726076126099,
+          "source_vertex_ids": [
+            303,
+            341
+          ],
+          "source_midpoint_xyz_m": [
+            -273.2459716796875,
+            291.18170166015625,
+            2.9850001335144043
+          ],
+          "source_edge_arc_m": 29.75562950531897,
+          "source_edge_distance_m": 8.862556997771021,
+          "actual_old_ground_z_m": 2.937032124525345,
+          "source_minus_actual_ground_m": 0.04796791076660156
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5880154371261597,
+          "source_vertex_ids": [
+            369,
+            386
+          ],
+          "source_midpoint_xyz_m": [
+            -273.05615234375,
+            289.51287841796875,
+            3.8375000953674316
+          ],
+          "source_edge_arc_m": 31.433574425022915,
+          "source_edge_distance_m": 8.788208857635729,
+          "actual_old_ground_z_m": 2.9267029510754696,
+          "source_minus_actual_ground_m": 0.910797119140625
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.30889981985092163,
+          "source_vertex_ids": [
+            368,
+            369
+          ],
+          "source_midpoint_xyz_m": [
+            -273.2528381347656,
+            289.6986083984375,
+            3.8324999809265137
+          ],
+          "source_edge_arc_m": 31.234724126973518,
+          "source_edge_distance_m": 8.971628840111931,
+          "actual_old_ground_z_m": 2.889791755153439,
+          "source_minus_actual_ground_m": 0.9427082538604736
+        },
+        {
+          "type": "qualified_curb_interface",
+          "length_m": 0.698442280292511,
+          "source_vertex_ids": [
+            348,
+            349
+          ],
+          "source_midpoint_xyz_m": [
+            -264.6837463378906,
+            299.19915771484375,
+            3.690000057220459
+          ],
+          "source_edge_arc_m": 22.145572280238312,
+          "source_edge_distance_m": 0.1932927141156358,
+          "actual_old_ground_z_m": 3.5770787228786496,
+          "source_minus_actual_ground_m": 0.11292123794555664
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.982288658618927,
+          "source_vertex_ids": [
+            553,
+            579
+          ],
+          "source_midpoint_xyz_m": [
+            -269.7728271484375,
+            285.00738525390625,
+            3.8299999237060547
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 5.522540285189004,
+          "actual_old_ground_z_m": 3.3338163263164464,
+          "source_minus_actual_ground_m": 0.4961836338043213
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7294232845306396,
+          "source_vertex_ids": [
+            532,
+            553
+          ],
+          "source_midpoint_xyz_m": [
+            -270.37835693359375,
+            285.60699462890625,
+            3.8350000381469727
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 6.047544966459336,
+          "actual_old_ground_z_m": 3.300998950539359,
+          "source_minus_actual_ground_m": 0.5340011119842529
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6492783427238464,
+          "source_vertex_ids": [
+            570,
+            587
+          ],
+          "source_midpoint_xyz_m": [
+            -268.8916015625,
+            285.11053466796875,
+            3.807499885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.637861074764627,
+          "actual_old_ground_z_m": 3.3116176170180545,
+          "source_minus_actual_ground_m": 0.4958822727203369
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5679725408554077,
+          "source_vertex_ids": [
+            595,
+            599
+          ],
+          "source_midpoint_xyz_m": [
+            -268.18798828125,
+            284.536865234375,
+            3.442500114440918
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.121890894278136,
+          "actual_old_ground_z_m": 3.277222142007668,
+          "source_minus_actual_ground_m": 0.16527795791625977
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6642488837242126,
+          "source_vertex_ids": [
+            588,
+            595
+          ],
+          "source_midpoint_xyz_m": [
+            -268.143310546875,
+            285.0970153808594,
+            3.450000047683716
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 3.9103852529793013,
+          "actual_old_ground_z_m": 3.2903410259808883,
+          "source_minus_actual_ground_m": 0.15965890884399414
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7503414154052734,
+          "source_vertex_ids": [
+            637,
+            644
+          ],
+          "source_midpoint_xyz_m": [
+            -265.01220703125,
+            285.3201599121094,
+            3.3324999809265137
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 0.9728662717491223,
+          "actual_old_ground_z_m": 3.2080256747955005,
+          "source_minus_actual_ground_m": 0.12447428703308105
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1091067790985107,
+          "source_vertex_ids": [
+            644,
+            656
+          ],
+          "source_midpoint_xyz_m": [
+            -264.9468994140625,
+            284.45062255859375,
+            3.2925000190734863
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 1.688775159773641,
+          "actual_old_ground_z_m": 3.188162872040995,
+          "source_minus_actual_ground_m": 0.10433721542358398
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5174787044525146,
+          "source_vertex_ids": [
+            175,
+            192
+          ],
+          "source_midpoint_xyz_m": [
+            -269.5409240722656,
+            298.721435546875,
+            3.9075000286102295
+          ],
+          "source_edge_arc_m": 23.54487056964498,
+          "source_edge_distance_m": 4.303823224110847,
+          "actual_old_ground_z_m": 3.9265390290056246,
+          "source_minus_actual_ground_m": -0.019038915634155273
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5176194310188293,
+          "source_vertex_ids": [
+            192,
+            214
+          ],
+          "source_midpoint_xyz_m": [
+            -269.1240234375,
+            298.5450134277344,
+            3.8475000858306885
+          ],
+          "source_edge_arc_m": 23.54487056964498,
+          "source_edge_distance_m": 3.8626095778011,
+          "actual_old_ground_z_m": 3.882274989563662,
+          "source_minus_actual_ground_m": -0.0347750186920166
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5999603867530823,
+          "source_vertex_ids": [
+            465,
+            487
+          ],
+          "source_midpoint_xyz_m": [
+            -270.6777038574219,
+            288.314697265625,
+            3.490000009536743
+          ],
+          "source_edge_arc_m": 33.361744156409955,
+          "source_edge_distance_m": 6.416797223516118,
+          "actual_old_ground_z_m": 3.3325113366068813,
+          "source_minus_actual_ground_m": 0.15748858451843262
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6616173982620239,
+          "source_vertex_ids": [
+            422,
+            433
+          ],
+          "source_midpoint_xyz_m": [
+            -268.84307861328125,
+            292.2967834472656,
+            3.695000171661377
+          ],
+          "source_edge_arc_m": 28.56288292207977,
+          "source_edge_distance_m": 4.348204672935114,
+          "actual_old_ground_z_m": 3.5374647135359965,
+          "source_minus_actual_ground_m": 0.15753555297851562
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6774564385414124,
+          "source_vertex_ids": [
+            392,
+            422
+          ],
+          "source_midpoint_xyz_m": [
+            -269.08306884765625,
+            292.8446960449219,
+            3.7125000953674316
+          ],
+          "source_edge_arc_m": 27.984220855209752,
+          "source_edge_distance_m": 4.499731827290482,
+          "actual_old_ground_z_m": 3.5855033030840815,
+          "source_minus_actual_ground_m": 0.12699675559997559
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.38555634021759033,
+          "source_vertex_ids": [
+            434,
+            443
+          ],
+          "source_midpoint_xyz_m": [
+            -268.0264892578125,
+            292.69415283203125,
+            3.640000104904175
+          ],
+          "source_edge_arc_m": 28.297849228574602,
+          "source_edge_distance_m": 3.47959129037043,
+          "actual_old_ground_z_m": 3.5063936145366625,
+          "source_minus_actual_ground_m": 0.1336064338684082
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6789178252220154,
+          "source_vertex_ids": [
+            561,
+            570
+          ],
+          "source_midpoint_xyz_m": [
+            -268.9642333984375,
+            285.6774597167969,
+            3.807499885559082
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.632026807617592,
+          "actual_old_ground_z_m": 3.3272574946808167,
+          "source_minus_actual_ground_m": 0.4802424907684326
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.42807620763778687,
+          "source_vertex_ids": [
+            637,
+            638
+          ],
+          "source_midpoint_xyz_m": [
+            -264.7518310546875,
+            285.84259033203125,
+            3.31499981880188
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 0.4468898344418791,
+          "actual_old_ground_z_m": 3.2152588221943006,
+          "source_minus_actual_ground_m": 0.09974098205566406
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6673858761787415,
+          "source_vertex_ids": [
+            175,
+            213
+          ],
+          "source_midpoint_xyz_m": [
+            -269.6853942871094,
+            298.38006591796875,
+            3.9200000762939453
+          ],
+          "source_edge_arc_m": 23.68166578333045,
+          "source_edge_distance_m": 4.392864133718328,
+          "actual_old_ground_z_m": 3.921050809631666,
+          "source_minus_actual_ground_m": -0.001050710678100586
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.709787905216217,
+          "source_vertex_ids": [
+            212,
+            213
+          ],
+          "source_midpoint_xyz_m": [
+            -269.77764892578125,
+            297.7763977050781,
+            3.892500162124634
+          ],
+          "source_edge_arc_m": 23.818039825317467,
+          "source_edge_distance_m": 4.43801908050997,
+          "actual_old_ground_z_m": 3.8975896572025377,
+          "source_minus_actual_ground_m": -0.005089521408081055
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.1002980470657349,
+          "source_vertex_ids": [
+            418,
+            451
+          ],
+          "source_midpoint_xyz_m": [
+            -271.4468078613281,
+            289.108642578125,
+            3.3450000286102295
+          ],
+          "source_edge_arc_m": 32.582613808987006,
+          "source_edge_distance_m": 7.200890633323429,
+          "actual_old_ground_z_m": 3.2220290916851226,
+          "source_minus_actual_ground_m": 0.1229708194732666
+        },
+        {
+          "type": "outer_other",
+          "length_m": 1.255449891090393,
+          "source_vertex_ids": [
+            594,
+            606
+          ],
+          "source_midpoint_xyz_m": [
+            -264.5207824707031,
+            288.5125427246094,
+            3.3399999141693115
+          ],
+          "source_edge_arc_m": 33.04652861814022,
+          "source_edge_distance_m": 0.26476349831639084,
+          "actual_old_ground_z_m": 3.27471665123303,
+          "source_minus_actual_ground_m": 0.06528329849243164
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6057924628257751,
+          "source_vertex_ids": [
+            387,
+            418
+          ],
+          "source_midpoint_xyz_m": [
+            -272.0284423828125,
+            289.71807861328125,
+            3.2300000190734863
+          ],
+          "source_edge_arc_m": 31.299695239585176,
+          "source_edge_distance_m": 7.748791859621474,
+          "actual_old_ground_z_m": 3.112514987120349,
+          "source_minus_actual_ground_m": 0.11748504638671875
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7047866582870483,
+          "source_vertex_ids": [
+            545,
+            561
+          ],
+          "source_midpoint_xyz_m": [
+            -269.0042724609375,
+            286.2994384765625,
+            3.7274999618530273
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.666591413951404,
+          "actual_old_ground_z_m": 3.3445209204335704,
+          "source_minus_actual_ground_m": 0.382979154586792
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.340632826089859,
+          "source_vertex_ids": [
+            584,
+            594
+          ],
+          "source_midpoint_xyz_m": [
+            -264.5029296875,
+            289.310302734375,
+            3.362499952316284
+          ],
+          "source_edge_arc_m": 32.248573125059075,
+          "source_edge_distance_m": 0.2621232703188764,
+          "actual_old_ground_z_m": 3.2935058178845793,
+          "source_minus_actual_ground_m": 0.06899404525756836
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.6865677833557129,
+          "source_vertex_ids": [
+            571,
+            588
+          ],
+          "source_midpoint_xyz_m": [
+            -268.14874267578125,
+            285.6995544433594,
+            3.4774999618530273
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 3.817416449462618,
+          "actual_old_ground_z_m": 3.304954049154185,
+          "source_minus_actual_ground_m": 0.1725459098815918
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.7245249152183533,
+          "source_vertex_ids": [
+            545,
+            562
+          ],
+          "source_midpoint_xyz_m": [
+            -268.82342529296875,
+            286.51885986328125,
+            3.6050000190734863
+          ],
+          "source_edge_arc_m": 35.5160024782358,
+          "source_edge_distance_m": 4.504622577658654,
+          "actual_old_ground_z_m": 3.34487761138589,
+          "source_minus_actual_ground_m": 0.26012229919433594
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4562382996082306,
+          "source_vertex_ids": [
+            562,
+            571
+          ],
+          "source_midpoint_xyz_m": [
+            -268.3881530761719,
+            286.2177429199219,
+            3.5250000953674316
+          ],
+          "source_edge_arc_m": 35.528418008186556,
+          "source_edge_distance_m": 4.047033177279706,
+          "actual_old_ground_z_m": 3.3240940455492822,
+          "source_minus_actual_ground_m": 0.20090603828430176
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.5975999236106873,
+          "source_vertex_ids": [
+            503,
+            515
+          ],
+          "source_midpoint_xyz_m": [
+            -269.9960021972656,
+            287.5832214355469,
+            3.6875
+          ],
+          "source_edge_arc_m": 34.08009027371524,
+          "source_edge_distance_m": 5.721266666881205,
+          "actual_old_ground_z_m": 3.412202238806639,
+          "source_minus_actual_ground_m": 0.2752978801727295
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4701845645904541,
+          "source_vertex_ids": [
+            504,
+            515
+          ],
+          "source_midpoint_xyz_m": [
+            -269.91461181640625,
+            287.70648193359375,
+            3.6075000762939453
+          ],
+          "source_edge_arc_m": 33.95529675775614,
+          "source_edge_distance_m": 5.642245188171537,
+          "actual_old_ground_z_m": 3.4130490417534034,
+          "source_minus_actual_ground_m": 0.19445109367370605
+        },
+        {
+          "type": "outer_other",
+          "length_m": 0.4545530676841736,
+          "source_vertex_ids": [
+            487,
+            504
+          ],
+          "source_midpoint_xyz_m": [
+            -270.3067932128906,
+            287.9429931640625,
+            3.557499885559082
+          ],
+          "source_edge_arc_m": 33.72630810369233,
+          "source_edge_distance_m": 6.038856125036322,
+          "actual_old_ground_z_m": 3.376998389161674,
+          "source_minus_actual_ground_m": 0.18050146102905273
+        }
+      ],
+      "summary": {
+        "qualified_curb_interface": {
+          "count": 17,
+          "boundary_length_m": 12.447294622659683,
+          "known_existing_count": 17,
+          "abs_height_delta_p50_p90_m": [
+            0.14028358459472656,
+            0.1676839828491211
+          ],
+          "known_boundary_compatibility_le_008m_m": 2.6473562121391296,
+          "known_incompatible_boundary_gt_008m_m": 9.799938410520554,
+          "unknown_existing_length_m": 0
+        },
+        "outer_other": {
+          "count": 128,
+          "boundary_length_m": 93.08136789500713,
+          "known_existing_count": 126,
+          "abs_height_delta_p50_p90_m": [
+            0.09802436828613281,
+            0.5230317115783691
+          ],
+          "known_boundary_compatibility_le_008m_m": 39.12250596284866,
+          "known_incompatible_boundary_gt_008m_m": 51.62176822125912,
+          "unknown_existing_length_m": 2.337093710899353
+        }
+      }
+    }
+  },
+  "limits": "Old source snapshot CP65 with exact CP66 vertex height corrections, material/fence CP67\u201371 did not affect physical ground. Source TIN boundary midpoints compared to existing terrain only. Source gap and actual missing mesh beyond snapshot explicit, no candidate grade patch. Current full TIN overlay rejected for seam incompatibility, plan exact coincident-vertex grade refinement before curb."
+}

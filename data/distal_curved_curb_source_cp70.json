@@ -1,0 +1,1561 @@
+{
+  "exact_municipal_shared_boundary_length_m": 35.528418008186556,
+  "exact_boundary_sc_m": [
+    [
+      175.0,
+      31.10613461500686
+    ],
+    [
+      178.83027789948852,
+      31.109886795590782
+    ],
+    [
+      189.84327488152005,
+      31.179606354848772
+    ],
+    [
+      191.45633075966623,
+      31.184153990311174
+    ],
+    [
+      191.66141868055044,
+      31.18402182160169
+    ],
+    [
+      193.4456765950756,
+      31.172970859656118
+    ],
+    [
+      193.57013087573182,
+      31.15450343474926
+    ],
+    [
+      193.69309217269802,
+      31.124792496314328
+    ],
+    [
+      193.81335918429517,
+      31.08518250256128
+    ],
+    [
+      193.92930529985728,
+      31.035603787800127
+    ],
+    [
+      194.04036437176728,
+      30.97549095265066
+    ],
+    [
+      194.1456891401972,
+      30.906824705403267
+    ],
+    [
+      194.24534938859063,
+      30.828261319812114
+    ],
+    [
+      194.33800346103885,
+      30.742701177884086
+    ],
+    [
+      194.42209443661721,
+      30.64858945094477
+    ],
+    [
+      194.4984725378952,
+      30.548188628495254
+    ],
+    [
+      194.56558181759632,
+      30.44135826635234
+    ],
+    [
+      194.6235648145152,
+      30.329654118806076
+    ],
+    [
+      194.6715722983497,
+      30.21222809578947
+    ],
+    [
+      194.70967700413667,
+      30.09197965680579
+    ],
+    [
+      194.73653531720686,
+      29.968980404741814
+    ],
+    [
+      194.70540088928865,
+      27.71798570199519
+    ],
+    [
+      194.707427111716,
+      27.58149497593824
+    ],
+    [
+      194.72225468396456,
+      27.446481115300728
+    ],
+    [
+      194.74839833542282,
+      27.31273291374835
+    ],
+    [
+      194.78585827198816,
+      27.18053325736274
+    ],
+    [
+      194.83456658851895,
+      27.053913218907283
+    ],
+    [
+      194.8938853678064,
+      26.930822343614366
+    ],
+    [
+      194.96388735130262,
+      26.814160080677496
+    ],
+    [
+      195.04372331305956,
+      26.703078355368618
+    ],
+    [
+      195.1328290774627,
+      26.599840561523493
+    ],
+    [
+      195.23035638630324,
+      26.505013003109113
+    ],
+    [
+      195.335739099731,
+      26.418030292791173
+    ],
+    [
+      197.22064930110736,
+      25.117690072826022
+    ],
+    [
+      199.53962775422895,
+      23.397134800546326
+    ],
+    [
+      201.6987831995939,
+      21.48008115547256
+    ],
+    [
+      203.68171815747024,
+      19.379835355101022
+    ],
+    [
+      203.98231905181692,
+      19.0
+    ]
+  ],
+  "nodes": [
+    {
+      "arc_m": 1.0,
+      "exact_shared_boundary_sc_m": [
+        175.99999952018194,
+        31.107114225072245
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 44,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.07534047252169306,
+            0.04103233824949652,
+            4.856768171622741
+          ],
+          "held_p90_m": 0.014337456155182518,
+          "held_max_m": 0.029109240915290435,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 34,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.07303805383697212,
+            0.02245487685766366,
+            4.745419017446359
+          ],
+          "held_p90_m": 0.07540874498979022,
+          "held_max_m": 0.10279001635036522,
+          "qualified": false
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11134915417638158,
+      "qualified": false
+    },
+    {
+      "arc_m": 2.0,
+      "exact_shared_boundary_sc_m": [
+        176.9999990403639,
+        31.108093835137627
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 43,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.057779837305944215,
+            0.04872982851102746,
+            4.784150876263692
+          ],
+          "held_p90_m": 0.023766517383171513,
+          "held_max_m": 0.03777368464200492,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 38,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06705711622108244,
+            0.03144698746362154,
+            4.667649426162445
+          ],
+          "held_p90_m": 0.03262118175377413,
+          "held_max_m": 0.0346263262916251,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11650145010124735,
+      "qualified": true
+    },
+    {
+      "arc_m": 3.0,
+      "exact_shared_boundary_sc_m": [
+        177.99999856054583,
+        31.109073445203013
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 37,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.04678814609371584,
+            0.06945279307517294,
+            4.715382285785334
+          ],
+          "held_p90_m": 0.02042895219944718,
+          "held_max_m": 0.024488465002794335,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 42,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.052343305239833285,
+            0.05286820815172024,
+            4.594006808068836
+          ],
+          "held_p90_m": 0.01595998924076625,
+          "held_max_m": 0.022352144123905404,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.12137547771649793,
+      "qualified": true
+    },
+    {
+      "arc_m": 4.0,
+      "exact_shared_boundary_sc_m": [
+        178.9999947613017,
+        31.110961215644068
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 37,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05423037646771556,
+            0.06923780294603078,
+            4.662720270877757
+          ],
+          "held_p90_m": 0.016042573425266937,
+          "held_max_m": 0.01796807714602444,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 42,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.042249085956722214,
+            0.05550982623659918,
+            4.543802967559004
+          ],
+          "held_p90_m": 0.01946331278653579,
+          "held_max_m": 0.024396255205417106,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11891730331875294,
+      "qualified": true
+    },
+    {
+      "arc_m": 5.0,
+      "exact_shared_boundary_sc_m": [
+        179.99997472326461,
+        31.11729175058643
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 33,
+          "held_n": 3,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05595060424629375,
+            0.08859156020383005,
+            4.59760492822394
+          ],
+          "held_p90_m": 0.01588879242835688,
+          "held_max_m": 0.018540118516489734,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 40,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.03759709844163871,
+            0.06346124727101406,
+            4.494739924684468
+          ],
+          "held_p90_m": 0.018828338776743614,
+          "held_max_m": 0.02521815248607684,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.10286500353947226,
+      "qualified": true
+    },
+    {
+      "arc_m": 6.0,
+      "exact_shared_boundary_sc_m": [
+        180.99995468522752,
+        31.123622285528793
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 40,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.050316718488702436,
+            0.0846356730052148,
+            4.544594790991084
+          ],
+          "held_p90_m": 0.021927326911252366,
+          "held_max_m": 0.02412283031300344,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 39,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.055418089629978524,
+            0.07668359553011572,
+            4.432998179354337
+          ],
+          "held_p90_m": 0.024511098720877644,
+          "held_max_m": 0.027129939630041733,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11159661163674706,
+      "qualified": true
+    },
+    {
+      "arc_m": 7.0,
+      "exact_shared_boundary_sc_m": [
+        181.99993464719043,
+        31.129952820471154
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 43,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05551199421801317,
+            0.08461441457119356,
+            4.489150414445819
+          ],
+          "held_p90_m": 0.024688656642333308,
+          "held_max_m": 0.02615427354460298,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 39,
+          "held_n": 11,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06701077939472173,
+            0.08805026537871244,
+            4.3622378606255365
+          ],
+          "held_p90_m": 0.027676551431643936,
+          "held_max_m": 0.027876522178819307,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.12691255382028288,
+      "qualified": true
+    },
+    {
+      "arc_m": 8.0,
+      "exact_shared_boundary_sc_m": [
+        182.99991460915334,
+        31.136283355413514
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 40,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05024394671240849,
+            0.11314329776292162,
+            4.420622695347604
+          ],
+          "held_p90_m": 0.029354596298252388,
+          "held_max_m": 0.030188119616555653,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 36,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.07527930628944937,
+            0.06585149061911291,
+            4.308781838189681
+          ],
+          "held_p90_m": 0.01848024381873828,
+          "held_max_m": 0.028496162658434798,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11184085715792325,
+      "qualified": true
+    },
+    {
+      "arc_m": 9.0,
+      "exact_shared_boundary_sc_m": [
+        183.99989457111627,
+        31.142613890355875
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 36,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.03340018789024054,
+            0.2338427579038285,
+            4.299158311953312
+          ],
+          "held_p90_m": 0.08526738025716352,
+          "held_max_m": 0.10803375025156736,
+          "qualified": false
+        },
+        "lower": {
+          "source_n": 39,
+          "held_n": 3,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06176274913448043,
+            0.045427546108275076,
+            4.258175961003298
+          ],
+          "held_p90_m": 0.020951928506933015,
+          "held_max_m": 0.02401279818789437,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.04098235095001446,
+      "qualified": false
+    },
+    {
+      "arc_m": 10.0,
+      "exact_shared_boundary_sc_m": [
+        184.99987453307918,
+        31.14894442529824
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 39,
+          "held_n": 5,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.08632158154645131,
+            0.3659009376275955,
+            4.123786332636419
+          ],
+          "held_p90_m": 0.129820000220732,
+          "held_max_m": 0.13630242220093436,
+          "qualified": false
+        },
+        "lower": {
+          "source_n": 35,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05457319184698536,
+            0.03645034611816291,
+            4.20375186977941
+          ],
+          "held_p90_m": 0.02530258983248555,
+          "held_max_m": 0.03324632022835594,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": -0.07996553714299104,
+      "qualified": false
+    },
+    {
+      "arc_m": 11.0,
+      "exact_shared_boundary_sc_m": [
+        185.9998544950421,
+        31.1552749602406
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 35,
+          "held_n": 11,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.09227099549216357,
+            0.46858572100560975,
+            3.9672084640024314
+          ],
+          "held_p90_m": 0.12038456701180467,
+          "held_max_m": 0.1327416645352213,
+          "qualified": false
+        },
+        "lower": {
+          "source_n": 35,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05711635007724505,
+            0.04547288566064445,
+            4.142707786809812
+          ],
+          "held_p90_m": 0.014033529868133422,
+          "held_max_m": 0.01521897060167099,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": -0.17549932280738023,
+      "qualified": false
+    },
+    {
+      "arc_m": 12.0,
+      "exact_shared_boundary_sc_m": [
+        186.999834457005,
+        31.16160549518296
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 32,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.012882730788439838,
+            0.32610691311455914,
+            4.006357050287703
+          ],
+          "held_p90_m": 0.20812281116016004,
+          "held_max_m": 0.23852395069089916,
+          "qualified": false
+        },
+        "lower": {
+          "source_n": 35,
+          "held_n": 10,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05330026577991251,
+            0.07466635107839038,
+            4.068360454910231
+          ],
+          "held_p90_m": 0.046107964229801186,
+          "held_max_m": 0.055308885990115186,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": -0.06200340462252729,
+      "qualified": false
+    },
+    {
+      "arc_m": 13.0,
+      "exact_shared_boundary_sc_m": [
+        187.9998144189679,
+        31.167936030125325
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 33,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.03590003820208081,
+            0.2524894359644729,
+            4.029846550804556
+          ],
+          "held_p90_m": 0.05240949770651274,
+          "held_max_m": 0.06238184348028053,
+          "qualified": false
+        },
+        "lower": {
+          "source_n": 36,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.029684295673962628,
+            0.16512543593302675,
+            3.9690104822756
+          ],
+          "held_p90_m": 0.055302462159763616,
+          "held_max_m": 0.06496381739185342,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.060836068528955956,
+      "qualified": false
+    },
+    {
+      "arc_m": 14.0,
+      "exact_shared_boundary_sc_m": [
+        188.9997943809308,
+        31.174266565067686
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 33,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.046107447429988624,
+            0.1391056953581388,
+            4.044877867380495
+          ],
+          "held_p90_m": 0.038965115712847796,
+          "held_max_m": 0.04264984523514759,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 37,
+          "held_n": 5,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.04431490001804977,
+            0.1135749930864555,
+            3.9551633244719313
+          ],
+          "held_p90_m": 0.03477681634707537,
+          "held_max_m": 0.03607892215365105,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.08971454290856373,
+      "qualified": true
+    },
+    {
+      "arc_m": 15.0,
+      "exact_shared_boundary_sc_m": [
+        189.99977685694003,
+        31.180047575728345
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 36,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06267698415504326,
+            0.08478001381975533,
+            4.02598127055424
+          ],
+          "held_p90_m": 0.013480453846892004,
+          "held_max_m": 0.01362092870492404,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 38,
+          "held_n": 10,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.07474258340121123,
+            0.11507993446272571,
+            3.9072955133776324
+          ],
+          "held_p90_m": 0.054700142090336704,
+          "held_max_m": 0.06901288686163998,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11868575717660779,
+      "qualified": true
+    },
+    {
+      "arc_m": 16.0,
+      "exact_shared_boundary_sc_m": [
+        190.9997728828301,
+        31.182866831682965
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 38,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06579660446418317,
+            0.05270237654904899,
+            3.989244003869456
+          ],
+          "held_p90_m": 0.022463803208222586,
+          "held_max_m": 0.027338070665585246,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 39,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.0635959459145013,
+            0.06255371116871784,
+            3.8762271202697667
+          ],
+          "held_p90_m": 0.01539529198103673,
+          "held_max_m": 0.02084804249107597,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.11301688359968942,
+      "qualified": true
+    },
+    {
+      "arc_m": 17.0,
+      "exact_shared_boundary_sc_m": [
+        191.99976453631817,
+        31.18192624609879
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 36,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.054491893333954336,
+            0.034310457395823765,
+            3.9394864068790243
+          ],
+          "held_p90_m": 0.0296422725144192,
+          "held_max_m": 0.03663197437807986,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 42,
+          "held_n": 10,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05988674472834326,
+            0.0603210580174737,
+            3.8176872186717903
+          ],
+          "held_p90_m": 0.021308016743840637,
+          "held_max_m": 0.03416859622592927,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.12179918820723401,
+      "qualified": true
+    },
+    {
+      "arc_m": 18.0,
+      "exact_shared_boundary_sc_m": [
+        192.99974535659155,
+        31.17573277490767
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 32,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.053783898925234365,
+            0.033795497860703225,
+            3.8885524320800102
+          ],
+          "held_p90_m": 0.031132625685522625,
+          "held_max_m": 0.03963388620487951,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 48,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05419311811669864,
+            0.05297068510714818,
+            3.76335290336429
+          ],
+          "held_p90_m": 0.01934810394276614,
+          "held_max_m": 0.03607521125330759,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.12519952871572038,
+      "qualified": true
+    },
+    {
+      "arc_m": 19.0,
+      "exact_shared_boundary_sc_m": [
+        193.9724154474444,
+        31.012269600411322
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 26,
+          "held_n": 5,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.0411894333068273,
+            0.039936484512888074,
+            3.839628917882359
+          ],
+          "held_p90_m": 0.019004990295735345,
+          "held_max_m": 0.0197885343220765,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 44,
+          "held_n": 12,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.05492751349146389,
+            0.042466269247572956,
+            3.7146148557864263
+          ],
+          "held_p90_m": 0.029472316246395104,
+          "held_max_m": 0.04269017911114403,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.12501406209593258,
+      "qualified": true
+    },
+    {
+      "arc_m": 20.0,
+      "exact_shared_boundary_sc_m": [
+        194.6385546882362,
+        30.29298897587445
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 26,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.042952195483995634,
+            0.09710692868230895,
+            3.763146915609211
+          ],
+          "held_p90_m": 0.03080486832213558,
+          "held_max_m": 0.04549739754566806,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 39,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06136467070405091,
+            0.002523364015806037,
+            3.6910912305336243
+          ],
+          "held_p90_m": 0.029757341208862267,
+          "held_max_m": 0.04055592194055624,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.07205568507558668,
+      "qualified": true
+    },
+    {
+      "arc_m": 21.0,
+      "exact_shared_boundary_sc_m": [
+        194.72739761995544,
+        29.30833206515138
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 31,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.03533354200413861,
+            0.12863670913114875,
+            3.7108035266533483
+          ],
+          "held_p90_m": 0.019207686176219596,
+          "held_max_m": 0.019384381388221517,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 28,
+          "held_n": 5,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.056477829806893934,
+            -0.020245197736651975,
+            3.6458102393794705
+          ],
+          "held_p90_m": 0.038447127723087164,
+          "held_max_m": 0.045028393639862774,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.06499328727387788,
+      "qualified": true
+    },
+    {
+      "arc_m": 22.0,
+      "exact_shared_boundary_sc_m": [
+        194.71356753400414,
+        28.308427705363616
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 44,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.04648181336470413,
+            0.1226239877327238,
+            3.669049499662627
+          ],
+          "held_p90_m": 0.01934352883626391,
+          "held_max_m": 0.021501283012214767,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 25,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.026367128862515913,
+            -0.017367908636778995,
+            3.602890816341815
+          ],
+          "held_p90_m": 0.026307975355867708,
+          "held_max_m": 0.03248246717378178,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.0661586833208121,
+      "qualified": true
+    },
+    {
+      "arc_m": 23.0,
+      "exact_shared_boundary_sc_m": [
+        194.74864117513752,
+        27.31187590944495
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 44,
+          "held_n": 10,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.06433338589638525,
+            0.09624526039393973,
+            3.6417438930900965
+          ],
+          "held_p90_m": 0.015711047110864292,
+          "held_max_m": 0.04881301707179331,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 33,
+          "held_n": 9,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.032912434063295304,
+            0.0004506583698410783,
+            3.5562706117948513
+          ],
+          "held_p90_m": 0.024425133758286765,
+          "held_max_m": 0.028204234195631006,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.08547328129524523,
+      "qualified": true
+    },
+    {
+      "arc_m": 24.0,
+      "exact_shared_boundary_sc_m": [
+        195.26577967383983,
+        26.475774682533736
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 49,
+          "held_n": 14,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.04423573902078896,
+            0.08188024695063167,
+            3.6000711548757396
+          ],
+          "held_p90_m": 0.017501197726772548,
+          "held_max_m": 0.023438834535266295,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 33,
+          "held_n": 12,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.04128443922015397,
+            0.05112794416819445,
+            3.5077059126961374
+          ],
+          "held_p90_m": 0.04143774848621167,
+          "held_max_m": 0.06275110038024323,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.09236524217960218,
+      "qualified": true
+    },
+    {
+      "arc_m": 25.0,
+      "exact_shared_boundary_sc_m": [
+        196.08420165530146,
+        25.901689533727154
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 45,
+          "held_n": 13,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.027120641884687956,
+            0.06833503010032822,
+            3.570258748913644
+          ],
+          "held_p90_m": 0.020205663760885884,
+          "held_max_m": 0.022526792269262685,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 37,
+          "held_n": 12,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.03204624217214474,
+            0.04795986885615152,
+            3.4758408687295548
+          ],
+          "held_p90_m": 0.03846636855193206,
+          "held_max_m": 0.03916384714075294,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.09441788018408914,
+      "qualified": true
+    },
+    {
+      "arc_m": 26.0,
+      "exact_shared_boundary_sc_m": [
+        196.90733235542496,
+        25.33383757193233
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 40,
+          "held_n": 7,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.02337290109220452,
+            0.06191072358732251,
+            3.5460764923238437
+          ],
+          "held_p90_m": 0.012990154343746686,
+          "held_max_m": 0.015400662004974475,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 38,
+          "held_n": 12,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.024845175640092015,
+            0.02833837763995599,
+            3.45851272275394
+          ],
+          "held_p90_m": 0.035774544931393315,
+          "held_max_m": 0.0497552612106924,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.08756376956990364,
+      "qualified": true
+    },
+    {
+      "arc_m": 27.0,
+      "exact_shared_boundary_sc_m": [
+        197.71805328392688,
+        24.748643502366942
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 39,
+          "held_n": 1,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        },
+        "lower": {
+          "source_n": 40,
+          "held_n": 12,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.023073199465330527,
+            -0.017626844965199732,
+            3.4763656401978325
+          ],
+          "held_p90_m": 0.016027994589258788,
+          "held_max_m": 0.03224489175335199,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 28.0,
+      "exact_shared_boundary_sc_m": [
+        198.52114752188305,
+        24.15279146959237
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 39,
+          "held_n": 0,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        },
+        "lower": {
+          "source_n": 40,
+          "held_n": 8,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.02451901521869445,
+            -0.02988573651152668,
+            3.4586685176056595
+          ],
+          "held_p90_m": 0.01994389225281514,
+          "held_max_m": 0.027448245074300104,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 29.0,
+      "exact_shared_boundary_sc_m": [
+        199.3242417598392,
+        23.556939436817792
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 39,
+          "held_n": 1,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        },
+        "lower": {
+          "source_n": 36,
+          "held_n": 4,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.02597701876703322,
+            -0.008640065481673481,
+            3.418465977922071
+          ],
+          "held_p90_m": 0.016328214602570282,
+          "held_max_m": 0.02026065634420826,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 30.0,
+      "exact_shared_boundary_sc_m": [
+        200.08686173801132,
+        22.911261073589664
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 37,
+          "held_n": 2,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        },
+        "lower": {
+          "source_n": 37,
+          "held_n": 2,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 31.0,
+      "exact_shared_boundary_sc_m": [
+        200.83464852507848,
+        22.24732212979454
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 39,
+          "held_n": 5,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.03458169973987663,
+            0.07337884693556529,
+            3.3920886622015582
+          ],
+          "held_p90_m": 0.01762942788478741,
+          "held_max_m": 0.021157617877345825,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 40,
+          "held_n": 1,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 32.0,
+      "exact_shared_boundary_sc_m": [
+        201.58243531214563,
+        21.58338318599942
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 40,
+          "held_n": 4,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.027438467911991407,
+            0.06982150231303146,
+            3.367822845134826
+          ],
+          "held_p90_m": 0.021884497888753532,
+          "held_max_m": 0.024712292889077503,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 38,
+          "held_n": 1,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 33.0,
+      "exact_shared_boundary_sc_m": [
+        202.27847778146761,
+        20.8660917221619
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 40,
+          "held_n": 6,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.026329738624848765,
+            0.06659485063547453,
+            3.3371407225392304
+          ],
+          "held_p90_m": 0.018242757385841468,
+          "held_max_m": 0.019967592921485533,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 38,
+          "held_n": 0,
+          "qualified": false,
+          "reason": "insufficient held or training support"
+        }
+      },
+      "predicted_edge_vertical_drop_m": null,
+      "qualified": false
+    },
+    {
+      "arc_m": 34.0,
+      "exact_shared_boundary_sc_m": [
+        202.9649859283702,
+        20.138969611209166
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 48,
+          "held_n": 4,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.029728357607612037,
+            0.053473337521230735,
+            3.3235649078884926
+          ],
+          "held_p90_m": 0.03189591180100711,
+          "held_max_m": 0.034252701455161016,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 53,
+          "held_n": 3,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.008401145186174437,
+            -0.03424629508007633,
+            3.30124706063081
+          ],
+          "held_p90_m": 0.05480786991869815,
+          "held_max_m": 0.056335180470828305,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.022317847257682377,
+      "qualified": false
+    },
+    {
+      "arc_m": 35.0,
+      "exact_shared_boundary_sc_m": [
+        203.6514940752728,
+        19.41184750025643
+      ],
+      "side_source_fits": {
+        "upper": {
+          "source_n": 38,
+          "held_n": 3,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.029769617610620303,
+            0.04616898037388182,
+            3.2995344604897343
+          ],
+          "held_p90_m": 0.028479935107750355,
+          "held_max_m": 0.03006339732040253,
+          "qualified": true
+        },
+        "lower": {
+          "source_n": 41,
+          "held_n": 3,
+          "local_coeff_arclength_abs_distance_intercept": [
+            -0.005774751178024751,
+            -0.0332844877187208,
+            3.2919474307497727
+          ],
+          "held_p90_m": 0.05562296872727925,
+          "held_max_m": 0.05716355471124901,
+          "qualified": true
+        }
+      },
+      "predicted_edge_vertical_drop_m": 0.007587029739961615,
+      "qualified": false
+    }
+  ],
+  "contiguous_qualified_arc_runs_m": [
+    [
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0
+    ],
+    [
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0
+    ]
+  ],
+  "older_independent_pair_label_diagnostic": [
+    {
+      "source_ids": [
+        1250969,
+        1246991
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 14.844593302839215,
+          "distance_to_shared_edge_m": 0.09052584390192855,
+          "nearest_node_arc_m": 15.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 4.043396475946825,
+          "older_municipal_grade_m": 4.140000000000001,
+          "absolute_error_m": 0.09660352405317596
+        },
+        {
+          "side": "lower",
+          "arc_m": 14.843497402621473,
+          "distance_to_shared_edge_m": 0.0,
+          "nearest_node_arc_m": 15.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.918992921814703,
+          "older_municipal_grade_m": 3.960000000000001,
+          "absolute_error_m": 0.04100707818529781
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1250968,
+        1246990
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 16.662848306491995,
+          "distance_to_shared_edge_m": 0.0898090203302221,
+          "nearest_node_arc_m": 17.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.9609398295648255,
+          "older_municipal_grade_m": 4.029999999999994,
+          "absolute_error_m": 0.06906017043516854
+        },
+        {
+          "side": "lower",
+          "arc_m": 16.661647654726778,
+          "distance_to_shared_edge_m": 0.0,
+          "nearest_node_arc_m": 17.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.837950039201404,
+          "older_municipal_grade_m": 3.8699999999999974,
+          "absolute_error_m": 0.03204996079859335
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1250967,
+        1245763
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 18.490383466564793,
+          "distance_to_shared_edge_m": 0.09280193917878869,
+          "nearest_node_arc_m": 18.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.865313985016669,
+          "older_municipal_grade_m": 3.9499999999999957,
+          "absolute_error_m": 0.08468601498332662
+        },
+        {
+          "side": "lower",
+          "arc_m": 18.477159344537714,
+          "distance_to_shared_edge_m": 0.003251605337545803,
+          "nearest_node_arc_m": 18.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.737666390407699,
+          "older_municipal_grade_m": 3.789999999999999,
+          "absolute_error_m": 0.052333609592300157
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1250966,
+        1245765
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 20.32138588484588,
+          "distance_to_shared_edge_m": 0.08867397044211661,
+          "nearest_node_arc_m": 20.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.7579535431812134,
+          "older_municipal_grade_m": 3.8499999999999943,
+          "absolute_error_m": 0.09204645681878088
+        },
+        {
+          "side": "lower",
+          "arc_m": 20.339288469818595,
+          "distance_to_shared_edge_m": 0.0,
+          "nearest_node_arc_m": 20.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.670270905309525,
+          "older_municipal_grade_m": 3.710000000000001,
+          "absolute_error_m": 0.03972909469047581
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1250965,
+        1245764
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 22.59049847876826,
+          "distance_to_shared_edge_m": 0.09052155161390688,
+          "nearest_node_arc_m": 23.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.676800782786999,
+          "older_municipal_grade_m": 3.739999999999995,
+          "absolute_error_m": 0.06319921721299604
+        },
+        {
+          "side": "lower",
+          "arc_m": 22.59049847876826,
+          "distance_to_shared_edge_m": 0.0,
+          "nearest_node_arc_m": 23.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.56974830361121,
+          "older_municipal_grade_m": 3.6099999999999994,
+          "absolute_error_m": 0.04025169638878934
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1250964,
+        1245767
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 24.48322001633818,
+          "distance_to_shared_edge_m": 0.08847705105727684,
+          "nearest_node_arc_m": 24.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.585940083133416,
+          "older_municipal_grade_m": 3.6699999999999946,
+          "absolute_error_m": 0.08405991686657854
+        },
+        {
+          "side": "lower",
+          "arc_m": 24.48244510877698,
+          "distance_to_shared_edge_m": 0.0011605294529080852,
+          "nearest_node_arc_m": 24.0,
+          "nearest_node_qualified": true,
+          "predicted_grade_m": 3.4878477724108476,
+          "older_municipal_grade_m": 3.559999999999995,
+          "absolute_error_m": 0.07215222758914752
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        1250963,
+        1245768
+      ],
+      "checks": [
+        {
+          "side": "upper",
+          "arc_m": 32.48884725921535,
+          "distance_to_shared_edge_m": 0.07459548959312524,
+          "nearest_node_arc_m": 32.0,
+          "nearest_node_qualified": false,
+          "predicted_grade_m": 3.359617994448149,
+          "older_municipal_grade_m": 3.4499999999999957,
+          "absolute_error_m": 0.09038200555184694
+        },
+        {
+          "side": "lower",
+          "arc_m": 32.487322409244946,
+          "distance_to_shared_edge_m": 0.015411197479572048,
+          "nearest_node_arc_m": 32.0,
+          "nearest_node_qualified": false,
+          "predicted_grade_m": null,
+          "older_municipal_grade_m": 3.3699999999999974,
+          "absolute_error_m": null
+        }
+      ]
+    }
+  ],
+  "limits": "Source-only side fitting across all mapped arc. Same-flight spatial holdout and older municipal paired label checks; source class2 returns can contain temporary structures, source gap rejects. Actual physical coherent outer grade and all prior route/eye/fence contacts must be restored prior to any future geometry. No unsupported curb architecture."
+}
