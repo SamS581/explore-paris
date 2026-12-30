@@ -1,0 +1,15 @@
+{
+  "matched_camera_exact": true,
+  "actual_candidate_raw_sha256": "2169062910d31811ee9cd1954cb84b522a8f9cf923e6a32c52f76ef778691c80",
+  "actual_baseline_raw_sha256": "8da9775f071509ffdfcb9d5ecf7758359b8da10e6840b130cc496caedc022897",
+  "upper_control_mean_rgb_delta": 0.0005275735294117647,
+  "foreground_source_region_mean_rgb_delta": 0.03721017740429505,
+  "whole_frame_mean_rgb_delta": 0.019265415078068268,
+  "visual_defect_far_crossing_exit_black_seam_roi_xyxy": [
+    250,
+    165,
+    390,
+    180
+  ],
+  "limits": "Actual matched normal-eye scene, seven source bands visible. Source contrast physically muted. Thin black seam visible at far crossing exit, actual first-hit diagnosis pending; no global selection. Delta not reference-photo error."
+}
