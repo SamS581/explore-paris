@@ -1,0 +1,11 @@
+0.6 road n 16 old [0.133 0.213] new [0.049 0.171] maxworsening -0.0
+0.6 sidewalk n 13 old [0.168 0.198] new [0.073 0.139] maxworsening -0.001
+dark 0.6 raise above proxy min p50 max [0.007 0.076 0.146] source error [0.099 0.181] low 5
+1.0 road n 16 old [0.133 0.213] new [0.051 0.171] maxworsening -0.0
+1.0 sidewalk n 13 old [0.168 0.198] new [0.073 0.139] maxworsening -0.0
+dark 1.0 raise above proxy min p50 max [0.007 0.076 0.146] source error [0.099 0.181] low 6
+1.6 road n 16 old [0.133 0.213] new [0.071 0.182] maxworsening -0.0
+1.6 sidewalk n 13 old [0.168 0.198] new [0.1   0.147] maxworsening -0.0
+dark 1.6 raise above proxy min p50 max [0.005 0.052 0.135] source error [0.126 0.185] low 11
+
+Result: reject these diagnostic taper fields for scene build. Close nine unsupported source holes only if newly qualified independent survey data, or choose a source-grounded local seam with actual support and exact clipping. No scene mutation/render.
