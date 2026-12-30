@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "file": "low_gap_lower_ortho_cp48.jpg",
+      "source": "IGN BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=CRS%3A84&BBOX=2.2896084052932%2C48.86163239016063%2C2.2899899848246497%2C48.861893165133054&WIDTH=560&HEIGHT=580&FORMAT=image%2Fjpeg",
+      "bounds_xy_m": [
+        -359,
+        375,
+        -331,
+        404
+      ],
+      "size_px": [
+        560,
+        580
+      ],
+      "sha256": "5e0fece3da131b9b016145a87becc9aa781e9ca9a14cad2675d45f4c16cabe85",
+      "limits": "Official aerial image documentary material semantics only, date/native resolution and alignment uncertain. No ground-level source pixels embedded."
+    },
+    {
+      "file": "low_gap_upper_ortho_cp48.jpg",
+      "source": "IGN BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=CRS%3A84&BBOX=2.288940641113163%2C48.86194711857562%2C2.2892268257617503%2C48.86214494786505&WIDTH=420&HEIGHT=440&FORMAT=image%2Fjpeg",
+      "bounds_xy_m": [
+        -408,
+        410,
+        -387,
+        432
+      ],
+      "size_px": [
+        420,
+        440
+      ],
+      "sha256": "3659542b393c43d5aade75e134c4ef3337c439ea9a6b75d03cade766612d2b0d",
+      "limits": "Official aerial image documentary material semantics only, date/native resolution and alignment uncertain. No ground-level source pixels embedded."
+    }
+  ]
+}

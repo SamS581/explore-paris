@@ -1,0 +1,19 @@
+{
+  "file": "low_gap_lower_ortho_2016-2020_cp48.jpg",
+  "source": "IGN BD ORTHO",
+  "license": "Licence Ouverte 2.0",
+  "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=CRS%3A84&BBOX=2.2896084052932%2C48.86163239016063%2C2.2899899848246497%2C48.861893165133054&WIDTH=560&HEIGHT=580&FORMAT=image%2Fjpeg",
+  "bounds_xy_m": [
+    -359,
+    375,
+    -331,
+    404
+  ],
+  "size_px": [
+    560,
+    580
+  ],
+  "sha256": "31785d7bd6e21965901fa7a61ee142f790225caa592a311f2a0bc6763651f21f",
+  "limits": "Official IGN historical aerial for semantic evidence only, date/native resolution and alignment uncertain. No ground-level texture embedding.",
+  "layer": "2016-2020 pre-event lower terrace"
+}
