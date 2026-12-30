@@ -1,0 +1,160 @@
+{
+  "source_audit_sha256": "e67d70aaf0a094cedbd58041764ff617f24df06d37c203bb413216fc0328efb4",
+  "summary": [
+    {
+      "camera": "distal_basin",
+      "roi": "left_black_patch",
+      "control": false,
+      "terrain_samples": 81,
+      "source_triangle_winding_agreement_min": 0.9999999752183283,
+      "view_facing_cosine_min_median_max": [
+        -0.6281806132856083,
+        -0.3628148297415619,
+        -0.013660037709775752
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        -0.2038972779816497,
+        0.4040858027997034,
+        0.8534870414337514
+      ],
+      "backface_count": 81,
+      "sun_open_count": 70
+    },
+    {
+      "camera": "distal_basin",
+      "roi": "left_near_stone_control",
+      "control": true,
+      "terrain_samples": 128,
+      "source_triangle_winding_agreement_min": 0.9999999799363397,
+      "view_facing_cosine_min_median_max": [
+        0.032397806293446796,
+        0.12009276028423055,
+        0.16507310371158235
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        0.49261849485392617,
+        0.4930146572221156,
+        0.6389551365962388
+      ],
+      "backface_count": 0,
+      "sun_open_count": 126
+    },
+    {
+      "camera": "distal_basin",
+      "roi": "right_black_strip",
+      "control": false,
+      "terrain_samples": 119,
+      "source_triangle_winding_agreement_min": 0.9999999523274152,
+      "view_facing_cosine_min_median_max": [
+        -0.32036086209128367,
+        -0.10678094191083676,
+        -0.0413369119886402
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        0.6483122160703396,
+        0.7178820862859157,
+        0.9142749589760082
+      ],
+      "backface_count": 119,
+      "sun_open_count": 119
+    },
+    {
+      "camera": "distal_basin",
+      "roi": "right_near_stone_control",
+      "control": true,
+      "terrain_samples": 128,
+      "source_triangle_winding_agreement_min": 1.000000007103597,
+      "view_facing_cosine_min_median_max": [
+        0.07415852230479547,
+        0.2542927020988195,
+        0.2859556089064468
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        0.492055984582724,
+        0.4936694108353632,
+        0.624568062182552
+      ],
+      "backface_count": 0,
+      "sun_open_count": 128
+    },
+    {
+      "camera": "distal_basin_translate2m",
+      "roi": "left_black_patch",
+      "control": false,
+      "terrain_samples": 69,
+      "source_triangle_winding_agreement_min": 0.9999999752183283,
+      "view_facing_cosine_min_median_max": [
+        -0.6195871182259787,
+        -0.36067657196712655,
+        -0.007122487526424859
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        -0.2038972779816497,
+        0.4040858027997034,
+        0.8534870414337514
+      ],
+      "backface_count": 69,
+      "sun_open_count": 61
+    },
+    {
+      "camera": "distal_basin_translate2m",
+      "roi": "left_near_stone_control",
+      "control": true,
+      "terrain_samples": 128,
+      "source_triangle_winding_agreement_min": 0.9999999799363397,
+      "view_facing_cosine_min_median_max": [
+        0.02117662892685701,
+        0.12103857482002578,
+        0.1624766010817562
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        0.49261849485392617,
+        0.4926185305180079,
+        0.6389551365962388
+      ],
+      "backface_count": 0,
+      "sun_open_count": 128
+    },
+    {
+      "camera": "distal_basin_translate2m",
+      "roi": "right_black_strip",
+      "control": false,
+      "terrain_samples": 124,
+      "source_triangle_winding_agreement_min": 0.9999999606743385,
+      "view_facing_cosine_min_median_max": [
+        -0.2497042196385717,
+        -0.14555278092033985,
+        -0.025394032148107648
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        0.621900339367228,
+        0.7170735038824424,
+        0.8081986784154749
+      ],
+      "backface_count": 124,
+      "sun_open_count": 124
+    },
+    {
+      "camera": "distal_basin_translate2m",
+      "roi": "right_near_stone_control",
+      "control": true,
+      "terrain_samples": 128,
+      "source_triangle_winding_agreement_min": 1.000000016603642,
+      "view_facing_cosine_min_median_max": [
+        0.053748026200500454,
+        0.2311949713684398,
+        0.2610196406518739
+      ],
+      "sun_incidence_cosine_min_median_max": [
+        0.492055984582724,
+        0.4936694108353632,
+        0.624568062182552
+      ],
+      "backface_count": 0,
+      "sun_open_count": 128
+    }
+  ],
+  "terrain_dark_backfaces": 393,
+  "terrain_control_frontfaces": 512,
+  "limits": "Exact geometric winding and camera rays. Correctly upward-wound source faces are view-backfacing, so holes or unmodeled near occlusion permit underside visibility. Does not establish shape of missing foreground support or current absolute material reflectance. No normal flip, geometry or illumination edit."
+}
