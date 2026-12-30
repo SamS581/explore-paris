@@ -1,0 +1,16 @@
+{
+  "selection": "Scoped optional source-grounded retaining wall component, no selection of full scene or unsupported architectural claims. CP42 baseline architecture otherwise unchanged and CP41 optional overall retained.",
+  "actual_wide": "proof/palace_glazing_center_day_raw_cp47.png",
+  "actual_translated": "proof/right_palace_roof_translate2m_day_raw_cp47.png",
+  "actual_translation_xy_m": 1.9999916851347697,
+  "actual_translated_camera": {
+    "name": "right_palace_roof_translate2m",
+    "support_m": 9.292274475097656,
+    "eye_height_m": 1.6499919891357422,
+    "body_radius_m": 0.24,
+    "actual_obstacle_hits": []
+  },
+  "actual_ray_confirmed": 196,
+  "actual_control_retaining_hits": 0,
+  "visual_review": "Wide exact matched view closes large dark wall voids. Translated view confirms solid wall across walking eye, no major new gap. Flat pale material, limited stone details, residual holes beneath wall and terrace stair/foreground remain, no lifelike claim. Source photo gives continuous sloping side retaining walls, geometry constrained by local map/LiDAR. Translated camera is a new actual viewpoint with no exact prior translated image, not a pixel-matched comparison."
+}
