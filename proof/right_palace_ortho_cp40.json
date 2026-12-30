@@ -1,0 +1,38 @@
+[
+  {
+    "source": "IGN BD ORTHO, Licence Ouverte 2.0",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=CRS%3A84&BBOX=2.2884227831776247%2C48.862342777154474%2C2.2890496638364346%2C48.862756420214176&WIDTH=575&HEIGHT=575&FORMAT=image%2Fjpeg",
+    "bounds_xy_m": [
+      -446,
+      454,
+      -400,
+      500
+    ],
+    "requested_px": [
+      575,
+      575
+    ],
+    "file": "palace_right_ortho_current_cp40.jpg",
+    "sha256": "1c103646f7f9e658495fd139ae4cf8dc93797ecdaa59dcfd4c5a264d5b95e322",
+    "limits": "Roof relief displacement, imagery alignment and actual capture date/native GSD uncertain; documentary outlining only."
+  },
+  {
+    "source": "IGN BD ORTHO, Licence Ouverte 2.0",
+    "layer": "ORTHOIMAGERY.ORTHOPHOTOS2016-2020",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=CRS%3A84&BBOX=2.2884227831776247%2C48.862342777154474%2C2.2890496638364346%2C48.862756420214176&WIDTH=575&HEIGHT=575&FORMAT=image%2Fjpeg",
+    "bounds_xy_m": [
+      -446,
+      454,
+      -400,
+      500
+    ],
+    "requested_px": [
+      575,
+      575
+    ],
+    "file": "palace_right_ortho_2016-2020_cp40.jpg",
+    "sha256": "d6c00041e0b5bf112f70ece909c4f8ded7415c66527fc188279295d4bdc0ff26",
+    "limits": "Roof relief displacement, imagery alignment and actual capture date/native GSD uncertain; documentary outlining only."
+  }
+]
