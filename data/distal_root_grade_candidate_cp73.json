@@ -26,7 +26,8 @@
         282433
       ],
       "source_max_incident_unsupported_area_fraction": 0.010309153825990859,
-      "source_prior_max_slope": 0.3818021216746752
+      "source_prior_max_slope": 0.3818021216746752,
+      "source_min_single_group_root_normal_dot": 0.9471877500158034
     },
     {
       "original_vertex_ids": [
@@ -53,7 +54,8 @@
         309352
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.297075943876043
+      "source_prior_max_slope": 0.297075943876043,
+      "source_min_single_group_root_normal_dot": 0.9363643414222181
     },
     {
       "original_vertex_ids": [
@@ -79,7 +81,8 @@
         309355
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.297075943876043
+      "source_prior_max_slope": 0.297075943876043,
+      "source_min_single_group_root_normal_dot": 0.9270291291880495
     },
     {
       "original_vertex_ids": [
@@ -104,7 +107,8 @@
         309345
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.4148743412790818
+      "source_prior_max_slope": 0.4148743412790818,
+      "source_min_single_group_root_normal_dot": 0.9380823948925093
     },
     {
       "original_vertex_ids": [
@@ -129,7 +133,8 @@
         202570
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.37199957707303855
+      "source_prior_max_slope": 0.37199957707303855,
+      "source_min_single_group_root_normal_dot": 0.9767962810465556
     },
     {
       "original_vertex_ids": [
@@ -156,7 +161,8 @@
         282429
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.43594101436726007
+      "source_prior_max_slope": 0.43594101436726007,
+      "source_min_single_group_root_normal_dot": 0.9383055075556745
     },
     {
       "original_vertex_ids": [
@@ -181,34 +187,8 @@
         207867
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.3607015411817158
-    },
-    {
-      "original_vertex_ids": [
-        220565
-      ],
-      "source_old_xyz_m": [
-        -275.2113952636719,
-        292.83978271484375,
-        2.5799999237060547
-      ],
-      "source_station_cross_m": [
-        191.45573425600645,
-        16.253621301774643
-      ],
-      "source_target_z_m": 2.6334263264249884,
-      "source_delta_m": 0.05342640271893373,
-      "source_incident_face_ids": [
-        202547,
-        202548,
-        246184,
-        246187,
-        246188,
-        282446,
-        282448
-      ],
-      "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.3821461915486195
+      "source_prior_max_slope": 0.3607015411817158,
+      "source_min_single_group_root_normal_dot": 0.9818463730295454
     },
     {
       "original_vertex_ids": [
@@ -234,7 +214,8 @@
         20411
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.100093293332271
+      "source_prior_max_slope": 0.100093293332271,
+      "source_min_single_group_root_normal_dot": 0.998445349963452
     },
     {
       "original_vertex_ids": [
@@ -260,7 +241,8 @@
         19725
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.032802407650869926
+      "source_prior_max_slope": 0.032802407650869926,
+      "source_min_single_group_root_normal_dot": 0.9996485036294261
     },
     {
       "original_vertex_ids": [
@@ -286,7 +268,8 @@
         20069
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.03847079588768125
+      "source_prior_max_slope": 0.03847079588768125,
+      "source_min_single_group_root_normal_dot": 0.9994736397336683
     },
     {
       "original_vertex_ids": [
@@ -312,7 +295,8 @@
         20413
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.05126401823038076
+      "source_prior_max_slope": 0.05126401823038076,
+      "source_min_single_group_root_normal_dot": 0.9990127330898091
     },
     {
       "original_vertex_ids": [
@@ -338,7 +322,8 @@
         20757
       ],
       "source_max_incident_unsupported_area_fraction": 0.018350160390976367,
-      "source_prior_max_slope": 0.05909319696921203
+      "source_prior_max_slope": 0.05909319696921203,
+      "source_min_single_group_root_normal_dot": 0.9983526714709897
     },
     {
       "original_vertex_ids": [
@@ -364,7 +349,8 @@
         19727
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.03538357828146625
+      "source_prior_max_slope": 0.03538357828146625,
+      "source_min_single_group_root_normal_dot": 0.999331390604996
     },
     {
       "original_vertex_ids": [
@@ -390,7 +376,8 @@
         20071
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.04386344996740054
+      "source_prior_max_slope": 0.04386344996740054,
+      "source_min_single_group_root_normal_dot": 0.9996691129830113
     },
     {
       "original_vertex_ids": [
@@ -416,7 +403,8 @@
         20415
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.05800001210179825
+      "source_prior_max_slope": 0.05800001210179825,
+      "source_min_single_group_root_normal_dot": 0.999368045533157
     },
     {
       "original_vertex_ids": [
@@ -442,7 +430,8 @@
         19729
       ],
       "source_max_incident_unsupported_area_fraction": 0.0,
-      "source_prior_max_slope": 0.03394116056313224
+      "source_prior_max_slope": 0.03394116056313224,
+      "source_min_single_group_root_normal_dot": 0.9995852394708326
     },
     {
       "original_vertex_ids": [
@@ -468,7 +457,8 @@
         20073
       ],
       "source_max_incident_unsupported_area_fraction": 0.010329406183013473,
-      "source_prior_max_slope": 0.038209909909241134
+      "source_prior_max_slope": 0.038209909909241134,
+      "source_min_single_group_root_normal_dot": 0.9993072269072676
     }
   ],
   "source_rejected_unsupported_groups": [
@@ -496,7 +486,36 @@
         282428
       ],
       "source_max_incident_unsupported_area_fraction": 0.036965652822007054,
-      "source_prior_max_slope": 0.4753148299134301
+      "source_prior_max_slope": 0.4753148299134301,
+      "source_min_single_group_root_normal_dot": 0.9477151624743405
+    },
+    {
+      "original_vertex_ids": [
+        220565
+      ],
+      "source_old_xyz_m": [
+        -275.2113952636719,
+        292.83978271484375,
+        2.5799999237060547
+      ],
+      "source_station_cross_m": [
+        191.45573425600645,
+        16.253621301774643
+      ],
+      "source_target_z_m": 2.6334263264249884,
+      "source_delta_m": 0.05342640271893373,
+      "source_incident_face_ids": [
+        202547,
+        202548,
+        246184,
+        246187,
+        246188,
+        282446,
+        282448
+      ],
+      "source_max_incident_unsupported_area_fraction": 0.0,
+      "source_prior_max_slope": 0.3821461915486195,
+      "source_min_single_group_root_normal_dot": 0.8996859613684447
     },
     {
       "original_vertex_ids": [
@@ -527,7 +546,8 @@
         19721
       ],
       "source_max_incident_unsupported_area_fraction": 0.41683641447636394,
-      "source_prior_max_slope": 0.19118098812748738
+      "source_prior_max_slope": 0.19118098812748738,
+      "source_min_single_group_root_normal_dot": 0.9987507178442051
     },
     {
       "original_vertex_ids": [
@@ -553,7 +573,8 @@
         19379
       ],
       "source_max_incident_unsupported_area_fraction": 0.33080343044613497,
-      "source_prior_max_slope": 0.038209909909241134
+      "source_prior_max_slope": 0.038209909909241134,
+      "source_min_single_group_root_normal_dot": 0.9996157324971144
     },
     {
       "original_vertex_ids": [
@@ -579,7 +600,8 @@
         19723
       ],
       "source_max_incident_unsupported_area_fraction": 0.06497759790708066,
-      "source_prior_max_slope": 0.0425206099857505
+      "source_prior_max_slope": 0.0425206099857505,
+      "source_min_single_group_root_normal_dot": 0.9996573602272462
     },
     {
       "original_vertex_ids": [
@@ -605,7 +627,8 @@
         20755
       ],
       "source_max_incident_unsupported_area_fraction": 0.28758853079804614,
-      "source_prior_max_slope": 0.11274888607523613
+      "source_prior_max_slope": 0.11274888607523613,
+      "source_min_single_group_root_normal_dot": 0.9995166838302304
     },
     {
       "original_vertex_ids": [
@@ -631,7 +654,8 @@
         19037
       ],
       "source_max_incident_unsupported_area_fraction": 0.9326474679552131,
-      "source_prior_max_slope": 0.025612472523750873
+      "source_prior_max_slope": 0.025612472523750873,
+      "source_min_single_group_root_normal_dot": 0.999487113665493
     },
     {
       "original_vertex_ids": [
@@ -657,7 +681,8 @@
         19381
       ],
       "source_max_incident_unsupported_area_fraction": 0.3501871775145762,
-      "source_prior_max_slope": 0.025612539546259482
+      "source_prior_max_slope": 0.025612539546259482,
+      "source_min_single_group_root_normal_dot": 0.9997557122848774
     },
     {
       "original_vertex_ids": [
@@ -683,7 +708,8 @@
         21101
       ],
       "source_max_incident_unsupported_area_fraction": 0.6010339301464765,
-      "source_prior_max_slope": 0.11343719327690943
+      "source_prior_max_slope": 0.11343719327690943,
+      "source_min_single_group_root_normal_dot": 0.9986716399257191
     },
     {
       "original_vertex_ids": [
@@ -709,7 +735,8 @@
         20759
       ],
       "source_max_incident_unsupported_area_fraction": 0.31997678035723415,
-      "source_prior_max_slope": 0.06767573841089508
+      "source_prior_max_slope": 0.06767573841089508,
+      "source_min_single_group_root_normal_dot": 0.9992940041295597
     },
     {
       "original_vertex_ids": [
@@ -735,7 +762,8 @@
         20417
       ],
       "source_max_incident_unsupported_area_fraction": 0.15783935024921594,
-      "source_prior_max_slope": 0.04386344996740054
+      "source_prior_max_slope": 0.04386344996740054,
+      "source_min_single_group_root_normal_dot": 0.9996177091231973
     },
     {
       "original_vertex_ids": [
@@ -761,10 +789,11 @@
         20075
       ],
       "source_max_incident_unsupported_area_fraction": 0.40370773291305295,
-      "source_prior_max_slope": 0.05215363533318909
+      "source_prior_max_slope": 0.05215363533318909,
+      "source_min_single_group_root_normal_dot": 0.9998766896340628
     }
   ],
-  "original_changed_vertex_count": 18,
+  "original_changed_vertex_count": 17,
   "all_affected_root_faces": [
     19378,
     19379,
@@ -807,8 +836,6 @@
     202515,
     202516,
     202526,
-    202547,
-    202548,
     202549,
     202568,
     202570,
@@ -819,9 +846,6 @@
     207867,
     207901,
     246165,
-    246184,
-    246187,
-    246188,
     246214,
     250416,
     282426,
@@ -830,8 +854,6 @@
     282433,
     282438,
     282439,
-    282446,
-    282448,
     282450,
     282451,
     282452,
@@ -845,9 +867,10 @@
     309352,
     309355
   ],
-  "affected_area_m2": 440.5523187108338,
+  "affected_area_m2": 440.2435424756259,
   "prior_max_slope": 0.43594101436726007,
   "candidate_max_slope": 0.38732782228119467,
+  "candidate_min_actual_root_normal_dot": 0.9270291291880495,
   "source_independent_held_metrics": {
     "n": 294,
     "old_median_m": 0.11238096199085756,
@@ -3513,7 +3536,6 @@
     "220155": 2.512889862060547,
     "220358": 2.720069646835327,
     "220359": 2.7970690727233887,
-    "220565": 2.6334264278411865,
     "10750": 3.808061361312866,
     "10249": 3.3137850761413574,
     "10500": 3.4647834300994873,
@@ -3538,7 +3560,6 @@
     "220155": 2.512889862060547,
     "220358": 2.720069646835327,
     "219562": 2.401991128921509,
-    "220565": 2.6334264278411865,
     "220359": 2.7970690727233887,
     "219363": 2.412917137145996,
     "219949": 2.5332350730895996,
@@ -3603,7 +3624,7 @@
     "228595": 3.9393372535705566,
     "228596": 3.906754970550537
   },
-  "candidate_final_vertex_count": 76,
+  "candidate_final_vertex_count": 75,
   "max_split_parent_displacement_disagreement_m": 2.8956004261004864e-14,
   "split_parent_conflicts": [],
   "independent_older_municipal_label_checks": [

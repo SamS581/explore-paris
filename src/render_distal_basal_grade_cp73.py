@@ -21,7 +21,7 @@ UV=[]
 for j,u in enumerate(m.uv_layers):
  b=np.empty(nf*6,np.float32);u.data.foreach_get('uv',b);uv=b.reshape(nf,3,2);assert np.array_equal(uv[finalids],Q[f'final_uv_{j}']);UV.append(b)
 affectedroots=set(J['all_affected_root_faces']);affected=np.flatnonzero(np.isin(parmap,list(affectedroots)));changed={int(k):v for k,v in J['candidate_final_vertex_changes_z'].items()};rootchanged={int(k):v for k,v in J['old_root_changes_z'].items()}
-assert len(rootchanged)==18 and len(changed)==76 and len(affectedroots)==78 and set(affected).issubset(set(finalids))
+assert len(rootchanged)==17 and len(changed)==75 and len(affectedroots)==71 and set(affected).issubset(set(finalids))
 assert set(np.flatnonzero(np.any(np.isin(ff,list(changed)),axis=1))).issubset(set(affected))
 old_eye_location=S.camera.location.copy();old_eye_rotation=S.camera.rotation_euler.copy()
 def direct_ground(x,y,start=150):
