@@ -1,0 +1,8 @@
+{
+  "static_registration_metrics": {},
+  "registration_gate": false,
+  "frozen_candidate_count": 12,
+  "both_epoch_color_qualified_count": 0,
+  "limits": "Source diagnostic only. Static mapped non-tree controls, independent spatial held registration; no georeference warp; old green ratio/fraction unchanged and both epochs strict \u00b1.45m robustness. Any color-qualified candidate still requires actual source canopy visual review; no new tree selected or geometry/render."
+}
+[(263518, False, [1.0, 0.1564625850340136]), (263083, False, [0.2, 0.1]), (251341, False, [0.034482758620689655, 0.0]), (263078, False, [0.0, 0.0]), (108429, False, [0.35374149659863946, 0.7891156462585034]), (108230, False, [0.04081632653061224, 0.7551020408163265]), (108350, False, [0.061224489795918366, 0.04081632653061224]), (108349, False, [0.0, 0.3673469387755102]), (108353, False, [0.0, 0.6870748299319728]), (108346, False, [0.0, 0.6802721088435374]), (108935, False, [0.28205128205128205, 0.9829059829059829]), (2030790, False, [0.05172413793103448, 0.9310344827586207])]
