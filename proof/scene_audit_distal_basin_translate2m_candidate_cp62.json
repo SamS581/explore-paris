@@ -1,0 +1,711 @@
+{
+  "source_baseline_cp61": "d8747479b78952a30f96c3e461754c2171b0c639",
+  "source_cut_summary": {
+    "removed_high_area_m2": 43.76874560269867,
+    "removed_area_by_plan_zone_m2": {
+      "inner_lip": 0.0,
+      "catch_water": 29.363164096380466,
+      "outer_crest": 14.405581719299617
+    },
+    "retained_low_coverage_area_m2": 189.92588603266609,
+    "unsupported_floor_backing_area_m2": 144.33278938579667,
+    "catch_water_area_m2": 334.2586754184629,
+    "main_distal_missing_water_area_m2": 18.45304703185665,
+    "max_area_reconstruction_residual_m2": 1.727090692682509e-14
+  },
+  "actual_source_terrain_other_faces_preserved": 363136,
+  "actual_source_terrain_cut_faces": 786,
+  "actual_exact_residual_faces": 565,
+  "actual_exact_old_coping_removal": {
+    "limestone": {
+      "exact_box_matches": 13,
+      "removed_faces": 78,
+      "other_faces_unchanged": 6514
+    },
+    "stone_light": {
+      "exact_box_matches": 13,
+      "removed_faces": 78,
+      "other_faces_unchanged": 18786
+    }
+  },
+  "actual_other_mesh_hashes_unchanged": 81,
+  "actual_all_camera_path_support_unchanged": true,
+  "actual_connector_support_samples_after_edit": 417,
+  "actual_connector_support_loss_after_edit": 0,
+  "actual_catch_water_first_hit_count": 102,
+  "actual_controls_changed": [],
+  "actual_crest_surface_rays": [
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -305.3162633501411,
+        278.4748903854729
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 486
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -309.5865726779678,
+        272.69271441696856
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950000762939453,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 486
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -303.32457082378295,
+        277.2628759224264
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6399993896484375,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 495
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -306.4978281015136,
+        270.8131054664023
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950000762939453,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 495
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -301.1489941699284,
+        276.42461319428674
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6400012969970703,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 504
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -303.12391345288034,
+        269.51311592438225
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950010299682617,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 505
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -298.8589747598026,
+        275.98685837771416
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6399993896484375,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 514
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -299.5725193800542,
+        268.83423964322384
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950010299682617,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 514
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -296.52760681772975,
+        275.9635839956578
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 523
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -295.95700142660604,
+        268.79814540659066
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.295001983642578,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 523
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -294.22930435548045,
+        276.3555329339183
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6400012969970703,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 532
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -292.3927618809046,
+        269.40598529215407
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2949981689453125,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 532
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -292.03742598084506,
+        277.1501947292698
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6400012969970703,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 541
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -288.99356629609156,
+        270.6383578988813
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.295001983642578,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 541
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -290.0219333932306,
+        278.32220488599035
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 550
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -285.86791225236186,
+        272.45592761268597
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.294999122619629,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 550
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -288.2471583038318,
+        279.83415447517456
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 560
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -283.1155662655894,
+        274.80068014434505
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950010299682617,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 560
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -286.76974905717157,
+        281.6377841755477
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6400012969970703,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 569
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -280.82437937934407,
+        277.5977742646637
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.294999122619629,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 569
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -285.63686249498534,
+        283.6755246436651
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 578
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -279.0674830821587,
+        280.75793063208613
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950010299682617,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 578
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -284.8846587756299,
+        285.88233404702834
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6399993896484375,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 587
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -277.90095505245506,
+        284.18028146470687
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950010299682617,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 587
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -284.53714719228253,
+        288.18777410862714
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6400012969970703,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 596
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -277.3620292372935,
+        287.7555900991294
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.294999122619629,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 596
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -284.6054198298037,
+        290.5182583984585
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 605
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -277.4679073967347,
+        291.3697376723446
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950010299682617,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 605
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -285.08729752086384,
+        292.79940110969864
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6399993896484375,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 615
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -278.21521004766026,
+        294.9073656366087
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.294999122619629,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 614
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -285.9673994019247,
+        294.958391349866
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.640000343322754,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 624
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -279.58008433215855,
+        298.25555784332846
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950000762939453,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 624
+      }
+    },
+    {
+      "type": "inner",
+      "point_xy_m": [
+        -287.2176338489424,
+        296.92631716291777
+      ],
+      "fit_z_m": 3.6400000000000006,
+      "actual": {
+        "object": "cp62_rounded_inner_lip",
+        "z_m": 3.6400012969970703,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 633
+      }
+    },
+    {
+      "type": "outer",
+      "point_xy_m": [
+        -281.5189653674674,
+        301.30744466897323
+      ],
+      "fit_z_m": 2.294999999999998,
+      "actual": {
+        "object": "cp62_municipal_outer_crest",
+        "z_m": 2.2950000762939453,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "face": 633
+      }
+    }
+  ],
+  "actual_floor_backing_rays": 26,
+  "actual_new_objects": [
+    {
+      "name": "cp62_retained_shortened_side_wall",
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "cp62_retained_shortened_side_cap",
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "cp62_rounded_inner_lip",
+      "vertices": 5152,
+      "faces": 1288
+    },
+    {
+      "name": "cp62_municipal_outer_crest",
+      "vertices": 3840,
+      "faces": 960
+    },
+    {
+      "name": "cp62_catch_water_visual",
+      "vertices": 960,
+      "faces": 320
+    },
+    {
+      "name": "cp62_inferred_unsupported_floor_only",
+      "vertices": 1392,
+      "faces": 464
+    },
+    {
+      "name": "cp62_main_missing_distal_water_only",
+      "vertices": 522,
+      "faces": 174
+    },
+    {
+      "name": "cp62_main_missing_distal_floor_only",
+      "vertices": 522,
+      "faces": 174
+    }
+  ],
+  "actual_camera": "distal_basin_translate2m",
+  "actual_camera_xyz_m": [
+    -262.07562255859375,
+    305.2076110839844,
+    5.5437493324279785
+  ],
+  "actual_camera_rotation": [
+    1.4907118082046509,
+    -1.3184993008508172e-07,
+    2.251835823059082
+  ],
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_connector_417": 417,
+  "actual_prior_connector_loss": [],
+  "actual_prior_treads_265": 265,
+  "actual_prior_tower_source_support_64": 64,
+  "limits": "Municipal 37-point paired outer wall lines exact circular source representation, holdout same line not independent survey. Wet vintage vs dry epoch visibly distinct, different registration. Dry inner trace and candidate 0.90m broad visual roll, wet held ratios; main/outer crest elevations from municipal labels, actual low floor source only. Catch water level inferred from 2.29m crest, 1.35m observed floor; not measured current water or jets. 2024 temporary construction and high 2023 event surface excluded. No baked orthophotos or copied sculpture. Generic stone/water same prior materials; no new operational jets, current water inferred."
+}

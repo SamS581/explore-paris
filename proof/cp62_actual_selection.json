@@ -1,0 +1,20 @@
+{
+  "selection": "Scoped optional CP62 physical source-supported overflow basin geometry; CP61 preserved, main CP2 unchanged. No global close-range realism acceptance.",
+  "wide_candidate_commit": "1fe3c30c516fd462a2aaebf54af738473bc8fda6",
+  "translated_baseline_commit": "64495f9fa188981ddd03a6086ca025a67df1f572",
+  "translated_exact_camera_exposure_equal": true,
+  "wide_translated_controlled_geometry_audits_equal": true,
+  "source_projection_region_pixels": 28058,
+  "region_display_rgb_delta": 0.11361898811844932,
+  "outside_region_display_rgb_delta": 0.0004251586471439056,
+  "region_dark_pixel_proxy_prior_candidate": [
+    3539,
+    3557
+  ],
+  "actual_102_catch_water_first_hits": 102,
+  "actual_18_controls_unchanged": true,
+  "actual_34_crest_max_error_m": 1.983642579972411e-06,
+  "actual_connector_after_edit": 417,
+  "actual_route_loss": 0,
+  "visual": "Source-supported rounded inner lip and actual water plane persist from exact matched translated mapped-path eye. Dark external gaps, overbright stone and poor near foliage still major, dark pixel proxy may increase from shadow; do not claim overall hole removal. Source physical geometry useful and optional, appearance next."
+}
