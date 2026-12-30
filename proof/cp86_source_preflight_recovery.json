@@ -1,0 +1,13 @@
+{
+  "source_preflight": "PASS root actual execution exit0",
+  "source_data_sha256": "3aae1d737986fc174c41f1a073cadd6f12d0496c91e14ac6204c790848b77b7d",
+  "source_qualified_overlap_m2": 9.243348573349662,
+  "source_retained_residual_area_m2": 5.08716735,
+  "source_residual_triangles": 65,
+  "source_route_separation_m": 108.19,
+  "source_residual_overlap_m2": 0,
+  "cp42_rebuild_audit_sha256": "a2804157bef309536c2fabf0668b1a8e875f58b5fe24fb90b8cfed172c7ffc39",
+  "cp42_rebuilt_blend_bytes": 47650116,
+  "cp42_rebuilt_blend_sha256": "76f54509321fa7162134e3fd26eb26d7600a591510318b1990dba87315d75640",
+  "limits": "Root-reported exact deterministic source audit match. New serialized .blend binary checksum differs from the prior rebuild; no byte-identical claim. Compact recovery privately retained by owner; no private link or ID published. CP86 geometry source gate only; actual candidate not yet run."
+}
