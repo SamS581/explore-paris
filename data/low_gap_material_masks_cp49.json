@@ -1,0 +1,4398 @@
+{
+  "sources": [
+    {
+      "file": "low_gap_lower_ortho_cp48.jpg",
+      "source": "IGN BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=CRS%3A84&BBOX=2.2896084052932%2C48.86163239016063%2C2.2899899848246497%2C48.861893165133054&WIDTH=560&HEIGHT=580&FORMAT=image%2Fjpeg",
+      "bounds_xy_m": [
+        -359,
+        375,
+        -331,
+        404
+      ],
+      "size_px": [
+        560,
+        580
+      ],
+      "sha256": "5e0fece3da131b9b016145a87becc9aa781e9ca9a14cad2675d45f4c16cabe85",
+      "limits": "Official aerial image documentary material semantics only, date/native resolution and alignment uncertain. No ground-level source pixels embedded."
+    },
+    {
+      "file": "low_gap_upper_ortho_cp48.jpg",
+      "source": "IGN BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=CRS%3A84&BBOX=2.288940641113163%2C48.86194711857562%2C2.2892268257617503%2C48.86214494786505&WIDTH=420&HEIGHT=440&FORMAT=image%2Fjpeg",
+      "bounds_xy_m": [
+        -408,
+        410,
+        -387,
+        432
+      ],
+      "size_px": [
+        420,
+        440
+      ],
+      "sha256": "3659542b393c43d5aade75e134c4ef3337c439ea9a6b75d03cade766612d2b0d",
+      "limits": "Official aerial image documentary material semantics only, date/native resolution and alignment uncertain. No ground-level source pixels embedded."
+    },
+    {
+      "file": "low_gap_lower_ortho_2016-2020_cp48.jpg",
+      "source": "IGN BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=CRS%3A84&BBOX=2.2896084052932%2C48.86163239016063%2C2.2899899848246497%2C48.861893165133054&WIDTH=560&HEIGHT=580&FORMAT=image%2Fjpeg",
+      "bounds_xy_m": [
+        -359,
+        375,
+        -331,
+        404
+      ],
+      "size_px": [
+        560,
+        580
+      ],
+      "sha256": "31785d7bd6e21965901fa7a61ee142f790225caa592a311f2a0bc6763651f21f",
+      "limits": "Official IGN historical aerial for semantic evidence only, date/native resolution and alignment uncertain. No ground-level texture embedding.",
+      "layer": "2016-2020 pre-event lower terrace"
+    }
+  ],
+  "coordinate_basis": {
+    "A": [
+      -423.273,
+      415.303
+    ],
+    "U": [
+      0.713898831883992,
+      -0.7002488542187496
+    ],
+    "V": [
+      0.7002488542187496,
+      0.713898831883992
+    ]
+  },
+  "regions": [
+    {
+      "name": "lower_local_paved_apron",
+      "s": [
+        75.7,
+        82.0
+      ],
+      "c": [
+        29.1,
+        35.8
+      ],
+      "z": [
+        9.7,
+        11.1
+      ],
+      "source": "Current and ordinary 2016\u201320 IGN aerial show persistent mineral apron under transient objects/shadow; mapped footway approach way/1213647864 and adjacent way/472119301, exact material species unknown.",
+      "actual_cp48_ortho_qualified_counts": {
+        "foreground_ground_crack": 122
+      },
+      "actual_cp48_ortho_face_count": 19,
+      "actual_cp48_qualified_rays": [
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            97,
+            339
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            77.62775497191203,
+            30.01900534709211,
+            10.112391471862793
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            102,
+            339
+          ],
+          "source_face": 34140,
+          "source_hit_stcz": [
+            77.59480483051414,
+            30.1467328480591,
+            10.110386848449707
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            113,
+            339
+          ],
+          "source_face": 34141,
+          "source_hit_stcz": [
+            77.5368539808171,
+            30.43430876453732,
+            10.106682777404785
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            122,
+            339
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.48014129742907,
+            30.66906600065536,
+            10.103189468383789
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            93,
+            340
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            77.9123019916739,
+            30.002382710411485,
+            10.100053787231445
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            97,
+            340
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            77.88696399297204,
+            30.102694632763054,
+            10.098454475402832
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            101,
+            340
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            77.86154343062353,
+            30.20339579550556,
+            10.09684944152832
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            105,
+            340
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            77.83599714826588,
+            30.304486615203263,
+            10.095239639282227
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            110,
+            340
+          ],
+          "source_face": 34140,
+          "source_hit_stcz": [
+            77.80396716222276,
+            30.431406767332582,
+            10.093216896057129
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            114,
+            340
+          ],
+          "source_face": 34141,
+          "source_hit_stcz": [
+            77.78228179121128,
+            30.53453201821073,
+            10.09179973602295
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            118,
+            340
+          ],
+          "source_face": 34141,
+          "source_hit_stcz": [
+            77.76254720436134,
+            30.638544807309493,
+            10.09047794342041
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            122,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.74186401066513,
+            30.74265307354695,
+            10.089110374450684
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            127,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.7084910534918,
+            30.871291023768848,
+            10.087015151977539
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            131,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.68169394462856,
+            30.974702997505478,
+            10.085330963134766
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            135,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.65477069919194,
+            31.078461471834814,
+            10.083641052246094
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            139,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.62774393677383,
+            31.18267412938096,
+            10.081944465637207
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            143,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.60061282424569,
+            31.287254657418924,
+            10.080241203308105
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            147,
+            340
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.57337819473605,
+            31.392289368673698,
+            10.078530311584473
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            151,
+            340
+          ],
+          "source_face": 34305,
+          "source_hit_stcz": [
+            77.54785636454787,
+            31.498149174708775,
+            10.076906204223633
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            155,
+            340
+          ],
+          "source_face": 34305,
+          "source_hit_stcz": [
+            77.52674981339007,
+            31.60534749478907,
+            10.075506210327148
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            159,
+            340
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.50021943230087,
+            31.71179970097788,
+            10.073827743530273
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            163,
+            340
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.4718769005513,
+            31.818312559228097,
+            10.072056770324707
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            168,
+            340
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.43630896711109,
+            31.95206462156543,
+            10.069831848144531
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            173,
+            340
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.40053191688659,
+            32.08650926852392,
+            10.067596435546875
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            177,
+            340
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.37179418772457,
+            32.19455813500303,
+            10.06579875946045
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            184,
+            340
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.32118959065568,
+            32.384693317363826,
+            10.062637329101562
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            191,
+            340
+          ],
+          "source_face": 34631,
+          "source_hit_stcz": [
+            77.27390582555542,
+            32.57680340341459,
+            10.059639930725098
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            202,
+            340
+          ],
+          "source_face": 34631,
+          "source_hit_stcz": [
+            77.19118318106405,
+            32.8802640671558,
+            10.054490089416504
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            89,
+            341
+          ],
+          "source_face": 33959,
+          "source_hit_stcz": [
+            78.18411330229411,
+            29.985408240200098,
+            10.087986946105957
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            97,
+            341
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            78.13816367655139,
+            30.183828444710116,
+            10.08494758605957
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            101,
+            341
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            78.1136142812955,
+            30.28311848610434,
+            10.083342552185059
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            106,
+            341
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            78.08274922559723,
+            30.40776147368573,
+            10.081328392028809
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            110,
+            341
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            78.05799237981408,
+            30.50791672515108,
+            10.07970905303955
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            114,
+            341
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            78.03310939745754,
+            30.608418477209128,
+            10.078084945678711
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            118,
+            341
+          ],
+          "source_face": 34140,
+          "source_hit_stcz": [
+            78.00814385145435,
+            30.709309469658113,
+            10.076454162597656
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            123,
+            341
+          ],
+          "source_face": 34141,
+          "source_hit_stcz": [
+            77.98231909207433,
+            30.83744295750963,
+            10.074695587158203
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            127,
+            341
+          ],
+          "source_face": 34141,
+          "source_hit_stcz": [
+            77.96309571654615,
+            30.940760246037424,
+            10.073363304138184
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            131,
+            341
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.93736335356036,
+            31.04269448934287,
+            10.071687698364258
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            136,
+            341
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.90484685860869,
+            31.17063360647971,
+            10.069573402404785
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            140,
+            341
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.87873441964568,
+            31.27343472611331,
+            10.067874908447266
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            146,
+            341
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.83931390461863,
+            31.42837256311162,
+            10.065315246582031
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            150,
+            341
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.81295210845866,
+            31.532168778468076,
+            10.063599586486816
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            155,
+            341
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.7798329655673,
+            31.66250911390493,
+            10.061446189880371
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            159,
+            341
+          ],
+          "source_face": 34305,
+          "source_hit_stcz": [
+            77.75451858590637,
+            31.76750370986889,
+            10.059785842895508
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            163,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.73212746653795,
+            31.87352751862635,
+            10.05827522277832
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            167,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.70463723136743,
+            31.978909980166602,
+            10.056497573852539
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            173,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.66320448818759,
+            32.13777325477268,
+            10.053815841674805
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            177,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.63544394248525,
+            32.244215754861656,
+            10.052019119262695
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            181,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.60757987980142,
+            32.35111243816743,
+            10.050215721130371
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            185,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.57959009710845,
+            32.4583987784284,
+            10.048404693603516
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            189,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.55147542753487,
+            32.56616108836956,
+            10.046586036682129
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            193,
+            341
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.5232786108789,
+            32.674355795064145,
+            10.044760704040527
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            199,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.49612983175369,
+            32.83970631338897,
+            10.042820930480957
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            203,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.49251302096027,
+            32.95238982499461,
+            10.042290687561035
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            207,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.48887567339625,
+            33.06518143578862,
+            10.041759490966797
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            211,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.48523957552501,
+            33.17810251567009,
+            10.041227340698242
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            215,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.48158335744743,
+            33.29117485110241,
+            10.040695190429688
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            219,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.47792838906264,
+            33.4043766556222,
+            10.040163040161133
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            223,
+            341
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.47427467037062,
+            33.517707929229466,
+            10.039628982543945
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            227,
+            341
+          ],
+          "source_face": 34799,
+          "source_hit_stcz": [
+            77.48898323395024,
+            33.63301998115085,
+            10.040068626403809
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            232,
+            341
+          ],
+          "source_face": 34799,
+          "source_hit_stcz": [
+            77.51383608177358,
+            33.77756159645148,
+            10.040958404541016
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            236,
+            341
+          ],
+          "source_face": 34962,
+          "source_hit_stcz": [
+            77.53381180439837,
+            33.89303860934562,
+            10.04167652130127
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            240,
+            341
+          ],
+          "source_face": 34963,
+          "source_hit_stcz": [
+            77.55389354339025,
+            34.00832037719793,
+            10.042401313781738
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            244,
+            341
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            77.57455643530082,
+            34.123445474163994,
+            10.043156623840332
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            248,
+            341
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            77.59580048013012,
+            34.23841390024384,
+            10.043943405151367
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            253,
+            341
+          ],
+          "source_face": 35127,
+          "source_hit_stcz": [
+            77.62182950553334,
+            34.38184357278379,
+            10.044901847839355
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            259,
+            341
+          ],
+          "source_face": 35127,
+          "source_hit_stcz": [
+            77.65182104123755,
+            34.553483468329844,
+            10.045984268188477
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            266,
+            341
+          ],
+          "source_face": 35127,
+          "source_hit_stcz": [
+            77.6867019076257,
+            34.753216739844184,
+            10.047245025634766
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            122,
+            342
+          ],
+          "source_face": 34139,
+          "source_hit_stcz": [
+            78.23187804500093,
+            30.88050356820411,
+            10.061726570129395
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            135,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            78.16006246121513,
+            31.209496219892763,
+            10.056771278381348
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            140,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            78.1285256491087,
+            31.336087908814413,
+            10.05465030670166
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            144,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            78.10318002712829,
+            31.43784577759156,
+            10.052946090698242
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            148,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            78.07775142493698,
+            31.539949730397147,
+            10.05123519897461
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            152,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            78.05217573283743,
+            31.64246512662131,
+            10.049517631530762
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            157,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            78.02011966956645,
+            31.771155106177016,
+            10.047361373901367
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            161,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.99435831340301,
+            31.874557082371414,
+            10.045629501342773
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            165,
+            342
+          ],
+          "source_face": 34303,
+          "source_hit_stcz": [
+            77.96849302369381,
+            31.97837008542012,
+            10.043889999389648
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            169,
+            342
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.94449137229265,
+            32.082985147092984,
+            10.042250633239746
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            175,
+            342
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.90437731439407,
+            32.239850315532436,
+            10.039566040039062
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            179,
+            342
+          ],
+          "source_face": 34467,
+          "source_hit_stcz": [
+            77.87748876891288,
+            32.3449680069981,
+            10.03776741027832
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            183,
+            342
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            77.86106655762451,
+            32.45231533348741,
+            10.036535263061523
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            187,
+            342
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            77.85487102943186,
+            32.56165722611009,
+            10.035857200622559
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            191,
+            342
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            77.84863401113375,
+            32.67117216074699,
+            10.035177230834961
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            196,
+            342
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            77.84082924027393,
+            32.808303293177886,
+            10.034326553344727
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            200,
+            342
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            77.83455239812741,
+            32.918163895278965,
+            10.033644676208496
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            204,
+            342
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            77.82832037860042,
+            33.02819670626576,
+            10.03296184539795
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            208,
+            342
+          ],
+          "source_face": 34634,
+          "source_hit_stcz": [
+            77.83980829467882,
+            33.14073442038048,
+            10.033246040344238
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            212,
+            342
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.83828864994855,
+            33.25158495311277,
+            10.032820701599121
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            216,
+            342
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.83491203193837,
+            33.36232392902076,
+            10.032294273376465
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            220,
+            342
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.83153666362098,
+            33.47319237401622,
+            10.031767845153809
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            224,
+            342
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.82818391489549,
+            33.58416850163579,
+            10.031240463256836
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            228,
+            342
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.82481104596366,
+            33.6952958848062,
+            10.030713081359863
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            232,
+            342
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            77.82139627036211,
+            33.806553153628336,
+            10.030184745788574
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            236,
+            342
+          ],
+          "source_face": 34798,
+          "source_hit_stcz": [
+            77.82534736100409,
+            33.91853779095027,
+            10.030055046081543
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            240,
+            342
+          ],
+          "source_face": 34799,
+          "source_hit_stcz": [
+            77.84502111421332,
+            34.03179495884382,
+            10.030786514282227
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            244,
+            342
+          ],
+          "source_face": 34799,
+          "source_hit_stcz": [
+            77.86421806461385,
+            34.14484092713178,
+            10.03149127960205
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            249,
+            342
+          ],
+          "source_face": 34963,
+          "source_hit_stcz": [
+            77.88877864912146,
+            34.285932532818684,
+            10.032403945922852
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            254,
+            342
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            77.91316369222928,
+            34.42672371022519,
+            10.033306121826172
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            258,
+            342
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            77.93369349109592,
+            34.53923888867121,
+            10.034086227416992
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            262,
+            342
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            77.95419942067788,
+            34.65151691540566,
+            10.03486442565918
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            266,
+            342
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            77.97466052764032,
+            34.76362273325441,
+            10.03564167022705
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            270,
+            342
+          ],
+          "source_face": 35127,
+          "source_hit_stcz": [
+            77.99451536270658,
+            34.87551860119032,
+            10.03638744354248
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            274,
+            342
+          ],
+          "source_face": 35127,
+          "source_hit_stcz": [
+            78.01380749880343,
+            34.98724725901167,
+            10.037101745605469
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            170,
+            343
+          ],
+          "source_face": 34307,
+          "source_hit_stcz": [
+            78.20290037635114,
+            32.162042413670704,
+            10.029912948608398
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            175,
+            343
+          ],
+          "source_face": 34470,
+          "source_hit_stcz": [
+            78.19255088004087,
+            32.29488207057956,
+            10.02890682220459
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            189,
+            343
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            78.1790464953991,
+            32.67098252024919,
+            10.026948928833008
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            196,
+            343
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            78.16877726781736,
+            32.859088273252425,
+            10.025771141052246
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            204,
+            343
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            78.15698219434358,
+            33.0746803383979,
+            10.024421691894531
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            211,
+            343
+          ],
+          "source_face": 34471,
+          "source_hit_stcz": [
+            78.14663665157909,
+            33.26382267722943,
+            10.023237228393555
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            216,
+            343
+          ],
+          "source_face": 34634,
+          "source_hit_stcz": [
+            78.14715439365186,
+            33.400182910958335,
+            10.022832870483398
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            220,
+            343
+          ],
+          "source_face": 34634,
+          "source_hit_stcz": [
+            78.1628558038125,
+            33.51103986000092,
+            10.023367881774902
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            224,
+            343
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            78.16829528923587,
+            33.62072263036174,
+            10.023327827453613
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            230,
+            343
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            78.16363484916864,
+            33.78402176501922,
+            10.02254581451416
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            234,
+            343
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            78.16050050676303,
+            33.89303198704201,
+            10.022024154663086
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            239,
+            343
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            78.15661671642599,
+            34.0294778666879,
+            10.021369934082031
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            244,
+            343
+          ],
+          "source_face": 34635,
+          "source_hit_stcz": [
+            78.15269185254775,
+            34.166139944710494,
+            10.020715713500977
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            249,
+            343
+          ],
+          "source_face": 34798,
+          "source_hit_stcz": [
+            78.16835360365462,
+            34.30418831807219,
+            10.021162033081055
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            254,
+            343
+          ],
+          "source_face": 34799,
+          "source_hit_stcz": [
+            78.1917227228266,
+            34.44257232015718,
+            10.02204418182373
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            259,
+            343
+          ],
+          "source_face": 34962,
+          "source_hit_stcz": [
+            78.2153478642237,
+            34.580651728319175,
+            10.02293872833252
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            263,
+            343
+          ],
+          "source_face": 34963,
+          "source_hit_stcz": [
+            78.23425921633667,
+            34.69093818879328,
+            10.02365779876709
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            271,
+            343
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            78.27360959750631,
+            34.911043179904105,
+            10.025182723999023
+          ]
+        },
+        {
+          "label": "foreground_ground_crack",
+          "pixel_xy": [
+            276,
+            343
+          ],
+          "source_face": 35126,
+          "source_hit_stcz": [
+            78.29839162940547,
+            35.04824821358126,
+            10.026145935058594
+          ]
+        }
+      ],
+      "area_plan_m2": 42.20999999999995
+    },
+    {
+      "name": "lower_step_approach_mineral",
+      "s": [
+        69.2,
+        74.0
+      ],
+      "c": [
+        35.0,
+        41.7
+      ],
+      "z": [
+        9.7,
+        11.1
+      ],
+      "source": "Current and ordinary 2016\u201320 IGN aerial show clear mineral approach, mapped footway way/595908354 ending at steps way/595908336; no stair or garden extent change.",
+      "actual_cp48_ortho_qualified_counts": {
+        "near_step_ground_crack": 82
+      },
+      "actual_cp48_ortho_face_count": 11,
+      "actual_cp48_qualified_rays": [
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            439,
+            319
+          ],
+          "source_face": 37102,
+          "source_hit_stcz": [
+            72.00829893083856,
+            41.25843280467748,
+            10.551202774047852
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            442,
+            319
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.12597257862726,
+            41.3453009883452,
+            10.553132057189941
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            445,
+            319
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.23743629242409,
+            41.432703877253715,
+            10.554956436157227
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            448,
+            319
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.34787770869934,
+            41.51927500635378,
+            10.5567626953125
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            451,
+            319
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.45729724401724,
+            41.60505753200786,
+            10.558552742004395
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            415,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            71.46771680907872,
+            40.43138906973088,
+            10.504097938537598
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            421,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            71.70172717294471,
+            40.61864754171081,
+            10.508292198181152
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            425,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            71.85522609780769,
+            40.74151096677433,
+            10.511043548583984
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            428,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            71.96912102253125,
+            40.83262376172189,
+            10.513083457946777
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            431,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.08190733700825,
+            40.922905629989515,
+            10.515106201171875
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            434,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.19367093739936,
+            41.01231258208618,
+            10.517107963562012
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            438,
+            320
+          ],
+          "source_face": 37099,
+          "source_hit_stcz": [
+            72.34103649369698,
+            41.13022860466139,
+            10.519750595092773
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            441,
+            320
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            72.45520781109573,
+            41.216440028234295,
+            10.521801948547363
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            444,
+            320
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            72.57698739546443,
+            41.299427305471376,
+            10.523999214172363
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            447,
+            320
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            72.69750711403569,
+            41.381563535822174,
+            10.526175498962402
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            450,
+            320
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            72.81678833670863,
+            41.462826932823305,
+            10.528326988220215
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            453,
+            320
+          ],
+          "source_face": 36934,
+          "source_hit_stcz": [
+            72.93481011014839,
+            41.543282439300654,
+            10.530458450317383
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            404,
+            321
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            71.57977479375377,
+            39.96553484846372,
+            10.46829891204834
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            409,
+            321
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            71.79701932964512,
+            40.11946269413367,
+            10.472558975219727
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            412,
+            321
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            71.92554509438163,
+            40.21052058652215,
+            10.475077629089355
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            415,
+            321
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            72.05263711817796,
+            40.30059962919391,
+            10.477570533752441
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            418,
+            321
+          ],
+          "source_face": 36935,
+          "source_hit_stcz": [
+            72.17842487012159,
+            40.38969857245618,
+            10.480036735534668
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            421,
+            321
+          ],
+          "source_face": 36934,
+          "source_hit_stcz": [
+            72.30284424051518,
+            40.47788277569907,
+            10.482477188110352
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            424,
+            321
+          ],
+          "source_face": 36934,
+          "source_hit_stcz": [
+            72.4260029119828,
+            40.565129619330705,
+            10.484891891479492
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            427,
+            321
+          ],
+          "source_face": 36934,
+          "source_hit_stcz": [
+            72.54781498836375,
+            40.65148309284208,
+            10.48728084564209
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            430,
+            321
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.64750522136391,
+            40.742085591993764,
+            10.489212036132812
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            433,
+            321
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.74391390455772,
+            40.83254712457923,
+            10.49107837677002
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            441,
+            321
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.99722823921797,
+            41.070160075018755,
+            10.495977401733398
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            391,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            71.69026107537309,
+            39.42627998588468,
+            10.433042526245117
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            395,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            71.82911520455748,
+            39.55893111465965,
+            10.435943603515625
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            399,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            71.96640112494312,
+            39.690086767060784,
+            10.438812255859375
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            402,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.06835814958336,
+            39.787486726708785,
+            10.440942764282227
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            406,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.20298653800145,
+            39.91607840778031,
+            10.443754196166992
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            409,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.3029614110388,
+            40.01157686297128,
+            10.445842742919922
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            412,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.40208702856876,
+            40.10628504845925,
+            10.44791316986084
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            415,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.50038476049045,
+            40.20018117778081,
+            10.449966430664062
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            418,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.59787680983152,
+            40.2933297771976,
+            10.452003479003906
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            422,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.7266245193953,
+            40.41632421095789,
+            10.454692840576172
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            428,
+            322
+          ],
+          "source_face": 36930,
+          "source_hit_stcz": [
+            72.91712143975063,
+            40.59830552329863,
+            10.458672523498535
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            337,
+            323
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.46413666814718,
+            37.31725090656829,
+            10.392388343811035
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            341,
+            323
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.48565114557842,
+            37.47365069033221,
+            10.392690658569336
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            344,
+            323
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.5018017813834,
+            37.59080471922013,
+            10.39291763305664
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            347,
+            323
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.51793021416076,
+            37.70789422184646,
+            10.393142700195312
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            350,
+            323
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.53401424088284,
+            37.82485467194958,
+            10.393369674682617
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            355,
+            323
+          ],
+          "source_face": 36601,
+          "source_hit_stcz": [
+            71.55583993301482,
+            38.02020369770794,
+            10.393628120422363
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            358,
+            323
+          ],
+          "source_face": 36763,
+          "source_hit_stcz": [
+            71.56386038497925,
+            38.13793254712749,
+            10.393661499023438
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            362,
+            323
+          ],
+          "source_face": 36763,
+          "source_hit_stcz": [
+            71.58872897832126,
+            38.293048304366906,
+            10.394043922424316
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            365,
+            323
+          ],
+          "source_face": 36763,
+          "source_hit_stcz": [
+            71.60735214883789,
+            38.40925051901634,
+            10.394330978393555
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            370,
+            323
+          ],
+          "source_face": 36763,
+          "source_hit_stcz": [
+            71.63835223391726,
+            38.602655093000266,
+            10.394808769226074
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            373,
+            323
+          ],
+          "source_face": 36763,
+          "source_hit_stcz": [
+            71.65692933212159,
+            38.71855562967652,
+            10.395095825195312
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            377,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            71.79377456566725,
+            38.855477446959185,
+            10.39815902709961
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            380,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            71.89850888526266,
+            38.95667029285713,
+            10.400508880615234
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            383,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.00234995985967,
+            39.05698697289135,
+            10.402838706970215
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            386,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.10529820602255,
+            39.15647064342431,
+            10.405149459838867
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            389,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.20737499365043,
+            39.255099517992655,
+            10.407439231872559
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            392,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.3085371663808,
+            39.35287401316063,
+            10.409710884094238
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            396,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.44215617076935,
+            39.48197178166092,
+            10.412708282470703
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            399,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.54144387452091,
+            39.57782215277997,
+            10.414934158325195
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            402,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.639774640141,
+            39.672904873787914,
+            10.417142868041992
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            408,
+            323
+          ],
+          "source_face": 36767,
+          "source_hit_stcz": [
+            72.83414692646971,
+            39.86065385094669,
+            10.421503067016602
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            353,
+            324
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.95085062701114,
+            37.89571444827831,
+            10.365663528442383
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            356,
+            324
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.9664814287668,
+            38.010434933174494,
+            10.365897178649902
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            359,
+            324
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.98211139739394,
+            38.12506910534569,
+            10.366129875183105
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            362,
+            324
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            71.99769737653007,
+            38.23961738135617,
+            10.366363525390625
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            365,
+            324
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            72.01330389243681,
+            38.35405755817829,
+            10.366594314575195
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            368,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.09283048045118,
+            38.45950763587989,
+            10.368463516235352
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            371,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.17584065346378,
+            38.56367243736419,
+            10.3704195022583
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            374,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.25826134227248,
+            38.66713078248491,
+            10.37236499786377
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            377,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.340136119804,
+            38.76992541104026,
+            10.374295234680176
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            380,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.42144278303073,
+            38.871991796768654,
+            10.376214027404785
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            383,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.50220353498031,
+            38.97339446593169,
+            10.378118515014648
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            387,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.60906826033056,
+            39.1074981207113,
+            10.38063907623291
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            390,
+            324
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.68856206489028,
+            39.20731608482569,
+            10.382514953613281
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            393,
+            324
+          ],
+          "source_face": 36766,
+          "source_hit_stcz": [
+            72.77160314758132,
+            39.305740256970196,
+            10.384481430053711
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            401,
+            324
+          ],
+          "source_face": 36766,
+          "source_hit_stcz": [
+            72.99903890977822,
+            39.56306833170605,
+            10.389885902404785
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            353,
+            325
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            72.33757037845777,
+            37.851281417038926,
+            10.338708877563477
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            356,
+            325
+          ],
+          "source_face": 36599,
+          "source_hit_stcz": [
+            72.35275045463257,
+            37.96402087490313,
+            10.338949203491211
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            359,
+            325
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.40730950384916,
+            38.071783648710706,
+            10.340258598327637
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            362,
+            325
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.48796494743833,
+            38.175690636590986,
+            10.34228229522705
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            365,
+            325
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.56811721954855,
+            38.27889033497915,
+            10.344290733337402
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            369,
+            325
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.67412077534843,
+            38.415440863806836,
+            10.346948623657227
+          ]
+        },
+        {
+          "label": "near_step_ground_crack",
+          "pixel_xy": [
+            375,
+            325
+          ],
+          "source_face": 36603,
+          "source_hit_stcz": [
+            72.83138825331025,
+            38.6179635609938,
+            10.35089111328125
+          ]
+        }
+      ],
+      "area_plan_m2": 32.16
+    },
+    {
+      "name": "upper_stone_flank_passage",
+      "s": [
+        8.5,
+        18.7
+      ],
+      "c": [
+        19.1,
+        26.0
+      ],
+      "z": [
+        13.4,
+        16.7
+      ],
+      "source": "Current IGN aerial shows pale continuous hardscape between source walls and actual classified source terrain. Geometry/source wall CP47 preserved, no unsupported far-hit closure.",
+      "actual_cp48_ortho_qualified_counts": {
+        "right_wall_base": 42,
+        "right_wall_base_triangle": 81
+      },
+      "actual_cp48_ortho_face_count": 116,
+      "actual_cp48_qualified_rays": [
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            375,
+            220
+          ],
+          "source_face": 282491,
+          "source_hit_stcz": [
+            17.759334776627203,
+            24.809246998383294,
+            15.16431713104248
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            377,
+            220
+          ],
+          "source_face": 157035,
+          "source_hit_stcz": [
+            15.668784942586862,
+            25.17019871490544,
+            15.272598266601562
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            378,
+            220
+          ],
+          "source_face": 200960,
+          "source_hit_stcz": [
+            14.252385117835196,
+            25.326127054738606,
+            15.34703254699707
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            379,
+            220
+          ],
+          "source_face": 105307,
+          "source_hit_stcz": [
+            13.490703798827617,
+            25.542116432161237,
+            15.38546085357666
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            373,
+            221
+          ],
+          "source_face": 342248,
+          "source_hit_stcz": [
+            16.78723038273464,
+            24.16727525370372,
+            14.950199127197266
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            375,
+            221
+          ],
+          "source_face": 342233,
+          "source_hit_stcz": [
+            14.439153580546096,
+            24.500306244121568,
+            15.067519187927246
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            376,
+            221
+          ],
+          "source_face": 282616,
+          "source_hit_stcz": [
+            13.261647798498121,
+            24.674257213766985,
+            15.126277923583984
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            377,
+            221
+          ],
+          "source_face": 221135,
+          "source_hit_stcz": [
+            11.818230424570093,
+            24.830273697376825,
+            15.198963165283203
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            378,
+            221
+          ],
+          "source_face": 295600,
+          "source_hit_stcz": [
+            10.825189263787832,
+            25.030757344555454,
+            15.247894287109375
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            370,
+            222
+          ],
+          "source_face": 319189,
+          "source_hit_stcz": [
+            16.44547787338425,
+            23.303395577442974,
+            14.70254898071289
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            371,
+            222
+          ],
+          "source_face": 342231,
+          "source_hit_stcz": [
+            15.481313735969675,
+            23.481804497252575,
+            14.748151779174805
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            372,
+            222
+          ],
+          "source_face": 330401,
+          "source_hit_stcz": [
+            14.277875604996048,
+            23.640834902627663,
+            14.805757522583008
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            373,
+            222
+          ],
+          "source_face": 200955,
+          "source_hit_stcz": [
+            13.098162558798474,
+            23.80744833239924,
+            14.862125396728516
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            374,
+            222
+          ],
+          "source_face": 219799,
+          "source_hit_stcz": [
+            11.851043981718796,
+            23.972964394581616,
+            14.921814918518066
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            375,
+            222
+          ],
+          "source_face": 294752,
+          "source_hit_stcz": [
+            10.717201523917684,
+            24.154305935935493,
+            14.975753784179688
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            376,
+            222
+          ],
+          "source_face": 262340,
+          "source_hit_stcz": [
+            9.857301281453207,
+            24.3650498507496,
+            15.015848159790039
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            377,
+            222
+          ],
+          "source_face": 262358,
+          "source_hit_stcz": [
+            9.165687523578926,
+            24.59410948724258,
+            15.047435760498047
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            367,
+            223
+          ],
+          "source_face": 319196,
+          "source_hit_stcz": [
+            16.629351193127246,
+            22.49063714779638,
+            14.427391052246094
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            368,
+            223
+          ],
+          "source_face": 319203,
+          "source_hit_stcz": [
+            15.430692380200167,
+            22.637299131636823,
+            14.482259750366211
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            369,
+            223
+          ],
+          "source_face": 294761,
+          "source_hit_stcz": [
+            14.19633313282899,
+            22.785492622370757,
+            14.538790702819824
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            371,
+            223
+          ],
+          "source_face": 176966,
+          "source_hit_stcz": [
+            11.938341987986437,
+            23.11955312312799,
+            14.641542434692383
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            372,
+            223
+          ],
+          "source_face": 295620,
+          "source_hit_stcz": [
+            10.836937410458498,
+            23.296718705433424,
+            14.691509246826172
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            373,
+            223
+          ],
+          "source_face": 319658,
+          "source_hit_stcz": [
+            9.41622011688017,
+            23.448027397979292,
+            14.756780624389648
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            363,
+            224
+          ],
+          "source_face": 245142,
+          "source_hit_stcz": [
+            17.342044097419006,
+            21.465172874172836,
+            14.130876541137695
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            365,
+            224
+          ],
+          "source_face": 294783,
+          "source_hit_stcz": [
+            15.402426853329478,
+            21.792664298459478,
+            14.2144775390625
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            366,
+            224
+          ],
+          "source_face": 319183,
+          "source_hit_stcz": [
+            14.36868970353295,
+            21.95558120412812,
+            14.259149551391602
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            367,
+            224
+          ],
+          "source_face": 219818,
+          "source_hit_stcz": [
+            12.871349248891178,
+            22.071957440404436,
+            14.325061798095703
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            368,
+            224
+          ],
+          "source_face": 135933,
+          "source_hit_stcz": [
+            11.752898242346253,
+            22.235907843527528,
+            14.373517990112305
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            369,
+            224
+          ],
+          "source_face": 135940,
+          "source_hit_stcz": [
+            10.660676639294635,
+            22.40754657940751,
+            14.420723915100098
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            370,
+            224
+          ],
+          "source_face": 221122,
+          "source_hit_stcz": [
+            9.386593334302264,
+            22.56520876497545,
+            14.476214408874512
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            360,
+            225
+          ],
+          "source_face": 330364,
+          "source_hit_stcz": [
+            17.383466638589184,
+            20.639007011019807,
+            13.863397598266602
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            361,
+            225
+          ],
+          "source_face": 310712,
+          "source_hit_stcz": [
+            16.247686021727933,
+            20.77381878689418,
+            13.910417556762695
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            362,
+            225
+          ],
+          "source_face": 310709,
+          "source_hit_stcz": [
+            15.008635645863173,
+            20.901038451778046,
+            13.961897850036621
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            363,
+            225
+          ],
+          "source_face": 282552,
+          "source_hit_stcz": [
+            13.773614390908214,
+            21.034304839861235,
+            14.013158798217773
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            364,
+            225
+          ],
+          "source_face": 245114,
+          "source_hit_stcz": [
+            12.811188672280014,
+            21.20501443144854,
+            14.052461624145508
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            365,
+            225
+          ],
+          "source_face": 219824,
+          "source_hit_stcz": [
+            11.76003218147902,
+            21.369739570852797,
+            14.095598220825195
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            366,
+            225
+          ],
+          "source_face": 135916,
+          "source_hit_stcz": [
+            10.540001137897221,
+            21.52006067956538,
+            14.14605712890625
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            367,
+            225
+          ],
+          "source_face": 294868,
+          "source_hit_stcz": [
+            9.268606941358806,
+            21.67014384158478,
+            14.19869613647461
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            359,
+            226
+          ],
+          "source_face": 310727,
+          "source_hit_stcz": [
+            15.137490311733885,
+            20.06928101299639,
+            13.6852388381958
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            360,
+            226
+          ],
+          "source_face": 200936,
+          "source_hit_stcz": [
+            13.66711454533202,
+            20.164442608081814,
+            13.743587493896484
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            363,
+            226
+          ],
+          "source_face": 136073,
+          "source_hit_stcz": [
+            10.447202980411912,
+            20.63213305376145,
+            13.86902141571045
+          ]
+        },
+        {
+          "label": "right_wall_base",
+          "pixel_xy": [
+            364,
+            226
+          ],
+          "source_face": 219987,
+          "source_hit_stcz": [
+            9.557140316292358,
+            20.818976714713564,
+            13.90317153930664
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            215,
+            274
+          ],
+          "source_face": 310631,
+          "source_hit_stcz": [
+            17.10683529953983,
+            25.723574936519533,
+            15.45515251159668
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            212,
+            275
+          ],
+          "source_face": 282512,
+          "source_hit_stcz": [
+            17.096163416061742,
+            25.331155839845223,
+            15.322793960571289
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            216,
+            275
+          ],
+          "source_face": 119856,
+          "source_hit_stcz": [
+            15.325845167112723,
+            25.643244953213266,
+            15.424673080444336
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            208,
+            276
+          ],
+          "source_face": 282509,
+          "source_hit_stcz": [
+            17.263376692263932,
+            24.83138467883535,
+            15.180402755737305
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            212,
+            276
+          ],
+          "source_face": 157035,
+          "source_hit_stcz": [
+            15.697242523891834,
+            25.156091126904975,
+            15.26797866821289
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            216,
+            276
+          ],
+          "source_face": 200957,
+          "source_hit_stcz": [
+            13.793989307215782,
+            25.461370815379773,
+            15.374127388000488
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            205,
+            277
+          ],
+          "source_face": 342251,
+          "source_hit_stcz": [
+            17.24896270217693,
+            24.44029651412637,
+            15.048843383789062
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            208,
+            277
+          ],
+          "source_face": 310812,
+          "source_hit_stcz": [
+            15.984704046941506,
+            24.663381329768203,
+            15.117232322692871
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            213,
+            277
+          ],
+          "source_face": 282604,
+          "source_hit_stcz": [
+            13.69686048512462,
+            25.041429867375754,
+            15.240909576416016
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            216,
+            277
+          ],
+          "source_face": 176958,
+          "source_hit_stcz": [
+            12.038495054396762,
+            25.252371013922804,
+            15.330375671386719
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            200,
+            278
+          ],
+          "source_face": 245166,
+          "source_hit_stcz": [
+            17.908727294940242,
+            23.887388240660172,
+            14.881979942321777
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            203,
+            278
+          ],
+          "source_face": 342252,
+          "source_hit_stcz": [
+            16.84917172120255,
+            24.125437622270354,
+            14.937614440917969
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            208,
+            278
+          ],
+          "source_face": 342233,
+          "source_hit_stcz": [
+            14.516807374993968,
+            24.4698623516746,
+            15.059560775756836
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            211,
+            278
+          ],
+          "source_face": 282616,
+          "source_hit_stcz": [
+            13.189459740651378,
+            24.705317334453696,
+            15.129070281982422
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            214,
+            278
+          ],
+          "source_face": 262339,
+          "source_hit_stcz": [
+            11.448375269552225,
+            24.902619773458664,
+            15.219926834106445
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            197,
+            279
+          ],
+          "source_face": 310794,
+          "source_hit_stcz": [
+            17.93699640456874,
+            23.507217680462766,
+            14.749727249145508
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            200,
+            279
+          ],
+          "source_face": 342243,
+          "source_hit_stcz": [
+            16.551204603160024,
+            23.69073218579043,
+            14.81973648071289
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            204,
+            279
+          ],
+          "source_face": 342238,
+          "source_hit_stcz": [
+            14.903301710244495,
+            23.98623143525137,
+            14.90320110321045
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            207,
+            279
+          ],
+          "source_face": 282608,
+          "source_hit_stcz": [
+            13.355174459735267,
+            24.179966530850233,
+            14.9813814163208
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            210,
+            279
+          ],
+          "source_face": 221137,
+          "source_hit_stcz": [
+            11.908672442722157,
+            24.40319192548568,
+            15.054542541503906
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            213,
+            279
+          ],
+          "source_face": 262333,
+          "source_hit_stcz": [
+            10.63201453714511,
+            24.663018009439835,
+            15.119297981262207
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            216,
+            279
+          ],
+          "source_face": 262360,
+          "source_hit_stcz": [
+            9.745142935309067,
+            24.983714378011378,
+            15.164676666259766
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            196,
+            280
+          ],
+          "source_face": 310684,
+          "source_hit_stcz": [
+            16.987691250104355,
+            23.235234055671388,
+            14.665390968322754
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            200,
+            280
+          ],
+          "source_face": 342231,
+          "source_hit_stcz": [
+            15.304938846035018,
+            23.5108706285872,
+            14.747654914855957
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            203,
+            280
+          ],
+          "source_face": 282624,
+          "source_hit_stcz": [
+            13.805136974217124,
+            23.698657897614474,
+            14.820818901062012
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            206,
+            280
+          ],
+          "source_face": 176962,
+          "source_hit_stcz": [
+            12.215288185529392,
+            23.889429198014017,
+            14.89834213256836
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            210,
+            280
+          ],
+          "source_face": 294752,
+          "source_hit_stcz": [
+            10.49584128888907,
+            24.22234850801157,
+            14.982538223266602
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            213,
+            280
+          ],
+          "source_face": 262355,
+          "source_hit_stcz": [
+            9.383571423048132,
+            24.510217449217848,
+            15.03719711303711
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            191,
+            281
+          ],
+          "source_face": 310795,
+          "source_hit_stcz": [
+            17.80231261615584,
+            22.71781948480982,
+            14.494894027709961
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            194,
+            281
+          ],
+          "source_face": 294776,
+          "source_hit_stcz": [
+            16.354809425854146,
+            22.877565619299446,
+            14.56296157836914
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            197,
+            281
+          ],
+          "source_face": 319185,
+          "source_hit_stcz": [
+            15.078663901946037,
+            23.078688636159445,
+            14.623123168945312
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            201,
+            281
+          ],
+          "source_face": 335531,
+          "source_hit_stcz": [
+            13.090097267429867,
+            23.32512257741466,
+            14.716705322265625
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            207,
+            281
+          ],
+          "source_face": 319648,
+          "source_hit_stcz": [
+            10.301554125101728,
+            23.77289572475133,
+            14.848201751708984
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            210,
+            281
+          ],
+          "source_face": 262365,
+          "source_hit_stcz": [
+            8.68754722774931,
+            23.989472737015667,
+            14.924196243286133
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            187,
+            282
+          ],
+          "source_face": 245132,
+          "source_hit_stcz": [
+            18.00272075686622,
+            22.23863911805018,
+            14.355123519897461
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            192,
+            282
+          ],
+          "source_face": 294775,
+          "source_hit_stcz": [
+            15.972462321976895,
+            22.556733279881048,
+            14.447354316711426
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            195,
+            282
+          ],
+          "source_face": 261192,
+          "source_hit_stcz": [
+            14.547550819868269,
+            22.7318422478148,
+            14.511954307556152
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            199,
+            282
+          ],
+          "source_face": 335529,
+          "source_hit_stcz": [
+            12.707358382577457,
+            22.997237296960943,
+            14.595491409301758
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            202,
+            282
+          ],
+          "source_face": 262330,
+          "source_hit_stcz": [
+            11.349509781906685,
+            23.216197299405707,
+            14.657190322875977
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            205,
+            282
+          ],
+          "source_face": 319656,
+          "source_hit_stcz": [
+            9.549774816259184,
+            23.387133779659848,
+            14.738658905029297
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            184,
+            283
+          ],
+          "source_face": 245131,
+          "source_hit_stcz": [
+            17.865284391170118,
+            21.832553275854767,
+            14.231042861938477
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            189,
+            283
+          ],
+          "source_face": 335548,
+          "source_hit_stcz": [
+            15.725236130431085,
+            22.122638659357243,
+            14.324468612670898
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            193,
+            283
+          ],
+          "source_face": 294759,
+          "source_hit_stcz": [
+            13.918452967698025,
+            22.366001554612062,
+            14.403348922729492
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            196,
+            283
+          ],
+          "source_face": 319176,
+          "source_hit_stcz": [
+            12.429001208644479,
+            22.54397783352801,
+            14.468310356140137
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            200,
+            283
+          ],
+          "source_face": 295618,
+          "source_hit_stcz": [
+            10.85987550463994,
+            22.86728886456936,
+            14.537088394165039
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            203,
+            283
+          ],
+          "source_face": 319655,
+          "source_hit_stcz": [
+            9.226848150433645,
+            23.058412202967098,
+            14.608306884765625
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            180,
+            284
+          ],
+          "source_face": 310777,
+          "source_hit_stcz": [
+            18.152703380414874,
+            21.37344424771339,
+            14.088859558105469
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            184,
+            284
+          ],
+          "source_face": 330348,
+          "source_hit_stcz": [
+            16.58647169938495,
+            21.614269431971607,
+            14.154617309570312
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            187,
+            284
+          ],
+          "source_face": 294782,
+          "source_hit_stcz": [
+            15.316624923105097,
+            21.79275877004562,
+            14.207893371582031
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            190,
+            284
+          ],
+          "source_face": 261182,
+          "source_hit_stcz": [
+            13.812363160208228,
+            21.945521276435834,
+            14.27086353302002
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            194,
+            284
+          ],
+          "source_face": 135934,
+          "source_hit_stcz": [
+            11.850551596660203,
+            22.180324204922957,
+            14.35307502746582
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            198,
+            284
+          ],
+          "source_face": 262344,
+          "source_hit_stcz": [
+            10.147501703829953,
+            22.481535003571096,
+            14.42467212677002
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            201,
+            284
+          ],
+          "source_face": 176037,
+          "source_hit_stcz": [
+            8.901310441517136,
+            22.72747148928041,
+            14.477120399475098
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            181,
+            285
+          ],
+          "source_face": 342209,
+          "source_hit_stcz": [
+            16.32637116519627,
+            21.178874787635024,
+            14.032827377319336
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            184,
+            285
+          ],
+          "source_face": 330335,
+          "source_hit_stcz": [
+            14.826447117980141,
+            21.311525846219673,
+            14.093012809753418
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            187,
+            285
+          ],
+          "source_face": 282535,
+          "source_hit_stcz": [
+            13.609083309413968,
+            21.50789491883194,
+            14.142054557800293
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            190,
+            285
+          ],
+          "source_face": 261170,
+          "source_hit_stcz": [
+            12.330801045838038,
+            21.70675106012865,
+            14.193538665771484
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            194,
+            285
+          ],
+          "source_face": 135917,
+          "source_hit_stcz": [
+            10.656198069962532,
+            21.99722088361488,
+            14.261049270629883
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            197,
+            285
+          ],
+          "source_face": 294871,
+          "source_hit_stcz": [
+            9.020161602027551,
+            22.171713359332266,
+            14.326757431030273
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            173,
+            286
+          ],
+          "source_face": 310786,
+          "source_hit_stcz": [
+            18.41636156869446,
+            20.536393290371564,
+            13.82005786895752
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            176,
+            286
+          ],
+          "source_face": 342211,
+          "source_hit_stcz": [
+            17.075470383514435,
+            20.667681935108803,
+            13.87159538269043
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            179,
+            286
+          ],
+          "source_face": 330340,
+          "source_hit_stcz": [
+            15.844837953470552,
+            20.833082026106425,
+            13.919000625610352
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            182,
+            286
+          ],
+          "source_face": 282530,
+          "source_hit_stcz": [
+            14.364407543486404,
+            20.966429711358835,
+            13.975873947143555
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            185,
+            286
+          ],
+          "source_face": 245114,
+          "source_hit_stcz": [
+            13.012223926832439,
+            21.137340686588793,
+            14.027934074401855
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            188,
+            286
+          ],
+          "source_face": 219824,
+          "source_hit_stcz": [
+            11.677921581274273,
+            21.325235316280246,
+            14.079343795776367
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            192,
+            286
+          ],
+          "source_face": 261336,
+          "source_hit_stcz": [
+            9.643494481025744,
+            21.555754137702532,
+            14.157605171203613
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            171,
+            287
+          ],
+          "source_face": 245144,
+          "source_hit_stcz": [
+            17.777869168602574,
+            20.160867450662618,
+            13.714823722839355
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            174,
+            287
+          ],
+          "source_face": 342189,
+          "source_hit_stcz": [
+            16.507273115289447,
+            20.304209888848238,
+            13.761531829833984
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            179,
+            287
+          ],
+          "source_face": 282536,
+          "source_hit_stcz": [
+            13.991672446281422,
+            20.49895351093411,
+            13.853822708129883
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            182,
+            287
+          ],
+          "source_face": 245117,
+          "source_hit_stcz": [
+            12.676231556677632,
+            20.671236244478614,
+            13.902228355407715
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            186,
+            287
+          ],
+          "source_face": 136065,
+          "source_hit_stcz": [
+            11.19360936713769,
+            20.968765603838005,
+            13.956998825073242
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            189,
+            287
+          ],
+          "source_face": 176039,
+          "source_hit_stcz": [
+            9.67000517983515,
+            21.13649724314466,
+            14.013001441955566
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            172,
+            288
+          ],
+          "source_face": 342205,
+          "source_hit_stcz": [
+            15.971950330932316,
+            19.94378703346026,
+            13.648567199707031
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            176,
+            288
+          ],
+          "source_face": 200935,
+          "source_hit_stcz": [
+            13.920111935625632,
+            20.085282984188677,
+            13.720317840576172
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            179,
+            288
+          ],
+          "source_face": 245123,
+          "source_hit_stcz": [
+            12.546842521258919,
+            20.240341826238012,
+            13.768457412719727
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            182,
+            288
+          ],
+          "source_face": 135930,
+          "source_hit_stcz": [
+            11.352983975135615,
+            20.441641681492744,
+            13.810434341430664
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            185,
+            288
+          ],
+          "source_face": 136078,
+          "source_hit_stcz": [
+            9.776546695570211,
+            20.588756281474918,
+            13.86563491821289
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            172,
+            289
+          ],
+          "source_face": 282517,
+          "source_hit_stcz": [
+            14.466224655941026,
+            19.65647882131696,
+            13.566251754760742
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            176,
+            289
+          ],
+          "source_face": 84406,
+          "source_hit_stcz": [
+            12.536830231428137,
+            19.83129961528376,
+            13.630514144897461
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            179,
+            289
+          ],
+          "source_face": 135948,
+          "source_hit_stcz": [
+            11.28780498327391,
+            20.01614835304743,
+            13.672250747680664
+          ]
+        },
+        {
+          "label": "right_wall_base_triangle",
+          "pixel_xy": [
+            182,
+            289
+          ],
+          "source_face": 219556,
+          "source_hit_stcz": [
+            9.519176053460159,
+            20.120943419308574,
+            13.731049537658691
+          ]
+        }
+      ],
+      "area_plan_m2": 70.37999999999998
+    }
+  ],
+  "material": "Existing Poly Haven pavement_01 CC0 generic 1.5m PBR scan, same physically scaled neighboring paving. Source aerial used only as local mineral hardscape classification, not exact material or color. Lower ordinary pavement may be different specific product.",
+  "limits": "Conservative internal material mask rectangles, not surveyed material boundaries. Original aerial retained outside masks and on all non-ortho surfaces; mask also bounded in altitude and true normal z>0.85. Zero qualified controls, 327 dark first hits predicted. No height or geometry edits, no claim of fixing distant gaps."
+}
