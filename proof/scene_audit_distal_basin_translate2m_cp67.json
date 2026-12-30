@@ -1,0 +1,135 @@
+{
+  "actual_camera": "distal_basin_translate2m",
+  "actual_source_complete_CP66_geometry_preserved": true,
+  "actual_prior_original_vertices_unchanged": 228171,
+  "actual_new_split_vertices": 279,
+  "actual_whole_faces_material_changed": 1213,
+  "actual_original_crossing_faces_replaced": 249,
+  "actual_new_planar_triangles": 789,
+  "actual_max_parent_plane_position_error_m": 2.2366646135196788e-07,
+  "actual_max_split_UV_interpolation_roundoff": 7.627617122807351e-06,
+  "actual_original_normals_preserved_p99_angle_deg": 0.0,
+  "actual_max_normal_encoding_angle_deg": 0.01978234015405178,
+  "actual_912_original_hit_positions_unchanged_max_m": 4.325309932879855e-05,
+  "actual_original_parent_face_map_exact": true,
+  "actual_source_lawn_changes": 356,
+  "actual_source_requalified_bright_lawn_controls": 114,
+  "actual_counts": [
+    {
+      "key": [
+        "distal_basin",
+        "right_black_strip",
+        true
+      ],
+      "count": 121
+    },
+    {
+      "key": [
+        "distal_basin",
+        "right_black_strip",
+        false
+      ],
+      "count": 4
+    },
+    {
+      "key": [
+        "distal_basin",
+        "left_black_patch",
+        false
+      ],
+      "count": 81
+    },
+    {
+      "key": [
+        "distal_basin",
+        "right_near_stone_control",
+        false
+      ],
+      "count": 50
+    },
+    {
+      "key": [
+        "distal_basin",
+        "right_near_stone_control",
+        true
+      ],
+      "count": 78
+    },
+    {
+      "key": [
+        "distal_basin",
+        "left_near_stone_control",
+        false
+      ],
+      "count": 109
+    },
+    {
+      "key": [
+        "distal_basin",
+        "left_near_stone_control",
+        true
+      ],
+      "count": 19
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "right_black_strip",
+        true
+      ],
+      "count": 121
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "right_black_strip",
+        false
+      ],
+      "count": 4
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "left_black_patch",
+        false
+      ],
+      "count": 69
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "right_near_stone_control",
+        false
+      ],
+      "count": 116
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "right_near_stone_control",
+        true
+      ],
+      "count": 12
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "left_near_stone_control",
+        false
+      ],
+      "count": 123
+    },
+    {
+      "key": [
+        "distal_basin_translate2m",
+        "left_near_stone_control",
+        true
+      ],
+      "count": 5
+    }
+  ],
+  "actual_154_catch_crest_controls_unchanged": 154,
+  "actual_417_connector_unchanged": 417,
+  "actual_2_camera_anchors_clear": 2,
+  "limits": "Mapped garden outline not surveyed lawn boundary; conservative 0.8m inset, right sector only, retain uncertain edge and unsupported ground. Ortho source epochs for source class/relative color, no imagery embedded. Exact CP66 Z plane of every source triangle retained, new material only on inside polygons; no grade, path, water, rim or lighting change. Leafy grass generic CC0 physical scan, not exact measured Paris species/reflectance. Source-requalified visible lawn controls explicitly changed."
+}

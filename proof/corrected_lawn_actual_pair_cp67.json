@@ -1,0 +1,93 @@
+{
+  "distal_basin": {
+    "source_raw": "distal_basin_day_raw_cp66.png",
+    "source_sha256": "33f784ae9f8382b0b860b4976cbd6fd427d6b2ad697f90e0edf46d1b00cfb179",
+    "candidate_raw": "distal_basin_day_raw_cp67.png",
+    "candidate_sha256": "71f2e8554bbf62db945517a84ddb5b5fa7319a5553543b092860dd70e46ec550",
+    "frozen_metrics": {
+      "source_lawn": {
+        "frozen_hit_count": 218,
+        "source_requalified_bright_control_count": 97,
+        "mean_abs_RGB_delta": 0.1314864783834023,
+        "p90_delta": 0.1712418300653595,
+        "before_median_RGB": [
+          0.792156862745098,
+          0.7764705882352941,
+          0.7607843137254902
+        ],
+        "after_median_RGB": [
+          0.6823529411764706,
+          0.6784313725490196,
+          0.5882352941176471
+        ],
+        "before_dark_count": 1,
+        "after_dark_count": 1
+      },
+      "unaffected": {
+        "frozen_hit_count": 244,
+        "source_requalified_bright_control_count": 0,
+        "mean_abs_RGB_delta": 0.00048751741133611933,
+        "p90_delta": 0.0,
+        "before_median_RGB": [
+          0.8313725490196079,
+          0.8176470588235294,
+          0.8019607843137255
+        ],
+        "after_median_RGB": [
+          0.8313725490196079,
+          0.8176470588235294,
+          0.8019607843137255
+        ],
+        "before_dark_count": 80,
+        "after_dark_count": 80
+      }
+    },
+    "actual_all_physical_gates_passed": true
+  },
+  "distal_basin_translate2m": {
+    "source_raw": "distal_basin_translate2m_day_raw_cp66.png",
+    "source_sha256": "0fa7913094ecac3128970f0ecaa16cea4bcf8e1f8eea6f916bf3919a509ddd74",
+    "candidate_raw": "distal_basin_translate2m_day_raw_cp67.png",
+    "candidate_sha256": "413b0a950a866231a7c2877c2daabddf27f1be6d47ab9a1665b67aec5c5fdeb3",
+    "frozen_metrics": {
+      "source_lawn": {
+        "frozen_hit_count": 138,
+        "source_requalified_bright_control_count": 17,
+        "mean_abs_RGB_delta": 0.12736572890025574,
+        "p90_delta": 0.16117647058823528,
+        "before_median_RGB": [
+          0.788235294117647,
+          0.7764705882352941,
+          0.7647058823529411
+        ],
+        "after_median_RGB": [
+          0.6803921568627451,
+          0.6784313725490196,
+          0.5882352941176471
+        ],
+        "before_dark_count": 1,
+        "after_dark_count": 1
+      },
+      "unaffected": {
+        "frozen_hit_count": 312,
+        "source_requalified_bright_control_count": 0,
+        "mean_abs_RGB_delta": 0.0010851349086643204,
+        "p90_delta": 0.0,
+        "before_median_RGB": [
+          0.807843137254902,
+          0.796078431372549,
+          0.7843137254901961
+        ],
+        "after_median_RGB": [
+          0.807843137254902,
+          0.796078431372549,
+          0.7843137254901961
+        ],
+        "before_dark_count": 69,
+        "after_dark_count": 69
+      }
+    },
+    "actual_all_physical_gates_passed": true
+  },
+  "selection": "Scoped optional source-confirmed exterior lawn class only, both exact matched views passed. Current lawn remains flat/no blades, conservative border is schematic and surrounding pale surface/left residual remain. No photorealism or exact site-specific reflectance claim. CP66 prior preserved; CP2 main remains selected."
+}
