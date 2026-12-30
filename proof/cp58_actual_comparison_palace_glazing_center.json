@@ -1,0 +1,295 @@
+{
+  "camera": "palace_glazing_center",
+  "regions": {
+    "right_near_stone": {
+      "roi": [
+        421,
+        151,
+        434,
+        184
+      ],
+      "pixels": 429,
+      "cp57": {
+        "display_rgb_median": [
+          0.9058823529411765,
+          0.8745098039215686,
+          0.8392156862745098
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0829265023425423,
+          1.0,
+          0.9112802163559037
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.7243499527141044,
+          0.7461931623884654,
+          0.7689489182937006
+        ],
+        "right_photo_train_chroma_distance": 0.008917268213038156,
+        "right_photo_held_chroma_distance": 0.1445188560264262
+      },
+      "cp58": {
+        "display_rgb_median": [
+          0.9019607843137255,
+          0.8784313725490196,
+          0.8509803921568627
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0615689181853971,
+          1.0,
+          0.9308664378483023
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.7306192277516216,
+          0.7514405739432839,
+          0.774291152501128
+        ],
+        "right_photo_train_chroma_distance": 0.034213613172074046,
+        "right_photo_held_chroma_distance": 0.11563490975253254
+      },
+      "mean_abs_display_rgb_delta": 0.008214878803114087
+    },
+    "right_wing_stone": {
+      "roi": [
+        467,
+        153,
+        477,
+        185
+      ],
+      "pixels": 320,
+      "cp57": {
+        "display_rgb_median": [
+          0.8941176470588236,
+          0.8588235294117647,
+          0.8196078431372549
+        ],
+        "linear_display_RGB_rel_green": [
+          1.095212795722702,
+          1.0,
+          0.900082826224696
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.6885594894422029,
+          0.7176046556951878,
+          0.7461931623884654
+        ],
+        "right_photo_train_chroma_distance": 0.014577645546345032,
+        "right_photo_held_chroma_distance": 0.16109975435077792
+      },
+      "cp58": {
+        "display_rgb_median": [
+          0.8901960784313725,
+          0.8627450980392157,
+          0.8352941176470589
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0732962458145885,
+          1.0,
+          0.9297098517890576
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.6940315826611879,
+          0.723213888403035,
+          0.7509217123358319
+        ],
+        "right_photo_train_chroma_distance": 0.028137413692226804,
+        "right_photo_held_chroma_distance": 0.12463258902966849
+      },
+      "mean_abs_display_rgb_delta": 0.008615196078431375
+    },
+    "left_near_stone": {
+      "roi": [
+        195,
+        161,
+        205,
+        186
+      ],
+      "pixels": 250,
+      "cp57": {
+        "display_rgb_median": [
+          0.9098039215686274,
+          0.8784313725490196,
+          0.8411764705882353
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0825700302481716,
+          1.0,
+          0.906880863621906
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.725475613062415,
+          0.7532215365761129,
+          0.7761531190222182
+        ],
+        "right_photo_train_chroma_distance": 0.004605184132073211,
+        "right_photo_held_chroma_distance": 0.1475107053333012
+      },
+      "cp58": {
+        "display_rgb_median": [
+          0.9058823529411765,
+          0.8823529411764706,
+          0.8549019607843137
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0613068575646876,
+          1.0,
+          0.931149663695213
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.7364282912344146,
+          0.7590130721376749,
+          0.776510532204233
+        ],
+        "right_photo_train_chroma_distance": 0.03459532251567684,
+        "right_photo_held_chroma_distance": 0.11524905740765475
+      },
+      "mean_abs_display_rgb_delta": 0.008167320261437901
+    },
+    "right_glass_control": {
+      "roi": [
+        439,
+        151,
+        445,
+        181
+      ],
+      "pixels": 180,
+      "cp57": {
+        "display_rgb_median": [
+          0.4666666666666667,
+          0.5137254901960784,
+          0.5215686274509804
+        ],
+        "linear_display_RGB_rel_green": [
+          0.8127873659924173,
+          1.0,
+          1.0334178373761964
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.1554329556626786,
+          0.21876009303484678,
+          0.25860143166484806
+        ],
+        "right_photo_train_chroma_distance": 0.29828166047727417,
+        "right_photo_held_chroma_distance": 0.17181125667808364
+      },
+      "cp58": {
+        "display_rgb_median": [
+          0.4666666666666667,
+          0.5137254901960784,
+          0.5235294117647059
+        ],
+        "linear_display_RGB_rel_green": [
+          0.8127873659924173,
+          1.0,
+          1.0418926613481243
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.15566028272958002,
+          0.21931839693901606,
+          0.2578861150359336
+        ],
+        "right_photo_train_chroma_distance": 0.3020943103807663,
+        "right_photo_held_chroma_distance": 0.1728564454908994
+      },
+      "mean_abs_display_rgb_delta": 0.0006826434277414673
+    },
+    "sky_control": {
+      "roi": [
+        290,
+        40,
+        350,
+        85
+      ],
+      "pixels": 2700,
+      "cp57": {
+        "display_rgb_median": [
+          0.611764705882353,
+          0.6862745098039216,
+          0.7607843137254902
+        ],
+        "linear_display_RGB_rel_green": [
+          0.7755047965189595,
+          1.0,
+          1.2584358488776597
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.3951090046190841,
+          0.41622905891213785,
+          0.43848483866291915
+        ],
+        "right_photo_train_chroma_distance": 0.4688851030655147,
+        "right_photo_held_chroma_distance": 0.31929342523330045
+      },
+      "cp58": {
+        "display_rgb_median": [
+          0.611764705882353,
+          0.6862745098039216,
+          0.7607843137254902
+        ],
+        "linear_display_RGB_rel_green": [
+          0.7755047965189595,
+          1.0,
+          1.2584358488776597
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.3951090046190841,
+          0.41622905891213785,
+          0.43848483866291915
+        ],
+        "right_photo_train_chroma_distance": 0.4688851030655147,
+        "right_photo_held_chroma_distance": 0.31929342523330045
+      },
+      "mean_abs_display_rgb_delta": 0.0
+    },
+    "path_control": {
+      "roi": [
+        350,
+        272,
+        391,
+        306
+      ],
+      "pixels": 1394,
+      "cp57": {
+        "display_rgb_median": [
+          0.7254901960784313,
+          0.7019607843137254,
+          0.6705882352941176
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0762316792723239,
+          1.0,
+          0.9034007446678631
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.4218745853819377,
+          0.4542839022175199,
+          0.48531670176827135
+        ],
+        "right_photo_train_chroma_distance": 0.004691304608553006,
+        "right_photo_held_chroma_distance": 0.14601822280407165
+      },
+      "cp58": {
+        "display_rgb_median": [
+          0.7254901960784313,
+          0.7019607843137254,
+          0.6745098039215687
+        ],
+        "linear_display_RGB_rel_green": [
+          1.0762316792723239,
+          1.0,
+          0.915163319673628
+        ],
+        "linear_display_luma_p10_p50_p90": [
+          0.42198426920558324,
+          0.45456766484570255,
+          0.48531670176827135
+        ],
+        "right_photo_train_chroma_distance": 0.01338072426886814,
+        "right_photo_held_chroma_distance": 0.13711790112948224
+      },
+      "mean_abs_display_rgb_delta": 0.00018848285368666836
+    }
+  },
+  "whole_frame_mean_abs_display_rgb_delta": 0.0010643722766884532,
+  "limits": "Display-referred RGB and fixed matched virtual camera; source pose not registered to render. Right source ratio is diagnostic only, not measured absolute reflectance. Controls can differ due to Monte Carlo noise or changed bounce. Inspect source-neutral material, no artificial high-contrast grain or loss of architectural relief."
+}
