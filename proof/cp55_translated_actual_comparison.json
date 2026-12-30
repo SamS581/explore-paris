@@ -1,0 +1,71 @@
+{
+  "camera": "right_palace_roof_translate2m",
+  "actual_groups": [
+    {
+      "roi": "foreground_ground_control",
+      "samples": 147,
+      "cp54_mean_rgb8": 200.62585034013605,
+      "cp55_mean_rgb8": 200.62585034013605,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp54_below65": 0,
+      "cp55_below65": 0
+    },
+    {
+      "roi": "foreground_ground_crack",
+      "samples": 122,
+      "cp54_mean_rgb8": 219.36338797814207,
+      "cp55_mean_rgb8": 219.35792349726776,
+      "mean_abs_rgb8_delta": 0.00546448087431694,
+      "cp54_below65": 0,
+      "cp55_below65": 0
+    },
+    {
+      "roi": "near_step_ground_control",
+      "samples": 147,
+      "cp54_mean_rgb8": 203.74603174603175,
+      "cp55_mean_rgb8": 203.7437641723356,
+      "mean_abs_rgb8_delta": 0.0022675736961451248,
+      "cp54_below65": 0,
+      "cp55_below65": 0
+    },
+    {
+      "roi": "near_step_ground_crack",
+      "samples": 118,
+      "cp54_mean_rgb8": 202.4632768361582,
+      "cp55_mean_rgb8": 202.4632768361582,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp54_below65": 3,
+      "cp55_below65": 3
+    },
+    {
+      "roi": "right_wall_base_stone_control",
+      "samples": 147,
+      "cp54_mean_rgb8": 213.24263038548753,
+      "cp55_mean_rgb8": 211.24943310657596,
+      "mean_abs_rgb8_delta": 2.006802721088435,
+      "cp54_below65": 0,
+      "cp55_below65": 0
+    },
+    {
+      "roi": "right_wall_base_triangle",
+      "samples": 122,
+      "cp54_mean_rgb8": 16.653005464480874,
+      "cp55_mean_rgb8": 32.77049180327869,
+      "mean_abs_rgb8_delta": 26.172131147540984,
+      "cp54_below65": 122,
+      "cp55_below65": 105
+    },
+    {
+      "roi": "actual_stair_intersections",
+      "samples": 82,
+      "cp54_mean_rgb8": 16.6869918699187,
+      "cp55_mean_rgb8": 27.833333333333332,
+      "mean_abs_rgb8_delta": 25.951219512195124,
+      "cp54_below65": 82,
+      "cp55_below65": 73
+    }
+  ],
+  "whole_frame_mean_abs_delta": 0.14527633101851853,
+  "pixels_max_delta_gt5": 793,
+  "limits": "Exact matched actual CP54/55; inferred physical tread geometry, shadow still persists; no photographic accuracy or visual selection claim."
+}
