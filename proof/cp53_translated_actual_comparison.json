@@ -1,0 +1,62 @@
+{
+  "camera": "right_palace_roof_translate2m",
+  "actual_groups": [
+    {
+      "roi": "foreground_ground_control",
+      "samples": 147,
+      "cp47_mean_rgb8": 200.63492063492063,
+      "cp53_mean_rgb8": 200.62585034013605,
+      "mean_abs_rgb8_delta": 0.009070294784580499,
+      "cp47_below65": 0,
+      "cp53_below65": 0
+    },
+    {
+      "roi": "foreground_ground_crack",
+      "samples": 122,
+      "cp47_mean_rgb8": 9.237704918032787,
+      "cp53_mean_rgb8": 219.37158469945356,
+      "mean_abs_rgb8_delta": 210.13387978142077,
+      "cp47_below65": 122,
+      "cp53_below65": 0
+    },
+    {
+      "roi": "near_step_ground_control",
+      "samples": 147,
+      "cp47_mean_rgb8": 203.74603174603175,
+      "cp53_mean_rgb8": 203.74603174603175,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 0,
+      "cp53_below65": 0
+    },
+    {
+      "roi": "near_step_ground_crack",
+      "samples": 118,
+      "cp47_mean_rgb8": 11.983050847457626,
+      "cp53_mean_rgb8": 202.4632768361582,
+      "mean_abs_rgb8_delta": 190.48022598870057,
+      "cp47_below65": 118,
+      "cp53_below65": 3
+    },
+    {
+      "roi": "right_wall_base_stone_control",
+      "samples": 147,
+      "cp47_mean_rgb8": 213.24263038548753,
+      "cp53_mean_rgb8": 213.24263038548753,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 0,
+      "cp53_below65": 0
+    },
+    {
+      "roi": "right_wall_base_triangle",
+      "samples": 122,
+      "cp47_mean_rgb8": 16.653005464480874,
+      "cp53_mean_rgb8": 16.653005464480874,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 122,
+      "cp53_below65": 122
+    }
+  ],
+  "whole_frame_mean_abs_delta": 1.224324363425926,
+  "pixels_max_delta_gt5": 4054,
+  "limits": "Exact matched actual CP47 and geometry-only CP53; dark pixel visibility comparison, not photographic accuracy. Existing unqualified fragments remain."
+}
