@@ -1,0 +1,327 @@
+{
+  "source_sha256": "0409627e351ec9f833bd4d9f7d3999c57d99219d74037e9d7d88c9b5e2d191b9",
+  "source_license": "IGN HD Licence Ouverte 2.0",
+  "source_side_fits": {
+    "upper": {
+      "source_points": 103,
+      "held_points": 23,
+      "coeff_s_c_intercept_origin_191_31p18": [
+        -0.06902694589766725,
+        -0.00852250740109778,
+        4.019895859966384
+      ],
+      "held_error_median_p90_p99_m": [
+        0.01349679093227163,
+        0.029690877898591508,
+        0.07593284179642829
+      ],
+      "train_error_median_p90_m": [
+        0.01456501235863028,
+        0.04224186187019843
+      ],
+      "source_bounds_sc_m": [
+        189.0,
+        28.8,
+        193.4,
+        31.02
+      ]
+    },
+    "lower": {
+      "source_points": 46,
+      "held_points": 8,
+      "coeff_s_c_intercept_origin_191_31p18": [
+        -0.06285041306177672,
+        0.08359419228680774,
+        3.864452670531963
+      ],
+      "held_error_median_p90_p99_m": [
+        0.006776620264965061,
+        0.012602819850862356,
+        0.01718390174191169
+      ],
+      "train_error_median_p90_m": [
+        0.010850269634494314,
+        0.037440656417210894
+      ],
+      "source_bounds_sc_m": [
+        189.0,
+        31.36,
+        193.4,
+        32.3
+      ]
+    }
+  },
+  "independent_municipal_label_checks": [
+    {
+      "source_ids": [
+        1250969,
+        1246991
+      ],
+      "source_label_sc_m": [
+        [
+          189.84462599290703,
+          31.089083960329717
+        ],
+        [
+          189.84327488152005,
+          31.179606354848772
+        ]
+      ],
+      "source_label_z_m": [
+        4.140000000000001,
+        3.960000000000001
+      ],
+      "source_label_predicted_grade_z_m": [
+        4.100422631666531,
+        3.937120415578896
+      ],
+      "prior_CP68_grade_z_m": [
+        3.943051594450651,
+        3.9413602210620837
+      ],
+      "source_grade_abs_residual_m": [
+        0.03957736833346992,
+        0.022879584421104937
+      ],
+      "prior_CP68_abs_residual_m": [
+        0.19694840554934956,
+        0.01863977893791713
+      ]
+    },
+    {
+      "source_ids": [
+        1250968,
+        1246990
+      ],
+      "source_label_sc_m": [
+        [
+          191.66206307970737,
+          31.094207087581808
+        ],
+        [
+          191.66141868055044,
+          31.18402182160169
+        ]
+      ],
+      "source_label_z_m": [
+        4.029999999999994,
+        3.8699999999999974
+      ],
+      "source_label_predicted_grade_z_m": [
+        3.974926838313627,
+        3.823218434180907
+      ],
+      "prior_CP68_grade_z_m": [
+        3.779786705919392,
+        3.7817750972807396
+      ],
+      "source_grade_abs_residual_m": [
+        0.05507316168636711,
+        0.04678156581909043
+      ],
+      "prior_CP68_abs_residual_m": [
+        0.2502132940806021,
+        0.08822490271925787
+      ]
+    },
+    {
+      "source_ids": [
+        1250967,
+        1245763
+      ],
+      "source_label_sc_m": [
+        [
+          193.47601743310665,
+          31.074650598685622
+        ],
+        [
+          193.47608074309136,
+          31.165172064020155
+        ]
+      ],
+      "source_label_z_m": [
+        3.9499999999999957,
+        3.789999999999999
+      ],
+      "source_label_predicted_grade_z_m": [
+        3.849881779622054,
+        3.7075904437228444
+      ],
+      "prior_CP68_grade_z_m": [
+        3.6796900023163204,
+        3.6816548747165143
+      ],
+      "source_grade_abs_residual_m": [
+        0.10011822037794182,
+        0.08240955627715474
+      ],
+      "prior_CP68_abs_residual_m": [
+        0.27030999768367536,
+        0.10834512528348483
+      ]
+    }
+  ],
+  "source_predicted_straight_edge_profile": [
+    {
+      "station_m": 189.843,
+      "upper_lower_z_m": [
+        4.099760036369986,
+        3.937170598444439
+      ],
+      "predicted_drop_m": 0.16258943792554703
+    },
+    {
+      "station_m": 190.03021052631578,
+      "upper_lower_z_m": [
+        4.086837465498512,
+        3.925404339535979
+      ],
+      "predicted_drop_m": 0.161433125962533
+    },
+    {
+      "station_m": 190.21742105263158,
+      "upper_lower_z_m": [
+        4.073914894627038,
+        3.9136380806275186
+      ],
+      "predicted_drop_m": 0.16027681399951899
+    },
+    {
+      "station_m": 190.40463157894737,
+      "upper_lower_z_m": [
+        4.060992323755563,
+        3.901871821719058
+      ],
+      "predicted_drop_m": 0.1591205020365054
+    },
+    {
+      "station_m": 190.59184210526314,
+      "upper_lower_z_m": [
+        4.048069752884091,
+        3.8901055628105996
+      ],
+      "predicted_drop_m": 0.15796419007349138
+    },
+    {
+      "station_m": 190.77905263157894,
+      "upper_lower_z_m": [
+        4.035147182012617,
+        3.8783393039021394
+      ],
+      "predicted_drop_m": 0.15680787811047736
+    },
+    {
+      "station_m": 190.96626315789473,
+      "upper_lower_z_m": [
+        4.022224611141143,
+        3.866573044993679
+      ],
+      "predicted_drop_m": 0.15565156614746378
+    },
+    {
+      "station_m": 191.15347368421052,
+      "upper_lower_z_m": [
+        4.009302040269668,
+        3.8548067860852187
+      ],
+      "predicted_drop_m": 0.15449525418444976
+    },
+    {
+      "station_m": 191.34068421052632,
+      "upper_lower_z_m": [
+        3.9963794693981947,
+        3.8430405271767585
+      ],
+      "predicted_drop_m": 0.15333894222143618
+    },
+    {
+      "station_m": 191.52789473684211,
+      "upper_lower_z_m": [
+        3.9834568985267205,
+        3.831274268268298
+      ],
+      "predicted_drop_m": 0.1521826302584226
+    },
+    {
+      "station_m": 191.71510526315788,
+      "upper_lower_z_m": [
+        3.970534327655248,
+        3.8195080093598395
+      ],
+      "predicted_drop_m": 0.15102631829540858
+    },
+    {
+      "station_m": 191.90231578947368,
+      "upper_lower_z_m": [
+        3.957611756783774,
+        3.8077417504513793
+      ],
+      "predicted_drop_m": 0.14987000633239456
+    },
+    {
+      "station_m": 192.08952631578947,
+      "upper_lower_z_m": [
+        3.9446891859122997,
+        3.7959754915429187
+      ],
+      "predicted_drop_m": 0.14871369436938098
+    },
+    {
+      "station_m": 192.27673684210527,
+      "upper_lower_z_m": [
+        3.9317666150408255,
+        3.7842092326344585
+      ],
+      "predicted_drop_m": 0.14755738240636695
+    },
+    {
+      "station_m": 192.46394736842106,
+      "upper_lower_z_m": [
+        3.9188440441693513,
+        3.7724429737259983
+      ],
+      "predicted_drop_m": 0.14640107044335293
+    },
+    {
+      "station_m": 192.65115789473685,
+      "upper_lower_z_m": [
+        3.905921473297877,
+        3.7606767148175377
+      ],
+      "predicted_drop_m": 0.14524475848033935
+    },
+    {
+      "station_m": 192.83836842105262,
+      "upper_lower_z_m": [
+        3.892998902426405,
+        3.7489104559090793
+      ],
+      "predicted_drop_m": 0.14408844651732577
+    },
+    {
+      "station_m": 193.02557894736842,
+      "upper_lower_z_m": [
+        3.880076331554931,
+        3.737144197000619
+      ],
+      "predicted_drop_m": 0.14293213455431175
+    },
+    {
+      "station_m": 193.2127894736842,
+      "upper_lower_z_m": [
+        3.8671537606834567,
+        3.7253779380921586
+      ],
+      "predicted_drop_m": 0.14177582259129817
+    },
+    {
+      "station_m": 193.4,
+      "upper_lower_z_m": [
+        3.8542311898119825,
+        3.7136116791836984
+      ],
+      "predicted_drop_m": 0.14061951062828415
+    }
+  ],
+  "limits": "Source fitted grade planes only, same-flight spatial holdout and independent older municipal levels. Curb height inferred from bilateral grade discontinuity not measured vertical mesh. Do not create floating curb, grade correction must include physically supported sidewalk and adjoining road seam, preserve camera/route/fence or explicitly requalify each affected source anchor."
+}
