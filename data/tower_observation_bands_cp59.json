@@ -1,0 +1,335 @@
+{
+  "baseline_cp57": "33992f28ee05593ede514dcc466a6e28788db42e",
+  "operator_sources": [
+    {
+      "url": "https://www.toureiffel.paris/fr/le-monument/chiffres-cle",
+      "facts": "first 57m/4415m\u00b2; second115m/1430m\u00b2; nominal base125m; current330m"
+    },
+    {
+      "url": "https://www.toureiffel.paris/en/explore/second-floor",
+      "facts": "lower/upper second-floor levels; restaurant at125m; no exact upper platform envelope stated"
+    },
+    {
+      "url": "https://www.toureiffel.paris/en/explore/top",
+      "facts": "276m summit, enclosed and open-air levels"
+    },
+    {
+      "url": "https://www.toureiffel.paris/en/news/events/redevelopment-first-floor-eiffel-tower",
+      "facts": "first floor pavilion and glass-floor modernization, historical exterior appearance not directly transferred"
+    }
+  ],
+  "source_annotations": [
+    {
+      "name": "discoa340_2022",
+      "file": "discoa340_2022_cc_by_sa_4_preview.jpg",
+      "sha256": "fd510ec75f5fb1e870940936d3094db8e32cdeb780b2c0de3d3c1af51efd4b81",
+      "author": "DiscoA340",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_seen_from_Trocad%C3%A9ro_Gardens.jpg",
+      "image_size": [
+        960,
+        1280
+      ],
+      "role": "modern training",
+      "measurements": [
+        {
+          "band": "first_fascia",
+          "crop_xyxy": [
+            345,
+            900,
+            755,
+            1030
+          ],
+          "display_wh": [
+            600,
+            260
+          ],
+          "width_px": [
+            40,
+            572
+          ],
+          "height_px": [
+            156,
+            215
+          ],
+          "nominal_envelope_width_m": 68.93,
+          "observed_dimensionless_height_width": 0.08114799193104713,
+          "nominal_height_proxy_m": 5.593531083807079
+        },
+        {
+          "band": "first_glazing",
+          "crop_xyxy": [
+            345,
+            900,
+            755,
+            1030
+          ],
+          "display_wh": [
+            600,
+            260
+          ],
+          "width_px": [
+            40,
+            572
+          ],
+          "height_px": [
+            85,
+            154
+          ],
+          "nominal_envelope_width_m": 68.93,
+          "observed_dimensionless_height_width": 0.09490188886851274,
+          "nominal_height_proxy_m": 6.5415871997065835
+        },
+        {
+          "band": "second_fascia",
+          "crop_xyxy": [
+            410,
+            615,
+            660,
+            800
+          ],
+          "display_wh": [
+            500,
+            370
+          ],
+          "width_px": [
+            60,
+            455
+          ],
+          "height_px": [
+            188,
+            236
+          ],
+          "nominal_envelope_width_m": 40.17,
+          "observed_dimensionless_height_width": 0.12151898734177215,
+          "nominal_height_proxy_m": 4.881417721518988
+        },
+        {
+          "band": "summit_enclosed",
+          "crop_xyxy": [
+            465,
+            25,
+            580,
+            145
+          ],
+          "display_wh": [
+            230,
+            240
+          ],
+          "width_px": [
+            47,
+            192
+          ],
+          "height_px": [
+            76,
+            115
+          ],
+          "nominal_envelope_width_m": 16.59,
+          "observed_dimensionless_height_width": 0.2689655172413793,
+          "nominal_height_proxy_m": 4.462137931034483
+        }
+      ]
+    },
+    {
+      "name": "schomburg_2005",
+      "file": "schomburg_2005_cc_by_sa_3.jpg",
+      "sha256": "92dec7f69f577b1537d33806753e0a5416f5134dfba68ceea7f0736bd6b3c8e3",
+      "author": "J.M. Schomburg",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_trocadero_i.jpg",
+      "image_size": [
+        1000,
+        1504
+      ],
+      "role": "held old fascia only; glazing remodelled later",
+      "measurements": [
+        {
+          "band": "first_fascia",
+          "thumbnail_wh": [
+            479,
+            720
+          ],
+          "crop_xyxy": [
+            158,
+            406,
+            320,
+            460
+          ],
+          "display_wh": [
+            486,
+            162
+          ],
+          "width_px": [
+            84,
+            400
+          ],
+          "height_px": [
+            94,
+            126
+          ],
+          "nominal_envelope_width_m": 68.93,
+          "observed_dimensionless_height_width": 0.10126582278481013,
+          "nominal_height_proxy_m": 6.980253164556963
+        },
+        {
+          "band": "second_fascia",
+          "thumbnail_wh": [
+            479,
+            720
+          ],
+          "crop_xyxy": [
+            191,
+            330,
+            287,
+            370
+          ],
+          "display_wh": [
+            288,
+            120
+          ],
+          "width_px": [
+            56,
+            234
+          ],
+          "height_px": [
+            68,
+            95
+          ],
+          "nominal_envelope_width_m": 40.17,
+          "observed_dimensionless_height_width": 0.15168539325842695,
+          "nominal_height_proxy_m": 6.093202247191011
+        }
+      ]
+    },
+    {
+      "name": "svendsen_2001",
+      "file": "svendsen_2001_cc_by_sa_3.jpg",
+      "sha256": "d4f28c42a80c053963fb5dd34a3c6418eea573fe5ff9a6b4d6e4d09265a90bc7",
+      "author": "Peter L. Svendsen",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_Place_du_Trocad%C3%A9ro.jpg",
+      "image_size": [
+        2100,
+        3490
+      ],
+      "role": "held old fascia only; first fascia underside dark shadow uncertainty",
+      "measurements": [
+        {
+          "band": "first_fascia",
+          "thumbnail_wh": [
+            433,
+            720
+          ],
+          "crop_xyxy": [
+            142,
+            406,
+            290,
+            460
+          ],
+          "display_wh": [
+            444,
+            162
+          ],
+          "width_px": [
+            55,
+            383
+          ],
+          "height_px": [
+            58,
+            105
+          ],
+          "nominal_envelope_width_m": 68.93,
+          "observed_dimensionless_height_width": 0.14329268292682926,
+          "nominal_height_proxy_m": 9.877164634146341
+        },
+        {
+          "band": "second_fascia",
+          "thumbnail_wh": [
+            433,
+            720
+          ],
+          "crop_xyxy": [
+            173,
+            330,
+            259,
+            370
+          ],
+          "display_wh": [
+            258,
+            120
+          ],
+          "width_px": [
+            38,
+            219
+          ],
+          "height_px": [
+            31,
+            56
+          ],
+          "nominal_envelope_width_m": 40.17,
+          "observed_dimensionless_height_width": 0.13812154696132597,
+          "nominal_height_proxy_m": 5.548342541436464
+        }
+      ]
+    }
+  ],
+  "prior_nominal_band_heights_m": {
+    "first_fascia": 3.2,
+    "first_glazing": 2.5,
+    "second_fascia": 3.0,
+    "summit_enclosed": 0.0
+  },
+  "training_height_proxies_m": {
+    "first_fascia": 5.593531083807079,
+    "first_glazing": 6.5415871997065835,
+    "second_fascia": 4.881417721518988,
+    "summit_enclosed": 4.462137931034483
+  },
+  "candidate_rounded_height_m": {
+    "first_fascia": 5.6,
+    "first_glazing": 6.5,
+    "second_fascia": 4.9,
+    "summit_enclosed": 4.5
+  },
+  "held_exterior_fascia_proxy_checks": [
+    {
+      "photo": "schomburg_2005",
+      "band": "first_fascia",
+      "source_height_proxy_m": 6.980253164556963,
+      "prior_abs_proxy_error_m": 3.780253164556963,
+      "new_abs_proxy_error_m": 1.3802531645569633
+    },
+    {
+      "photo": "schomburg_2005",
+      "band": "second_fascia",
+      "source_height_proxy_m": 6.093202247191011,
+      "prior_abs_proxy_error_m": 3.0932022471910106,
+      "new_abs_proxy_error_m": 1.1932022471910102
+    },
+    {
+      "photo": "svendsen_2001",
+      "band": "first_fascia",
+      "source_height_proxy_m": 9.877164634146341,
+      "prior_abs_proxy_error_m": 6.677164634146341,
+      "new_abs_proxy_error_m": 4.277164634146342
+    },
+    {
+      "photo": "svendsen_2001",
+      "band": "second_fascia",
+      "source_height_proxy_m": 5.548342541436464,
+      "prior_abs_proxy_error_m": 2.5483425414364644,
+      "new_abs_proxy_error_m": 0.6483425414364641
+    }
+  ],
+  "fixed_floor_z_m": [
+    57,
+    115,
+    276
+  ],
+  "prior_deck_width_m": [
+    68.93,
+    40.17,
+    16.59
+  ],
+  "limits": "Ratios from projected width/height and prior calibrated geometric deck widths; perspective/occlusion/shadow, oblique angles and dates bias estimates, NOT survey-grade dimensions or photo match. Older held only stable iron fascias. Candidate rounded from modern image alone. Modern first-floor upper glazing only documented Trocadero-facing side; historical fascia ring generalized. Summit enclosed external band only. No claimed interior, upper second-floor geometry unresolved, no protected night lighting, sculpture, inscription, or projected photos."
+}
