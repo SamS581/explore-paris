@@ -1,0 +1,93 @@
+{
+  "distal_basin": {
+    "baseline_raw": "distal_basin_day_raw_cp67.png",
+    "baseline_sha256": "71f2e8554bbf62db945517a84ddb5b5fa7319a5553543b092860dd70e46ec550",
+    "candidate_raw": "distal_basin_day_raw_cp68.png",
+    "candidate_sha256": "61012c4a625fa32e869a5e2918d5c0f7f061be1856fe35c91aaf1ad027c81336",
+    "actual_foreground_region_metrics": {
+      "new_fence_foreground": {
+        "roi_xyxy": [
+          235,
+          195,
+          640,
+          355
+        ],
+        "mean_RGB_delta": 0.021215766965222302,
+        "pixels_mean_RGB_delta_gt_0_15": 3725
+      },
+      "upper_control": {
+        "roi_xyxy": [
+          0,
+          0,
+          640,
+          155
+        ],
+        "mean_RGB_delta": 6.588656968163587e-08,
+        "pixels_mean_RGB_delta_gt_0_15": 0
+      },
+      "left_control": {
+        "roi_xyxy": [
+          0,
+          150,
+          160,
+          250
+        ],
+        "mean_RGB_delta": 8.986928104575131e-07,
+        "pixels_mean_RGB_delta_gt_0_15": 0
+      }
+    },
+    "actual_old_frozen_ray_count_by_camera": {
+      "('distal_basin', 'unchanged')": 442,
+      "('distal_basin', 'mapped_new_fence_occlusion')": 20,
+      "('distal_basin_translate2m', 'unchanged')": 427,
+      "('distal_basin_translate2m', 'mapped_new_fence_occlusion')": 23
+    },
+    "actual_physical_gates_passed": true
+  },
+  "distal_basin_translate2m": {
+    "baseline_raw": "distal_basin_translate2m_day_raw_cp67.png",
+    "baseline_sha256": "413b0a950a866231a7c2877c2daabddf27f1be6d47ab9a1665b67aec5c5fdeb3",
+    "candidate_raw": "distal_basin_translate2m_day_raw_cp68.png",
+    "candidate_sha256": "1ad7abb53e7ab9b2ba7dc531944c0676be5103e37f20e6ca14f84aa8b3194cf5",
+    "actual_foreground_region_metrics": {
+      "new_fence_foreground": {
+        "roi_xyxy": [
+          235,
+          195,
+          640,
+          355
+        ],
+        "mean_RGB_delta": 0.011075062535302186,
+        "pixels_mean_RGB_delta_gt_0_15": 1947
+      },
+      "upper_control": {
+        "roi_xyxy": [
+          0,
+          0,
+          640,
+          155
+        ],
+        "mean_RGB_delta": 1.0541851149061738e-07,
+        "pixels_mean_RGB_delta_gt_0_15": 0
+      },
+      "left_control": {
+        "roi_xyxy": [
+          0,
+          150,
+          160,
+          250
+        ],
+        "mean_RGB_delta": 1.7973856209150356e-06,
+        "pixels_mean_RGB_delta_gt_0_15": 0
+      }
+    },
+    "actual_old_frozen_ray_count_by_camera": {
+      "('distal_basin', 'unchanged')": 442,
+      "('distal_basin', 'mapped_new_fence_occlusion')": 20,
+      "('distal_basin_translate2m', 'unchanged')": 427,
+      "('distal_basin_translate2m', 'mapped_new_fence_occlusion')": 23
+    },
+    "actual_physical_gates_passed": true
+  },
+  "selection": "Scoped optional actual low mapped enclosure. Two fixed matched views passed, documented incomplete source-supported spans only. Physical low single-bar style based on dated photographs, exact plan positions measured but heights/paint/diameters inferred. Surrounding lawn/paving/left defect and architecture remain schematic. CP67/66/62 preserved; main CP2 unchanged. No photorealism or safety-rated actual fence claim."
+}
