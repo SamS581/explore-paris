@@ -1,0 +1,22 @@
+{
+  "exact_camera_exposure_equal": true,
+  "projection_region": "Convex hull of source geometry bounds at inferred water and measured crest heights; no occlusion mask or source-photo registration.",
+  "region_pixels": 32428,
+  "region_display_rgb_delta": 0.12748677613391476,
+  "outside_region_display_rgb_delta": 0.0006247797107110546,
+  "whole_display_rgb_delta": 0.018480165214233842,
+  "region_dark_pixel_proxy_prior_candidate": [
+    3495,
+    3613
+  ],
+  "source_physical_gates": {
+    "actual_catch_first_hits": 102,
+    "controls_changed": 0,
+    "crest_checks": 34,
+    "max_crest_error_m": 1.983642579972411e-06,
+    "floor_actual_rays": 26,
+    "connector_after_edit": 417,
+    "connector_loss": 0
+  },
+  "visual": "Actual source-bounded crescent now contains still water and a solid rounded inner stone rim, unlike torn missing surfaces before. Exterior dark foreground holes remain outside reconstructed bowl and generic pale nearfield stone/foliage still visibly schematic. Scoped source geometry reason only; no lifelike claim."
+}
