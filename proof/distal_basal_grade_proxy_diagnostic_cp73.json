@@ -1,0 +1,73 @@
+{
+  "actual_preflight": "scene_audit_distal_basin_fixed_cp73.json",
+  "proxy_overlap_by_face": [
+    {
+      "object": "paving",
+      "face": 7061,
+      "actual_samples": 81,
+      "prior_terrain_above_proxy_count": 0,
+      "candidate_terrain_above_proxy_count": 59,
+      "candidate_proxy_above_terrain_count": 19,
+      "candidate_within_2mm_count": 3,
+      "candidate_proxy_minus_actual_terrain_min_max_m": [
+        -0.06336960792541468,
+        0.03771862983703622
+      ]
+    },
+    {
+      "object": "paving",
+      "face": 7062,
+      "actual_samples": 81,
+      "prior_terrain_above_proxy_count": 0,
+      "candidate_terrain_above_proxy_count": 81,
+      "candidate_proxy_above_terrain_count": 0,
+      "candidate_within_2mm_count": 0,
+      "candidate_proxy_minus_actual_terrain_min_max_m": [
+        -0.06846377551555616,
+        -0.04477485418319693
+      ]
+    },
+    {
+      "object": "paving",
+      "face": 7955,
+      "actual_samples": 6,
+      "prior_terrain_above_proxy_count": 0,
+      "candidate_terrain_above_proxy_count": 0,
+      "candidate_proxy_above_terrain_count": 6,
+      "candidate_within_2mm_count": 0,
+      "candidate_proxy_minus_actual_terrain_min_max_m": [
+        0.06290090084075928,
+        0.07872426509857178
+      ]
+    },
+    {
+      "object": "road",
+      "face": 43,
+      "actual_samples": 7,
+      "prior_terrain_above_proxy_count": 7,
+      "candidate_terrain_above_proxy_count": 7,
+      "candidate_proxy_above_terrain_count": 0,
+      "candidate_within_2mm_count": 0,
+      "candidate_proxy_minus_actual_terrain_min_max_m": [
+        -0.12442696690559396,
+        -0.0489045023918151
+      ]
+    },
+    {
+      "object": "road",
+      "face": 65,
+      "actual_samples": 68,
+      "prior_terrain_above_proxy_count": 0,
+      "candidate_terrain_above_proxy_count": 23,
+      "candidate_proxy_above_terrain_count": 43,
+      "candidate_within_2mm_count": 2,
+      "candidate_proxy_minus_actual_terrain_min_max_m": [
+        -0.1145568728446964,
+        0.10191915631294224
+      ]
+    }
+  ],
+  "actual_changed_fixed_forward_rays_involving_proxy_count": 0,
+  "actual_fixed_forward_ray_count": 4432,
+  "limits": "Actual terrain/provisional proxy mixed intersections exist; forward sample rays did not change to or from proxy. Need actual fixed raw diagnostic and source-correct crossing cleanup before wider selection, no full-heading guarantee. Existing proxy faces do not establish exact painted zebra pattern."
+}
