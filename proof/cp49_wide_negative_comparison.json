@@ -1,0 +1,35 @@
+{
+  "camera": "palace_glazing_center",
+  "actual_groups": [
+    {
+      "group": "selected",
+      "pixels": 42,
+      "cp47_mean_rgb8": 21.404761904761905,
+      "cp49_mean_rgb8": 21.404761904761905,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 42,
+      "cp49_below65": 42
+    },
+    {
+      "group": "control",
+      "pixels": 275,
+      "cp47_mean_rgb8": 193.88363636363636,
+      "cp49_mean_rgb8": 193.49575757575758,
+      "mean_abs_rgb8_delta": 0.3878787878787879,
+      "cp47_below65": 0,
+      "cp49_below65": 0
+    },
+    {
+      "group": "unselected_dark",
+      "pixels": 134,
+      "cp47_mean_rgb8": 18.676616915422887,
+      "cp49_mean_rgb8": 18.676616915422887,
+      "mean_abs_rgb8_delta": 0.0,
+      "cp47_below65": 134,
+      "cp49_below65": 134
+    }
+  ],
+  "actual_whole_frame_mean_abs": 0.01462962962962963,
+  "actual_pixels_max_delta_gt5": 159,
+  "selection": "Not selected; expected material-mask change failed to alter actual target pixels. No causal attribution yet, no translated claim."
+}
