@@ -9,7 +9,7 @@ R=pathlib.Path(__file__).resolve().parents[1];D=R/'data';F=R/'proof'
 P=argparse.ArgumentParser();P.add_argument('--render',action='store_true');P.add_argument('--camera',choices=('distal_basin','distal_basin_translate2m'),default='distal_basin');A=P.parse_args(sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else [])
 sys.argv=[sys.argv[0],'--','--camera',A.camera];G=runpy.run_path(str(R/'src/render_distal_sidewalk_cp71.py'))
 import bpy
-import plane_context_geometry_cp31 as PLANE
+import bounded_source_crown_geometry_cp80 as PLANE
 import measured_paulownia_geometry_cp34 as PAUL
 S=bpy.context.scene;bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
 J=json.load(open(D/'distal_source_trees_cp80.json'));K=json.load(open(F/'distal_tree_exact_removal_preflight_cp80.json'));Q=json.load(gzip.open(F/'distal_crown_identity_cp79.json.gz'));assert J['source_top8_ids']==K['source_selected_top8_ids'];assert J['source_CP79_association_sha256']==K['source_CP79_association_sha256']
@@ -91,6 +91,9 @@ for i,q in source.items():
   keys=['paulownia_bark_cp34']+[f'paulownia_spray_cp34_{j}'for j in range(3)];b={k:Batch()for k in keys};beam=makebeam(b);ax=np.array(J['measured_paulownia_anchors_xyz_m'])[q['source_anchor_start']:q['source_anchor_start']+q['source_anchor_count']];result=PAUL.draw_tree(q,ax,z,b,beam);cent=np.array(result['actual_card_centers_m']);held=np.array(q['held_points_xyz_m']);dist=np.concatenate([np.sqrt(np.min(np.sum((z0[:,None,:]-cent[None,:,:])**2,axis=2),axis=1))for z0 in np.array_split(held,10)]);cov=float(np.mean(dist<=.85));assert cov>.84;result['independent_active_anchor_held_fraction_within_.85m']=cov;result['independent_active_anchor_held_p90_m']=float(np.quantile(dist,.9));mats={keys[0]:bpy.data.materials['Original rough gray brown Paulownia bark']};mats.update({k:bpy.data.materials[f'Original cordate Paulownia leaf spray {j}']for j,k in enumerate(keys[1:])})
  else:
   keys=['plane_bark_cp31']+[f'plane_spray_cp31_{j}'for j in range(4)];b={k:Batch()for k in keys};beam=makebeam(b);result=PLANE.draw_tree(q,z,b,beam);mats={keys[0]:bpy.data.materials['London plane mottled bark original modeled material']if gen=='Platanus'else bark_mat()};mats.update({k:(bpy.data.materials[f'Original lobed plane leaf spray {j}']if gen=='Platanus'else chestnut_mat(j))for j,k in enumerate(keys[1:])})
+ # Source-genus inferred horizontal crown bound, physical leaf card scale kept.
+ if not measured:
+  limit=result['modeled_horizontal_crown_limit_m'];leafpts=np.array([v for k,bt in b.items()if k!=keys[0]for v in bt.v]);woodpts=np.array(b[keys[0]].v);lr=float(np.max(np.linalg.norm(leafpts[:,:2]-[x,y],axis=1)));wr=float(np.max(np.linalg.norm(woodpts[:,:2]-[x,y],axis=1)));assert lr<=limit+.0001 and wr<=limit+.25;(result.update({'actual_leaf_vertex_horizontal_radius_m':lr,'actual_wood_vertex_horizontal_radius_m':wr}))
  # Short rooted base collar, source circumference unchanged at +1.3m.
  # Actual terrain footprint preflight ensures physical support around collar.
  foot=min([z]+[r[2]for r in rec['actual_footprint_support']]);beam(keys[0],(x,y,foot-.025),(x,y,z+.025),rr*1.18,10,rr*1.18)

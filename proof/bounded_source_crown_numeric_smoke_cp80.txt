@@ -1,0 +1,9 @@
+NumPy vector substitute geometry-only check, not Blender or scene proof.
+262909 Platanus 788 299 h 10.004 xy extent [5.7  5.75] radius leaf/wood/limit [2.879 2.679 2.879]
+108231 Aesculus 788 299 h 22.0 xy extent [14.77 14.78] radius leaf/wood/limit [7.413 7.324 7.414]
+108347 Aesculus 788 299 h 18.0 xy extent [12.03 12.09] radius leaf/wood/limit [6.065 5.792 6.066]
+108937 measured 1518 549 0.9717223650385605 [[-399.0240308336734, 283.668051147461, 16.390000915527345], [-390.49698236906886, 292.8975832653208, 23.445549361375846]]
+262998 Platanus 788 299 h 22.0 xy extent [13.79 13.84] radius leaf/wood/limit [6.939 6.844 6.939]
+263430 Platanus 664 299 h 8.02 xy extent [4.54 4.54] radius leaf/wood/limit [2.277 2.189 2.277]
+263314 Platanus 788 299 h 22.0 xy extent [13.84 13.84] radius leaf/wood/limit [6.938 6.847 6.939]
+108229 Aesculus 788 299 h 23.0 xy extent [15.47 15.44] radius leaf/wood/limit [7.751 7.548 7.751]
