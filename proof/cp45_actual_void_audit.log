@@ -1,0 +1,120 @@
+[
+  {
+    "roi": "central_control",
+    "object": "limestone",
+    "material": "Warm limestone approximation",
+    "count": 223
+  },
+  {
+    "roi": "central_control",
+    "object": "window",
+    "material": "Generic recessed dark window",
+    "count": 99
+  },
+  {
+    "roi": "right_dark",
+    "object": "IGN terrain, 25 m grid, ground datum at tower",
+    "material": "Stone paving approximation",
+    "count": 58
+  },
+  {
+    "roi": "central_control",
+    "object": "palace_stone",
+    "material": "Pale weathered ashlar, original generic limestone",
+    "count": 46
+  },
+  {
+    "roi": "left_dark",
+    "object": "palace_stone",
+    "material": "Pale weathered ashlar, original generic limestone",
+    "count": 43
+  },
+  {
+    "roi": "right_dark",
+    "object": "IGN terrain, 25 m grid, ground datum at tower",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "count": 40
+  },
+  {
+    "roi": "left_dark",
+    "object": "IGN terrain, 25 m grid, ground datum at tower",
+    "material": "Stone paving approximation",
+    "count": 22
+  },
+  {
+    "roi": "right_dark",
+    "object": "palace_stone",
+    "material": "Pale weathered ashlar, original generic limestone",
+    "count": 19
+  },
+  {
+    "roi": "central_control",
+    "object": "IGN terrain, 25 m grid, ground datum at tower",
+    "material": "Stone paving approximation",
+    "count": 16
+  },
+  {
+    "roi": "central_control",
+    "object": "IGN terrain, 25 m grid, ground datum at tower",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "count": 10
+  },
+  {
+    "roi": "left_dark",
+    "object": "IGN terrain, 25 m grid, ground datum at tower",
+    "material": "IGN open BD ORTHO aerial surface texture",
+    "count": 9
+  },
+  {
+    "roi": "central_control",
+    "object": "miss",
+    "material": "-",
+    "count": 8
+  },
+  {
+    "roi": "left_dark",
+    "object": "terrace_retaining_walls",
+    "material": "Warm limestone approximation",
+    "count": 7
+  },
+  {
+    "roi": "central_control",
+    "object": "window_frame",
+    "material": "Weathered dark window mullions",
+    "count": 4
+  },
+  {
+    "roi": "left_dark",
+    "object": "cp42_left_glass",
+    "material": "Generic recessed dark window",
+    "count": 2
+  },
+  {
+    "roi": "left_dark",
+    "object": "window",
+    "material": "Generic recessed dark window",
+    "count": 1
+  },
+  {
+    "roi": "left_dark",
+    "object": "cp42_left_frame",
+    "material": "Weathered dark window mullions",
+    "count": 1
+  },
+  {
+    "roi": "right_dark",
+    "object": "window",
+    "material": "Generic recessed dark window",
+    "count": 1
+  },
+  {
+    "roi": "central_control",
+    "object": "terrace_retaining_walls",
+    "material": "Warm limestone approximation",
+    "count": 1
+  }
+]
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp42.blend"
+
+Blender quit

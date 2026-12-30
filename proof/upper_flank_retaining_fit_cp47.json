@@ -1,0 +1,3242 @@
+{
+  "source": "IGN LiDAR HD Open Licence 2.0 CP5 crop; municipal PVP ODbL mapped front/rear lines CP21; documentary CC BY photo confirms actual stone upper terrace retaining geometry.",
+  "held_split": "Direct face 0.5m cross/z blocks; cap and adjacent bare-earth 0.5m cross/station blocks. Same source acquisition, not absolute geographic accuracy.",
+  "sides": [
+    {
+      "side": "right",
+      "source_front_line": 4292901,
+      "source_rear_line": 4651297,
+      "cross_extent_m": [
+        19.5,
+        39.32
+      ],
+      "full_source_plane_center_cross_m": 29.355020100562957,
+      "front_plane_s_coef_c_z": [
+        8.038310335625606,
+        -0.003390194253225354,
+        -0.0012367528408466753
+      ],
+      "direct_train": 162,
+      "direct_held": 36,
+      "direct_train_in": 143,
+      "direct_held_in": 35,
+      "direct_held_p90_m": 0.08313904824461193,
+      "fit_center_cross_m": 29.41,
+      "fits": {
+        "cap": {
+          "coef": [
+            25.83736156441129,
+            -0.0013233760651708893
+          ],
+          "train": 85,
+          "held": 22,
+          "held_median_m": 0.015070574822665606,
+          "held_p90_m": 0.04119077330114928
+        },
+        "lower": {
+          "coef": [
+            16.61402631887196,
+            0.3130226588182598
+          ],
+          "train": 868,
+          "held": 222,
+          "held_median_m": 0.011006250150256136,
+          "held_p90_m": 0.026921969938669577
+        }
+      },
+      "direct_sections": [
+        {
+          "cross": [
+            19.5,
+            21.5
+          ],
+          "train_in": 15,
+          "held_in": 6,
+          "vertical_direct_extent_m": 10.030000686645508
+        },
+        {
+          "cross": [
+            21.5,
+            23.5
+          ],
+          "train_in": 18,
+          "held_in": 2,
+          "vertical_direct_extent_m": 8.920001029968262
+        },
+        {
+          "cross": [
+            23.5,
+            25.5
+          ],
+          "train_in": 20,
+          "held_in": 2,
+          "vertical_direct_extent_m": 8.940000534057617
+        },
+        {
+          "cross": [
+            25.5,
+            27.5
+          ],
+          "train_in": 11,
+          "held_in": 8,
+          "vertical_direct_extent_m": 6.420000076293945
+        },
+        {
+          "cross": [
+            27.5,
+            29.5
+          ],
+          "train_in": 17,
+          "held_in": 2,
+          "vertical_direct_extent_m": 7.229999542236328
+        },
+        {
+          "cross": [
+            29.5,
+            31.5
+          ],
+          "train_in": 13,
+          "held_in": 4,
+          "vertical_direct_extent_m": 6.269998550415039
+        },
+        {
+          "cross": [
+            31.5,
+            33.5
+          ],
+          "train_in": 11,
+          "held_in": 3,
+          "vertical_direct_extent_m": 4.69999885559082
+        },
+        {
+          "cross": [
+            33.5,
+            35.5
+          ],
+          "train_in": 9,
+          "held_in": 2,
+          "vertical_direct_extent_m": 4.659999847412109
+        },
+        {
+          "cross": [
+            35.5,
+            37.5
+          ],
+          "train_in": 11,
+          "held_in": 3,
+          "vertical_direct_extent_m": 3.8899993896484375
+        },
+        {
+          "cross": [
+            37.5,
+            39.32
+          ],
+          "train_in": 10,
+          "held_in": 1,
+          "vertical_direct_extent_m": 3.049999237060547
+        }
+      ],
+      "cap_width_range_m": [
+        0.5006785776696523,
+        0.5127819148454291
+      ],
+      "predicted_prior_ray_occlusion": [
+        {
+          "pixel_xy": [
+            402,
+            190
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.023899379796774,
+            31.99983511319406,
+            24.40226938831219
+          ],
+          "old_depth_m": 130.6878487551764,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.89116756154776
+        },
+        {
+          "pixel_xy": [
+            363,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06363166379964,
+            20.497047610203524,
+            23.807486105958404
+          ],
+          "old_depth_m": 147.13155825508787,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.61197399105774
+        },
+        {
+          "pixel_xy": [
+            366,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.060612192277844,
+            21.396071288834058,
+            23.784528093587582
+          ],
+          "old_depth_m": 147.3627998149028,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.51035985922482
+        },
+        {
+          "pixel_xy": [
+            372,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.054600822245462,
+            23.185906971168045,
+            23.73882727914576
+          ],
+          "old_depth_m": 147.4980662073646,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.32658432992986
+        },
+        {
+          "pixel_xy": [
+            375,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.051608716314718,
+            24.076783937663755,
+            23.716074114186576
+          ],
+          "old_depth_m": 147.67293463522452,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.244331436629
+        },
+        {
+          "pixel_xy": [
+            378,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.048625769130808,
+            24.964928926600606,
+            23.693404383679603
+          ],
+          "old_depth_m": 147.66750112144234,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.16844590236371
+        },
+        {
+          "pixel_xy": [
+            381,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.0456517972451,
+            25.85040466751785,
+            23.670794463893483
+          ],
+          "old_depth_m": 147.80808362109372,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.098877021119
+        },
+        {
+          "pixel_xy": [
+            387,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.039730679280467,
+            27.613367774742798,
+            23.62578188877801
+          ],
+          "old_depth_m": 147.89209999924776,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.97851443522529
+        },
+        {
+          "pixel_xy": [
+            390,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.036783417705053,
+            28.49089273461034,
+            23.603369568656305
+          ],
+          "old_depth_m": 147.93103977629872,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.92762265265904
+        },
+        {
+          "pixel_xy": [
+            393,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.03384509159018,
+            29.365754388492547,
+            23.581032982393204
+          ],
+          "old_depth_m": 147.96964014383786,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.8828608738942
+        },
+        {
+          "pixel_xy": [
+            396,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.030915517634568,
+            30.238012564860973,
+            23.558756339656803
+          ],
+          "old_depth_m": 148.13889898448005,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.84418465808821
+        },
+        {
+          "pixel_xy": [
+            399,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.027994777500865,
+            31.107639949638127,
+            23.536548483957098
+          ],
+          "old_depth_m": 147.9121665133925,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.81154074372401
+        },
+        {
+          "pixel_xy": [
+            402,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.025082720134463,
+            31.97467945765278,
+            23.514413915035668
+          ],
+          "old_depth_m": 145.51364040342415,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.78488278409111
+        },
+        {
+          "pixel_xy": [
+            411,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.016398653639172,
+            34.56028842281125,
+            23.44839412775893
+          ],
+          "old_depth_m": 140.69668452864664,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.7403237239167
+        },
+        {
+          "pixel_xy": [
+            414,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.013521135017527,
+            35.41704728701022,
+            23.42651396279858
+          ],
+          "old_depth_m": 139.53041144414874,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.73710625617748
+        },
+        {
+          "pixel_xy": [
+            417,
+            193
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.010652093875805,
+            36.27128126297974,
+            23.404700409078238
+          ],
+          "old_depth_m": 139.60537961633952,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.73962466302751
+        },
+        {
+          "pixel_xy": [
+            360,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.067823087550508,
+            19.582565177065895,
+            22.9252155136836
+          ],
+          "old_depth_m": 156.5379622854297,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.6174556058913
+        },
+        {
+          "pixel_xy": [
+            363,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06479584866851,
+            20.483391685119717,
+            22.9035960211888
+          ],
+          "old_depth_m": 156.7517207536444,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.50954819654396
+        },
+        {
+          "pixel_xy": [
+            366,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06177773583427,
+            21.38150553209652,
+            22.882033452153884
+          ],
+          "old_depth_m": 156.77653383488007,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.40817367724546
+        },
+        {
+          "pixel_xy": [
+            369,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.058768842000148,
+            22.276873978133374,
+            22.860542394866382
+          ],
+          "old_depth_m": 156.683427268538,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.31328586630744
+        },
+        {
+          "pixel_xy": [
+            372,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.055769007902995,
+            23.16955036514927,
+            22.83910540340011
+          ],
+          "old_depth_m": 156.6930297314027,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.2248443856326
+        },
+        {
+          "pixel_xy": [
+            375,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.05277822908728,
+            24.05952463608258,
+            22.81775364883063
+          ],
+          "old_depth_m": 156.83866338695893,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.14280560179944
+        },
+        {
+          "pixel_xy": [
+            378,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.04979659232663,
+            24.946782360933852,
+            22.796456524283983
+          ],
+          "old_depth_m": 156.94912245238652,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.06712231272934
+        },
+        {
+          "pixel_xy": [
+            381,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.046823909489888,
+            25.831377291275793,
+            22.775218802660515
+          ],
+          "old_depth_m": 157.19567611998846,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.99774801974566
+        },
+        {
+          "pixel_xy": [
+            384,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.043860146913701,
+            26.713317446451086,
+            22.75404572046494
+          ],
+          "old_depth_m": 156.98932723196853,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.93463685284574
+        },
+        {
+          "pixel_xy": [
+            387,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.040905385741965,
+            27.592575900477534,
+            22.732945476865474
+          ],
+          "old_depth_m": 157.1108113318543,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.87774941671344
+        },
+        {
+          "pixel_xy": [
+            390,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.037959362545706,
+            28.469235551749748,
+            22.71190383083076
+          ],
+          "old_depth_m": 157.1246024212477,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.82702355139659
+        },
+        {
+          "pixel_xy": [
+            393,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.035022271395974,
+            29.34323973273008,
+            22.690919199905615
+          ],
+          "old_depth_m": 157.2647618580387,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.7824246774586
+        },
+        {
+          "pixel_xy": [
+            396,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.032094015780146,
+            30.21461446814905,
+            22.6699982820191
+          ],
+          "old_depth_m": 157.40106300470072,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.74390165052006
+        },
+        {
+          "pixel_xy": [
+            399,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.029174471998886,
+            31.083390510933096,
+            22.6491567965921
+          ],
+          "old_depth_m": 157.6024360933194,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.71140683471434
+        },
+        {
+          "pixel_xy": [
+            405,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.023361440614224,
+            32.81319994759944,
+            22.607629803484393
+          ],
+          "old_depth_m": 152.46062964355286,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.66429114412072
+        },
+        {
+          "pixel_xy": [
+            408,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.020467910512949,
+            33.674241262921576,
+            22.58695694397445
+          ],
+          "old_depth_m": 149.4953039956374,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.64957780098315
+        },
+        {
+          "pixel_xy": [
+            411,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.017582989544223,
+            34.53271798190339,
+            22.566353093589154
+          ],
+          "old_depth_m": 148.07101376017792,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.64068949279593
+        },
+        {
+          "pixel_xy": [
+            414,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.014706681440416,
+            35.38863175251085,
+            22.54581071703729
+          ],
+          "old_depth_m": 148.20538914569258,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.6375801875468
+        },
+        {
+          "pixel_xy": [
+            417,
+            196
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.011838869866708,
+            36.242018604866644,
+            22.525325113067364
+          ],
+          "old_depth_m": 148.44895175809148,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.64020072463907
+        },
+        {
+          "pixel_xy": [
+            360,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.068983511172718,
+            19.569844874754484,
+            22.02180192164943
+          ],
+          "old_depth_m": 171.3222632981812,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.5212746914558
+        },
+        {
+          "pixel_xy": [
+            363,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.065957568798723,
+            20.46978135485942,
+            22.00157386288928
+          ],
+          "old_depth_m": 171.53532139357102,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.41359616901795
+        },
+        {
+          "pixel_xy": [
+            366,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06294082249191,
+            21.366983727269286,
+            21.981404901656276
+          ],
+          "old_depth_m": 172.0743693654848,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.31244117110066
+        },
+        {
+          "pixel_xy": [
+            369,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.059933310795401,
+            22.26143818228914,
+            21.961301728372987
+          ],
+          "old_depth_m": 171.89989157468563,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.2177749955484
+        },
+        {
+          "pixel_xy": [
+            372,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.05693480251756,
+            23.153213828380352,
+            21.941261836898377
+          ],
+          "old_depth_m": 171.82075653275504,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.1295369616113
+        },
+        {
+          "pixel_xy": [
+            375,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.053945367678438,
+            24.04229369854661,
+            21.9212751212277
+          ],
+          "old_depth_m": 172.40692431712316,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.04769315160735
+        },
+        {
+          "pixel_xy": [
+            378,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.050964998405746,
+            24.928676561975774,
+            21.90135132059592
+          ],
+          "old_depth_m": 172.5250590380822,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.97219588098923
+        },
+        {
+          "pixel_xy": [
+            381,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.047993616757736,
+            25.81238697846373,
+            21.881486132756706
+          ],
+          "old_depth_m": 172.58678007099337,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.90300249461984
+        },
+        {
+          "pixel_xy": [
+            384,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.045031221229394,
+            26.693420590906868,
+            21.861692718377547
+          ],
+          "old_depth_m": 173.52802562551744,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.84006475117131
+        },
+        {
+          "pixel_xy": [
+            387,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.042077622943964,
+            27.57184179013327,
+            21.841947288830056
+          ],
+          "old_depth_m": 177.26944547447573,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.78333290668002
+        },
+        {
+          "pixel_xy": [
+            390,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.039132986525715,
+            28.447596530370337,
+            21.8222648845911
+          ],
+          "old_depth_m": 176.2470894214739,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.73276308455527
+        },
+        {
+          "pixel_xy": [
+            393,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.036197081041195,
+            29.320755212410283,
+            21.802639248249708
+          ],
+          "old_depth_m": 176.20464660198624,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.6883111974084
+        },
+        {
+          "pixel_xy": [
+            396,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.033270073877901,
+            30.191269263349554,
+            21.783068183812624
+          ],
+          "old_depth_m": 176.1704965474065,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.64992412276011
+        },
+        {
+          "pixel_xy": [
+            399,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.030351781726552,
+            31.059189461512087,
+            21.763560715605863
+          ],
+          "old_depth_m": 176.14463767065675,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.6175521824023
+        },
+        {
+          "pixel_xy": [
+            402,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.027442109640276,
+            31.924544327116156,
+            21.7441154349464
+          ],
+          "old_depth_m": 176.12688068715104,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.59115104297578
+        },
+        {
+          "pixel_xy": [
+            405,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.024541156373274,
+            32.787308274717596,
+            21.724722627231543
+          ],
+          "old_depth_m": 176.11728912866363,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.57067005942096
+        },
+        {
+          "pixel_xy": [
+            411,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.01876505318566,
+            34.50516028792046,
+            21.68611439939121
+          ],
+          "old_depth_m": 158.17129212916166,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.54727344586823
+        },
+        {
+          "pixel_xy": [
+            414,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.015889888777181,
+            35.360253145068185,
+            21.666897559140878
+          ],
+          "old_depth_m": 158.3368222678751,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.54425232223568
+        },
+        {
+          "pixel_xy": [
+            417,
+            199
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.013023248831217,
+            36.21281231710375,
+            21.647733455499605
+          ],
+          "old_depth_m": 158.47454177060837,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.5469510841331
+        },
+        {
+          "pixel_xy": [
+            360,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.070141428226975,
+            19.55718090826751,
+            21.12026063464154
+          ],
+          "old_depth_m": 191.56981937931008,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.4315525570704
+        },
+        {
+          "pixel_xy": [
+            363,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.067116820633828,
+            20.45621470695945,
+            21.10142774914989
+          ],
+          "old_depth_m": 191.53495728472268,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.3240914104525
+        },
+        {
+          "pixel_xy": [
+            366,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06410154637831,
+            21.35247500697895,
+            21.08265094731665
+          ],
+          "old_depth_m": 191.58738503548798,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.22315275185048
+        },
+        {
+          "pixel_xy": [
+            369,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.061095276093255,
+            22.246060254192074,
+            21.06392668485161
+          ],
+          "old_depth_m": 191.529025594722,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.12867627234323
+        },
+        {
+          "pixel_xy": [
+            372,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.058098199663718,
+            23.136913537154566,
+            21.045257432549455
+          ],
+          "old_depth_m": 188.67382334333035,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.04063258499258
+        },
+        {
+          "pixel_xy": [
+            375,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.055110112012585,
+            24.025087592749735,
+            21.026664446716655
+          ],
+          "old_depth_m": 189.14443190161523,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.9589723254019
+        },
+        {
+          "pixel_xy": [
+            387,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.043247501591622,
+            27.5511396400841,
+            20.952768544935168
+          ],
+          "old_depth_m": 179.26284067296987,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.6952390197166
+        },
+        {
+          "pixel_xy": [
+            396,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.03444364546776,
+            30.167997826275805,
+            20.897946386239255
+          ],
+          "old_depth_m": 176.050476985373,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.5622143145164
+        },
+        {
+          "pixel_xy": [
+            399,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.031526567580755,
+            31.035068754494,
+            20.879785125372848
+          ],
+          "old_depth_m": 176.0246909768516,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.52995806494671
+        },
+        {
+          "pixel_xy": [
+            402,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.028618172329104,
+            31.89956141587485,
+            20.86167091519527
+          ],
+          "old_depth_m": 176.0070574819296,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.5036617956532
+        },
+        {
+          "pixel_xy": [
+            405,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.025718387601032,
+            32.76149468830352,
+            20.84361031483467
+          ],
+          "old_depth_m": 175.99757201514063,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.48327343602391
+        },
+        {
+          "pixel_xy": [
+            411,
+            202
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.019944759776024,
+            34.47765084181646,
+            20.80764928624827
+          ],
+          "old_depth_m": 170.0270716036861,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.4600394641199
+        },
+        {
+          "pixel_xy": [
+            366,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.065259741070676,
+            21.338031968079797,
+            20.185761974639497
+          ],
+          "old_depth_m": 206.63797530496365,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.14026625623896
+        },
+        {
+          "pixel_xy": [
+            369,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.062254964442587,
+            22.230675437691733,
+            20.168411593817652
+          ],
+          "old_depth_m": 206.64075156541492,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.04597776582517
+        },
+        {
+          "pixel_xy": [
+            372,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.05925910123527,
+            23.120666959166602,
+            20.151123633346188
+          ],
+          "old_depth_m": 206.69330953502816,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.95810815378175
+        },
+        {
+          "pixel_xy": [
+            375,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.056272389068155,
+            24.00794058106904,
+            20.133886748034527
+          ],
+          "old_depth_m": 203.37390023879624,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.87661150700399
+        },
+        {
+          "pixel_xy": [
+            387,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.044415005974173,
+            27.53046495872018,
+            20.065434260837485
+          ],
+          "old_depth_m": 179.15095812163113,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.61345330859906
+        },
+        {
+          "pixel_xy": [
+            390,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.041472886196587,
+            28.404492005914832,
+            20.048452941491103
+          ],
+          "old_depth_m": 176.01515154209793,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.56313949300818
+        },
+        {
+          "pixel_xy": [
+            393,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.038539459206632,
+            29.275938627663493,
+            20.03151638116675
+          ],
+          "old_depth_m": 175.9729721817432,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.51892514890238
+        },
+        {
+          "pixel_xy": [
+            396,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.03561487238369,
+            30.144756193362344,
+            20.014638720002466
+          ],
+          "old_depth_m": 175.93904536434152,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.48076219133883
+        },
+        {
+          "pixel_xy": [
+            399,
+            205
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.032699019808888,
+            31.01097948277047,
+            19.997810262237756
+          ],
+          "old_depth_m": 175.91334164559805,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.44859629179095
+        },
+        {
+          "pixel_xy": [
+            363,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.069428255846148,
+            20.429121323036988,
+            19.306741450837993
+          ],
+          "old_depth_m": 220.83819428858004,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.16433287502167
+        },
+        {
+          "pixel_xy": [
+            366,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.066415656439531,
+            21.323587686702382,
+            19.290719398141377
+          ],
+          "old_depth_m": 220.650925796126,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.06376427255557
+        },
+        {
+          "pixel_xy": [
+            369,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.063412129178317,
+            22.215358893974507,
+            19.27474986873829
+          ],
+          "old_depth_m": 220.4865380846697,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.96964608590638
+        },
+        {
+          "pixel_xy": [
+            372,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06041765291971,
+            23.104445457705946,
+            19.258821140122613
+          ],
+          "old_depth_m": 220.33647309729074,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.88193271795302
+        },
+        {
+          "pixel_xy": [
+            375,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.057432292216305,
+            23.990827616175142,
+            19.242935188014037
+          ],
+          "old_depth_m": 220.2074897954466,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.80058513723726
+        },
+        {
+          "pixel_xy": [
+            378,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.05445591971879,
+            24.874536467945077,
+            19.22710973555059
+          ],
+          "old_depth_m": 220.28069064745358,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.72556014863535
+        },
+        {
+          "pixel_xy": [
+            381,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.051488365361877,
+            25.755628169030558,
+            19.211328357087933
+          ],
+          "old_depth_m": 220.36434542063745,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.65680398617921
+        },
+        {
+          "pixel_xy": [
+            384,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.048529767189848,
+            26.634060777255435,
+            19.195594406364442
+          ],
+          "old_depth_m": 220.05881906912447,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.5942786927281
+        },
+        {
+          "pixel_xy": [
+            387,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.045580101382214,
+            27.50984193275112,
+            19.179906200798655
+          ],
+          "old_depth_m": 189.71014423987623,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.53793461514742
+        },
+        {
+          "pixel_xy": [
+            390,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.042639156259654,
+            28.383032311691334,
+            19.164268571799212
+          ],
+          "old_depth_m": 191.0309074519846,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 127.48772860685199
+        },
+        {
+          "pixel_xy": [
+            393,
+            208
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.039707130517002,
+            29.25357608249739,
+            19.148673906748243
+          ],
+          "old_depth_m": 218.52412438500338,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.44360952455496
+        },
+        {
+          "pixel_xy": [
+            363,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.070580408352882,
+            20.415607358583983,
+            18.412191217716572
+          ],
+          "old_depth_m": 233.22293434238298,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.0940238822277
+        },
+        {
+          "pixel_xy": [
+            366,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.067569164073575,
+            21.30917605393053,
+            18.397534144857605
+          ],
+          "old_depth_m": 233.2627177313135,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.99361797230499
+        },
+        {
+          "pixel_xy": [
+            369,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.064566969392487,
+            22.200058305783486,
+            18.382923942355475
+          ],
+          "old_depth_m": 233.44826128768273,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.8996530979724
+        },
+        {
+          "pixel_xy": [
+            372,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.061573900590659,
+            23.088233380257282,
+            18.36835576760418
+          ],
+          "old_depth_m": 233.7047690953276,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.81208697256687
+        },
+        {
+          "pixel_xy": [
+            375,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.058589879503856,
+            23.973720213511086,
+            18.353840913859308
+          ],
+          "old_depth_m": 233.9723364625321,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.73087614093487
+        },
+        {
+          "pixel_xy": [
+            378,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.055614676443284,
+            24.856592748838615,
+            18.3393624065504
+          ],
+          "old_depth_m": 234.21224681129826,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.65597270423795
+        },
+        {
+          "pixel_xy": [
+            381,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.05264853369674,
+            25.736777305379057,
+            18.324926313712368
+          ],
+          "old_depth_m": 234.25054065230765,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.58733237040806
+        },
+        {
+          "pixel_xy": [
+            384,
+            211
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.049691238000307,
+            26.61433778157084,
+            18.310529915175092
+          ],
+          "old_depth_m": 234.292913489767,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.52491301715371
+        },
+        {
+          "pixel_xy": [
+            363,
+            214
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.071730104508973,
+            20.402146070957492,
+            17.519482715518322
+          ],
+          "old_depth_m": 255.78742666832073,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 128.03004822224662
+        },
+        {
+          "pixel_xy": [
+            366,
+            214
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.068720247594257,
+            21.294807068297942,
+            17.50619204983867
+          ],
+          "old_depth_m": 255.95686066261962,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.92979233825058
+        },
+        {
+          "pixel_xy": [
+            369,
+            214
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.065719469257289,
+            22.18477543772798,
+            17.492941775341727
+          ],
+          "old_depth_m": 256.13843619912876,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.83597077669688
+        },
+        {
+          "pixel_xy": [
+            372,
+            214
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.062727730228957,
+            23.072061960014878,
+            17.479734091517457
+          ],
+          "old_depth_m": 256.33226182942684,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.74853373064202
+        },
+        {
+          "pixel_xy": [
+            375,
+            214
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.059744969804441,
+            23.956685873666224,
+            17.466565345683236
+          ],
+          "old_depth_m": 256.53824804730704,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.6674416545192
+        },
+        {
+          "pixel_xy": [
+            378,
+            214
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.056771150645417,
+            24.838658741626357,
+            17.453434032061267
+          ],
+          "old_depth_m": 256.72048819215263,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.59264797248659
+        },
+        {
+          "pixel_xy": [
+            363,
+            217
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.07287751748585,
+            20.388685808820526,
+            16.62861751016714
+          ],
+          "old_depth_m": 305.0445242479885,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.97238507139583
+        },
+        {
+          "pixel_xy": [
+            366,
+            217
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.069868984470816,
+            21.280461429449037,
+            16.616683380144295
+          ],
+          "old_depth_m": 305.0698704469063,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.87226357644575
+        },
+        {
+          "pixel_xy": [
+            369,
+            217
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.066869617926216,
+            22.169519035013725,
+            16.604788165470822
+          ],
+          "old_depth_m": 305.1097541322637,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.7785702840743
+        },
+        {
+          "pixel_xy": [
+            372,
+            217
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.063879175775611,
+            23.055932984529445,
+            16.592923768197302
+          ],
+          "old_depth_m": 305.1642907586798,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.6912463393725
+        },
+        {
+          "pixel_xy": [
+            375,
+            217
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.060897741437145,
+            23.939673648809,
+            16.581103958754976
+          ],
+          "old_depth_m": 305.2329672670379,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.6102600166697
+        },
+        {
+          "pixel_xy": [
+            378,
+            217
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.057925289406313,
+            24.820754261891757,
+            16.569313082044815
+          ],
+          "old_depth_m": 305.3161830777562,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.53556174418515
+        },
+        {
+          "pixel_xy": [
+            363,
+            220
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.074022425016196,
+            20.37529334458815,
+            15.73959228316728
+          ],
+          "old_depth_m": 334.03250320260867,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.92099648419367
+        },
+        {
+          "pixel_xy": [
+            366,
+            220
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.071015404685383,
+            21.266127015961764,
+            15.7290171205244
+          ],
+          "old_depth_m": 334.0132384731806,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.82100384410884
+        },
+        {
+          "pixel_xy": [
+            369,
+            220
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.06801728496238,
+            22.154327520034933,
+            15.718463256240668
+          ],
+          "old_depth_m": 333.9863702425782,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.72741478945929
+        },
+        {
+          "pixel_xy": [
+            372,
+            220
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.065028170686773,
+            23.0398563264145,
+            15.707951540072735
+          ],
+          "old_depth_m": 333.9751172876284,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.64019478103027
+        },
+        {
+          "pixel_xy": [
+            363,
+            223
+          ],
+          "label": "right_dark",
+          "wall_stcz": [
+            8.07516514530451,
+            20.361877702326247,
+            14.85239912801891
+          ],
+          "old_depth_m": 371.0250640793002,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 127.87586483452453
+        }
+      ],
+      "predicted_dark_count": 111,
+      "predicted_control_count": 0,
+      "wall_height_range_m": [
+        6.10816603984453,
+        12.338504451234126
+      ]
+    },
+    {
+      "side": "left",
+      "source_front_line": 4705100,
+      "source_rear_line": 4705100,
+      "cross_extent_m": [
+        -45.08,
+        -25.08
+      ],
+      "full_source_plane_center_cross_m": -35.07841177098074,
+      "front_plane_s_coef_c_z": [
+        8.3065165212424,
+        -0.006099601165684917,
+        -8.633287765613727e-06
+      ],
+      "direct_train": 150,
+      "direct_held": 31,
+      "direct_train_in": 136,
+      "direct_held_in": 29,
+      "direct_held_p90_m": 0.09896500766220839,
+      "fit_center_cross_m": -35.08,
+      "fits": {
+        "cap": {
+          "coef": [
+            25.829071168954904,
+            -0.0025807697119092535
+          ],
+          "train": 90,
+          "held": 22,
+          "held_median_m": 0.027294342574439412,
+          "held_p90_m": 0.07554353064548287
+        },
+        "lower": {
+          "coef": [
+            16.677085879514376,
+            -0.31186407879177236
+          ],
+          "train": 842,
+          "held": 226,
+          "held_median_m": 0.012645789894122572,
+          "held_p90_m": 0.029054572311879134
+        }
+      },
+      "direct_sections": [
+        {
+          "cross": [
+            -45.08,
+            -43.08
+          ],
+          "train_in": 5,
+          "held_in": 5,
+          "vertical_direct_extent_m": 3.25
+        },
+        {
+          "cross": [
+            -43.08,
+            -41.08
+          ],
+          "train_in": 10,
+          "held_in": 2,
+          "vertical_direct_extent_m": 4.530000686645508
+        },
+        {
+          "cross": [
+            -41.08,
+            -39.08
+          ],
+          "train_in": 9,
+          "held_in": 2,
+          "vertical_direct_extent_m": 5.320001602172852
+        },
+        {
+          "cross": [
+            -39.08,
+            -37.08
+          ],
+          "train_in": 12,
+          "held_in": 1,
+          "vertical_direct_extent_m": 6.040000915527344
+        },
+        {
+          "cross": [
+            -37.08,
+            -35.08
+          ],
+          "train_in": 14,
+          "held_in": 2,
+          "vertical_direct_extent_m": 7.350000381469727
+        },
+        {
+          "cross": [
+            -35.08,
+            -33.08
+          ],
+          "train_in": 15,
+          "held_in": 4,
+          "vertical_direct_extent_m": 7.239999771118164
+        },
+        {
+          "cross": [
+            -33.08,
+            -31.08
+          ],
+          "train_in": 15,
+          "held_in": 4,
+          "vertical_direct_extent_m": 7.310001373291016
+        },
+        {
+          "cross": [
+            -31.08,
+            -29.08
+          ],
+          "train_in": 16,
+          "held_in": 4,
+          "vertical_direct_extent_m": 7.950000762939453
+        },
+        {
+          "cross": [
+            -29.08,
+            -27.08
+          ],
+          "train_in": 21,
+          "held_in": 3,
+          "vertical_direct_extent_m": 9.690000534057617
+        },
+        {
+          "cross": [
+            -27.08,
+            -25.08
+          ],
+          "train_in": 19,
+          "held_in": 2,
+          "vertical_direct_extent_m": 10.280000686645508
+        }
+      ],
+      "cap_width_range_m": [
+        0.45100670615455307,
+        0.5086379484467072
+      ],
+      "predicted_prior_ray_occlusion": [
+        {
+          "pixel_xy": [
+            209,
+            195
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.273048867503789,
+            -29.597819696331463,
+            24.427969098543336
+          ],
+          "old_depth_m": 146.0962157211708,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 143.2535091551193
+        },
+        {
+          "pixel_xy": [
+            179,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.338271405171625,
+            -40.28969581562301,
+            23.691560510368312
+          ],
+          "old_depth_m": 206.13196684732733,
+          "old_first_object": "window",
+          "new_depth_m": 148.28761988808762
+        },
+        {
+          "pixel_xy": [
+            185,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.325005715331685,
+            -38.11478048346259,
+            23.642187039656555
+          ],
+          "old_depth_m": 158.3215895195845,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 147.19401287129747
+        },
+        {
+          "pixel_xy": [
+            188,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.318405640856554,
+            -37.03269555292426,
+            23.617627616762054
+          ],
+          "old_depth_m": 158.0448629691503,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 146.65889313889326
+        },
+        {
+          "pixel_xy": [
+            194,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.305270603464649,
+            -34.87920075701049,
+            23.568749882094526
+          ],
+          "old_depth_m": 157.76704259059687,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 145.6120310176875
+        },
+        {
+          "pixel_xy": [
+            197,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.298735322570849,
+            -33.8077387411356,
+            23.5444176457124
+          ],
+          "old_depth_m": 158.84493405120122,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 145.1002655767846
+        },
+        {
+          "pixel_xy": [
+            200,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.292221249778379,
+            -32.739753840148104,
+            23.520191125661306
+          ],
+          "old_depth_m": 160.28362370141085,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 144.5962643613478
+        },
+        {
+          "pixel_xy": [
+            212,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.266377504930006,
+            -28.502661189182483,
+            23.424002443661827
+          ],
+          "old_depth_m": 162.82920126746427,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 142.6580040677394
+        },
+        {
+          "pixel_xy": [
+            215,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.259968852032614,
+            -27.45195990026798,
+            23.400151823054255
+          ],
+          "old_depth_m": 163.95095817655877,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 142.19282043222438
+        },
+        {
+          "pixel_xy": [
+            218,
+            198
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.253581021592382,
+            -26.40467246704175,
+            23.376382397948888
+          ],
+          "old_depth_m": 165.13381996827437,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 141.73538216280966
+        },
+        {
+          "pixel_xy": [
+            191,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.311539570203706,
+            -35.90560404264442,
+            22.6054944275287
+          ],
+          "old_depth_m": 168.37407853427328,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 146.01085867445278
+        },
+        {
+          "pixel_xy": [
+            197,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.298463165013999,
+            -33.761726589791984,
+            22.56006320608435
+          ],
+          "old_depth_m": 167.84366299845888,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 144.98127225815756
+        },
+        {
+          "pixel_xy": [
+            200,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.291956936913508,
+            -32.695030073645405,
+            22.537451565379715
+          ],
+          "old_depth_m": 167.76738611394606,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 144.4781179159973
+        },
+        {
+          "pixel_xy": [
+            203,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.285471957532224,
+            -31.631817297975566,
+            22.514921959900597
+          ],
+          "old_depth_m": 167.68169148181659,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 143.98272824197528
+        },
+        {
+          "pixel_xy": [
+            212,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.266143720889986,
+            -28.46295167413443,
+            22.447762047648645
+          ],
+          "old_depth_m": 167.5013958773168,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 142.54309480814044
+        },
+        {
+          "pixel_xy": [
+            215,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.259742441149612,
+            -27.413461462821964,
+            22.42552533541411
+          ],
+          "old_depth_m": 168.70661958687822,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 142.07867728825067
+        },
+        {
+          "pixel_xy": [
+            218,
+            201
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.25336228771782,
+            -26.367434891075476,
+            22.403347858654456
+          ],
+          "old_depth_m": 169.87202887782425,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 141.62201728855592
+        },
+        {
+          "pixel_xy": [
+            179,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.337632835560896,
+            -40.18219401113931,
+            21.70523482737157
+          ],
+          "old_depth_m": 181.5422714231497,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 148.0458570734778
+        },
+        {
+          "pixel_xy": [
+            182,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.331005076974577,
+            -39.09557488457421,
+            21.68384034489175
+          ],
+          "old_depth_m": 181.09182863047278,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 147.49699330029887
+        },
+        {
+          "pixel_xy": [
+            185,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.324399216164707,
+            -38.012545886970436,
+            21.66251284981349
+          ],
+          "old_depth_m": 180.7361075521992,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 146.95590476905838
+        },
+        {
+          "pixel_xy": [
+            188,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.317814989340704,
+            -36.93306377388834,
+            21.64125428983447
+          ],
+          "old_depth_m": 180.5095276999364,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 146.42256945416761
+        },
+        {
+          "pixel_xy": [
+            194,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.304711427690847,
+            -34.78473858417005,
+            21.598955035001595
+          ],
+          "old_depth_m": 179.56090912743207,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 145.37919655388583
+        },
+        {
+          "pixel_xy": [
+            197,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.29819167156893,
+            -33.71582644234825,
+            21.57791735438762
+          ],
+          "old_depth_m": 179.2124426319674,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 144.86913570416777
+        },
+        {
+          "pixel_xy": [
+            200,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.29169315030991,
+            -32.65039573246323,
+            21.556935666101744
+          ],
+          "old_depth_m": 179.6867727991399,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 144.36682166530161
+        },
+        {
+          "pixel_xy": [
+            203,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.285216053674361,
+            -31.588477574943262,
+            21.536017110165766
+          ],
+          "old_depth_m": 179.05248211437438,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 143.87227456988822
+        },
+        {
+          "pixel_xy": [
+            206,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.278759838892285,
+            -30.529983022485077,
+            21.515187970474308
+          ],
+          "old_depth_m": 178.42801644532258,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 143.38545394566503
+        },
+        {
+          "pixel_xy": [
+            209,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.272324521590946,
+            -29.4749145937923,
+            21.49441764522428
+          ],
+          "old_depth_m": 177.81337487084312,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 142.90636213516984
+        },
+        {
+          "pixel_xy": [
+            212,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.265910276304425,
+            -28.42330090320177,
+            21.473706361396275
+          ],
+          "old_depth_m": 177.20854922611167,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 142.4350147791918
+        },
+        {
+          "pixel_xy": [
+            215,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.25951675895243,
+            -27.375085556207864,
+            21.45306527690594
+          ],
+          "old_depth_m": 177.17237047192933,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 141.97139159059125
+        },
+        {
+          "pixel_xy": [
+            218,
+            204
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.253143920753942,
+            -26.330260545280993,
+            21.432487244411817
+          ],
+          "old_depth_m": 180.26393655556777,
+          "old_first_object": "terrace_retaining_walls",
+          "new_depth_m": 141.51548379828654
+        },
+        {
+          "pixel_xy": [
+            173,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.350619665310063,
+            -42.309976940770945,
+            20.755131982125516
+          ],
+          "old_depth_m": 202.90074640233584,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 149.05435681187558
+        },
+        {
+          "pixel_xy": [
+            176,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.343956143847706,
+            -41.21749681563514,
+            20.735257465997393
+          ],
+          "old_depth_m": 205.57155475292578,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 148.49091212048907
+        },
+        {
+          "pixel_xy": [
+            179,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.337314585890198,
+            -40.128617592307585,
+            20.71544782027471
+          ],
+          "old_depth_m": 205.10806046395436,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 147.93522089277423
+        },
+        {
+          "pixel_xy": [
+            182,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.330694815159788,
+            -39.043310374030746,
+            20.69570524785168
+          ],
+          "old_depth_m": 197.625626796474,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 147.38727266998683
+        },
+        {
+          "pixel_xy": [
+            185,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.324096931545398,
+            -37.9615915341983,
+            20.67602769117372
+          ],
+          "old_depth_m": 196.88979661348134,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.84709189187862
+        },
+        {
+          "pixel_xy": [
+            188,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.317520752393463,
+            -36.88343113043049,
+            20.65641712497863
+          ],
+          "old_depth_m": 193.62995804804206,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.31465952297643
+        },
+        {
+          "pixel_xy": [
+            191,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.310966051738305,
+            -35.808792108253094,
+            20.636867537423598
+          ],
+          "old_depth_m": 193.43323325041126,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 145.78997661279325
+        },
+        {
+          "pixel_xy": [
+            194,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.304432707323372,
+            -34.737654430236795,
+            20.61738312792847
+          ],
+          "old_depth_m": 193.88874497625383,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 145.27302566311033
+        },
+        {
+          "pixel_xy": [
+            197,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.297920740152179,
+            -33.67002153705929,
+            20.597961956263852
+          ],
+          "old_depth_m": 194.15777884949281,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 144.76381737616876
+        },
+        {
+          "pixel_xy": [
+            206,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.27851193117965,
+            -30.48795958815078,
+            20.540069721489132
+          ],
+          "old_depth_m": 193.9178901811904,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 143.28260659866777
+        },
+        {
+          "pixel_xy": [
+            209,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.272084319367437,
+            -29.434156712074902,
+            20.520906793168656
+          ],
+          "old_depth_m": 193.98720618466075,
+          "old_first_object": "cp42_left_glass",
+          "new_depth_m": 142.80433020151904
+        },
+        {
+          "pixel_xy": [
+            212,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.265677528935214,
+            -28.383767489598675,
+            20.50180704499086
+          ],
+          "old_depth_m": 193.4393521468276,
+          "old_first_object": "cp42_left_glass",
+          "new_depth_m": 142.33376628509362
+        },
+        {
+          "pixel_xy": [
+            215,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.259291347076072,
+            -27.33675701212045,
+            20.48275639385384
+          ],
+          "old_depth_m": 192.6123268468795,
+          "old_first_object": "cp42_left_frame",
+          "new_depth_m": 141.87090195749272
+        },
+        {
+          "pixel_xy": [
+            218,
+            207
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.252925985483614,
+            -26.293160007346415,
+            20.46377007061838
+          ],
+          "old_depth_m": 190.9944025787307,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 141.4157578437826
+        },
+        {
+          "pixel_xy": [
+            170,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.356963441604833,
+            -43.348631678147804,
+            19.78254214915018
+          ],
+          "old_depth_m": 208.29223600176095,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 149.51886563208282
+        },
+        {
+          "pixel_xy": [
+            173,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.350286043625019,
+            -42.25387882982475,
+            19.764267541303916
+          ],
+          "old_depth_m": 206.50309710454593,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 148.94863412708406
+        },
+        {
+          "pixel_xy": [
+            176,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.343630538530036,
+            -41.162715296194314,
+            19.746051221572735
+          ],
+          "old_depth_m": 205.72837855037596,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 148.38613321144913
+        },
+        {
+          "pixel_xy": [
+            179,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.336997072606124,
+            -40.07516506930383,
+            19.727899649493466
+          ],
+          "old_depth_m": 204.96437425649236,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 147.83137708045302
+        },
+        {
+          "pixel_xy": [
+            182,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.330385391974929,
+            -38.99118650929241,
+            19.709800283706798
+          ],
+          "old_depth_m": 197.48706873799506,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 147.2843609530685
+        },
+        {
+          "pixel_xy": [
+            185,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.323795463232557,
+            -37.910774159241406,
+            19.691766893662738
+          ],
+          "old_depth_m": 194.21069778850506,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.74508890877422
+        },
+        {
+          "pixel_xy": [
+            188,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.317226973723365,
+            -36.83387674257498,
+            19.673786625716588
+          ],
+          "old_depth_m": 193.4956380662975,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.2135283439356
+        },
+        {
+          "pixel_xy": [
+            191,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.31068019108993,
+            -35.76053814225833,
+            19.65586249181588
+          ],
+          "old_depth_m": 193.35987215845176,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 145.68972498407274
+        },
+        {
+          "pixel_xy": [
+            197,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.297650471912945,
+            -33.62432846867673,
+            19.62020537546383
+          ],
+          "old_depth_m": 194.06541425448694,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 144.6652890379944
+        },
+        {
+          "pixel_xy": [
+            200,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.291167506213952,
+            -32.56145260384522,
+            19.602464148475793
+          ],
+          "old_depth_m": 194.09666335290632,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 144.16465999650782
+        },
+        {
+          "pixel_xy": [
+            203,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.284705474488462,
+            -31.502008835852727,
+            19.584774860636884
+          ],
+          "old_depth_m": 194.04701583443133,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 143.67174910937987
+        },
+        {
+          "pixel_xy": [
+            206,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.27826454040759,
+            -30.446024007232346,
+            19.567144178598355
+          ],
+          "old_depth_m": 193.80172310802263,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 143.18655007258982
+        },
+        {
+          "pixel_xy": [
+            209,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.271844480553327,
+            -29.393461502336088,
+            19.549581047225207
+          ],
+          "old_depth_m": 193.419769332349,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 142.70906956269218
+        },
+        {
+          "pixel_xy": [
+            212,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.265445130352376,
+            -28.34429430150073,
+            19.532058147453142
+          ],
+          "old_depth_m": 192.83850808592578,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 142.23928064349283
+        },
+        {
+          "pixel_xy": [
+            215,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.259066520768386,
+            -27.29852751619928,
+            19.514600292646683
+          ],
+          "old_depth_m": 191.97036653558698,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 141.77719943528635
+        },
+        {
+          "pixel_xy": [
+            218,
+            210
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.252708428381538,
+            -26.256124498218966,
+            19.497193629808063
+          ],
+          "old_depth_m": 190.8462311274364,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 141.32279837818817
+        },
+        {
+          "pixel_xy": [
+            176,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.343305788513405,
+            -41.10807717719974,
+            18.75909029834492
+          ],
+          "old_depth_m": 222.37791597921498,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 148.28812161779985
+        },
+        {
+          "pixel_xy": [
+            179,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.336680185295535,
+            -40.021818319723145,
+            18.742575682677426
+          ],
+          "old_depth_m": 221.6223353673799,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 147.73428793992716
+        },
+        {
+          "pixel_xy": [
+            182,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.33007651267721,
+            -38.93915494443292,
+            18.726108302029985
+          ],
+          "old_depth_m": 220.8776882593087,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 147.18819651600614
+        },
+        {
+          "pixel_xy": [
+            185,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.323494524890748,
+            -37.86004679552732,
+            18.70971402642112
+          ],
+          "old_depth_m": 220.1438064469854,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.64982767765028
+        },
+        {
+          "pixel_xy": [
+            188,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.316934038149725,
+            -36.78446369900599,
+            18.69336239716003
+          ],
+          "old_depth_m": 219.42071648074358,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.1191730389374
+        },
+        {
+          "pixel_xy": [
+            191,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.310395023193706,
+            -35.71240088039668,
+            18.67706940966552
+          ],
+          "old_depth_m": 221.87945070772622,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 145.59624368669694
+        },
+        {
+          "pixel_xy": [
+            194,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.303877224182287,
+            -34.64381637159821,
+            18.660817883718913
+          ],
+          "old_depth_m": 224.42913573318057,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 145.08101835669268
+        },
+        {
+          "pixel_xy": [
+            197,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.2973808766436,
+            -33.57874882378466,
+            18.64463430610877
+          ],
+          "old_depth_m": 226.67477865102077,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 144.57352726216686
+        },
+        {
+          "pixel_xy": [
+            200,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.290905487555833,
+            -32.517117378130074,
+            18.62849726962211
+          ],
+          "old_depth_m": 229.75013990263056,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 144.07372968143463
+        },
+        {
+          "pixel_xy": [
+            203,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.28445118307495,
+            -31.458942733275926,
+            18.612418070398117
+          ],
+          "old_depth_m": 229.87082942562589,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 143.58164423284947
+        },
+        {
+          "pixel_xy": [
+            206,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.278017739631139,
+            -30.404188212329636,
+            18.59637995577311
+          ],
+          "old_depth_m": 229.96905302744932,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 143.0972501697557
+        },
+        {
+          "pixel_xy": [
+            209,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.271605257017612,
+            -29.35287020699068,
+            18.580404886028724
+          ],
+          "old_depth_m": 230.05749871067601,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 142.6205664283019
+        },
+        {
+          "pixel_xy": [
+            212,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.265213461145805,
+            -28.304943759672007,
+            18.56447725733873
+          ],
+          "old_depth_m": 230.13443817560076,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 142.15156801850478
+        },
+        {
+          "pixel_xy": [
+            215,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.258842160428912,
+            -27.260377460434633,
+            18.54859691621767
+          ],
+          "old_depth_m": 230.19786424217787,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 141.6902392885724
+        },
+        {
+          "pixel_xy": [
+            218,
+            213
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.252491553798237,
+            -26.219203933008735,
+            18.532770860421017
+          ],
+          "old_depth_m": 230.2860504325082,
+          "old_first_object": "IGN terrain, 25 m grid, ground datum at tower",
+          "new_depth_m": 141.23660637015416
+        },
+        {
+          "pixel_xy": [
+            185,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.323194388523746,
+            -37.809454062866,
+            17.72988752820927
+          ],
+          "old_depth_m": 236.41790908130247,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.56130462118404
+        },
+        {
+          "pixel_xy": [
+            188,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.316641749346758,
+            -36.73515982806027,
+            17.715155028845906
+          ],
+          "old_depth_m": 235.70689549804678,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 146.03154367178487
+        },
+        {
+          "pixel_xy": [
+            191,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.310110445578857,
+            -35.66436350708798,
+            17.70047699023494
+          ],
+          "old_depth_m": 235.00954378917694,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 145.5094877867601
+        },
+        {
+          "pixel_xy": [
+            194,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.303600482307829,
+            -34.597065906706256,
+            17.685834086472884
+          ],
+          "old_depth_m": 234.32333610267065,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 144.99513314721548
+        },
+        {
+          "pixel_xy": [
+            197,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.297111815403923,
+            -33.53325983580557,
+            17.671257226365064
+          ],
+          "old_depth_m": 233.6191978325995,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 144.48848966062496
+        },
+        {
+          "pixel_xy": [
+            200,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.290644124751253,
+            -32.47289277106501,
+            17.65671682718162
+          ],
+          "old_depth_m": 232.89954440578845,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 143.98953020491422
+        },
+        {
+          "pixel_xy": [
+            203,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.284197425735329,
+            -31.41596724639384,
+            17.64222102583188
+          ],
+          "old_depth_m": 232.59825827552453,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 143.49826080116443
+        },
+        {
+          "pixel_xy": [
+            206,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.277771592454087,
+            -30.36246263182121,
+            17.62777764727288
+          ],
+          "old_depth_m": 235.6789068508241,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 143.01468393473488
+        },
+        {
+          "pixel_xy": [
+            209,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.271366537703955,
+            -29.31236464079641,
+            17.613393785490096
+          ],
+          "old_depth_m": 243.82896110002636,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 142.53878519718182
+        },
+        {
+          "pixel_xy": [
+            212,
+            216
+          ],
+          "label": "left_dark",
+          "wall_stcz": [
+            8.264982215598849,
+            -28.26566569502875,
+            17.59903024112554
+          ],
+          "old_depth_m": 244.86513752960542,
+          "old_first_object": "palace_stone",
+          "new_depth_m": 142.0705625562341
+        }
+      ],
+      "predicted_dark_count": 85,
+      "predicted_control_count": 0,
+      "wall_height_range_m": [
+        6.059152198641897,
+        12.24481838023916
+      ]
+    }
+  ],
+  "triangles": 320,
+  "limits": "Front face between observed cap and adjacent lower stair grade only. Right starts beyond existing CP6 central wall end c19.45m; left end c-25.08 before existing central. Rear planar cap bounded from plan line not separate measured rear vertical wall. Prior ray occlusion analytical from actual CP45 first intersections, not yet Blender scene validation. No stairs authorized or changed."
+}
