@@ -1,0 +1,116 @@
+{
+  "road": {
+    "source_gate_pass": true,
+    "source_points": 2567,
+    "source_cell_vertices": 796,
+    "source_triangles": 1438,
+    "source_polygon_area_m2": 235.84680410233182,
+    "measured_triangle_area_m2": 200.29537926771442,
+    "source_gap_area_m2": 35.55142483461739,
+    "held_1p05m_block_count": 145,
+    "held_supported_count": 129,
+    "held_error_median_p90_p99_m": [
+      0.011294367924786997,
+      0.02609198941155224,
+      0.06769046818122135
+    ],
+    "older_independent_municipal_label_checks": [],
+    "old_camera_support_reference_diagnostic": [
+      {
+        "camera": "distal_basin",
+        "old_exact_eye_xyz_m": [
+          -263.4652099609375,
+          303.7691955566406,
+          5.479795932769775
+        ],
+        "old_support_z_m": 3.8297959327697755,
+        "source_tin_support_z_m": 3.871217678116378,
+        "source_support_delta_m": 0.04142174534660237,
+        "requalified_eye_xyz_m": [
+          -263.4652099609375,
+          303.7691955566406,
+          5.521217678116377
+        ]
+      },
+      {
+        "camera": "distal_basin_translate2m",
+        "old_exact_eye_xyz_m": [
+          -262.07562255859375,
+          305.2076110839844,
+          5.5437493324279785
+        ],
+        "old_support_z_m": 3.8937493324279786,
+        "source_tin_support_z_m": 4.00278878875046,
+        "source_support_delta_m": 0.10903945632248169,
+        "requalified_eye_xyz_m": [
+          -262.07562255859375,
+          305.2076110839844,
+          5.65278878875046
+        ]
+      }
+    ]
+  },
+  "upper": {
+    "source_gate_pass": false,
+    "source_points": 1448,
+    "source_cell_vertices": 427,
+    "source_triangles": 762,
+    "source_polygon_area_m2": 129.32275582540635,
+    "measured_triangle_area_m2": 110.7125284610083,
+    "source_gap_area_m2": 18.610227364398042,
+    "held_1p05m_block_count": 96,
+    "held_supported_count": 69,
+    "held_error_median_p90_p99_m": [
+      0.010648691581616632,
+      0.023059580405226047,
+      0.030836404299586822
+    ],
+    "older_independent_municipal_label_checks": [
+      {
+        "source_id": 1245547,
+        "source_station_cross_m": [
+          192.87040609931677,
+          30.31522616486032
+        ],
+        "source_older_label_z_m": 3.960000000000001,
+        "measured_tin_z_m": 3.908027477950134,
+        "abs_delta_m": 0.05197252204986702
+      },
+      {
+        "source_id": 1246013,
+        "source_station_cross_m": [
+          191.42286967756252,
+          28.437413526712945
+        ],
+        "source_older_label_z_m": 4.029999999999994,
+        "measured_tin_z_m": 4.000924763369308,
+        "abs_delta_m": 0.02907523663068634
+      },
+      {
+        "source_id": 1248066,
+        "source_station_cross_m": [
+          192.42625323320533,
+          19.532990054841378
+        ],
+        "source_older_label_z_m": 3.4499999999999957,
+        "measured_tin_z_m": 3.4324955411869023,
+        "abs_delta_m": 0.017504458813093482
+      },
+      {
+        "source_id": 1249241,
+        "source_station_cross_m": [
+          190.73785415551754,
+          22.83535248839668
+        ],
+        "source_older_label_z_m": 3.960000000000001,
+        "measured_tin_z_m": 3.9077560866769154,
+        "abs_delta_m": 0.05224391332308542
+      }
+    ],
+    "old_camera_support_reference_diagnostic": []
+  },
+  "all_source_gates_pass": false,
+  "source_sha256": "0409627e351ec9f833bd4d9f7d3999c57d99219d74037e9d7d88c9b5e2d191b9",
+  "source_license": "IGN HD Licence Ouverte 2.0, Ville de Paris PVP ODbL, \u00a9 OpenStreetMap contributors ODbL",
+  "limits": "Source measured per-side TIN, no across-curb interpolation. Upper sidewalk+mapped park excludes actual catch crest, separate road. No invented curb edge, source coverage gaps explicit. Camera position source supports diagnostic only, not actual physical collision; no replacement/render yet. Full cell perimeter, source-supported physical seam and fence reanchors must validate."
+}
