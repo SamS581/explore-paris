@@ -1,0 +1,52 @@
+{
+  "matches": {
+    "right_palace_roof_translate2m": {
+      "source_projected_cornice_pixels": 636,
+      "cp56_roi_mean_rgb8": 205.54507337526206,
+      "cp57_roi_mean_rgb8": 185.27830188679246,
+      "roi_mean_abs_rgb8_delta": 24.393605870020963,
+      "roi_max_delta_gt5_pixels": 544,
+      "fixed_cp48_controls": [
+        {
+          "roi": "foreground_ground_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 0,
+          "cp57_below65": 0
+        },
+        {
+          "roi": "foreground_ground_crack",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 0,
+          "cp57_below65": 0
+        },
+        {
+          "roi": "near_step_ground_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 0,
+          "cp57_below65": 0
+        },
+        {
+          "roi": "near_step_ground_crack",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 3,
+          "cp57_below65": 3
+        },
+        {
+          "roi": "right_wall_base_stone_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 0,
+          "cp57_below65": 0
+        },
+        {
+          "roi": "right_wall_base_triangle",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 105,
+          "cp57_below65": 105
+        }
+      ],
+      "whole_frame_mean_abs_rgb8_delta": 0.12013165509259259,
+      "whole_frame_pixels_max_delta_gt5": 895
+    }
+  },
+  "limits": "Source projected geometric ROI and frozen actual controls, no photographic error claim. Visible shade and layered relief physically from geometry, material same as prior."
+}
