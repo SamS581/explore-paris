@@ -1,0 +1,17 @@
+{
+  "selection": "Scoped optional source-supported right cornice geometry on CP56 optional physical prototype; no global default promotion.",
+  "actual_wide": "proof/palace_glazing_center_day_raw_cp57.png",
+  "actual_translated": "proof/right_palace_roof_translate2m_day_raw_cp57.png",
+  "actual_exact_old_boxes_removed": 16,
+  "actual_old_stone_faces_removed": 96,
+  "actual_other_stone_faces_preserved": 9497,
+  "actual_held_source_top_rays": 29,
+  "actual_source_top_p90_m": 0.053101348876953114,
+  "actual_prior_roof_rays": 135,
+  "actual_prior_central_recess_rays": 28,
+  "actual_prior_flanking_recess_rays": 12,
+  "actual_prior_stair_gate": 265,
+  "actual_prior_route_support_samples": 417,
+  "actual_prior_route_support_lost": [],
+  "limits": "Actual measured top plane and conservative sampled outward width, original approximate layered stone section from documentary proportion. No copied ornament/inscription or exact profile claim. Visible architectural improvement but remaining pale schematic architecture, foliage and terrain; no lifelike or final selection. CP56 and older optional baselines preserved; CP2 main unchanged."
+}

@@ -46,6 +46,41 @@
       ],
       "whole_frame_mean_abs_rgb8_delta": 0.12013165509259259,
       "whole_frame_pixels_max_delta_gt5": 895
+    },
+    "palace_glazing_center": {
+      "source_projected_cornice_pixels": 241,
+      "cp56_roi_mean_rgb8": 206.68741355463348,
+      "cp57_roi_mean_rgb8": 187.27662517289073,
+      "roi_mean_abs_rgb8_delta": 21.82295988934993,
+      "roi_max_delta_gt5_pixels": 215,
+      "fixed_cp48_controls": [
+        {
+          "roi": "left_residual_top",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 91,
+          "cp57_below65": 91
+        },
+        {
+          "roi": "right_wall_base",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 73,
+          "cp57_below65": 73
+        },
+        {
+          "roi": "walkway_control",
+          "actual_mean_abs_delta_rgb8": 0.0022522522522522522,
+          "cp56_below65": 0,
+          "cp57_below65": 0
+        },
+        {
+          "roi": "wall_stone_control",
+          "actual_mean_abs_delta_rgb8": 0.0,
+          "cp56_below65": 0,
+          "cp57_below65": 0
+        }
+      ],
+      "whole_frame_mean_abs_rgb8_delta": 0.04037471064814815,
+      "whole_frame_pixels_max_delta_gt5": 385
     }
   },
   "limits": "Source projected geometric ROI and frozen actual controls, no photographic error claim. Visible shade and layered relief physically from geometry, material same as prior."

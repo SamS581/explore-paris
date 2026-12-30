@@ -1,0 +1,1001 @@
+{
+  "source": {
+    "source": "Actual IGN LiDAR HD CP5 class1/6 return band z48.75..49.20m, Open Licence 2.0; actual BD TOPO curved source wall plan; three CC BY2.0 documentary views for original approximate lower cornice thickness. No copied decorative work.",
+    "right_source_piece": "BATIMENT0000000245168717",
+    "source_wall_segment_indices": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "source_front_endpoints_station_cross": [
+      [
+        -32.34010085863723,
+        35.8477202680658
+      ],
+      [
+        -32.26777453192116,
+        38.182062238869456
+      ],
+      [
+        -32.97399130731575,
+        38.748003771701086
+      ],
+      [
+        -33.82272899053372,
+        39.4561006727095
+      ],
+      [
+        -34.457989424812986,
+        40.37515080890542
+      ],
+      [
+        -35.09402858538998,
+        41.2949948511406
+      ],
+      [
+        -35.58846941344086,
+        42.2150908168465
+      ],
+      [
+        -35.94120088665463,
+        43.27574435020315
+      ],
+      [
+        -36.22346704529885,
+        44.40707362014549
+      ],
+      [
+        -36.36383924122376,
+        46.52966844972238
+      ],
+      [
+        -36.292299570716565,
+        47.59056391699678
+      ],
+      [
+        -36.00844138065009,
+        48.72107930181665
+      ],
+      [
+        -35.65422889892475,
+        49.78196477956078
+      ],
+      [
+        -35.22940725250046,
+        50.77191260717693
+      ],
+      [
+        -34.5923781094276,
+        51.691174708677096
+      ],
+      [
+        -34.026338134158706,
+        52.539247236601256
+      ],
+      [
+        -33.2467880832625,
+        53.31635396992466
+      ]
+    ],
+    "source_old_generic_ledge_z_m": 48.97,
+    "source_top_plane_coeff_intercept_at_c46_dr1": [
+      48.989294238265664,
+      -0.0021875868015615724,
+      -0.1169807540368409
+    ],
+    "source_train_points": 153,
+    "source_held_points": 34,
+    "source_held_abs_median_m": 0.0179164334751043,
+    "source_held_abs_p90_m": 0.06321233594852202,
+    "source_held_width_coverage_with10cm": 0.9117647058823529,
+    "source_width_knots_cross_m": [
+      36.8477202680658,
+      38.8477202680658,
+      40.8477202680658,
+      42.8477202680658,
+      44.8477202680658,
+      46.8477202680658,
+      48.8477202680658,
+      50.8477202680658,
+      52.58203711899523
+    ],
+    "modeled_projection_widths_m": [
+      1.4543945347072935,
+      1.654414865084339,
+      1.4359554625849529,
+      1.3799973967785273,
+      1.1129840013837917,
+      1.2896436267124376,
+      1.298852041388422,
+      1.4358099143999599,
+      1.577723350508809
+    ],
+    "source_width_sector_support": [
+      {
+        "cross_interval_m": [
+          35.8477202680658,
+          37.8477202680658
+        ],
+        "train": 24,
+        "held": 4,
+        "train_width_p90_m": 1.4243945347072935,
+        "modeled_width_m": 1.4543945347072935,
+        "held_width_extent_m": [
+          0.4706015519469098,
+          0.9249353819520216
+        ]
+      },
+      {
+        "cross_interval_m": [
+          37.8477202680658,
+          39.8477202680658
+        ],
+        "train": 19,
+        "held": 3,
+        "train_width_p90_m": 1.624414865084339,
+        "modeled_width_m": 1.654414865084339,
+        "held_width_extent_m": [
+          0.6144231913634854,
+          1.8035181740032336
+        ]
+      },
+      {
+        "cross_interval_m": [
+          39.8477202680658,
+          41.8477202680658
+        ],
+        "train": 13,
+        "held": 3,
+        "train_width_p90_m": 1.4059554625849529,
+        "modeled_width_m": 1.4359554625849529,
+        "held_width_extent_m": [
+          0.6982614128423208,
+          1.6377952807167162
+        ]
+      },
+      {
+        "cross_interval_m": [
+          41.8477202680658,
+          43.8477202680658
+        ],
+        "train": 12,
+        "held": 4,
+        "train_width_p90_m": 1.3499973967785273,
+        "modeled_width_m": 1.3799973967785273,
+        "held_width_extent_m": [
+          0.3722398337140902,
+          1.4931618856529596
+        ]
+      },
+      {
+        "cross_interval_m": [
+          43.8477202680658,
+          45.8477202680658
+        ],
+        "train": 14,
+        "held": 2,
+        "train_width_p90_m": 1.0829840013837917,
+        "modeled_width_m": 1.1129840013837917,
+        "held_width_extent_m": [
+          1.115541789930539,
+          1.1768577368210842
+        ]
+      },
+      {
+        "cross_interval_m": [
+          45.8477202680658,
+          47.8477202680658
+        ],
+        "train": 17,
+        "held": 4,
+        "train_width_p90_m": 1.2596436267124376,
+        "modeled_width_m": 1.2896436267124376,
+        "held_width_extent_m": [
+          0.6537480790378822,
+          1.0489766556215798
+        ]
+      },
+      {
+        "cross_interval_m": [
+          47.8477202680658,
+          49.8477202680658
+        ],
+        "train": 17,
+        "held": 8,
+        "train_width_p90_m": 1.268852041388422,
+        "modeled_width_m": 1.298852041388422,
+        "held_width_extent_m": [
+          0.38227712991675844,
+          1.1508409445935115
+        ]
+      },
+      {
+        "cross_interval_m": [
+          49.8477202680658,
+          51.8477202680658
+        ],
+        "train": 21,
+        "held": 4,
+        "train_width_p90_m": 1.4058099143999598,
+        "modeled_width_m": 1.4358099143999599,
+        "held_width_extent_m": [
+          0.10744042009182664,
+          1.5445838944378778
+        ]
+      },
+      {
+        "cross_interval_m": [
+          51.8477202680658,
+          53.31635396992466
+        ],
+        "train": 16,
+        "held": 2,
+        "train_width_p90_m": 1.547723350508809,
+        "modeled_width_m": 1.577723350508809,
+        "held_width_extent_m": [
+          1.420597730412851,
+          1.5424960704669708
+        ]
+      }
+    ],
+    "actual_cross_extent_m": [
+      35.8477202680658,
+      53.31635396992466
+    ],
+    "documentary_thickness_sources": [
+      {
+        "photo": "cascade_xiquinho_2017_01_cp35_preview.jpg",
+        "split": "train",
+        "cornice_top_y": 144.4,
+        "cornice_bottom_y": 150.4,
+        "central_visible_top_y": 154.0,
+        "central_visible_base_y": 219.0,
+        "approx_thickness_m": 1.8018461538461539
+      },
+      {
+        "photo": "cascade_xiquinho_2017_02_cp35_preview.jpg",
+        "split": "train",
+        "cornice_top_y": 130.0,
+        "cornice_bottom_y": 135.2,
+        "central_visible_top_y": 137.6,
+        "central_visible_base_y": 194.0,
+        "approx_thickness_m": 1.7997163120567334
+      },
+      {
+        "photo": "cascade_xiquinho_2017_03_cp35_preview.jpg",
+        "split": "held",
+        "cornice_top_y": 168.0,
+        "cornice_bottom_y": 174.0,
+        "central_visible_top_y": 176.0,
+        "central_visible_base_y": 231.4,
+        "approx_thickness_m": 2.1140794223826713
+      }
+    ],
+    "modeled_profile_thickness_m": 1.8007812329514437,
+    "profile_fraction_offset_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        -0.22
+      ],
+      [
+        0.9,
+        -0.22
+      ],
+      [
+        0.9,
+        -0.42
+      ],
+      [
+        0.74,
+        -0.42
+      ],
+      [
+        0.74,
+        -0.68
+      ],
+      [
+        0.6,
+        -0.68
+      ],
+      [
+        0.6,
+        -1.1
+      ],
+      [
+        0.44,
+        -1.1
+      ],
+      [
+        0.44,
+        -1.55
+      ],
+      [
+        0,
+        -1.8007812329514437
+      ]
+    ],
+    "actual_source_held_top_probes": [
+      {
+        "source_xyz_m": [
+          -415.33587646484375,
+          474.5755310058594,
+          49.02000045776367
+        ],
+        "fit_z_m": 49.05745955467702,
+        "source_z_abs_error_m": 0.037459096913345036
+      },
+      {
+        "source_xyz_m": [
+          -416.36474609375,
+          473.3160705566406,
+          48.97999954223633
+        ],
+        "fit_z_m": 49.02924567670035,
+        "source_z_abs_error_m": 0.049246134464020486
+      },
+      {
+        "source_xyz_m": [
+          -418.9082946777344,
+          466.9822692871094,
+          48.970001220703125
+        ],
+        "fit_z_m": 48.99178626850215,
+        "source_z_abs_error_m": 0.021785047799028234
+      },
+      {
+        "source_xyz_m": [
+          -419.6554260253906,
+          464.4251708984375,
+          49.029998779296875
+        ],
+        "fit_z_m": 49.069596197791206,
+        "source_z_abs_error_m": 0.03959741849433129
+      },
+      {
+        "source_xyz_m": [
+          -420.7059326171875,
+          463.3455505371094,
+          49.060001373291016
+        ],
+        "fit_z_m": 49.06672427722045,
+        "source_z_abs_error_m": 0.006722903929436086
+      },
+      {
+        "source_xyz_m": [
+          -420.5174255371094,
+          463.51727294921875,
+          49.04999923706055
+        ],
+        "fit_z_m": 49.06541417137167,
+        "source_z_abs_error_m": 0.015414934311124284
+      },
+      {
+        "source_xyz_m": [
+          -416.1944580078125,
+          473.28759765625,
+          48.970001220703125
+        ],
+        "fit_z_m": 49.01171049496035,
+        "source_z_abs_error_m": 0.04170927425722226
+      },
+      {
+        "source_xyz_m": [
+          -414.06640625,
+          474.6669616699219,
+          48.9900016784668
+        ],
+        "fit_z_m": 48.98589650901078,
+        "source_z_abs_error_m": 0.004105169456018132
+      },
+      {
+        "source_xyz_m": [
+          -413.2595520019531,
+          475.0342712402344,
+          48.959999084472656
+        ],
+        "fit_z_m": 48.97910250303449,
+        "source_z_abs_error_m": 0.019103418561833507
+      },
+      {
+        "source_xyz_m": [
+          -413.47705078125,
+          475.8624267578125,
+          49.119998931884766
+        ],
+        "fit_z_m": 49.084752943279014,
+        "source_z_abs_error_m": 0.03524598860575168
+      },
+      {
+        "source_xyz_m": [
+          -410.0437927246094,
+          475.58331298828125,
+          48.939998626708984
+        ],
+        "fit_z_m": 48.926315453254304,
+        "source_z_abs_error_m": 0.013683173454680286
+      },
+      {
+        "source_xyz_m": [
+          -408.7533264160156,
+          475.5649108886719,
+          48.91999816894531
+        ],
+        "fit_z_m": 48.91010762490372,
+        "source_z_abs_error_m": 0.009890544041589067
+      },
+      {
+        "source_xyz_m": [
+          -416.1960754394531,
+          473.4676208496094,
+          48.9900016784668
+        ],
+        "fit_z_m": 49.025328134926255,
+        "source_z_abs_error_m": 0.0353264564594582
+      },
+      {
+        "source_xyz_m": [
+          -414.4774475097656,
+          474.7732849121094,
+          49.02000045776367
+        ],
+        "fit_z_m": 49.02214822616653,
+        "source_z_abs_error_m": 0.002147768402856798
+      },
+      {
+        "source_xyz_m": [
+          -417.05133056640625,
+          471.8096618652344,
+          48.970001220703125
+        ],
+        "fit_z_m": 48.97862903019906,
+        "source_z_abs_error_m": 0.008627809495934002
+      },
+      {
+        "source_xyz_m": [
+          -412.98626708984375,
+          475.7868347167969,
+          49.119998931884766
+        ],
+        "fit_z_m": 49.05148387308629,
+        "source_z_abs_error_m": 0.06851505879847508
+      },
+      {
+        "source_xyz_m": [
+          -418.895751953125,
+          468.92266845703125,
+          49.04999923706055
+        ],
+        "fit_z_m": 49.034776852580514,
+        "source_z_abs_error_m": 0.015222384480033213
+      },
+      {
+        "source_xyz_m": [
+          -413.1587219238281,
+          474.9451599121094,
+          48.95000076293945
+        ],
+        "fit_z_m": 48.96364003945975,
+        "source_z_abs_error_m": 0.013639276520294175
+      },
+      {
+        "source_xyz_m": [
+          -420.3836364746094,
+          463.0984191894531,
+          49.0099983215332
+        ],
+        "fit_z_m": 49.019635405624506,
+        "source_z_abs_error_m": 0.009637084091302484
+      },
+      {
+        "source_xyz_m": [
+          -411.5166015625,
+          475.8600769042969,
+          49.0
+        ],
+        "fit_z_m": 49.00803235130486,
+        "source_z_abs_error_m": 0.008032351304862573
+      },
+      {
+        "source_xyz_m": [
+          -413.1490783691406,
+          474.9852600097656,
+          48.939998626708984
+        ],
+        "fit_z_m": 48.96742399354793,
+        "source_z_abs_error_m": 0.027425366838947696
+      },
+      {
+        "source_xyz_m": [
+          -417.7966613769531,
+          471.27288818359375,
+          48.970001220703125
+        ],
+        "fit_z_m": 49.019086843558796,
+        "source_z_abs_error_m": 0.04908562285567086
+      },
+      {
+        "source_xyz_m": [
+          -418.8133239746094,
+          466.43304443359375,
+          48.97999954223633
+        ],
+        "fit_z_m": 48.96590380857097,
+        "source_z_abs_error_m": 0.014095733665357102
+      },
+      {
+        "source_xyz_m": [
+          -415.2062072753906,
+          474.61669921875,
+          49.06999969482422
+        ],
+        "fit_z_m": 49.053270246435844,
+        "source_z_abs_error_m": 0.01672944838837509
+      },
+      {
+        "source_xyz_m": [
+          -418.6205749511719,
+          470.57537841796875,
+          49.150001525878906
+        ],
+        "fit_z_m": 49.06991250840005,
+        "source_z_abs_error_m": 0.08008901747885488
+      },
+      {
+        "source_xyz_m": [
+          -415.5269775390625,
+          473.5836486816406,
+          48.970001220703125
+        ],
+        "fit_z_m": 48.98131031876989,
+        "source_z_abs_error_m": 0.011309098066767831
+      },
+      {
+        "source_xyz_m": [
+          -418.4408264160156,
+          469.496826171875,
+          49.0
+        ],
+        "fit_z_m": 48.99643115592296,
+        "source_z_abs_error_m": 0.00356884407703717
+      },
+      {
+        "source_xyz_m": [
+          -414.24554443359375,
+          474.5653381347656,
+          48.90999984741211
+        ],
+        "fit_z_m": 48.986126217095766,
+        "source_z_abs_error_m": 0.07612636968365649
+      },
+      {
+        "source_xyz_m": [
+          -419.2357177734375,
+          465.5791320800781,
+          49.060001373291016
+        ],
+        "fit_z_m": 49.050326742466616,
+        "source_z_abs_error_m": 0.009674630824399344
+      }
+    ],
+    "actual_source_supported_top_probe_count": 29,
+    "modeled_triangles": 1532,
+    "limits": "Actual top plane and locally bounded outward width from sampled source; source widths are conservative statistical extents, not surveyed exact edges. Layered profile below is original generic stone inference using document thickness ratio, no exact historical cornice relief or hidden details. Right-only source span, no mirrored left. Preserve source facade apertures and upper roof structure."
+  },
+  "actual_exact_old_thin_boxes_removed": [
+    {
+      "source_segment": 34,
+      "removed_exact_prior_box_faces": [
+        2054,
+        2055,
+        2056,
+        2057,
+        2058,
+        2059
+      ]
+    },
+    {
+      "source_segment": 35,
+      "removed_exact_prior_box_faces": [
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078
+      ]
+    },
+    {
+      "source_segment": 36,
+      "removed_exact_prior_box_faces": [
+        2092,
+        2093,
+        2094,
+        2095,
+        2096,
+        2097
+      ]
+    },
+    {
+      "source_segment": 37,
+      "removed_exact_prior_box_faces": [
+        2111,
+        2112,
+        2113,
+        2114,
+        2115,
+        2116
+      ]
+    },
+    {
+      "source_segment": 38,
+      "removed_exact_prior_box_faces": [
+        2130,
+        2131,
+        2132,
+        2133,
+        2134,
+        2135
+      ]
+    },
+    {
+      "source_segment": 39,
+      "removed_exact_prior_box_faces": [
+        2149,
+        2150,
+        2151,
+        2152,
+        2153,
+        2154
+      ]
+    },
+    {
+      "source_segment": 40,
+      "removed_exact_prior_box_faces": [
+        2168,
+        2169,
+        2170,
+        2171,
+        2172,
+        2173
+      ]
+    },
+    {
+      "source_segment": 41,
+      "removed_exact_prior_box_faces": [
+        2186,
+        2187,
+        2188,
+        2189,
+        2190,
+        2191
+      ]
+    },
+    {
+      "source_segment": 42,
+      "removed_exact_prior_box_faces": [
+        2206,
+        2207,
+        2208,
+        2209,
+        2210,
+        2211
+      ]
+    },
+    {
+      "source_segment": 43,
+      "removed_exact_prior_box_faces": [
+        2226,
+        2227,
+        2228,
+        2229,
+        2230,
+        2231
+      ]
+    },
+    {
+      "source_segment": 44,
+      "removed_exact_prior_box_faces": [
+        2246,
+        2247,
+        2248,
+        2249,
+        2250,
+        2251
+      ]
+    },
+    {
+      "source_segment": 45,
+      "removed_exact_prior_box_faces": [
+        2264,
+        2265,
+        2266,
+        2267,
+        2268,
+        2269
+      ]
+    },
+    {
+      "source_segment": 46,
+      "removed_exact_prior_box_faces": [
+        2283,
+        2284,
+        2285,
+        2286,
+        2287,
+        2288
+      ]
+    },
+    {
+      "source_segment": 47,
+      "removed_exact_prior_box_faces": [
+        2302,
+        2303,
+        2304,
+        2305,
+        2306,
+        2307
+      ]
+    },
+    {
+      "source_segment": 48,
+      "removed_exact_prior_box_faces": [
+        2321,
+        2322,
+        2323,
+        2324,
+        2325,
+        2326
+      ]
+    },
+    {
+      "source_segment": 49,
+      "removed_exact_prior_box_faces": [
+        2340,
+        2341,
+        2342,
+        2343,
+        2344,
+        2345
+      ]
+    }
+  ],
+  "actual_old_stone_faces_removed": 96,
+  "actual_other_stone_faces_preserved": 9497,
+  "actual_new_cornice_triangles": 1532,
+  "actual_top_held_rays": [
+    {
+      "source_z_m": 49.02000045776367,
+      "fit_z_m": 49.05745955467702,
+      "actual_z_m": 49.05746078491211,
+      "actual_source_abs_error_m": 0.0374603271484375,
+      "actual_plane_interp_error_m": 1.230235092464227e-06
+    },
+    {
+      "source_z_m": 48.97999954223633,
+      "fit_z_m": 49.02924567670035,
+      "actual_z_m": 49.02924728393555,
+      "actual_source_abs_error_m": 0.04924774169921875,
+      "actual_plane_interp_error_m": 1.607235198264334e-06
+    },
+    {
+      "source_z_m": 48.970001220703125,
+      "fit_z_m": 48.99178626850215,
+      "actual_z_m": 48.99178695678711,
+      "actual_source_abs_error_m": 0.021785736083984375,
+      "actual_plane_interp_error_m": 6.882849561407056e-07
+    },
+    {
+      "source_z_m": 49.029998779296875,
+      "fit_z_m": 49.069596197791206,
+      "actual_z_m": 49.06959533691406,
+      "actual_source_abs_error_m": 0.0395965576171875,
+      "actual_plane_interp_error_m": 8.608771437934593e-07
+    },
+    {
+      "source_z_m": 49.060001373291016,
+      "fit_z_m": 49.06672427722045,
+      "actual_z_m": 49.06672286987305,
+      "actual_source_abs_error_m": 0.00672149658203125,
+      "actual_plane_interp_error_m": 1.4073474048359458e-06
+    },
+    {
+      "source_z_m": 49.04999923706055,
+      "fit_z_m": 49.06541417137167,
+      "actual_z_m": 49.06541442871094,
+      "actual_source_abs_error_m": 0.015415191650390625,
+      "actual_plane_interp_error_m": 2.5733926634075033e-07
+    },
+    {
+      "source_z_m": 48.970001220703125,
+      "fit_z_m": 49.01171049496035,
+      "actual_z_m": 49.01171112060547,
+      "actual_source_abs_error_m": 0.04170989990234375,
+      "actual_plane_interp_error_m": 6.256451214881054e-07
+    },
+    {
+      "source_z_m": 48.9900016784668,
+      "fit_z_m": 48.98589650901078,
+      "actual_z_m": 48.985897064208984,
+      "actual_source_abs_error_m": 0.0041046142578125,
+      "actual_plane_interp_error_m": 5.551982056317684e-07
+    },
+    {
+      "source_z_m": 48.959999084472656,
+      "fit_z_m": 48.97910250303449,
+      "actual_z_m": 48.979103088378906,
+      "actual_source_abs_error_m": 0.01910400390625,
+      "actual_plane_interp_error_m": 5.853444164927168e-07
+    },
+    {
+      "source_z_m": 49.119998931884766,
+      "fit_z_m": 49.084752943279014,
+      "actual_z_m": 49.084754943847656,
+      "actual_source_abs_error_m": 0.035243988037109375,
+      "actual_plane_interp_error_m": 2.0005686423019142e-06
+    },
+    {
+      "source_z_m": 48.939998626708984,
+      "fit_z_m": 48.926315453254304,
+      "actual_z_m": 48.92631530761719,
+      "actual_source_abs_error_m": 0.013683319091796875,
+      "actual_plane_interp_error_m": 1.456371165886594e-07
+    },
+    {
+      "source_z_m": 48.91999816894531,
+      "fit_z_m": 48.91010762490372,
+      "actual_z_m": 48.91011047363281,
+      "actual_source_abs_error_m": 0.0098876953125,
+      "actual_plane_interp_error_m": 2.8487290890666372e-06
+    },
+    {
+      "source_z_m": 48.9900016784668,
+      "fit_z_m": 49.025328134926255,
+      "actual_z_m": 49.02532958984375,
+      "actual_source_abs_error_m": 0.035327911376953125,
+      "actual_plane_interp_error_m": 1.454917494925212e-06
+    },
+    {
+      "source_z_m": 49.02000045776367,
+      "fit_z_m": 49.02214822616653,
+      "actual_z_m": 49.02214813232422,
+      "actual_source_abs_error_m": 0.002147674560546875,
+      "actual_plane_interp_error_m": 9.384230992282028e-08
+    },
+    {
+      "source_z_m": 48.970001220703125,
+      "fit_z_m": 48.97862903019906,
+      "actual_z_m": 48.97863006591797,
+      "actual_source_abs_error_m": 0.00862884521484375,
+      "actual_plane_interp_error_m": 1.0357189097476294e-06
+    },
+    {
+      "source_z_m": 49.119998931884766,
+      "fit_z_m": 49.05148387308629,
+      "actual_z_m": 49.051483154296875,
+      "actual_source_abs_error_m": 0.06851577758789062,
+      "actual_plane_interp_error_m": 7.18789415543597e-07
+    },
+    {
+      "source_z_m": 49.04999923706055,
+      "fit_z_m": 49.034776852580514,
+      "actual_z_m": 49.03477478027344,
+      "actual_source_abs_error_m": 0.015224456787109375,
+      "actual_plane_interp_error_m": 2.0723070761619056e-06
+    },
+    {
+      "source_z_m": 48.95000076293945,
+      "fit_z_m": 48.96364003945975,
+      "actual_z_m": 48.96363830566406,
+      "actual_source_abs_error_m": 0.013637542724609375,
+      "actual_plane_interp_error_m": 1.7337956847995883e-06
+    },
+    {
+      "source_z_m": 49.0099983215332,
+      "fit_z_m": 49.019635405624506,
+      "actual_z_m": 49.01963424682617,
+      "actual_source_abs_error_m": 0.00963592529296875,
+      "actual_plane_interp_error_m": 1.1587983337335572e-06
+    },
+    {
+      "source_z_m": 49.0,
+      "fit_z_m": 49.00803235130486,
+      "actual_z_m": 49.008033752441406,
+      "actual_source_abs_error_m": 0.00803375244140625,
+      "actual_plane_interp_error_m": 1.4011365436772394e-06
+    },
+    {
+      "source_z_m": 48.939998626708984,
+      "fit_z_m": 48.96742399354793,
+      "actual_z_m": 48.96742248535156,
+      "actual_source_abs_error_m": 0.027423858642578125,
+      "actual_plane_interp_error_m": 1.508196369570669e-06
+    },
+    {
+      "source_z_m": 48.970001220703125,
+      "fit_z_m": 49.019086843558796,
+      "actual_z_m": 49.01908493041992,
+      "actual_source_abs_error_m": 0.049083709716796875,
+      "actual_plane_interp_error_m": 1.9131388739879185e-06
+    },
+    {
+      "source_z_m": 48.97999954223633,
+      "fit_z_m": 48.96590380857097,
+      "actual_z_m": 48.965904235839844,
+      "actual_source_abs_error_m": 0.014095306396484375,
+      "actual_plane_interp_error_m": 4.2726887272692693e-07
+    },
+    {
+      "source_z_m": 49.06999969482422,
+      "fit_z_m": 49.053270246435844,
+      "actual_z_m": 49.05326843261719,
+      "actual_source_abs_error_m": 0.01673126220703125,
+      "actual_plane_interp_error_m": 1.8138186561600378e-06
+    },
+    {
+      "source_z_m": 49.150001525878906,
+      "fit_z_m": 49.06991250840005,
+      "actual_z_m": 49.06991195678711,
+      "actual_source_abs_error_m": 0.08008956909179688,
+      "actual_plane_interp_error_m": 5.516129419902427e-07
+    },
+    {
+      "source_z_m": 48.970001220703125,
+      "fit_z_m": 48.98131031876989,
+      "actual_z_m": 48.9813117980957,
+      "actual_source_abs_error_m": 0.011310577392578125,
+      "actual_plane_interp_error_m": 1.4793258102940854e-06
+    },
+    {
+      "source_z_m": 49.0,
+      "fit_z_m": 48.99643115592296,
+      "actual_z_m": 48.99643325805664,
+      "actual_source_abs_error_m": 0.003566741943359375,
+      "actual_plane_interp_error_m": 2.102133677794882e-06
+    },
+    {
+      "source_z_m": 48.90999984741211,
+      "fit_z_m": 48.986126217095766,
+      "actual_z_m": 48.98612594604492,
+      "actual_source_abs_error_m": 0.0761260986328125,
+      "actual_plane_interp_error_m": 2.710508439918158e-07
+    },
+    {
+      "source_z_m": 49.060001373291016,
+      "fit_z_m": 49.050326742466616,
+      "actual_z_m": 49.05032730102539,
+      "actual_source_abs_error_m": 0.009674072265625,
+      "actual_plane_interp_error_m": 5.585587743439646e-07
+    }
+  ],
+  "actual_top_source_abs_p90_m": 0.053101348876953114,
+  "actual_top_max_interp_residual_m": 2.8487290890666372e-06,
+  "actual_prior_upper_roof_held_rays": 135,
+  "actual_prior_upper_roof_max_interp_m": 3.0272669206965475e-06,
+  "actual_prior_central_recess_rays": 28,
+  "actual_prior_flanking_recess_rays": 12,
+  "actual_prior_stair_gate": 265,
+  "actual_prior_route_support_samples": 417,
+  "actual_prior_route_support_lost": [],
+  "limits": "Actual top plane and locally bounded outward width from sampled source; source widths are conservative statistical extents, not surveyed exact edges. Layered profile below is original generic stone inference using document thickness ratio, no exact historical cornice relief or hidden details. Right-only source span, no mirrored left. Preserve source facade apertures and upper roof structure."
+}
