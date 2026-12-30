@@ -14,10 +14,26 @@ nf=A['total_faces'];cut=np.array(P['split_face_ids'],np.int32);keep=np.ones(nf,b
 for q in A['local_faces']:
  id=q['face_id']
  if id not in oldmap:continue
- v=np.array(C['candidate_face_xyz'].get(str(id),q['xyz']));role='cp67_lawn' if id in P['whole_face_ids'] else 'ortho' if q['material_index']==0 else f'mat{q["material_index"]}'
+ v=np.array(C['candidate_face_xyz'].get(str(id),q['xyz']),dtype=np.float32).astype(float);role='cp67_lawn' if id in P['whole_face_ids'] else 'ortho' if q['material_index']==0 else f'mat{q["material_index"]}'
  actual[oldmap[id]]=(id,v,role)
+# Reconstruct actual CP67 vertex welding and float32 storage exactly as
+# its verified renderer. Previously using high-precision offline clip XYZ
+# left six barycentric fragments just outside tiny actual welded triangles.
+# No barycentric threshold change; reclip exact stored source polygons.
+F={q['face_id']:q for q in A['local_faces']};vold={}
+for id in cut:
+ q=F[int(id)];v=np.array(C['candidate_face_xyz'].get(str(id),q['xyz']),dtype=np.float32)
+ for i,p in zip(q['vertex_ids'],v):
+  if i in vold:assert np.array_equal(vold[i],p)
+  vold[i]=p
+lookup={tuple(np.round(p.astype(float),5)):p for i,p in sorted(vold.items())}
 for i,q in enumerate(P['split_triangles']):
- actual[len(oldkeep)+i]=(q['parent_face_id'],np.array(q['xyz']), 'cp67_lawn' if q['role']=='lawn' else 'ortho')
+ stored=[]
+ for p in q['xyz']:
+  k=tuple(np.round(p,5))
+  if k not in lookup:lookup[k]=np.array(p,dtype=np.float32)
+  stored.append(lookup[k])
+ actual[len(oldkeep)+i]=(q['parent_face_id'],np.array(stored,float),'cp67_lawn' if q['role']=='lawn' else 'ortho')
 def tris(g):return [np.array(t.exterior.coords)[:3,:2]for t in shapely.get_parts(shapely.constrained_delaunay_triangles(g))if t.geom_type=='Polygon'and t.area>1e-8 and shapely.covers(g,t)]if not g.is_empty else []
 whole=[];split=[];tri=[];areas=[];existing=collections.Counter();total=0.
 for id,(parent,v,role) in actual.items():
@@ -39,6 +55,8 @@ for id,(parent,v,role) in actual.items():
    ar=Polygon(x).area;area+=ar;tri.append({'actual_cp68_face_id':id,'source_cp62_parent_id':parent,'xyz':np.c_[x,z].tolist(),'role':k})
  areas.append(abs(area-P0.area))
 assert len(whole)>60 and len(split)>40 and max(areas)<.0002
+for r in tri:
+ a=actual[r['actual_cp68_face_id']][1];v=np.array(r['xyz']);w=np.linalg.solve(np.c_[a[:,:2],np.ones(3)].T,np.c_[v[:,:2],np.ones(3)].T).T;assert np.min(w)>-.0001 and np.max(w)<1.0001 and np.max(abs(w@a-v))<.00004
 # Existing CP67 lawn is excluded even where source polygon overlaps.
 O={'baseline_cp68':J['baseline_cp68'],'source_cp71_polygon_sha256':hashlib.sha256((D/'distal_sidewalk_source_cp71.json.gz').read_bytes()).hexdigest(),'prior_actual_cp68_expected_terrain_faces':len(oldkeep)+len(P['split_triangles']),'whole_actual_faces':whole,'split_actual_faces':split,'split_triangles':tri,'actual_local_mapped_area_m2':zone.area,'qualified_replacement_ortho_area_m2':total,'existing_actual_material_overlap_area_m2':dict(existing),'max_planar_area_residual_m2':max(areas),'material_source':J['candidate_material'],'candidate_scan_tint':J['candidate_scan_tint'],'limits':'Only exact ortho plane faces, original CP68 planar geometry, active material0; no existing asphalt, grass, or paving changed. Generic source-relative aggregate sidewalk, no exact measured reflectance. Exact parent map generated using already independently verified CP67 triangulation; actual face/position/normal and visibility will be checked before select.'}
 (D/'distal_sidewalk_clip_cp71.json.gz').write_bytes(gzip.compress(json.dumps(O,separators=(',',':')).encode(),mtime=0));print(len(whole),len(split),len(tri),existing,total)
