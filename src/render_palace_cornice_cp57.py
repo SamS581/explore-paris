@@ -34,7 +34,7 @@ F0=[];origin=[]
 for p in old.polygons:
  if p.index in removed:continue
  F0.append(tuple(p.vertices));origin.append(p.index)
-m=bpy.data.meshes.new(old.name+' CP57 prior narrow ledge removal');m.from_pydata(V,F0);m.update()
+m=bpy.data.meshes.new(old.name+' CP57 prior narrow ledge removal');m.from_pydata(V,[],F0);m.update()
 for mat in old.materials:m.materials.append(mat)
 for p,i in zip(m.polygons,origin):p.material_index=old.polygons[i].material_index;p.use_smooth=old.polygons[i].use_smooth
 assert len(old.uv_layers)==0 and all(tuple(m.vertices[i].co)==tuple(v.co)for i,v in enumerate(old.vertices))
