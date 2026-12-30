@@ -1,0 +1,53 @@
+[
+  {
+    "epoch_layer": "2017",
+    "file": "main_basin_ortho_2017_cp62.jpg",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2017&STYLES=&CRS=CRS%3A84&BBOX=2.2892268257617503%2C48.86049936786666%2C2.2909848171745004%2C48.86165037464149&WIDTH=1434&HEIGHT=1423&FORMAT=image%2Fjpeg",
+    "bounds_xy_m": [
+      -387,
+      249,
+      -258,
+      377
+    ],
+    "size_px": [
+      1434,
+      1423
+    ],
+    "sha256": "7540ddf02f80bebd62578c3878ecdcd9b974527db345456bf4ef4e30bf491fcd",
+    "license": "IGN Licence Ouverte 2.0; plan interpretation only, requested 9cm not native ground accuracy, date/epoch coverage uncertain."
+  },
+  {
+    "epoch_layer": "2016-2020",
+    "file": "main_basin_ortho_2016-2020_cp62.jpg",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=CRS%3A84&BBOX=2.2892268257617503%2C48.86049936786666%2C2.2909848171745004%2C48.86165037464149&WIDTH=1434&HEIGHT=1423&FORMAT=image%2Fjpeg",
+    "bounds_xy_m": [
+      -387,
+      249,
+      -258,
+      377
+    ],
+    "size_px": [
+      1434,
+      1423
+    ],
+    "sha256": "27a34498bfc7d6d7d9ce827cd1a92c086d0e1ceb9d9d7800e81ec7bb9dc12e2e",
+    "license": "IGN Licence Ouverte 2.0; plan interpretation only, requested 9cm not native ground accuracy, date/epoch coverage uncertain."
+  },
+  {
+    "epoch_layer": "2024",
+    "file": "main_basin_ortho_2024_cp62.jpg",
+    "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2024&STYLES=&CRS=CRS%3A84&BBOX=2.2892268257617503%2C48.86049936786666%2C2.2909848171745004%2C48.86165037464149&WIDTH=1434&HEIGHT=1423&FORMAT=image%2Fjpeg",
+    "bounds_xy_m": [
+      -387,
+      249,
+      -258,
+      377
+    ],
+    "size_px": [
+      1434,
+      1423
+    ],
+    "sha256": "22af1e3cececc895d2aed6f9b365c67bcaeb4649482d55c5876a176a06dcf823",
+    "license": "IGN Licence Ouverte 2.0; plan interpretation only, requested 9cm not native ground accuracy, date/epoch coverage uncertain."
+  }
+]
