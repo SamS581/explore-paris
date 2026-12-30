@@ -1,0 +1,322 @@
+{
+  "source_images": [
+    "main_basin_ortho_2017_cp62.jpg",
+    "main_basin_ortho_2016-2020_cp62.jpg"
+  ],
+  "source_image_bounds_xy_m": [
+    -387,
+    249,
+    -258,
+    377
+  ],
+  "source_image_size_px": [
+    1434,
+    1423
+  ],
+  "source_axis": {
+    "origin_xy_m": [
+      -423.273,
+      415.303
+    ],
+    "toward_tower_unit_xy": [
+      0.713898831883992,
+      -0.7002488542187496
+    ],
+    "cross_unit_xy": [
+      0.7002488542187496,
+      0.713898831883992
+    ]
+  },
+  "preliminary_manual_visual_trace": [
+    {
+      "provisional_id": 0,
+      "provisional_row": "left",
+      "dry_manual_visual_pixel": [
+        266,
+        384
+      ],
+      "wet_manual_visual_pixel": [
+        275,
+        407
+      ],
+      "dry_unregistered_sc_m": [
+        93.9870496746921,
+        -9.84703458000137
+      ],
+      "wet_unregistered_sc_m": [
+        96.01376175424194,
+        -10.757059568052817
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        2.0267120795498386,
+        -0.9100249880514468
+      ]
+    },
+    {
+      "provisional_id": 1,
+      "provisional_row": "left",
+      "dry_manual_visual_pixel": [
+        388,
+        504
+      ],
+      "wet_manual_visual_pixel": [
+        399,
+        528
+      ],
+      "dry_unregistered_sc_m": [
+        109.38056872033007,
+        -9.86776987672895
+      ],
+      "wet_unregistered_sc_m": [
+        111.5987107994753,
+        -10.716024446118048
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        2.218142079145224,
+        -0.8482545693890984
+      ]
+    },
+    {
+      "provisional_id": 2,
+      "provisional_row": "left",
+      "dry_manual_visual_pixel": [
+        510,
+        625
+      ],
+      "wet_manual_visual_pixel": [
+        520,
+        649
+      ],
+      "dry_unregistered_sc_m": [
+        124.83707571631233,
+        -9.952720950323076
+      ],
+      "wet_unregistered_sc_m": [
+        126.990996770832,
+        -10.863968617476637
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        2.153921054519671,
+        -0.9112476671535603
+      ]
+    },
+    {
+      "provisional_id": 3,
+      "provisional_row": "left",
+      "dry_manual_visual_pixel": [
+        634,
+        744
+      ],
+      "wet_manual_visual_pixel": [
+        641,
+        768
+      ],
+      "dry_unregistered_sc_m": [
+        140.29604886085698,
+        -9.783254274655135
+      ],
+      "wet_unregistered_sc_m": [
+        142.25730684150005,
+        -10.88348123510211
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.9612579806430688,
+        -1.1002269604469745
+      ]
+    },
+    {
+      "provisional_id": 4,
+      "provisional_row": "left",
+      "dry_manual_visual_pixel": [
+        756,
+        864
+      ],
+      "wet_manual_visual_pixel": [
+        764,
+        889
+      ],
+      "dry_unregistered_sc_m": [
+        155.6895679064949,
+        -9.803989571382758
+      ],
+      "wet_unregistered_sc_m": [
+        157.77803486210792,
+        -10.905439210931803
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        2.088466955613029,
+        -1.1014496395490454
+      ]
+    },
+    {
+      "provisional_id": 5,
+      "provisional_row": "left",
+      "dry_manual_visual_pixel": [
+        878,
+        985
+      ],
+      "wet_manual_visual_pixel": [
+        886,
+        1007
+      ],
+      "dry_unregistered_sc_m": [
+        171.1460749024772,
+        -9.888940644976927
+      ],
+      "wet_unregistered_sc_m": [
+        173.04557800705712,
+        -10.79774295392616
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.8995031045799067,
+        -0.9088023089492339
+      ]
+    },
+    {
+      "provisional_id": 6,
+      "provisional_row": "right",
+      "dry_manual_visual_pixel": [
+        400,
+        248
+      ],
+      "wet_manual_visual_pixel": [
+        406,
+        271
+      ],
+      "dry_unregistered_sc_m": [
+        94.0263057276848,
+        7.3273861742902895
+      ],
+      "wet_unregistered_sc_m": [
+        95.86035473335801,
+        6.228381892945521
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.834049005673208,
+        -1.0990042813447687
+      ]
+    },
+    {
+      "provisional_id": 7,
+      "provisional_row": "right",
+      "dry_manual_visual_pixel": [
+        524,
+        369
+      ],
+      "wet_manual_visual_pixel": [
+        527,
+        392
+      ],
+      "dry_unregistered_sc_m": [
+        109.61125477291819,
+        7.368421296225009
+      ],
+      "wet_unregistered_sc_m": [
+        111.25264070471471,
+        6.080437721586925
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.6413859317965205,
+        -1.2879835746380834
+      ]
+    },
+    {
+      "provisional_id": 8,
+      "provisional_row": "right",
+      "dry_manual_visual_pixel": [
+        645,
+        489
+      ],
+      "wet_manual_visual_pixel": [
+        651,
+        513
+      ],
+      "dry_unregistered_sc_m": [
+        124.94055279393055,
+        7.284692901733003
+      ],
+      "wet_unregistered_sc_m": [
+        126.83758974994811,
+        6.121472843521651
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.8970369560175584,
+        -1.1632200582113512
+      ]
+    },
+    {
+      "provisional_id": 9,
+      "provisional_row": "right",
+      "dry_manual_visual_pixel": [
+        768,
+        610
+      ],
+      "wet_manual_visual_pixel": [
+        773,
+        633
+      ],
+      "dry_unregistered_sc_m": [
+        140.46128081453838,
+        7.262734925903345
+      ],
+      "wet_unregistered_sc_m": [
+        142.231108795586,
+        6.100737546794107
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.7698279810476265,
+        -1.1619973791092377
+      ]
+    },
+    {
+      "provisional_id": 10,
+      "provisional_row": "right",
+      "dry_manual_visual_pixel": [
+        890,
+        731
+      ],
+      "wet_manual_visual_pixel": [
+        896,
+        753
+      ],
+      "dry_unregistered_sc_m": [
+        155.91778781052068,
+        7.177783852309176
+      ],
+      "wet_unregistered_sc_m": [
+        157.6888488658495,
+        6.142995347830961
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.771061055328829,
+        -1.0347885044782146
+      ]
+    },
+    {
+      "provisional_id": 11,
+      "provisional_row": "right",
+      "dry_manual_visual_pixel": [
+        1014,
+        851
+      ],
+      "wet_manual_visual_pixel": [
+        1018,
+        874
+      ],
+      "dry_unregistered_sc_m": [
+        171.43974890540972,
+        7.283034751110492
+      ],
+      "wet_unregistered_sc_m": [
+        173.14535586183177,
+        6.058044274236835
+      ],
+      "unregistered_epoch_delta_sc_m": [
+        1.7056069564220593,
+        -1.224990476873657
+      ]
+    }
+  ],
+  "documentary_type": "Likely circular bubbling jet assemblies, corroborated type by Eutouring dry 2016 and Siren-Com active 2011 CC BY-SA source photos; not the official 20 large oblique cannon array. Source photo pixels not included or copied into scene.",
+  "limits": "Manual approximate visual pixel centers from previously inspected licensed source preview, not precise automated feature measurements. Raw epoch discrepancy around 1.9m station/-1.1m cross; do not use source feature correspondences to fit their own registration. Independently register fixed basin outline/immutable hardscape and held controls, then compare actual corroborated fixture centers. No source fixture selection, no world mesh/render or current operating claim."
+}
