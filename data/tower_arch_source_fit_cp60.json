@@ -1,0 +1,330 @@
+{
+  "baseline_cp59": "defd9973cb95b28540c858071befd164a1810540",
+  "source": {
+    "author": "B\u00fcro Gustave Eiffel",
+    "year": 1887,
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_plans_01.jpg",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Eiffel_Tower_plans_01.jpg",
+    "sha256": "e72c1bbb552d23b7d4089e745dfc5baa1904b667b5301f1697cea58488834082",
+    "published_sha1": "793fc480ba3a0d1ca2d22dcbc5e56b435061fa09",
+    "size_bytes": 5458506
+  },
+  "operator_source": {
+    "url": "https://www.toureiffel.paris/en/the-monument/history",
+    "description": "Decorative monumental arches connecting columns and first floor, stone pedestals"
+  },
+  "operator_dimensions": "125m nominal base and 57m first floor, https://www.toureiffel.paris/fr/le-monument/chiffres-cle",
+  "modern_visual_source": "DiscoA340 2022 CC BY-SA 4.0, source verified CP59, demonstrates open spandrel lattice above arch; lower springing obscured, no metric measurement",
+  "training_left_elevation": {
+    "crop_xyxy": [
+      510,
+      2240,
+      1350,
+      2800
+    ],
+    "display_wh": [
+      800,
+      533
+    ],
+    "base_outer_x": [
+      30,
+      772
+    ],
+    "ground_y": 470,
+    "first_floor_y": 128,
+    "arch_inner_y_left_right": [
+      [
+        450,
+        177,
+        624
+      ],
+      [
+        425,
+        178,
+        625
+      ],
+      [
+        400,
+        183,
+        619
+      ],
+      [
+        375,
+        193,
+        610
+      ],
+      [
+        350,
+        207,
+        594
+      ],
+      [
+        325,
+        225,
+        576
+      ],
+      [
+        300,
+        247,
+        553
+      ],
+      [
+        275,
+        277,
+        524
+      ],
+      [
+        250,
+        323,
+        479
+      ]
+    ],
+    "arch_inner_apex_y": 236,
+    "arch_outer_apex_y": 215,
+    "stone_pedestal_inner_ground_x": [
+      177,
+      624
+    ],
+    "px_per_m_independent_xy": [
+      5.936,
+      6.0
+    ],
+    "arch_inner_z_radius_m": [
+      [
+        3.3333333333333335,
+        37.65161725067385
+      ],
+      [
+        7.5,
+        37.65161725067385
+      ],
+      [
+        11.666666666666666,
+        36.725067385444746
+      ],
+      [
+        15.833333333333334,
+        35.12466307277628
+      ],
+      [
+        20.0,
+        32.59770889487871
+      ],
+      [
+        24.166666666666668,
+        29.565363881401616
+      ],
+      [
+        28.333333333333332,
+        25.774932614555258
+      ],
+      [
+        32.5,
+        20.805256064690028
+      ],
+      [
+        36.666666666666664,
+        13.140161725067385
+      ]
+    ],
+    "inner_apex_rel_z_m": 39.0
+  },
+  "held_right_diagram_same_sheet": {
+    "crop_xyxy": [
+      3120,
+      2250,
+      3970,
+      2800
+    ],
+    "display_wh": [
+      800,
+      518
+    ],
+    "base_outer_x": [
+      52,
+      775
+    ],
+    "ground_y": 450,
+    "first_floor_y": 104,
+    "arch_inner_y_left_right": [
+      [
+        450,
+        190,
+        642
+      ],
+      [
+        425,
+        191,
+        640
+      ],
+      [
+        400,
+        195,
+        636
+      ],
+      [
+        375,
+        202,
+        629
+      ],
+      [
+        350,
+        214,
+        617
+      ],
+      [
+        325,
+        229,
+        602
+      ],
+      [
+        300,
+        250,
+        582
+      ],
+      [
+        275,
+        276,
+        555
+      ],
+      [
+        250,
+        313,
+        517
+      ],
+      [
+        225,
+        366,
+        466
+      ]
+    ],
+    "arch_inner_apex_y": 220,
+    "px_per_m_independent_xy": [
+      5.784,
+      6.0701754385964914
+    ],
+    "arch_inner_z_radius_m": [
+      [
+        0.0,
+        39.07330567081605
+      ],
+      [
+        4.118497109826589,
+        38.813969571230984
+      ],
+      [
+        8.236994219653178,
+        38.12240663900415
+      ],
+      [
+        12.355491329479769,
+        36.91217150760719
+      ],
+      [
+        16.473988439306357,
+        34.83748271092669
+      ],
+      [
+        20.59248554913295,
+        32.244121715076076
+      ],
+      [
+        24.710982658959537,
+        28.699861687413556
+      ],
+      [
+        28.829479768786126,
+        24.11825726141079
+      ],
+      [
+        32.947976878612714,
+        17.634854771784234
+      ],
+      [
+        37.066473988439306,
+        8.644536652835408
+      ]
+    ],
+    "inner_apex_rel_z_m": 37.89017341040462
+  },
+  "fit_inner_halfspan_m": 38.1,
+  "fit_inner_apex_z_m": 39.0,
+  "fit_training_joint_RMS_m": 0.2938494885320922,
+  "candidate_visible_arch_band_radial_width_m_from_apex": 3.5,
+  "prior_arch_centerline_halfspan_m": 42.0,
+  "prior_arch_centerline_apex_z_m": 42.0,
+  "prior_arch_centerline_spring_z_m": 7.0,
+  "held_common_z_comparison": [
+    {
+      "source_z_m": 8.236994219653178,
+      "held_source_halfspan_m": 38.12240663900415,
+      "old_halfspan_m": 41.97376058006697,
+      "candidate_halfspan_m": 37.240532268939624,
+      "old_abs_residual_m": 3.8513539410628255,
+      "new_abs_residual_m": 0.8818743700645229
+    },
+    {
+      "source_z_m": 12.355491329479769,
+      "held_source_halfspan_m": 36.91217150760719,
+      "old_halfspan_m": 41.505408637581304,
+      "candidate_halfspan_m": 36.137463915808354,
+      "old_abs_residual_m": 4.5932371299741135,
+      "new_abs_residual_m": 0.7747075917988369
+    },
+    {
+      "source_z_m": 16.473988439306357,
+      "held_source_halfspan_m": 34.83748271092669,
+      "old_halfspan_m": 40.43205043025546,
+      "candidate_halfspan_m": 34.53402633194882,
+      "old_abs_residual_m": 5.594567719328765,
+      "new_abs_residual_m": 0.30345637897787014
+    },
+    {
+      "source_z_m": 20.59248554913295,
+      "held_source_halfspan_m": 32.244121715076076,
+      "old_halfspan_m": 38.703382858596754,
+      "candidate_halfspan_m": 32.355915579103694,
+      "old_abs_residual_m": 6.459261143520678,
+      "new_abs_residual_m": 0.11179386402761793
+    },
+    {
+      "source_z_m": 24.710982658959537,
+      "held_source_halfspan_m": 28.699861687413556,
+      "old_halfspan_m": 36.22571426881477,
+      "candidate_halfspan_m": 29.476010467249516,
+      "old_abs_residual_m": 7.525852581401214,
+      "new_abs_residual_m": 0.7761487798359603
+    },
+    {
+      "source_z_m": 28.829479768786126,
+      "held_source_halfspan_m": 24.11825726141079,
+      "old_halfspan_m": 32.82989934122227,
+      "candidate_halfspan_m": 25.659086792122736,
+      "old_abs_residual_m": 8.711642079811483,
+      "new_abs_residual_m": 1.540829530711946
+    },
+    {
+      "source_z_m": 32.947976878612714,
+      "held_source_halfspan_m": 17.634854771784234,
+      "old_halfspan_m": 28.186017705700305,
+      "candidate_halfspan_m": 20.385433495094937,
+      "old_abs_residual_m": 10.551162933916071,
+      "new_abs_residual_m": 2.750578723310703
+    },
+    {
+      "source_z_m": 37.066473988439306,
+      "held_source_halfspan_m": 8.644536652835408,
+      "old_halfspan_m": 21.500006612547907,
+      "candidate_halfspan_m": 11.847644677198764,
+      "old_abs_residual_m": 12.855469959712499,
+      "new_abs_residual_m": 3.203108024363356
+    }
+  ],
+  "held_old_median_halfspan_abs_error_m": 6.992556862460946,
+  "held_new_median_halfspan_abs_error_m": 0.8290115749502416,
+  "source_pedestal_width_proxy_m": 24.4,
+  "prior_pedestal_width_m": 16.6,
+  "limits": "Original elevation and second diagram are different depictions on same 1887 source sheet, not independent survey datasets; independent contemporary photo qualitative only. Approx manually traced visual outer/inner lines, horizontal and vertical scale separately. Prior centerline rather than exact mesh inner edge proxy; source camera distortion, dating, arch depth/true grade unresolved. No construction accuracy. Need actual component support/route and no overlap gates before geometry selection."
+}
