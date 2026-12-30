@@ -1,0 +1,10 @@
+{
+  "source_changed_fixed_samples": 1223,
+  "source_changed_mean_delta": 0.03123039349291093,
+  "unchanged_source_samples": 537,
+  "unchanged_source_mean_delta": 0.005126519881695695,
+  "upper_control_mean_delta": 2.5148080065359487e-06,
+  "whole_frame_mean_delta": 0.009053978304284676,
+  "delta_gt_0p1_pixels": 5414,
+  "limits": "Fixed old coordinate comparison, source grade geometry change (not photo error). Real mixed proxy intersections diagnosed behind/across view, not resolved. No visual selection."
+}
