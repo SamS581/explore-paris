@@ -1,0 +1,971 @@
+{
+  "objective": "Representative source-mapped existing synthetic context improvement; never exact municipal species/crown registration. CP81 gate and all source-qualified trees remain unchanged.",
+  "source_CP79_association_sha256": "3f22e436d866b3d3ea6c0edc045dea42a135a2f6339d59b8a540593291255df6",
+  "source_CP79_actual_ray_sha256": "710129afd23e53f3a2b5c7ad73ce38f85d6461f5b0f62f526a8cdbb71a788747",
+  "source_CP80_scoped_inactive": "30b30133c7926df7c2c81dcf077fd7cc505ce318",
+  "candidate_records": [
+    {
+      "osm_id": "node/3098030743",
+      "osm_xy_m": [
+        -324.95,
+        186.1
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 38,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -324.7488250732422,
+          186.0206527709961,
+          16.927483558654785
+        ],
+        "component_bounds_m": [
+          [
+            -329.1524658203125,
+            182.60296630859375,
+            11.311483383178711
+          ],
+          [
+            -320.3451843261719,
+            189.43833923339844,
+            22.54348373413086
+          ]
+        ],
+        "component_extent_m": [
+          8.807281494140625,
+          6.8353729248046875,
+          11.232000350952148
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.216257563813625,
+        "next_osm_margin_m": 4.057617649420967
+      },
+      "camera_distance_m": 132.7645331392387,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "source height conflict",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030883",
+      "osm_xy_m": [
+        -406.86,
+        266.04
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 28,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -406.76666259765625,
+          265.98240661621094,
+          25.897397994995117
+        ],
+        "component_bounds_m": [
+          [
+            -411.74237060546875,
+            262.5506286621094,
+            19.719799041748047
+          ],
+          [
+            -401.79095458984375,
+            269.4141845703125,
+            32.07499694824219
+          ]
+        ],
+        "component_extent_m": [
+          9.951416015625,
+          6.863555908203125,
+          12.35519790649414
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.10967619856905243,
+        "next_osm_margin_m": 6.591308190576436
+      },
+      "camera_distance_m": 148.27528856717834,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030856",
+      "osm_xy_m": [
+        -420.36,
+        252.54
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 19,
+      "CP79_exact_component": {
+        "actual_object": "leaf1",
+        "component_center_m": [
+          -420.37835693359375,
+          252.5539093017578,
+          26.309656143188477
+        ],
+        "component_bounds_m": [
+          [
+            -425.0555419921875,
+            248.85406494140625,
+            20.132057189941406
+          ],
+          [
+            -415.701171875,
+            256.2537536621094,
+            32.48725509643555
+          ]
+        ],
+        "component_extent_m": [
+          9.3543701171875,
+          7.399688720703125,
+          12.35519790649414
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.023031406521420997,
+        "next_osm_margin_m": 5.600684643894508
+      },
+      "camera_distance_m": 165.04668793914047,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030870",
+      "osm_xy_m": [
+        -364.67,
+        259.86
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 17,
+      "CP79_exact_component": {
+        "actual_object": "leaf1",
+        "component_center_m": [
+          -364.706787109375,
+          259.7822265625,
+          18.186277866363525
+        ],
+        "component_bounds_m": [
+          [
+            -367.7373046875,
+            257.54345703125,
+            14.255078315734863
+          ],
+          [
+            -361.67626953125,
+            262.02099609375,
+            22.117477416992188
+          ]
+        ],
+        "component_extent_m": [
+          6.06103515625,
+          4.4775390625,
+          7.862399101257324
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.08603487081838138,
+        "next_osm_margin_m": 8.334916530704456
+      },
+      "camera_distance_m": 110.31966908797364,
+      "municipal_precision_rejections": [
+        "source height conflict",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030812",
+      "osm_xy_m": [
+        -376.93,
+        223.73
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 15,
+      "CP79_exact_component": {
+        "actual_object": "leaf1",
+        "component_center_m": [
+          -376.81329345703125,
+          223.63790130615234,
+          17.772977828979492
+        ],
+        "component_bounds_m": [
+          [
+            -379.9449157714844,
+            221.1490478515625,
+            13.560977935791016
+          ],
+          [
+            -373.6816711425781,
+            226.1267547607422,
+            21.98497772216797
+          ]
+        ],
+        "component_extent_m": [
+          6.26324462890625,
+          4.9777069091796875,
+          8.423999786376953
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.14866938682916772,
+        "next_osm_margin_m": 9.022290432551772
+      },
+      "camera_distance_m": 138.85436390578442,
+      "municipal_precision_rejections": [
+        "source height conflict",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030837",
+      "osm_xy_m": [
+        -391.07,
+        242.82
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 14,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -391.09791564941406,
+          242.9925765991211,
+          22.460376739501953
+        ],
+        "component_bounds_m": [
+          [
+            -395.1416931152344,
+            240.02452087402344,
+            17.405977249145508
+          ],
+          [
+            -387.05413818359375,
+            245.96063232421875,
+            27.5147762298584
+          ]
+        ],
+        "component_extent_m": [
+          8.087554931640625,
+          5.9361114501953125,
+          10.10879898071289
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.17481981022302445,
+        "next_osm_margin_m": 6.090119913990509
+      },
+      "camera_distance_m": 141.41354236309905,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "source height conflict"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/11244138982",
+      "osm_xy_m": [
+        -352.01,
+        247.35
+      ],
+      "old_height_basis": "provisional 10m",
+      "CP79_original_actual_visible_hit_count": 12,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -352.12107849121094,
+          247.31776428222656,
+          14.179218769073486
+        ],
+        "component_bounds_m": [
+          [
+            -354.37054443359375,
+            245.6180877685547,
+            11.305018424987793
+          ],
+          [
+            -349.8716125488281,
+            249.01744079589844,
+            17.05341911315918
+          ]
+        ],
+        "component_extent_m": [
+          4.498931884765625,
+          3.39935302734375,
+          5.748400688171387
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.11566145732295044,
+        "next_osm_margin_m": 9.177042569457978
+      },
+      "camera_distance_m": 104.9919412892247,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030848",
+      "osm_xy_m": [
+        -423.95,
+        248.21
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 12,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -423.7890625,
+          248.3486328125,
+          28.48116683959961
+        ],
+        "component_bounds_m": [
+          [
+            -429.3453369140625,
+            244.13812255859375,
+            21.461166381835938
+          ],
+          [
+            -418.2327880859375,
+            252.55914306640625,
+            35.50116729736328
+          ]
+        ],
+        "component_extent_m": [
+          11.112548828125,
+          8.4210205078125,
+          14.040000915527344
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.21241453718590989,
+        "next_osm_margin_m": 5.202936654505885
+      },
+      "camera_distance_m": 169.82990236021453,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030832",
+      "osm_xy_m": [
+        -345.34,
+        240.7
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 10,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -345.2802276611328,
+          240.7297134399414,
+          11.935242652893066
+        ],
+        "component_bounds_m": [
+          [
+            -347.0160827636719,
+            239.4153289794922,
+            9.6888427734375
+          ],
+          [
+            -343.54437255859375,
+            242.04409790039062,
+            14.181642532348633
+          ]
+        ],
+        "component_extent_m": [
+          3.471710205078125,
+          2.6287689208984375,
+          4.492799758911133
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.06675043825176832,
+        "next_osm_margin_m": 9.37348419179182
+      },
+      "camera_distance_m": 103.3499243525606,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "source height conflict",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/11244138981",
+      "osm_xy_m": [
+        -358.76,
+        253.82
+      ],
+      "old_height_basis": "provisional 10m",
+      "CP79_original_actual_visible_hit_count": 10,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -358.76422119140625,
+          253.82452392578125,
+          14.48567247390747
+        ],
+        "component_bounds_m": [
+          [
+            -360.9596252441406,
+            252.13262939453125,
+            11.737648963928223
+          ],
+          [
+            -356.5688171386719,
+            255.51641845703125,
+            17.23369598388672
+          ]
+        ],
+        "component_extent_m": [
+          4.39080810546875,
+          3.3837890625,
+          5.496047019958496
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.006187435766340995,
+        "next_osm_margin_m": 8.438052895874057
+      },
+      "camera_distance_m": 107.59192110786016,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030886",
+      "osm_xy_m": [
+        -373.47,
+        268.29
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 10,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -373.4480743408203,
+          268.2682647705078,
+          16.298852920532227
+        ],
+        "component_bounds_m": [
+          [
+            -375.73004150390625,
+            266.55096435546875,
+            13.490852355957031
+          ],
+          [
+            -371.1661071777344,
+            269.9855651855469,
+            19.106853485107422
+          ]
+        ],
+        "component_extent_m": [
+          4.563934326171875,
+          3.434600830078125,
+          5.616001129150391
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.030873204102327283,
+        "next_osm_margin_m": 8.819683606205427
+      },
+      "camera_distance_m": 115.58472933601571,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030829",
+      "osm_xy_m": [
+        -395.26,
+        238.31
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 10,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -395.1535186767578,
+          238.2257308959961,
+          24.063015937805176
+        ],
+        "component_bounds_m": [
+          [
+            -399.6031188964844,
+            234.8232421875,
+            18.4470157623291
+          ],
+          [
+            -390.70391845703125,
+            241.6282196044922,
+            29.67901611328125
+          ]
+        ],
+        "component_extent_m": [
+          8.899200439453125,
+          6.8049774169921875,
+          11.232000350952148
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.13579231969823197,
+        "next_osm_margin_m": 5.641814405819128
+      },
+      "camera_distance_m": 147.15561889265393,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "source height conflict",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030413",
+      "osm_xy_m": [
+        -369.6,
+        157.58
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 10,
+      "CP79_exact_component": {
+        "actual_object": "leaf3",
+        "component_center_m": [
+          -369.47894287109375,
+          157.50635528564453,
+          17.355353355407715
+        ],
+        "component_bounds_m": [
+          [
+            -373.99169921875,
+            154.1088409423828,
+            11.73935317993164
+          ],
+          [
+            -364.9661865234375,
+            160.90386962890625,
+            22.97135353088379
+          ]
+        ],
+        "component_extent_m": [
+          9.0255126953125,
+          6.7950286865234375,
+          11.232000350952148
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.14169817363512616,
+        "next_osm_margin_m": 4.040916780679218
+      },
+      "camera_distance_m": 180.65402837379523,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030817",
+      "osm_xy_m": [
+        -347.75,
+        227.32
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 8,
+      "CP79_exact_component": {
+        "actual_object": "leaf3",
+        "component_center_m": [
+          -347.74293518066406,
+          227.2915496826172,
+          12.879759311676025
+        ],
+        "component_bounds_m": [
+          [
+            -349.9776611328125,
+            225.5993194580078,
+            10.071759223937988
+          ],
+          [
+            -345.5082092285156,
+            228.98377990722656,
+            15.687759399414062
+          ]
+        ],
+        "component_extent_m": [
+          4.469451904296875,
+          3.38446044921875,
+          5.616000175476074
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.029314369026670374,
+        "next_osm_margin_m": 9.46367833312324
+      },
+      "camera_distance_m": 113.79107035123627,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030895",
+      "osm_xy_m": [
+        -414.71,
+        272.46
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 8,
+      "CP79_exact_component": {
+        "actual_object": "leaf3",
+        "component_center_m": [
+          -414.80894470214844,
+          272.31158447265625,
+          25.41322612762451
+        ],
+        "component_bounds_m": [
+          [
+            -419.15582275390625,
+            269.05426025390625,
+            19.797225952148438
+          ],
+          [
+            -410.4620666503906,
+            275.56890869140625,
+            31.029226303100586
+          ]
+        ],
+        "component_extent_m": [
+          8.693756103515625,
+          6.5146484375,
+          11.232000350952148
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.1783738289098611,
+        "next_osm_margin_m": 9.9467678330856
+      },
+      "camera_distance_m": 154.45146658960542,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/2165076588",
+      "osm_xy_m": [
+        -325.5,
+        178.57
+      ],
+      "old_height_basis": "provisional 10m",
+      "CP79_original_actual_visible_hit_count": 7,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -325.5403747558594,
+          178.5866241455078,
+          11.231632232666016
+        ],
+        "component_bounds_m": [
+          [
+            -328.4174499511719,
+            176.39659118652344,
+            7.685818672180176
+          ],
+          [
+            -322.6632995605469,
+            180.7766571044922,
+            14.777445793151855
+          ]
+        ],
+        "component_extent_m": [
+          5.754150390625,
+          4.38006591796875,
+          7.09162712097168
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.043663292644614944,
+        "next_osm_margin_m": 5.435191596135014
+      },
+      "camera_distance_m": 139.72528794631273,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030858",
+      "osm_xy_m": [
+        -377.11,
+        253.23
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 6,
+      "CP79_exact_component": {
+        "actual_object": "leaf2",
+        "component_center_m": [
+          -377.11212158203125,
+          253.21382904052734,
+          19.354179859161377
+        ],
+        "component_bounds_m": [
+          [
+            -380.32879638671875,
+            250.77606201171875,
+            15.142180442810059
+          ],
+          [
+            -373.89544677734375,
+            255.65159606933594,
+            23.566179275512695
+          ]
+        ],
+        "component_extent_m": [
+          6.433349609375,
+          4.8755340576171875,
+          8.423998832702637
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.01630953833133314,
+        "next_osm_margin_m": 5.856069033248893
+      },
+      "camera_distance_m": 124.37584694658368,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "source height conflict"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/2165076590",
+      "osm_xy_m": [
+        -317.42,
+        180.23
+      ],
+      "old_height_basis": "provisional 10m",
+      "CP79_original_actual_visible_hit_count": 6,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -317.3694763183594,
+          180.29503631591797,
+          9.329091310501099
+        ],
+        "component_bounds_m": [
+          [
+            -319.9769287109375,
+            178.4545135498047,
+            6.105868816375732
+          ],
+          [
+            -314.76202392578125,
+            182.13555908203125,
+            12.552313804626465
+          ]
+        ],
+        "component_extent_m": [
+          5.21490478515625,
+          3.6810455322265625,
+          6.446444988250732
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.08235511395601369,
+        "next_osm_margin_m": 5.012982059473966
+      },
+      "camera_distance_m": 134.80747152765684,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030874",
+      "osm_xy_m": [
+        -439.55,
+        260.76
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 6,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -439.45591735839844,
+          260.93348693847656,
+          26.35046672821045
+        ],
+        "component_bounds_m": [
+          [
+            -443.9552917480469,
+            257.6955871582031,
+            20.734466552734375
+          ],
+          [
+            -434.95654296875,
+            264.17138671875,
+            31.966466903686523
+          ]
+        ],
+        "component_extent_m": [
+          8.998748779296875,
+          6.475799560546875,
+          11.232000350952148
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.1973556720054023,
+        "next_osm_margin_m": 11.095772627781683
+      },
+      "camera_distance_m": 181.26127020320698,
+      "municipal_precision_rejections": [
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/2165076593",
+      "osm_xy_m": [
+        -313.24,
+        185.35
+      ],
+      "old_height_basis": "provisional 10m",
+      "CP79_original_actual_visible_hit_count": 5,
+      "CP79_exact_component": {
+        "actual_object": "leaf1",
+        "component_center_m": [
+          -313.2051239013672,
+          185.37747192382812,
+          6.297714948654175
+        ],
+        "component_bounds_m": [
+          [
+            -314.7728271484375,
+            184.1725311279297,
+            4.271005153656006
+          ],
+          [
+            -311.6374206542969,
+            186.58241271972656,
+            8.324424743652344
+          ]
+        ],
+        "component_extent_m": [
+          3.135406494140625,
+          2.409881591796875,
+          4.053419589996338
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.044396495972823295,
+        "next_osm_margin_m": 5.243080789460366
+      },
+      "camera_distance_m": 128.45480778733042,
+      "municipal_precision_rejections": [],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030847",
+      "osm_xy_m": [
+        -386.42,
+        247.48
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 5,
+      "CP79_exact_component": {
+        "actual_object": "leaf3",
+        "component_center_m": [
+          -386.4960021972656,
+          247.4267807006836,
+          16.451313018798828
+        ],
+        "component_bounds_m": [
+          [
+            -388.7565612792969,
+            245.7411651611328,
+            13.643312454223633
+          ],
+          [
+            -384.2354431152344,
+            249.11239624023438,
+            19.259313583374023
+          ]
+        ],
+        "component_extent_m": [
+          4.5211181640625,
+          3.3712310791015625,
+          5.616001129150391
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.0927826913218662,
+        "next_osm_margin_m": 6.3990494324787575
+      },
+      "camera_distance_m": 135.22705675891942,
+      "municipal_precision_rejections": [],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    },
+    {
+      "osm_id": "node/3098030906",
+      "osm_xy_m": [
+        -400.79,
+        278.97
+      ],
+      "old_height_basis": "OSM height",
+      "CP79_original_actual_visible_hit_count": 5,
+      "CP79_exact_component": {
+        "actual_object": "leaf0",
+        "component_center_m": [
+          -400.7368469238281,
+          278.9464569091797,
+          23.65713596343994
+        ],
+        "component_bounds_m": [
+          [
+            -404.8759765625,
+            275.9430847167969,
+            18.60273551940918
+          ],
+          [
+            -396.59771728515625,
+            281.9498291015625,
+            28.711536407470703
+          ]
+        ],
+        "component_extent_m": [
+          8.27825927734375,
+          6.006744384765625,
+          10.108800888061523
+        ],
+        "component_vertices": 14,
+        "component_to_osm_m": 0.058133696183109575,
+        "next_osm_margin_m": 9.147296896820615
+      },
+      "camera_distance_m": 139.54605338625672,
+      "municipal_precision_rejections": [
+        "ambiguous municipal/OSM identity",
+        "source height conflict",
+        "coarse aerial crown context insufficient"
+      ],
+      "limits": "Retain original mapped position and existing provisional geometry envelope; no municipal identity/height/species asserted."
+    }
+  ],
+  "source_selection": {
+    "candidate_count": 22,
+    "CP79_actual_visible_hit_count": 261,
+    "min_original_hits": 5,
+    "max_camera_distance_m": 190,
+    "max_component_center_offset_m": 0.35,
+    "min_next_OSM_margin_m": 1.5,
+    "component_vertices": 14,
+    "exclude_prior_CP80_top8": true,
+    "exclude_prior_source_replaced_or_measured": true,
+    "exclude_unsupported_broadleaf_analogue": true,
+    "actual_current_preflight_min_qualified_trees": 12,
+    "actual_current_preflight_min_target_visible_hits": 150
+  },
+  "reference_sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fontaines_du_Trocad%C3%A9ro_2,_Paris_23_June_2013.jpg",
+      "author": "Guillaume Speurt",
+      "license": "CC BY-SA 2.0",
+      "role": "Direct contemporary context showing fine-textured mature irregular broadleaf crowns around park; no exact species measurement or pixels used."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "role": "Independent oblique source confirms broad rounded leaf masses and irregular fine canopy outline; no exact individual registration or pixels reused."
+    }
+  ],
+  "limits": "Old CP79 rejected municipal identities/measurements not rehabilitated. CP88 only exact original OSM-mapped context proxy identity, existing inferred shape and physical contact. Original generic leaf cards; no borrowed photos."
+}
