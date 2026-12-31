@@ -1,0 +1,252 @@
+{
+  "source_CP102_actual_native_sha256": "a4086ac6e780db7dc442d01157cc05207d6e33491f0bd71ff4c040b8a44a4c06",
+  "source_previews": [
+    {
+      "file": "west_pavilion_eutouring_2016_cp101.jpg",
+      "sha256": "1acbf51dfe6a28bfa35e0728ce8a02c8c044c4a75a687c4a961d57bf9eda00c8"
+    },
+    {
+      "file": "west_pavilion_nouhailler_2014_cp101.jpg",
+      "sha256": "3e74a4870ed1c7d65e8f6dd185b98eb57c350ee7ed9d16b51659c9031c4a068b"
+    }
+  ],
+  "source_manual_pier_trace_top_bottom_px": [
+    [
+      [
+        [
+          196,
+          273
+        ],
+        [
+          196,
+          563
+        ]
+      ],
+      [
+        [
+          279,
+          273
+        ],
+        [
+          279,
+          563
+        ]
+      ],
+      [
+        [
+          361,
+          273
+        ],
+        [
+          361,
+          563
+        ]
+      ],
+      [
+        [
+          443,
+          273
+        ],
+        [
+          443,
+          563
+        ]
+      ],
+      [
+        [
+          525,
+          273
+        ],
+        [
+          525,
+          563
+        ]
+      ],
+      [
+        [
+          607,
+          273
+        ],
+        [
+          607,
+          563
+        ]
+      ],
+      [
+        [
+          689,
+          273
+        ],
+        [
+          689,
+          563
+        ]
+      ],
+      [
+        [
+          771,
+          273
+        ],
+        [
+          771,
+          563
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          333,
+          203
+        ],
+        [
+          325,
+          506
+        ]
+      ],
+      [
+        [
+          416,
+          217
+        ],
+        [
+          411,
+          507
+        ]
+      ],
+      [
+        [
+          493,
+          233
+        ],
+        [
+          492,
+          507
+        ]
+      ],
+      [
+        [
+          562,
+          243
+        ],
+        [
+          565,
+          507
+        ]
+      ],
+      [
+        [
+          627,
+          252
+        ],
+        [
+          630,
+          507
+        ]
+      ],
+      [
+        [
+          685,
+          263
+        ],
+        [
+          688,
+          507
+        ]
+      ],
+      [
+        [
+          737,
+          272
+        ],
+        [
+          743,
+          507
+        ]
+      ],
+      [
+        [
+          785,
+          279
+        ],
+        [
+          793,
+          507
+        ]
+      ]
+    ]
+  ],
+  "source_2016_train_piers_1based": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "source_2016_held_piers_1based": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "source_training_period_fraction_pier_height": 0.07200000000000001,
+  "source_training_phase_fraction": 0.063,
+  "source_training_comb_median_ratio": 6.042342816191792,
+  "source_held_2016_comb_ratios": [
+    4.521291940910084,
+    5.789043485761201,
+    1.88226655910343,
+    1.7511016674281927
+  ],
+  "source_held_2014_independent_period_fraction": 0.07450000000000001,
+  "source_held_2014_phase_fraction": 0.027,
+  "source_held_2014_comb_median_ratio": 4.552138023017688,
+  "source_held_2014_comb_ratios": [
+    6.197958218150882,
+    4.231514543122742,
+    4.872761502912636,
+    5.237462105881906,
+    3.351010177420815,
+    2.2557531236423243,
+    5.089549500772524,
+    1.0927661687804828
+  ],
+  "source_period_crossview_abs_difference": 0.0025000000000000022,
+  "source_tonal_relative_summary": [
+    {
+      "relative_course_luma_p10_p90": [
+        0.787914262746266,
+        1.1046953077574406
+      ],
+      "adjacent_course_abs_log_luma_median_p90": [
+        0.07887600148346507,
+        0.2734703241066724
+      ],
+      "lower_upper_luma_ratio_median": 0.8561862296088509,
+      "median_source_relative_R_G_B": [
+        1.0,
+        0.9036623598690408,
+        0.6775858652969301
+      ],
+      "course_samples": 80
+    },
+    {
+      "relative_course_luma_p10_p90": [
+        0.7206577834724583,
+        1.2397473547053248
+      ],
+      "adjacent_course_abs_log_luma_median_p90": [
+        0.09419181921793296,
+        0.26611676882864993
+      ],
+      "lower_upper_luma_ratio_median": 0.6477113983348768,
+      "median_source_relative_R_G_B": [
+        1.0,
+        0.913166757578054,
+        0.7079801733022035
+      ],
+      "course_samples": 80
+    }
+  ],
+  "source_panel_rhythm_gate": true,
+  "limits": "Independent documentary views with manual pier traces. Relative vertical rhythm and source illumination-conditioned panel tone only, not a surveyed panel joint or reflectance. Same photo held traces previously broadly viewed; independent 2014 different photographer/epoch. No photo pixels transferred to geometry/material; original metric joints and limited weathering model only if source gate and actual face identity pass."
+}
