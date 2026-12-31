@@ -1,0 +1,172 @@
+{
+  "original_CP105_registration_rejected": true,
+  "source_municipal_wall_blob": "bd88974acc1190a168d884fcaeffa0de92422085",
+  "predeclared_ground_controls": [
+    {
+      "objectid": 4429797,
+      "native_vertex_index": 4,
+      "split": "train",
+      "source_xy_m": [
+        -473.5448649042206,
+        420.51306736004074
+      ],
+      "hypothesis": "west boundary permanent ground junction; may be shadowed",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4395256,
+      "native_vertex_index": 1,
+      "split": "held",
+      "source_xy_m": [
+        -451.32400255677123,
+        387.1791523060548
+      ],
+      "hypothesis": "southwest stepped enclosure ground corner; may be obscured",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4705100,
+      "native_vertex_index": 1,
+      "split": "train",
+      "source_xy_m": [
+        -449.1924851296622,
+        377.5729781137239
+      ],
+      "hypothesis": "south stair/retaining border junction",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4710223,
+      "native_vertex_index": 0,
+      "split": "held",
+      "source_xy_m": [
+        -440.4798634780201,
+        368.82951932628424
+      ],
+      "hypothesis": "south outer stair boundary ground endpoint if actual corner identifiable",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4275203,
+      "native_vertex_index": 1,
+      "split": "train",
+      "source_xy_m": [
+        -423.7543244806378,
+        450.4554846963833
+      ],
+      "hypothesis": "north boundary angular ground corner",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4387047,
+      "native_vertex_index": 4,
+      "split": "held",
+      "source_xy_m": [
+        -414.8995611020751,
+        463.2730572854298
+      ],
+      "hypothesis": "north-east angular stair ground corner",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4445403,
+      "native_vertex_index": 2,
+      "split": "train",
+      "source_xy_m": [
+        -419.9723792916661,
+        424.1735794078998
+      ],
+      "hypothesis": "east rectangular enclosure ground corner; not target motif",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4653063,
+      "native_vertex_index": 2,
+      "split": "held",
+      "source_xy_m": [
+        -404.76243943255275,
+        444.58865428905443
+      ],
+      "hypothesis": "east northward L-shaped mapped ground enclosure corner",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4249594,
+      "native_vertex_index": 1,
+      "split": "train",
+      "source_xy_m": [
+        -401.0427345160386,
+        448.5459068418436
+      ],
+      "hypothesis": "far east stair border ground junction, may be obscured",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    },
+    {
+      "objectid": 4441517,
+      "native_vertex_index": 1,
+      "split": "held",
+      "source_xy_m": [
+        -378.58788118449206,
+        432.38609015918087
+      ],
+      "hypothesis": "far east boundary ground endpoint only if actual distinct corner",
+      "eligible_only_if_both_epochs_show_ground_level_same_permanent_corner": true
+    }
+  ],
+  "epoch_crops": [
+    {
+      "layer_epoch_range": "2016-2020",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2016-2020&STYLES=&CRS=CRS%3A84&BBOX=2.287414322987365%2C48.861452545352066%2C2.2896629166548355%2C48.86271145901203&WIDTH=825&HEIGHT=700&FORMAT=image%2Fjpeg",
+      "archive": "visible_palace_ground_context_ortho_2016-2020_cp106.jpg",
+      "bbox_lonlat": [
+        2.287414322987365,
+        48.861452545352066,
+        2.2896629166548355,
+        48.86271145901203
+      ],
+      "bounds_xy_m": [
+        -520,
+        355,
+        -355,
+        495
+      ],
+      "size_px": [
+        825,
+        700
+      ],
+      "requested_spacing_m": 0.2,
+      "license": "IGN BD ORTHO Licence Ouverte 2.0, source reference only",
+      "sha256": "f497a32edb32caae480658eaa2db3dba022e7bdf85f7c036be79f5f0ba5c3b28",
+      "bytes": 95155
+    },
+    {
+      "layer_epoch_range": "2021-2023",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS2021-2023&STYLES=&CRS=CRS%3A84&BBOX=2.287414322987365%2C48.861452545352066%2C2.2896629166548355%2C48.86271145901203&WIDTH=825&HEIGHT=700&FORMAT=image%2Fjpeg",
+      "archive": "visible_palace_ground_context_ortho_2021-2023_cp106.jpg",
+      "bbox_lonlat": [
+        2.287414322987365,
+        48.861452545352066,
+        2.2896629166548355,
+        48.86271145901203
+      ],
+      "bounds_xy_m": [
+        -520,
+        355,
+        -355,
+        495
+      ],
+      "size_px": [
+        825,
+        700
+      ],
+      "requested_spacing_m": 0.2,
+      "license": "IGN BD ORTHO Licence Ouverte 2.0, source reference only",
+      "sha256": "a4015081f2e11220c0d96c57058e4a481f481f2003060a6decaeb595a72fa52f",
+      "bytes": 104966
+    }
+  ],
+  "combined_max_bytes": 2000000,
+  "combined_downloaded_bytes": 200121,
+  "registration_gate": "Require \u22654 train and \u22652 held, distinct spatially separated static ground features unambiguous in BOTH epochs. Verify same ground-level feature, exclude roof projection, shadows, pixels obscured by transient structure, vegetation, unidentifiable endpoints, and target diamonds. Translation-only alignment per epoch to surveyed source because same fixed georeferenced service; holdout worst Euclidean residual \u22640.60m EACH epoch; train max .60m too. Require convex hull of qualified controls contains both target motif centers (approx original crop image locations fixed before expansion; numeric map points -436.6,424.4 and -448.4,412.4); no extrapolation. If any requirement fails, reject, no retry or lower threshold. Then only persistent independently observed source motif boundary agreement <=1m and mapped OSM upper parvis scope >=200 actual hits each; no image overlay.",
+  "limits": "Control candidates are official plan wall/ground junction hypotheses, not guaranteed visible or exact imagery feature; visual eligibility and source semantics must be verified. Requested pixel scale is not guaranteed native GSD, no independent survey assertion. No scene changes."
+}
