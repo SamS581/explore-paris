@@ -1,0 +1,2 @@
+PASS fits [('lower_existing_roof', 1745, 415, 0.1921230775873852), ('intermediate_deck', 1363, 358, 0.12285829511018989), ('upper_deck', 833, 192, 0.08655042330715831)]
+PASS tier cells, probes, protected source depression 4540 1372 80 80 280 876
