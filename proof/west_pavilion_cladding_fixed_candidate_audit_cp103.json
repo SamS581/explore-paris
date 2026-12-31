@@ -1,0 +1,1044 @@
+{
+  "camera": {
+    "position_m": [
+      -423.27301025390625,
+      415.3030090332031,
+      26.47377586364746
+    ],
+    "rotation": [
+      1.7279351949691772,
+      3.673251214308948e-08,
+      1.745526671409607
+    ],
+    "lens_mm": 35.0,
+    "ground": [
+      24.823776245117188,
+      "IGN terrain, 25 m grid, ground datum at tower"
+    ],
+    "body_probes": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "ground": [
+          24.823776245117188,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.0,
+        "ground": [
+          24.796653747558594,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.16970562748477142,
+        "dy": 0.1697056274847714,
+        "ground": [
+          24.81096649169922,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 1.4695761589768237e-17,
+        "dy": 0.24,
+        "ground": [
+          24.82312774658203,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.1697056274847714,
+        "dy": 0.16970562748477142,
+        "ground": [
+          24.825706481933594,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.24,
+        "dy": 2.9391523179536474e-17,
+        "ground": [
+          24.81817626953125,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.16970562748477144,
+        "dy": -0.1697056274847714,
+        "ground": [
+          24.81391143798828,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -4.408728476930471e-17,
+        "dy": -0.24,
+        "ground": [
+          24.815353393554688,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.16970562748477136,
+        "dy": -0.16970562748477144,
+        "ground": [
+          24.82184600830078,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      }
+    ],
+    "exposure": -0.699999988079071,
+    "resolution": [
+      640,
+      360
+    ],
+    "samples": 10
+  },
+  "source_scope_sha256": "aff6a6463a1e2d082baddd197fb629832bb4b9bbdb095f84871225d201f54420",
+  "source_CP102_native_sha256": "a4086ac6e780db7dc442d01157cc05207d6e33491f0bd71ff4c040b8a44a4c06",
+  "source_CP100_exact_baseline_raw_sha256": "e59fbaf10f48be5cdd48708b5dc6efb0e7456f36db5b0cec364341aa054db259",
+  "actual_original_mesh_topology_sha256": "5e67922998777235b144e1737546d9883675561d3e48a8cfe66a1dcda2efd6a5",
+  "actual_mesh_topology_unchanged": true,
+  "actual_original_material_graph_preserved": true,
+  "actual_other_mesh_bindings_unchanged": 251,
+  "actual_scope_face_count": 39,
+  "actual_material_slots_added": 19,
+  "actual_original_material_indices_preserved_outside_scope": 9356,
+  "actual_source_face_materials": [
+    {
+      "face": 7508,
+      "source_segment": 67,
+      "new_material": "CP103 course edge 67"
+    },
+    {
+      "face": 7527,
+      "source_segment": 68,
+      "new_material": "CP103 course edge 68"
+    },
+    {
+      "face": 7565,
+      "source_segment": 70,
+      "new_material": "CP103 course edge 70"
+    },
+    {
+      "face": 7566,
+      "source_segment": 70,
+      "new_material": "CP103 course edge 70"
+    },
+    {
+      "face": 7567,
+      "source_segment": 70,
+      "new_material": "CP103 course edge 70"
+    },
+    {
+      "face": 7568,
+      "source_segment": 70,
+      "new_material": "CP103 course edge 70"
+    },
+    {
+      "face": 7599,
+      "source_segment": 71,
+      "new_material": "CP103 course edge 71"
+    },
+    {
+      "face": 7618,
+      "source_segment": 72,
+      "new_material": "CP103 course edge 72"
+    },
+    {
+      "face": 7656,
+      "source_segment": 74,
+      "new_material": "CP103 course edge 74"
+    },
+    {
+      "face": 7657,
+      "source_segment": 74,
+      "new_material": "CP103 course edge 74"
+    },
+    {
+      "face": 7658,
+      "source_segment": 74,
+      "new_material": "CP103 course edge 74"
+    },
+    {
+      "face": 7659,
+      "source_segment": 74,
+      "new_material": "CP103 course edge 74"
+    },
+    {
+      "face": 7690,
+      "source_segment": 75,
+      "new_material": "CP103 course edge 75"
+    },
+    {
+      "face": 7709,
+      "source_segment": 76,
+      "new_material": "CP103 course edge 76"
+    },
+    {
+      "face": 7747,
+      "source_segment": 78,
+      "new_material": "CP103 course edge 78"
+    },
+    {
+      "face": 7748,
+      "source_segment": 78,
+      "new_material": "CP103 course edge 78"
+    },
+    {
+      "face": 7749,
+      "source_segment": 78,
+      "new_material": "CP103 course edge 78"
+    },
+    {
+      "face": 7750,
+      "source_segment": 78,
+      "new_material": "CP103 course edge 78"
+    },
+    {
+      "face": 7781,
+      "source_segment": 79,
+      "new_material": "CP103 course edge 79"
+    },
+    {
+      "face": 7800,
+      "source_segment": 80,
+      "new_material": "CP103 course edge 80"
+    },
+    {
+      "face": 7838,
+      "source_segment": 82,
+      "new_material": "CP103 course edge 82"
+    },
+    {
+      "face": 7839,
+      "source_segment": 82,
+      "new_material": "CP103 course edge 82"
+    },
+    {
+      "face": 7840,
+      "source_segment": 82,
+      "new_material": "CP103 course edge 82"
+    },
+    {
+      "face": 7841,
+      "source_segment": 82,
+      "new_material": "CP103 course edge 82"
+    },
+    {
+      "face": 7891,
+      "source_segment": 84,
+      "new_material": "CP103 course edge 84"
+    },
+    {
+      "face": 7929,
+      "source_segment": 86,
+      "new_material": "CP103 course edge 86"
+    },
+    {
+      "face": 7930,
+      "source_segment": 86,
+      "new_material": "CP103 course edge 86"
+    },
+    {
+      "face": 7931,
+      "source_segment": 86,
+      "new_material": "CP103 course edge 86"
+    },
+    {
+      "face": 7932,
+      "source_segment": 86,
+      "new_material": "CP103 course edge 86"
+    },
+    {
+      "face": 7982,
+      "source_segment": 88,
+      "new_material": "CP103 course edge 88"
+    },
+    {
+      "face": 8021,
+      "source_segment": 90,
+      "new_material": "CP103 course edge 90"
+    },
+    {
+      "face": 8022,
+      "source_segment": 90,
+      "new_material": "CP103 course edge 90"
+    },
+    {
+      "face": 8023,
+      "source_segment": 90,
+      "new_material": "CP103 course edge 90"
+    },
+    {
+      "face": 8073,
+      "source_segment": 92,
+      "new_material": "CP103 course edge 92"
+    },
+    {
+      "face": 8111,
+      "source_segment": 94,
+      "new_material": "CP103 course edge 94"
+    },
+    {
+      "face": 8112,
+      "source_segment": 94,
+      "new_material": "CP103 course edge 94"
+    },
+    {
+      "face": 8113,
+      "source_segment": 94,
+      "new_material": "CP103 course edge 94"
+    },
+    {
+      "face": 8114,
+      "source_segment": 94,
+      "new_material": "CP103 course edge 94"
+    },
+    {
+      "face": 8164,
+      "source_segment": 96,
+      "new_material": "CP103 course edge 96"
+    }
+  ],
+  "actual_new_material_graphs": [
+    {
+      "segment": 67,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 67",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 68,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 68",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 70,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 70",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 71,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 71",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 72,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 72",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 74,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 74",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 75,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 75",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 76,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 76",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 78,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 78",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 79,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 79",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 80,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 80",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 82,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 82",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 84,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 84",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 86,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 86",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 88,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 88",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 90,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 90",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 92,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 92",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 94,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 94",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    },
+    {
+      "segment": 96,
+      "original_material": "Pale weathered ashlar, original generic limestone",
+      "new_material": "CP103 course edge 96",
+      "original_base_driver": "Color Ramp",
+      "original_normal_driver": "Bump",
+      "original_roughness_driver": null,
+      "original_node_count": 6,
+      "new_node_count": 28,
+      "added_nodes": [
+        "CP103 exact world surface position",
+        "Separate XYZ",
+        "CP103 shared inferred phase",
+        "CP103 metric course normalized",
+        "CP103 course integer",
+        "CP103 course fraction",
+        "CP103 deterministic seed",
+        "CP103 course hash angle",
+        "CP103 course hash sine",
+        "CP103 course hash multiplier",
+        "CP103 course hash fraction",
+        "CP103 panel range",
+        "CP103 restrained panel multiplier",
+        "CP103 one minus phase",
+        "CP103 cycle edge minimum",
+        "CP103 nearest joint distance",
+        "CP103 restrained smooth joint",
+        "CP103 joint color transition",
+        "CP103 joint relative mineral color",
+        "CP103 combined original material multiplier",
+        "CP103 original mineral material multiplied",
+        "CP103 inferred .004m cladding seam"
+      ]
+    }
+  ],
+  "actual_native_replayed_ray_counts": [
+    {
+      "kind": [
+        "direct",
+        "panel"
+      ],
+      "count": 260
+    },
+    {
+      "kind": [
+        "direct",
+        "unchanged"
+      ],
+      "count": 94
+    },
+    {
+      "kind": [
+        "fixed",
+        "facade",
+        "panel"
+      ],
+      "count": 196
+    },
+    {
+      "kind": [
+        "fixed",
+        "facade",
+        "unchanged"
+      ],
+      "count": 747
+    },
+    {
+      "kind": [
+        "fixed",
+        "ground",
+        "unchanged"
+      ],
+      "count": 488
+    },
+    {
+      "kind": [
+        "translated",
+        "facade",
+        "panel"
+      ],
+      "count": 247
+    },
+    {
+      "kind": [
+        "translated",
+        "facade",
+        "unchanged"
+      ],
+      "count": 696
+    },
+    {
+      "kind": [
+        "translated",
+        "ground",
+        "unchanged"
+      ],
+      "count": 488
+    }
+  ],
+  "source_representative_course_height_m": 1.6485335741881049,
+  "source_inferred_phase_anchor_z_m": 45.607056295642295,
+  "original_material_rules": {
+    "panel_factor_min_max": [
+      0.85,
+      1.1
+    ],
+    "joint_width_m": 0.012,
+    "joint_recess_bump_distance_m": 0.004,
+    "joint_color_factor": 0.88,
+    "joint_bump_strength": 0.8,
+    "same_horizontal_phase_all_faces": true,
+    "segment_specific_panel_seed": true,
+    "geometry_and_all_noneligible_faces_unchanged": true
+  },
+  "actual_prior_CP100_controls_preserved": true,
+  "limits": "Source relative cladding course rhythm from two independent photos, mapped onto existing modeled aperture dimension. Exact39 source-qualified actual faces, unobserved others unchanged. Physical joint bump and variation original inferred mineral cladding, not surveyed panel position or source pixel texture. No exact material reflectance or scene-wide realism claim."
+}
