@@ -1,0 +1,6 @@
+# CP110 documentary source references
+
+- Eutouring, 17 June 2016, North easterly facade of Palais de Chaillot, CC BY-SA 4.0, `references/west_pavilion_eutouring_2016_cp101.jpg`. https://commons.wikimedia.org/wiki/File:North_easterly_facade_of_Palais_de_Chaillot.jpg
+- Guilhem Vellut (2017-06-08), Paris Parvis des Droits de l'homme 20170608 Eiffel Tower, CC BY 2.0, exact Wikimedia 960×1440 preview, unchanged. https://commons.wikimedia.org/wiki/File:Paris_Parvis_des_Droits_de_l%27homme_20170608_Eiffel_Tower.jpg ; https://creativecommons.org/licenses/by/2.0/ ; https://www.flickr.com/photos/22539273@N00/35022921562/. Source shows actual broad pale dressed slabs, fine joints/cracks, dark geometric bands. Used only for independent documentary finish and approximate ratio; no people, source photo texture or artwork in model.
+- Original official IGN BD ORTHO (Licence Ouverte 2.0) CP106 two epochs. Never embed aerial source pixels; exact source registration CP105/106 rejected, nominal relative metric scale only.
+- Poly Haven existing pavement_01 CC0 Rob Tuytel 1.5m https://polyhaven.com/a/pavement_01; proposed floor_tiles_04 CC0 Rob Tuytel 4m https://polyhaven.com/a/floor_tiles_04, visual analogue of cut slabs, no actual marble claim. Candidate asset not acquired/selected; verify physical tile size and optical finish first.
