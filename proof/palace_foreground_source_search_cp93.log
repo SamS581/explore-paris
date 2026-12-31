@@ -1,0 +1,2 @@
+CP93 held {'held_cells': 10134, 'qualified_held_cells': 8641, 'median_abs_m': 0.010018378390118876, 'p90_abs_m': 0.039973299482773506, 'max_abs_m': 0.6668996223485841} source cells 50804 triangles 89476
+CP93 candidate dark 1 control 19 region Counter({('fixed', 'left'): 1}) relevance False
