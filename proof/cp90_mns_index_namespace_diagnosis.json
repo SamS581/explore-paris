@@ -1,0 +1,8 @@
+{
+  "failed_request": "IGNF_MNS-LIDAR-HD:dalle",
+  "actual_http": 400,
+  "actual_XML_exception": "InvalidParameterValue locator=namespace; Unknown namespace [IGNF_MNS-LIDAR-HD]",
+  "corrected_layer": "IGNF_MNS_LIDAR-HD:dalle",
+  "official_producer_metadata": "https://geobretagne.fr/geonetwork/srv/api/records/IGNF_MNS-LIDAR-HD",
+  "limits": "Exact first response failure preserved. One alternate metadata namespace from official ISO producer service record. No tile downloaded, no blind retry or source geometry."
+}
