@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/render_left_palace_source_solids_cp91.py", line 98, in <module>
+    assert baseline['camera']==camera and baseline['source_solids_sha']==sha(Z)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_selected_cp88.blend"
+
+Blender quit
