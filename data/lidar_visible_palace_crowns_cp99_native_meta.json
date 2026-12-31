@@ -1,0 +1,274 @@
+{
+  "source": "IGN LiDAR HD COPC native all hierarchy levels / Open Licence 2.0",
+  "license_catalog": "https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd",
+  "source_url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_KE_2025-06-06/LHD_FXX_0647_6863_PTS_LAMB93_IGN69.copc.laz",
+  "source_tile_record": "metadata.10704",
+  "tile_acquisition": "2023-03-03",
+  "datum": "LAMB93 / IGN69; Z relative to scene tower datum33.88m",
+  "tile_bytes": 113288904,
+  "tile_points": 17121872,
+  "source_minimum": [
+    647000.0,
+    6862000.0,
+    26.21
+  ],
+  "source_maximum": [
+    648000.0,
+    6863000.0,
+    104.42
+  ],
+  "bbox_epsg2154": [
+    647711.5,
+    6862604.5,
+    647752.5,
+    6862659.0
+  ],
+  "query_resolution_m": null,
+  "strict_transferred_bytes": 6165082,
+  "range_requests": [
+    {
+      "start": 0,
+      "end": 226,
+      "bytes": 227,
+      "sha256": "40338b666456634851b6960e89e70b65251d5aa33ebdc4adde042b5c3151df80"
+    },
+    {
+      "start": 227,
+      "end": 1417,
+      "bytes": 1191,
+      "sha256": "c560a9ef361c36a4c879a2dfc594183794f5b24b40f7510de25a67f2804a711a"
+    },
+    {
+      "start": 113272041,
+      "end": 113288072,
+      "bytes": 16032,
+      "sha256": "05d94e6530329f44e30060f16804b1fd02cfa453502703d458645d2f5b58df96"
+    },
+    {
+      "start": 36419626,
+      "end": 36574632,
+      "bytes": 155007,
+      "sha256": "b9cfad5eea1a2cc910d65685cfd4710c40d2e248b04c1114a735bda20d1bfdbe"
+    },
+    {
+      "start": 37054272,
+      "end": 37085366,
+      "bytes": 31095,
+      "sha256": "17b099cf78ab93aa69fd82f020637606b79fd80fb17a5187f0438114e32076e6"
+    },
+    {
+      "start": 40454207,
+      "end": 40657505,
+      "bytes": 203299,
+      "sha256": "eb5c73609a26d5be3b27f6bb2ba8f3ee8664b16b25ae1aaf026863fa0d98c50e"
+    },
+    {
+      "start": 44064700,
+      "end": 44257033,
+      "bytes": 192334,
+      "sha256": "82ac88ed3f9040eed8fd30b5748e0b38a953e3d268fc79f28bc677aacc2f7407"
+    },
+    {
+      "start": 44426578,
+      "end": 44571733,
+      "bytes": 145156,
+      "sha256": "64177b815ace9469d0d2ebf5d4c94b3b2917427080c357a1c0b28354f08d045b"
+    },
+    {
+      "start": 45139931,
+      "end": 45157181,
+      "bytes": 17251,
+      "sha256": "d0c5f823cf00da0e278ae6dc8f8dd8b02341d9f5f86a4e21cf55e173790d5bb8"
+    },
+    {
+      "start": 73800369,
+      "end": 74296637,
+      "bytes": 496269,
+      "sha256": "9931cd2a2f52feb6017a067256e5dd31f45aaf5f51523f1c96161fee452714ea"
+    },
+    {
+      "start": 74806548,
+      "end": 75247052,
+      "bytes": 440505,
+      "sha256": "17d9b95395405e7d67d9254e534a827a8e2f2754929549c3816a03236c9cbb29"
+    },
+    {
+      "start": 81877137,
+      "end": 82326372,
+      "bytes": 449236,
+      "sha256": "e4059834fece528c15e5ca71f23b2ca871526cdeef1b7f97496561b86e384b43"
+    },
+    {
+      "start": 82645534,
+      "end": 82997409,
+      "bytes": 351876,
+      "sha256": "27bb51776f9696c453e43960695e4ea39d369045162bb346d323cf15bda96676"
+    },
+    {
+      "start": 100018148,
+      "end": 101573403,
+      "bytes": 1555256,
+      "sha256": "ae125ba8dea25bfb35c22b8c88b20e671a3596f81388d710e5e8a7ecec47463c"
+    },
+    {
+      "start": 111159409,
+      "end": 113269756,
+      "bytes": 2110348,
+      "sha256": "d8504932e0a145d361581ca99043f1b71148adb29312364e515b48d04cb6f393"
+    }
+  ],
+  "byte_cap": 16000000,
+  "point_count": 33729,
+  "class_histogram": {
+    "1": 2698,
+    "2": 13906,
+    "3": 364,
+    "4": 565,
+    "5": 7685,
+    "6": 8426,
+    "65": 85
+  },
+  "source_z_range_m": [
+    54.51,
+    91.22
+  ],
+  "coordinate_affine": {
+    "origin_local_lambert": [
+      647732.0,
+      6862631.75
+    ],
+    "coefficients": [
+      [
+        -508.64370350347167,
+        371.089929368318
+      ],
+      [
+        1.0001295667052048,
+        0.009023208047428288
+      ],
+      [
+        -0.00902381321179635,
+        1.0000625043627986
+      ]
+    ],
+    "control_lambert_xy": [
+      [
+        647711.5,
+        6862604.5
+      ],
+      [
+        647711.5,
+        6862659.0
+      ],
+      [
+        647752.5,
+        6862604.5
+      ],
+      [
+        647752.5,
+        6862659.0
+      ],
+      [
+        647732.0,
+        6862631.75
+      ],
+      [
+        647732.0,
+        6862604.5
+      ],
+      [
+        647732.0,
+        6862659.0
+      ],
+      [
+        647711.5,
+        6862631.75
+      ],
+      [
+        647752.5,
+        6862631.75
+      ]
+    ],
+    "control_scene_xy": [
+      [
+        -528.9003643831797,
+        343.65324332897256
+      ],
+      [
+        -529.3923550595136,
+        398.15664815975185
+      ],
+      [
+        -487.89524500455735,
+        344.0231932019239
+      ],
+      [
+        -488.3868499683091,
+        398.5266013466895
+      ],
+      [
+        -508.643703101799,
+        371.0899608042524
+      ],
+      [
+        -508.3978053484255,
+        343.8382545411144
+      ],
+      [
+        -508.88960316881054,
+        398.34166102888685
+      ],
+      [
+        -529.1463585641529,
+        370.9049487584779
+      ],
+      [
+        -488.14104633033116,
+        371.27490029869466
+      ]
+    ],
+    "held_max_residual_m": 2.8426719019661487e-05
+  },
+  "point_archive": "lidar_visible_palace_crowns_cp99_native_open.npz",
+  "archive_sha256": "daf6411a46a670122990b99b78d00d7d582f767d689fa111cd03ada1cf6997bd",
+  "archive_bytes": 583121,
+  "predeclared_source_selection": {
+    "old_CP98_failed_gate_not_changed": true,
+    "frozen_OSM_target_ids": [
+      "node/3098031345",
+      "node/3098031333",
+      "node/3098031213"
+    ],
+    "target_actual_green_samples_by_view": [
+      [
+        314,
+        330
+      ],
+      [
+        197,
+        199
+      ],
+      [
+        167,
+        170
+      ]
+    ],
+    "source_nearest_competing_OSM_center_partition": true,
+    "same_flight_held_blocks": "((floor(x/0.75)*13+floor(y/0.75)*19)%5)==0",
+    "ground_radius_m": 2.5,
+    "minimum_ground_train": 8,
+    "minimum_ground_held": 3,
+    "ground_held_p90_limit_m": 0.3,
+    "maximum_crown_radius_m": 8.0,
+    "minimum_crown_train": 30,
+    "minimum_crown_held": 12,
+    "minimum_crown_held_per_quadrant": 2,
+    "source_height_agreement_m": 4.0,
+    "source_minimum_visible_crown_height_above_ground_m": 4.0,
+    "maximum_source_held_outside_envelope_fraction": 0.1,
+    "source_envelope_padding_m": 0.4,
+    "maximum_municipal_registration_m": 2.0,
+    "minimum_mutual_next_center_margin_m": 0.5
+  },
+  "limits": "Raw airborne native measured points, no precise biological segmentation or tree identity guarantee. Local projection residual not source survey accuracy. Same-flight reserved spatial blocks not independent acquisition. No scene geometry or inference selected by acquisition."
+}
