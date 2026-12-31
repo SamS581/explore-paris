@@ -1,0 +1,1303 @@
+{
+  "actual_confirmed": 196,
+  "actual_control": 0,
+  "contact_n": 42,
+  "max_face_residual": 1.6842499899638597e-05,
+  "actual_floor_support_count": 42,
+  "actual_cap_support_count": 42,
+  "camera_support_count": 11
+}
+{
+  "actual_overheads_removed": 81,
+  "actual_predicted_checks": 81,
+  "prior_mean_sky_open": 0.04938271604938271,
+  "after_mean_sky_open": 14.777777777777779,
+  "actual_route_support_n": 417,
+  "route_lost": 0,
+  "route_changed": 0,
+  "supported_eyes": 11,
+  "old_unchanged_paving_faces": 8163,
+  "new_residual_faces": 51
+}
+{
+  "all_geometry_hashes": 67,
+  "unchanged_materials": 65,
+  "actual_aperture_rays": 28,
+  "max_recess_residual_m": 4.315837287515549e-05,
+  "actual_route_clear": true,
+  "actual_overheads_removed": 81
+}
+{
+  "actual_tread_footings": 265,
+  "actual_connector_samples": 417,
+  "actual_connector_lost": 0,
+  "actual_connector_grade_changed": 40,
+  "actual_connector_max_grade_change_m": 0.063568115234375,
+  "actual_tread_route_body_clear": 40,
+  "actual_eyes": 11,
+  "explicit_stair_mid_diagnostic_reanchor": {
+    "name": "stair_mid",
+    "prior_support_m": 15.241226196289062,
+    "new_source_tread_support_m": 15.213356018066406,
+    "grade_delta_m": -0.02787017822265625,
+    "prior_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.891225814819336
+    ],
+    "actual_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.86335563659668
+    ],
+    "eye_clearance_m": 1.6499996185302734,
+    "only_nonrendered_diagnostic_reanchored": true
+  },
+  "actual_analytical_confirmed": 59,
+  "actual_stair_controls": 0,
+  "actual_unchanged_terrain_faces": 363532
+}
+{
+  "actual_wall_faces_removed": 2,
+  "actual_unchanged_wall_faces": 9585,
+  "actual_slot_backing_rays": 12,
+  "actual_slot_max_residual_m": 0.0,
+  "central_aperture_rays": 28,
+  "prior_tread_footing": 265
+}
+{
+  "actual_prior_thin_ledge_faces_removed": 96,
+  "actual_other_stone_faces_unchanged": 9497,
+  "actual_source_top_held_rays": 29,
+  "actual_source_top_p90_m": 0.053101348876953114,
+  "actual_top_interp_max_m": 2.8487290890666372e-06,
+  "actual_upper_roof_rays": 135,
+  "central_recess_rays": 28,
+  "flanking_slot_rays": 12
+}
+{
+  "actual_unchanged_prior_material_bindings": 71,
+  "actual_new_objects": [
+    {
+      "name": "cp59_first_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 51.400001525878906,
+      "z_max": 53.81800079345703
+    },
+    {
+      "name": "cp59_first_fascia_rib_relief",
+      "faces": 464,
+      "vertices": 640,
+      "z_min": 51.43000030517578,
+      "z_max": 57.060001373291016
+    },
+    {
+      "name": "cp59_second_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 110.0999984741211,
+      "z_max": 112.01799774169922
+    },
+    {
+      "name": "cp59_second_fascia_rib_relief",
+      "faces": 344,
+      "vertices": 480,
+      "z_min": 110.12999725341797,
+      "z_max": 115.05999755859375
+    },
+    {
+      "name": "cp59_first_documented_upper_glass",
+      "faces": 1,
+      "vertices": 4,
+      "z_min": 60.20000076293945,
+      "z_max": 64.19999694824219
+    },
+    {
+      "name": "cp59_first_documented_upper_frame",
+      "faces": 145,
+      "vertices": 196,
+      "z_min": 60.18000030517578,
+      "z_max": 64.4000015258789
+    },
+    {
+      "name": "cp59_summit_enclosed_exterior",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 276.3500061035156,
+      "z_max": 280.8500061035156
+    },
+    {
+      "name": "cp59_summit_enclosed_frames",
+      "faces": 220,
+      "vertices": 304,
+      "z_min": 276.3500061035156,
+      "z_max": 281.0899963378906
+    }
+  ],
+  "actual_new_fascia_surface_rays": [
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -21.79098892211914,
+        6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -6.452569484710693,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -6.452569007873535,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -21.79098892211914,
+        -6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        21.79098892211914,
+        -6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        6.452569484710693,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        6.452569007873535,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        21.79098892211914,
+        6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    }
+  ],
+  "actual_camera_xyz_m": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_camera_rotation": [
+    1.7354439496994019,
+    2.445114262172865e-07,
+    -2.3466906547546387
+  ],
+  "actual_ground_support_m": 24.823789215087892,
+  "actual_horizontal_translation_m": 0.0,
+  "actual_clearance_m": 1.65,
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_source_top_held": 29,
+  "actual_prior_roof_held": 135,
+  "actual_prior_central_recesses": 28,
+  "actual_prior_flanking_recesses": 12,
+  "actual_prior_tread_footings": 265,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": []
+}
+{
+  "actual_pair_spacing_m": [
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444
+  ],
+  "actual_upper_cross_members": 80,
+  "actual_exact_prior_arch_removal": {
+    "iron": {
+      "exact_beam_components": 364,
+      "exact_removed_faces": 2184,
+      "other_faces_preserved": 7962
+    },
+    "iron_dark": {
+      "exact_beam_components": 164,
+      "exact_removed_faces": 984,
+      "other_faces_preserved": 1330
+    }
+  },
+  "actual_old_other_mesh_hashes_unchanged": 77,
+  "actual_new_objects": [
+    {
+      "name": "cp60_pedestal_inner_support",
+      "vertices": 64,
+      "faces": 48
+    },
+    {
+      "name": "cp61_paired_arch_chord_plates",
+      "vertices": 12288,
+      "faces": 9216
+    },
+    {
+      "name": "cp61_paired_arch_open_web",
+      "vertices": 56256,
+      "faces": 42192
+    },
+    {
+      "name": "cp61_paired_first_floor_spandrel",
+      "vertices": 3904,
+      "faces": 2928
+    },
+    {
+      "name": "cp61_upper_transverse_cross_braces",
+      "vertices": 640,
+      "faces": 480
+    }
+  ],
+  "actual_arch_endpoint_pedestal_ground_contact": [
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5629024505615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5556221008300781,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4856452941894531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.47027587890625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5793633460998535,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5720834732055664,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.5061798095703125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4908103942871094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.05199098587036133,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.09971809387207031,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0862417221069336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.019909381866455078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.024850845336914062,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.06662511825561523,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.10521602630615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.04638385772705078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.9002747535705566,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.846076488494873,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.28943967819213867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.1316981315612793,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.909947395324707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.8557500839233398,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.2994523048400879,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.14171123504638672,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6597104072570801,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6257357597351074,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.0416569709777832,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0756382942199707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6681170463562012,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6311664581298828,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.04913616180419922,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0741109848022461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.33507537841796875,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34640026092529297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4911484718322754,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5170340538024902,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34356069564819336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.3548855781555176,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5009913444519043,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5268774032592773,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4854888916015625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5404958724975586,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6647257804870605,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7108349800109863,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.47664451599121094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5252227783203125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6563315391540527,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6994643211364746,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.24959850311279297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.12340497970581055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7659850120544434,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6931805610656738,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.26351356506347656,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.13732099533081055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.777524471282959,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7047214508056641,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0951070785522461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.17033767700195312,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4802207946777344,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4510993957519531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.08438348770141602,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.1671137809753418,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.48902463912963867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4534749984741211,
+      "bottom_gap_m": 0.0
+    }
+  ],
+  "actual_spandrel_fascia_contact_rays": [
+    {
+      "side": 0,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 0,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    }
+  ],
+  "actual_max_foot_bottom_gap_m": 0.0,
+  "actual_main_route_source_samples_near_tower": 118,
+  "actual_main_route_nearest_footprint_clearance_m": 10.091629179958675,
+  "actual_main_route_first_hit_height_unchanged": true,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": [],
+  "actual_prior_treads": 265,
+  "actual_prior_new_fascia_rays": 24,
+  "actual_camera": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_exposure": -0.699999988079071
+}
+{
+  "camera_positions": [
+    {
+      "position_m": [
+        -263.4652099609375,
+        303.7691955566406,
+        5.479795932769775
+      ],
+      "support_z_m": 3.8297958374023438,
+      "support_object": "paving",
+      "mapped_way": "way/1192650211",
+      "along_segment_m": 1.0,
+      "eye_clearance_m": 1.65,
+      "body_radius_m": 0.24,
+      "body_hits": []
+    },
+    {
+      "position_m": [
+        -262.07562255859375,
+        305.2076110839844,
+        5.5437493324279785
+      ],
+      "support_z_m": 3.893749237060547,
+      "support_object": "road",
+      "mapped_way": "way/1192650211",
+      "along_segment_m": 3.0,
+      "eye_clearance_m": 1.65,
+      "body_radius_m": 0.24,
+      "body_hits": []
+    }
+  ],
+  "first_hit_above_inferred_water_count": 10,
+  "probe_count": 102,
+  "first_hit_object_count": {
+    "no hit": 31,
+    "IGN terrain, 25 m grid, ground datum at tower": 71
+  }
+}
+{
+  "actual_source_terrain_other_faces_preserved": 363136,
+  "actual_source_terrain_cut_faces": 786,
+  "actual_exact_residual_faces": 565,
+  "actual_exact_old_coping_removal": {
+    "limestone": {
+      "exact_box_matches": 13,
+      "removed_faces": 78,
+      "other_faces_unchanged": 6514
+    },
+    "stone_light": {
+      "exact_box_matches": 13,
+      "removed_faces": 78,
+      "other_faces_unchanged": 18786
+    }
+  },
+  "actual_other_mesh_hashes_unchanged": 81,
+  "actual_all_camera_path_support_unchanged": true,
+  "actual_connector_support_samples_after_edit": 417,
+  "actual_connector_support_loss_after_edit": 0,
+  "actual_catch_water_first_hit_count": 102,
+  "actual_controls_changed": [],
+  "actual_floor_backing_rays": 26,
+  "actual_new_objects": [
+    {
+      "name": "cp62_retained_shortened_side_wall",
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "cp62_retained_shortened_side_cap",
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "cp62_rounded_inner_lip",
+      "vertices": 5152,
+      "faces": 1288
+    },
+    {
+      "name": "cp62_municipal_outer_crest",
+      "vertices": 3840,
+      "faces": 960
+    },
+    {
+      "name": "cp62_catch_water_visual",
+      "vertices": 960,
+      "faces": 320
+    },
+    {
+      "name": "cp62_inferred_unsupported_floor_only",
+      "vertices": 1392,
+      "faces": 464
+    },
+    {
+      "name": "cp62_main_missing_distal_water_only",
+      "vertices": 522,
+      "faces": 174
+    },
+    {
+      "name": "cp62_main_missing_distal_floor_only",
+      "vertices": 522,
+      "faces": 174
+    }
+  ],
+  "actual_camera": "distal_basin",
+  "actual_camera_xyz_m": [
+    -263.4652099609375,
+    303.7691955566406,
+    5.479795932769775
+  ],
+  "actual_camera_rotation": [
+    1.487983226776123,
+    -6.318597911558754e-08,
+    2.244842290878296
+  ],
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_connector_417": 417,
+  "actual_prior_connector_loss": [],
+  "actual_prior_treads_265": 265,
+  "actual_prior_tower_source_support_64": 64
+}
+{'actual_camera': 'distal_basin', 'actual_all_912_predicted_first_hits_match': True, 'actual_max_offline_ray_delta_m': 6.108170462870199e-05, 'actual_changed_source_vertex_count': 28, 'actual_affected_incident_faces': [19717, 19718, 19719, 19721, 20061, 20062, 20063, 20064, 20065, 20405, 20406, 20407, 20408, 20409, 20749, 20750, 20752, 20753], 'actual_other_vertex_heights_unchanged': 228143, 'actual_all_XY_topology_UV_material_and_shading_flags_unchanged': True, 'actual_cp62_catch_crest_and_controls_unchanged': 154, 'actual_connector_route_417_unchanged': 417, 'actual_camera_anchors_and_24cm_clearance_unchanged': 2, 'actual_changed_independently_source_requalified_controls': 294, 'actual_unchanged_controls': 218, 'actual_counts': [{'key': ['distal_basin', 'right_near_stone_control', 'changed_front', True], 'count': 128}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', 'changed_front', True], 'count': 128}, {'key': ['distal_basin', 'right_black_strip', 'changed_front', True], 'count': 124}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'changed_front', True], 'count': 122}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', 'identical', True], 'count': 115}, {'key': ['distal_basin', 'left_near_stone_control', 'identical', True], 'count': 103}, {'key': ['distal_basin', 'left_black_patch', 'identical', False], 'count': 81}, {'key': ['distal_basin_translate2m', 'left_black_patch', 'identical', False], 'count': 69}, {'key': ['distal_basin', 'left_near_stone_control', 'changed_front', True], 'count': 25}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', 'changed_front', True], 'count': 13}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'identical', False], 'count': 3}, {'key': ['distal_basin', 'right_black_strip', 'identical', False], 'count': 1}], 'limits': 'Source-supported Z correction at same exact coarse corner coordinates, all coincident duplicates and incident source faces. No arbitrary interpolation inserted or materials changed; original coarse triangles remain linear approximation between corrected and unchanged vertices. Actual source-cell held representation samples are same flight used in full TIN, independent municipal labels separate. Exact frozen camera-support faces excluded. Need actual front-hit and physical seam/route check before selection. CP66 retains same aerial source material; appearance not altered.'}
+{'actual_camera': 'distal_basin', 'actual_source_complete_CP66_geometry_preserved': True, 'actual_prior_original_vertices_unchanged': 228171, 'actual_new_split_vertices': 279, 'actual_whole_faces_material_changed': 1213, 'actual_original_crossing_faces_replaced': 249, 'actual_new_planar_triangles': 789, 'actual_max_parent_plane_position_error_m': 2.2366646135196788e-07, 'actual_max_split_UV_interpolation_roundoff': 7.627617122807351e-06, 'actual_original_normals_preserved_p99_angle_deg': 0.0, 'actual_max_normal_encoding_angle_deg': 0.01978234015405178, 'actual_912_original_hit_positions_unchanged_max_m': 4.325309932879855e-05, 'actual_original_parent_face_map_exact': True, 'actual_source_lawn_changes': 356, 'actual_source_requalified_bright_lawn_controls': 114, 'actual_counts': [{'key': ['distal_basin', 'right_black_strip', True], 'count': 121}, {'key': ['distal_basin', 'right_black_strip', False], 'count': 4}, {'key': ['distal_basin', 'left_black_patch', False], 'count': 81}, {'key': ['distal_basin', 'right_near_stone_control', False], 'count': 50}, {'key': ['distal_basin', 'right_near_stone_control', True], 'count': 78}, {'key': ['distal_basin', 'left_near_stone_control', False], 'count': 109}, {'key': ['distal_basin', 'left_near_stone_control', True], 'count': 19}, {'key': ['distal_basin_translate2m', 'right_black_strip', True], 'count': 121}, {'key': ['distal_basin_translate2m', 'right_black_strip', False], 'count': 4}, {'key': ['distal_basin_translate2m', 'left_black_patch', False], 'count': 69}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', False], 'count': 116}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', True], 'count': 12}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', False], 'count': 123}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', True], 'count': 5}], 'actual_154_catch_crest_controls_unchanged': 154, 'actual_417_connector_unchanged': 417, 'actual_2_camera_anchors_clear': 2, 'limits': 'Mapped garden outline not surveyed lawn boundary; conservative 0.8m inset, right sector only, retain uncertain edge and unsupported ground. Ortho source epochs for source class/relative color, no imagery embedded. Exact CP66 Z plane of every source triangle retained, new material only on inside polygons; no grade, path, water, rim or lighting change. Leafy grass generic CC0 physical scan, not exact measured Paris species/reflectance. Source-requalified visible lawn controls explicitly changed.'}
+{'actual_camera': 'distal_basin', 'actual_source_post_count': 9, 'actual_source_line_count': 7, 'actual_footprint_ground_contact_rays': 81, 'actual_old_154_basin_crest_controls_unchanged': 154, 'actual_old_417_route_unchanged': 417, 'actual_2_camera_clearance_unchanged': 2, 'actual_all_prior_mesh_bindings_counts_unchanged': 92, 'actual_new_meshes': [{'name': 'cp68_low_garden_post_footings', 'vertices': 288, 'faces': 162}, {'name': 'cp68_low_garden_fence_posts', 'vertices': 216, 'faces': 126}, {'name': 'cp68_low_garden_single_bar', 'vertices': 480, 'faces': 288}], 'actual_912_old_rays_rechecked': 912, 'actual_ray_counts': [{'key': ['distal_basin', 'left_near_stone_control', 'unchanged'], 'count': 128}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', 'unchanged'], 'count': 128}, {'key': ['distal_basin', 'right_black_strip', 'unchanged'], 'count': 125}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', 'unchanged'], 'count': 122}, {'key': ['distal_basin', 'right_near_stone_control', 'unchanged'], 'count': 108}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'unchanged'], 'count': 108}, {'key': ['distal_basin', 'left_black_patch', 'unchanged'], 'count': 81}, {'key': ['distal_basin_translate2m', 'left_black_patch', 'unchanged'], 'count': 69}, {'key': ['distal_basin', 'right_near_stone_control', 'mapped_new_fence_occlusion'], 'count': 20}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'mapped_new_fence_occlusion'], 'count': 17}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', 'mapped_new_fence_occlusion'], 'count': 6}], 'limits': 'Actual low dark single-bar in dated 2022/2017 reference, source measured plan circles/lines; 0.4m top bar height and diameters approximate image scale, no exact historic/current height survey. Small post center connectors only within 0.23m mapped endpoint distance, exact source polyline otherwise. Reject unsupported spans rather than bridge. No wall, no copied image/sculpture, no safety-rated fence claim.'}
+{'actual_camera': 'distal_basin', 'actual_source_CP68_geometry_preserved': True, 'actual_original_vertices_unchanged': 228450, 'actual_whole_faces_material_changed': 125, 'actual_crossing_faces_replaced': 104, 'actual_new_planar_triangles': 414, 'actual_max_parent_plane_error_m': 1.1368683772161603e-13, 'actual_max_UV_roundoff': 7.586168834450291e-06, 'actual_normal_preserved_p99_deg': 0.0, 'actual_new_foreground_ray_hit_positions_unchanged_max_m': 4.3168908301377394e-05, 'actual_new_foreground_ray_counts': [{'key': ['distal_basin', True], 'count': 1139}, {'key': ['distal_basin', False], 'count': 621}, {'key': ['distal_basin_translate2m', True], 'count': 1451}, {'key': ['distal_basin_translate2m', False], 'count': 309}], 'actual_old_912_first_hits_preserved_material_requalified_counts': [{'key': ['distal_basin', 'right_black_strip', False], 'count': 125}, {'key': ['distal_basin', 'left_black_patch', False], 'count': 81}, {'key': ['distal_basin', 'right_near_stone_control', True], 'count': 11}, {'key': ['distal_basin', 'right_near_stone_control', False], 'count': 117}, {'key': ['distal_basin', 'left_near_stone_control', False], 'count': 75}, {'key': ['distal_basin', 'left_near_stone_control', True], 'count': 53}, {'key': ['distal_basin_translate2m', 'right_black_strip', False], 'count': 124}, {'key': ['distal_basin_translate2m', 'right_black_strip', True], 'count': 1}, {'key': ['distal_basin_translate2m', 'left_black_patch', False], 'count': 69}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', True], 'count': 64}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', False], 'count': 64}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', False], 'count': 52}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', True], 'count': 76}], 'actual_154_basin_crest_controls': 154, 'actual_fence_top_and_rail_probes_unchanged': 74, 'actual_417_connector': 417, 'actual_2_supported_eye_clearance': 2, 'limits': 'Only exact ortho plane faces, original CP68 planar geometry, active material0; no existing asphalt, grass, or paving changed. Generic source-relative aggregate sidewalk, no exact measured reflectance. Exact parent map generated using already independently verified CP67 triangulation; actual face/position/normal and visibility will be checked before select.'}
+{'camera': 'distal_basin', 'source_CP79_association_sha256': '3f22e436d866b3d3ea6c0edc045dea42a135a2f6339d59b8a540593291255df6', 'source_top8_ids': [262909, 108231, 108347, 108937, 262998, 263430, 263314, 108229], 'unchanged_other_mesh_binding_counts': 90, 'actual_417_route_support_and_head_clearance': 417, 'actual_154_basin_crest': 154, 'actual_camera_eye_support_count': 2, 'actual_fence_support_count': 74, 'actual_old_912_foreground_rays_unchanged': 912, 'actual_frozen_809_green_ray_counts': {'unchanged_unselected_raw_hit': 709, 'new_source_tree_occlusion': 32, 'selected_old_source_blob_replaced': 68}, 'limits': 'Existing CP71 only; eight exact isolated original visual tree blobs and trunks. Seven species/height/circumference/location source-scaled inferred branch/canopy shapes; one measured occupancy-constrained Paulownia. No ground or other geometry edits. Actual ray occlusion is not photometric alpha evaluation. New tree assets original, source leaf morphology only.'}
+{'camera': 'distal_basin', 'source_CP82_actual_audit_sha256': 'b77c9a5b8f9bc146fa6b528d3b7c2829147f1c6b02987dd7b49b84e3abdfe62a', 'source_main_water_polygon_area_m2': 2453.28440306066, 'source_main_water_level_inferred_m': 3.4199999999999946, 'actual_source_component_faces_reversed': [2937, 2938, 2939, 2940, 2941, 2942, 2943, 2944, 2945, 2946, 2947, 2948, 2949, 2950, 2951, 2952, 2953, 2954, 2955], 'actual_component_vertices_preserved': 21, 'actual_other_basin_faces_preserved': 2972, 'actual_all_basin_vertices_exact': 2021, 'actual_edge_incidence_exact': True, 'actual_other_mesh_bindings_exact': 133, 'actual_water_material_unchanged': 'Fountain basin water, inactive jets, inferred optical material', 'material_ior': 1.3329999446868896, 'material_transmission_weight': 0.6600000262260437, 'material_roughness': 0.12999999523162842, 'actual_692_hits_positions_and_face_IDs_unchanged': 692, 'actual_106_incorrect_visible_main_water_normals_now_upward': 106, 'actual_upward_sun_visibility_offset_m': 0.03, 'actual_source_106_offset_up_open': 106, 'actual_source_106_offset_sun_open': 106, 'actual_top_down_positions_exact_normal_up_count': 106, 'actual_air_incidence_angle_min_median_max_deg': [85.67312107769422, 86.65351706233645, 87.48571082917816], 'hypothetical_water_to_air_critical_angle_deg': 48.6066290890639, 'limits': 'Exact source main water polygon winding only. Existing CP82 upward/sun self-hits at near-zero distance arose from canceled +/-0.015m offset with downward normal; here physical +0.03m above plane. No duplicate-water claim or change. IOR/transmission unchanged; angle metric describes physical interface orientation, not observed photometric effect. Source level remains inferred, no new operation or stone material.', 'actual_417_route': 417, 'actual_154_basin': 154, 'actual_74_fence': 74, 'actual_2_eyes': 2, 'actual_912_foreground': 912}
+{'camera': 'distal_basin', 'source_preflight_sha256': 'e35a24e582743ead2c3f6370cf92b5ef79bbb961f263915d55c164f1ab7ebdb1', 'source_prior_proxy_only': True, 'actual_tree_count': 21, 'actual_exact_removed_geometry': [{'object': 'leaf0', 'vertices_removed': 84, 'faces_removed': 108, 'retained_vertices_exact': 41056, 'retained_faces_exact': 50720}, {'object': 'trunk', 'vertices_removed': 210, 'faces_removed': 147, 'retained_vertices_exact': 52108, 'retained_faces_exact': 36304}, {'object': 'leaf2', 'vertices_removed': 98, 'faces_removed': 126, 'retained_vertices_exact': 41543, 'retained_faces_exact': 51328}, {'object': 'leaf1', 'vertices_removed': 56, 'faces_removed': 72, 'retained_vertices_exact': 53590, 'retained_faces_exact': 62600}, {'object': 'leaf3', 'vertices_removed': 56, 'faces_removed': 72, 'retained_vertices_exact': 42383, 'retained_faces_exact': 52188}], 'actual_other_mesh_bindings_exact': 129, 'actual_representative_models': [{'osm_id': 'node/3098030743', 'old_inferred_crown_bounds_m': [[-329.1524658203125, 182.60296630859375, 11.311483383178711], [-320.3451843261719, 189.43833923339844, 22.54348373413086]], 'actual_new_leaf_card_bounds_m': [[-329.1510009765625, 182.6033172607422, 12.852389335632324], [-320.3584899902344, 189.4382781982422, 22.14779281616211]], 'actual_new_leaf_span_ratio': [0.9983229208896836, 0.9999397271649667, 0.8275821928497183], 'actual_old_inferred_height_m': 20.000000624914794, 'actual_ground_support_m': 2.7310028076171875, 'original_trunk_radius_inferred_m': 0.5200000162477846, 'woody_segments': 284, 'primary_branches': 13, 'secondary_branches': 52, 'cards': 728}, {'osm_id': 'node/3098030883', 'old_inferred_crown_bounds_m': [[-411.74237060546875, 262.5506286621094, 19.719799041748047], [-401.79095458984375, 269.4141845703125, 32.07499694824219]], 'actual_new_leaf_card_bounds_m': [[-411.7076110839844, 262.5512390136719, 21.569551467895508], [-401.7958679199219, 269.4141540527344, 31.635963439941406]], 'actual_new_leaf_span_ratio': [0.9960133460906259, 0.9999066272426136, 0.8147511717926258], 'actual_old_inferred_height_m': 21.9999962722474, 'actual_ground_support_m': 10.2774658203125, 'original_trunk_radius_inferred_m': 0.5719999030784324, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 622}, {'osm_id': 'node/3098030856', 'old_inferred_crown_bounds_m': [[-425.0555419921875, 248.85406494140625, 20.132057189941406], [-415.701171875, 256.2537536621094, 32.48725509643555]], 'actual_new_leaf_card_bounds_m': [[-425.0553283691406, 248.85411071777344, 21.084531784057617], [-415.7027282714844, 256.2525634765625, 32.0233039855957]], 'actual_new_leaf_span_ratio': [0.9998107815374979, 0.9998329710936887, 0.8853579104377152], 'actual_old_inferred_height_m': 21.9999962722474, 'actual_ground_support_m': 10.689834594726562, 'original_trunk_radius_inferred_m': 0.5719999030784324, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 674}, {'osm_id': 'node/3098030870', 'old_inferred_crown_bounds_m': [[-367.7373046875, 257.54345703125, 14.255078315734863], [-361.67626953125, 262.02099609375, 22.117477416992188]], 'actual_new_leaf_card_bounds_m': [[-367.7345886230469, 257.54644775390625, 15.131631851196289], [-361.6781921386719, 262.0206298828125, 21.949031829833984]], 'actual_new_leaf_span_ratio': [0.9992346733263514, 0.9992502726281353, 0.8670890259879435], 'actual_old_inferred_height_m': 13.999998399674723, 'actual_ground_support_m': 8.246505737304688, 'original_trunk_radius_inferred_m': 0.3639999583915428, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 677}, {'osm_id': 'node/3098030812', 'old_inferred_crown_bounds_m': [[-379.9449157714844, 221.1490478515625, 13.560977935791016], [-373.6816711425781, 226.1267547607422, 21.98497772216797]], 'actual_new_leaf_card_bounds_m': [[-379.9447937011719, 221.1492156982422, 14.413924217224121], [-373.6870422363281, 226.1264190673828, 21.789527893066406]], 'actual_new_leaf_span_ratio': [0.9991229523373321, 0.9998988409626662, 0.8755465174358025], 'actual_old_inferred_height_m': 14.999999619617082, 'actual_ground_support_m': 7.122039794921875, 'original_trunk_radius_inferred_m': 0.3899999901100441, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 625}, {'osm_id': 'node/3098030837', 'old_inferred_crown_bounds_m': [[-395.1416931152344, 240.02452087402344, 17.405977249145508], [-387.05413818359375, 245.96063232421875, 27.5147762298584]], 'actual_new_leaf_card_bounds_m': [[-395.12591552734375, 240.02532958984375, 18.883346557617188], [-387.061279296875, 245.96044921875, 27.1866397857666]], 'actual_new_leaf_span_ratio': [0.9971661767535932, 0.9998329173403525, 0.8213926544579335], 'actual_old_inferred_height_m': 17.999998185030076, 'actual_ground_support_m': 9.68402099609375, 'original_trunk_radius_inferred_m': 0.46799995281078194, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 674}, {'osm_id': 'node/11244138982', 'old_inferred_crown_bounds_m': [[-354.37054443359375, 245.6180877685547, 11.305018424987793], [-349.8716125488281, 249.01744079589844, 17.05341911315918]], 'actual_new_leaf_card_bounds_m': [[-354.34381103515625, 245.61842346191406, 11.645669937133789], [-349.8720397949219, 249.01654052734375, 16.98241424560547]], 'actual_new_leaf_span_ratio': [0.9939628682480787, 0.9996364126043631, 0.9283876678000575], 'actual_old_inferred_height_m': 10.235756211131386, 'actual_ground_support_m': 6.9212799072265625, 'original_trunk_radius_inferred_m': 0.266129661489416, 'woody_segments': 284, 'primary_branches': 13, 'secondary_branches': 52, 'cards': 722}, {'osm_id': 'node/3098030848', 'old_inferred_crown_bounds_m': [[-429.3453369140625, 244.13812255859375, 21.461166381835938], [-418.2327880859375, 252.55914306640625, 35.50116729736328]], 'actual_new_leaf_card_bounds_m': [[-429.34503173828125, 244.13833618164062, 23.78168296813965], [-418.2473449707031, 252.5586700439453, 34.94365310668945]], 'actual_new_leaf_span_ratio': [0.9986625876046312, 0.9999184605348989, 0.7950120662887834], 'actual_old_inferred_height_m': 25.000001630212505, 'actual_ground_support_m': 10.728271484375, 'original_trunk_radius_inferred_m': 0.6500000423855251, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 633}, {'osm_id': 'node/3098030832', 'old_inferred_crown_bounds_m': [[-347.0160827636719, 239.4153289794922, 9.6888427734375], [-343.54437255859375, 242.04409790039062, 14.181642532348633]], 'actual_new_leaf_card_bounds_m': [[-347.015625, 239.4154510498047, 9.935392379760742], [-343.5478210449219, 242.04388427734375, 13.927212715148926]], 'actual_new_leaf_span_ratio': [0.9988748340819789, 0.9998723001642684, 0.8884928217579041], 'actual_old_inferred_height_m': 7.999999570710707, 'actual_ground_support_m': 6.2564849853515625, 'original_trunk_radius_inferred_m': 0.20799998883847837, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 657}, {'osm_id': 'node/11244138981', 'old_inferred_crown_bounds_m': [[-360.9596252441406, 252.13262939453125, 11.737648963928223], [-356.5688171386719, 255.51641845703125, 17.23369598388672]], 'actual_new_leaf_card_bounds_m': [[-360.9499816894531, 252.13302612304688, 12.130566596984863], [-356.56915283203125, 255.51568603515625, 17.18081283569336]], 'actual_new_leaf_span_ratio': [0.9977272411348503, 0.9996663059163059, 0.9188870146796221], 'actual_old_inferred_height_m': 9.786408511322108, 'actual_ground_support_m': 7.6683197021484375, 'original_trunk_radius_inferred_m': 0.2544466212943748, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 674}, {'osm_id': 'node/3098030886', 'old_inferred_crown_bounds_m': [[-375.73004150390625, 266.55096435546875, 13.490852355957031], [-371.1661071777344, 269.9855651855469, 19.106853485107422]], 'actual_new_leaf_card_bounds_m': [[-375.7280578613281, 266.55145263671875, 14.09991455078125], [-371.1672668457031, 269.9853515625, 19.018428802490234]], 'actual_new_leaf_span_ratio': [0.9993112717400753, 0.9997956373006353, 0.8758036436600709], 'actual_old_inferred_height_m': 10.000002010595425, 'actual_ground_support_m': 9.198867797851562, 'original_trunk_radius_inferred_m': 0.26000005227548106, 'woody_segments': 284, 'primary_branches': 13, 'secondary_branches': 52, 'cards': 713}, {'osm_id': 'node/3098030829', 'old_inferred_crown_bounds_m': [[-399.6031188964844, 234.8232421875, 18.4470157623291], [-390.70391845703125, 241.6282196044922, 29.67901611328125]], 'actual_new_leaf_card_bounds_m': [[-399.59515380859375, 234.82359313964844, 19.780723571777344], [-390.7052307128906, 241.62803649902344, 29.290884017944336]], 'actual_new_leaf_span_ratio': [0.9989575081701868, 0.999921519560689, 0.8467022924692845], 'actual_old_inferred_height_m': 20.000000624914794, 'actual_ground_support_m': 9.866455078125, 'original_trunk_radius_inferred_m': 0.5200000162477846, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 623}, {'osm_id': 'node/3098030413', 'old_inferred_crown_bounds_m': [[-373.99169921875, 154.1088409423828, 11.73935317993164], [-364.9661865234375, 160.90386962890625, 22.97135353088379]], 'actual_new_leaf_card_bounds_m': [[-373.9849548339844, 154.1088409423828, 13.277914047241211], [-364.9674377441406, 160.9038543701172, 22.590797424316406]], 'actual_new_leaf_span_ratio': [0.9991141106617796, 0.9999977544187425, 0.8291384513966591], 'actual_old_inferred_height_m': 20.000000624914794, 'actual_ground_support_m': 3.1627655029296875, 'original_trunk_radius_inferred_m': 0.5200000162477846, 'woody_segments': 284, 'primary_branches': 13, 'secondary_branches': 52, 'cards': 720}, {'osm_id': 'node/3098030817', 'old_inferred_crown_bounds_m': [[-349.9776611328125, 225.5993194580078, 10.071759223937988], [-345.5082092285156, 228.98377990722656, 15.687759399414062]], 'actual_new_leaf_card_bounds_m': [[-349.9769592285156, 225.59970092773438, 10.297800064086914], [-345.514892578125, 228.9828643798828, 15.587187767028809]], 'actual_new_leaf_span_ratio': [0.9983476153084565, 0.9996167787776595, 0.9418425102690648], 'actual_old_inferred_height_m': 10.000000312457397, 'actual_ground_support_m': 5.7478179931640625, 'original_trunk_radius_inferred_m': 0.2600000081238923, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 622}, {'osm_id': 'node/3098030895', 'old_inferred_crown_bounds_m': [[-419.15582275390625, 269.05426025390625, 19.797225952148438], [-410.4620666503906, 275.56890869140625, 31.029226303100586]], 'actual_new_leaf_card_bounds_m': [[-419.1526794433594, 269.0555114746094, 20.472625732421875], [-410.462646484375, 275.5687561035156, 30.63347816467285]], 'actual_new_leaf_span_ratio': [0.9995717449987187, 0.9997845150652076, 0.9046342694771756], 'actual_old_inferred_height_m': 20.000000624914794, 'actual_ground_support_m': 11.213302612304688, 'original_trunk_radius_inferred_m': 0.5200000162477846, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 630}, {'osm_id': 'node/2165076588', 'old_inferred_crown_bounds_m': [[-328.4174499511719, 176.39659118652344, 7.685818672180176], [-322.6632995605469, 180.7766571044922, 14.777445793151855]], 'actual_new_leaf_card_bounds_m': [[-328.3747863769531, 176.39683532714844, 8.432729721069336], [-322.6633605957031, 180.77593994140625, 14.65357494354248]], 'actual_new_leaf_span_ratio': [0.9925749925749926, 0.9997805275699176, 0.8772098583802552], 'actual_old_inferred_height_m': 12.627541169821367, 'actual_ground_support_m': 2.265350341796875, 'original_trunk_radius_inferred_m': 0.32831607041535554, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 676}, {'osm_id': 'node/3098030858', 'old_inferred_crown_bounds_m': [[-380.32879638671875, 250.77606201171875, 15.142180442810059], [-373.89544677734375, 255.65159606933594, 23.566179275512695]], 'actual_new_leaf_card_bounds_m': [[-380.32135009765625, 250.77658081054688, 16.328142166137695], [-373.8957214355469, 255.65159606933594, 23.341636657714844]], 'actual_new_leaf_span_ratio': [0.998799855792949, 0.9998935913846577, 0.8325611898651033], 'actual_old_inferred_height_m': 14.999997921479054, 'actual_ground_support_m': 8.704193115234375, 'original_trunk_radius_inferred_m': 0.3899999459584554, 'woody_segments': 247, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 621}, {'osm_id': 'node/2165076590', 'old_inferred_crown_bounds_m': [[-319.9769287109375, 178.4545135498047, 6.105868816375732], [-314.76202392578125, 182.13555908203125, 12.552313804626465]], 'actual_new_leaf_card_bounds_m': [[-319.97216796875, 178.4546356201172, 6.760574817657471], [-314.7833557128906, 182.1350555419922, 12.473523139953613]], 'actual_new_leaf_span_ratio': [0.9949965473250547, 0.999830045473199, 0.886216873440872], 'actual_old_inferred_height_m': 11.478712585916547, 'actual_ground_support_m': 1.2436065673828125, 'original_trunk_radius_inferred_m': 0.2984465272338302, 'woody_segments': 248, 'primary_branches': 11, 'secondary_branches': 44, 'cards': 619}, {'osm_id': 'node/3098030874', 'old_inferred_crown_bounds_m': [[-443.9552917480469, 257.6955871582031, 20.734466552734375], [-434.95654296875, 264.17138671875, 31.966466903686523]], 'actual_new_leaf_card_bounds_m': [[-443.95172119140625, 257.69622802734375, 21.61284065246582], [-434.9576416015625, 264.1710510253906, 31.563859939575195]], 'actual_new_leaf_span_ratio': [0.999481129036087, 0.9998491981583325, 0.8859525441757858], 'actual_old_inferred_height_m': 20.000000624914794, 'actual_ground_support_m': 12.150299072265625, 'original_trunk_radius_inferred_m': 0.5200000162477846, 'woody_segments': 284, 'primary_branches': 13, 'secondary_branches': 52, 'cards': 719}, {'osm_id': 'node/2165076593', 'old_inferred_crown_bounds_m': [[-314.7728271484375, 184.1725311279297, 4.271005153656006], [-311.6374206542969, 186.58241271972656, 8.324424743652344]], 'actual_new_leaf_card_bounds_m': [[-314.77001953125, 184.17312622070312, 4.429376125335693], [-311.63775634765625, 186.5817108154297, 8.21422004699707]], 'actual_new_leaf_span_ratio': [0.9989974790979258, 0.9994618004989426, 0.933740965529995], 'actual_old_inferred_height_m': 7.217627475064704, 'actual_ground_support_m': 1.30438232421875, 'original_trunk_radius_inferred_m': 0.18765831435168231, 'woody_segments': 266, 'primary_branches': 12, 'secondary_branches': 48, 'cards': 665}, {'osm_id': 'node/3098030847', 'old_inferred_crown_bounds_m': [[-388.7565612792969, 245.7411651611328, 13.643312454223633], [-384.2354431152344, 249.11239624023438, 19.259313583374023]], 'actual_new_leaf_card_bounds_m': [[-388.7550354003906, 245.74485778808594, 14.245490074157715], [-384.23590087890625, 249.11236572265625, 19.20298957824707]], 'actual_new_leaf_span_ratio': [0.9995612495612496, 0.9988956127764929, 0.8827454607081506], 'actual_old_inferred_height_m': 10.000002010595425, 'actual_ground_support_m': 9.360519409179688, 'original_trunk_radius_inferred_m': 0.26000005227548106, 'woody_segments': 284, 'primary_branches': 13, 'secondary_branches': 52, 'cards': 721}], 'actual_total_card_count': 14015, 'actual_frozen_809_green_ray_counts': {'target_old_proxy': 247, 'target_now_representative': 196, 'target_reveals_existing_scene': 51, 'unrelated_unchanged': 555, 'new_bounded_crown_occlusion': 7}, 'actual_692_nonfoliage_controls': 692, 'actual_912_foreground_controls': 912, 'actual_417_route_and_head': 417, 'actual_154_basin': 154, 'actual_74_fence': 74, 'actual_2_eyes': 2, 'limits': 'Representative original broadleaf geometry only for exact previously inferred OSM fallback proxies. Existing old world crown bounds/height and actual ground contacts retained, no municipal species/height or LiDAR crown claim. Alpha-transparent card coverage ray_cast is geometric diagnostic, not photometric accuracy. Actual visual pair required.'}
+Info: Saved "paris_pilot_selected_cp88.blend"
+{'CP88_cache_export': 'paris_pilot_selected_cp88.blend', 'bytes': 51899625, 'sha256': '6f9864bad6e7d883963f97629dfaaecb1d7c82e84831ef267568f550f2dbdd3e', 'semantic_audit': '54c399e55571c5084d0a85049125a3bde0b8c802b23a7ce5d3c859fa8a951570', 'context_sha256': 'cbd3caf1612848a5c385f9bcd5d13943096fd71432509423f4a247d5cabb2541'}
+{'actual_candidates': 143, 'qualified_visibility': 9, 'qualified_selected': 9, 'target_hits': 165, 'gate': False, 'selected': [('node/3098030821', {'distal_basin': 12, 'distal_basin_translate2m': 13}), ('node/2165076280', {'distal_basin': 10, 'distal_basin_translate2m': 11}), ('node/3098030831', {'distal_basin': 10, 'distal_basin_translate2m': 10}), ('node/2165076311', {'distal_basin': 9, 'distal_basin_translate2m': 10}), ('node/3098030792', {'distal_basin': 8, 'distal_basin_translate2m': 10}), ('node/3098030850', {'distal_basin': 8, 'distal_basin_translate2m': 9}), ('node/3098030863', {'distal_basin': 8, 'distal_basin_translate2m': 8}), ('node/3098030914', {'distal_basin': 7, 'distal_basin_translate2m': 9}), ('node/3098030422', {'distal_basin': 8, 'distal_basin_translate2m': 5})], 'rejected': 134}
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/audit_representative_context_dual_view_cp89.py", line 131, in <module>
+    assert gate,'CP89 current visibility/physical support frozen gate failed'
+           ^^^^
+AssertionError: CP89 current visibility/physical support frozen gate failed
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp42.blend"
+
+Blender quit
