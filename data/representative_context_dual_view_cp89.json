@@ -1,0 +1,46 @@
+{
+  "source_CP88_selected_commit": "00d846fd3d4c5ba8db99b455445cedd7426ff442",
+  "source_raw_shas": {
+    "distal_basin": "aecc8741d1b7ee4474766a00296d41fd4ff66b91f3409ddd551d43bd05efd62f",
+    "distal_basin_translate2m": "11b9c0ba33731b761c1de2cce90a0b5dba8544270e9945cbf22730ff0038371d"
+  },
+  "source_camera_audit_shas": {
+    "distal_basin": "a71ca49d72ff12fd6999402b4432a4a896263386bf4339a0c9356783d87ffb04",
+    "distal_basin_translate2m": "66c0f8ee2eb300c52b6ee18af7eab7aeb2357e53edc9326febc66f595b2ace22"
+  },
+  "source_OSM_sha256": "9a533b435e60764f45cfc8b69ed9253b37caf4dbfd0cf39c4c9023b04ba8a973",
+  "source_CP79_assoc_sha256": "3f22e436d866b3d3ea6c0edc045dea42a135a2f6339d59b8a540593291255df6",
+  "source_CP88_preflight_sha256": "e35a24e582743ead2c3f6370cf92b5ef79bbb961f263915d55c164f1ab7ebdb1",
+  "mask": {
+    "width": 640,
+    "height": 360,
+    "stride_px": 3,
+    "y_inclusive": [
+      30,
+      150
+    ],
+    "green_over_red": 1.02,
+    "green_minus_blue_min": 8,
+    "green_min": 30,
+    "red_max_exclusive": 235,
+    "expected_counts": {
+      "distal_basin": 2348,
+      "distal_basin_translate2m": 2288
+    }
+  },
+  "source_gate": {
+    "min_each_view_hits": 4,
+    "min_combined_hits_per_tree": 12,
+    "max_distance_m": 200,
+    "max_selected_trees": 24,
+    "min_qualified_trees": 8,
+    "min_actual_combined_target_hits": 200,
+    "exact_old_leaf_vertices": 14,
+    "exact_old_trunk_vertices": 10,
+    "max_pole_center_to_osm_m": 0.002,
+    "min_next_osm_margin_m": 1.5,
+    "max_actual_ground_vs_old_inferred_m": 0.4,
+    "max_footprint_grade_span_m": 0.3
+  },
+  "limits": "A distinct expansion objective from prior CP79 municipal qualification. Freeze new actual CP88 translated/fixed raw green preselection and classify actual current first-hit mesh. Existing old OSM far LOD pole/tree geometry required; no new positions, no botanical or exact actual crown-height reconstruction. Exclude all previously qualified/replaced/rejected CP88 and CP80, known CP15/31/34 and CP79 source-replaced/measured or incompatible broadleaf records. Source geometry and actual ground/route rather than green color alone."
+}
