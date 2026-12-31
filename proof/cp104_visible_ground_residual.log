@@ -1,0 +1,53 @@
+{
+  "source_raw_sha256": {
+    "lidar_trocadero_crop_cp5_05m_open.npz": "7450c88acf275f833fd6ea1873814d9d79e24b871b4b7b6d0fdc453207234f8f",
+    "lidar_fountain_crop_cp8_05m_open.npz": "4368df5bde198f46a0e46eca419dd13f67e2993e521b05484b0043a4f88a1959"
+  },
+  "native_CP102_sha256": "a4086ac6e780db7dc442d01157cc05207d6e33491f0bd71ff4c040b8a44a4c06",
+  "source_extent_local_m": [
+    -492,
+    -425,
+    386,
+    432
+  ],
+  "source_local_ground_returns": 20473,
+  "source_cells": 4551,
+  "same_flight_holdout": {
+    "total": 922,
+    "qualified": 875,
+    "fraction": 0.9490238611713666,
+    "p90_m": 0.03616005565899982,
+    "median_abs_m": 0.007638140756093037
+  },
+  "views": {
+    "fixed": {
+      "tested": 461,
+      "qualified": 392,
+      "qualified_fraction": 0.8503253796095445,
+      "source_median_signed_m": 0.0011847802785691641,
+      "source_p90_abs_m": 0.025296810992671247,
+      "large_positive": 0,
+      "large_negative": 0,
+      "dominant_sign": 1,
+      "dominant_fraction_all": 0.0
+    },
+    "translated": {
+      "tested": 438,
+      "qualified": 392,
+      "qualified_fraction": 0.8949771689497716,
+      "source_median_signed_m": 2.252323116991306e-05,
+      "source_p90_abs_m": 0.014299039997119326,
+      "large_positive": 0,
+      "large_negative": 0,
+      "dominant_sign": 1,
+      "dominant_fraction_all": 0.0
+    }
+  },
+  "largest_connected_2m_cell_count": 0,
+  "largest_component_hits": {
+    "fixed": 0,
+    "translated": 0
+  },
+  "predeclared_broad_residual_gate": false,
+  "limits": "Source train/holdout is same-flight, not independent survey. This diagnostic tests broad front-facing terrain only, no ground assertion for unsupported points, no new geometry/route or materials. Any physical candidate needs municipal grade and exact affected parent/incident faces, source seam, prior route and support controls."
+}
