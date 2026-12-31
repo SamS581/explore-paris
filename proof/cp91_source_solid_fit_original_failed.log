@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/prepare_left_palace_source_solids_cp91.py", line 44, in <module>
+    assert u.is_valid and m.covers(u)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
