@@ -1,0 +1,1909 @@
+{
+  "source_CP102_native_sha256": "a4086ac6e780db7dc442d01157cc05207d6e33491f0bd71ff4c040b8a44a4c06",
+  "source_CP103_panel_rhythm_sha256": "4acfc5d4cc4b5a74d56b7d54f0ec256d4cf3e3fc5b4835298a2cdf4d1fa03560",
+  "source_CP91_polygon_sha256": "1925a80e59b14163f6148675850759c0d86b34fc4134f58793c28383ce876b68",
+  "exact_face_scope": [
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7508,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12000,
+        12001,
+        12002,
+        12003
+      ],
+      "world_vertices_m": [
+        [
+          -475.51629638671875,
+          424.24688720703125,
+          23.1200008392334
+        ],
+        [
+          -474.4258728027344,
+          425.3567199707031,
+          23.1200008392334
+        ],
+        [
+          -474.4258728027344,
+          425.3567199707031,
+          50.02000045776367
+        ],
+        [
+          -475.51629638671875,
+          424.24688720703125,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 67,
+      "source_plan_edge_xy_m": [
+        [
+          -475.5162817845488,
+          424.246886012264
+        ],
+        [
+          -474.42586690192957,
+          425.35673178139416
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.1253406225263634e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7527,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12028,
+        12029,
+        12030,
+        12031
+      ],
+      "world_vertices_m": [
+        [
+          -474.4258728027344,
+          425.3567199707031,
+          23.1200008392334
+        ],
+        [
+          -475.33282470703125,
+          426.1485290527344,
+          23.1200008392334
+        ],
+        [
+          -475.33282470703125,
+          426.1485290527344,
+          50.02000045776367
+        ],
+        [
+          -474.4258728027344,
+          425.3567199707031,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 68,
+      "source_plan_edge_xy_m": [
+        [
+          -474.42586690192957,
+          425.35673178139416
+        ],
+        [
+          -475.3328337894967,
+          426.1485255577275
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.2777908748783243e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7565,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12084,
+        12085,
+        12086,
+        12087
+      ],
+      "world_vertices_m": [
+        [
+          -476.4232482910156,
+          425.0386657714844,
+          23.1200008392334
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          23.1200008392334
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          27.773107528686523
+        ],
+        [
+          -476.4232482910156,
+          425.0386657714844,
+          27.773107528686523
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 70,
+      "source_plan_edge_xy_m": [
+        [
+          -476.42324867214853,
+          425.03867978780715
+        ],
+        [
+          -479.3488772973299,
+          427.8121821418162
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 9.909753451045659e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7566,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12088,
+        12089,
+        12090,
+        12091
+      ],
+      "world_vertices_m": [
+        [
+          -476.4232482910156,
+          425.0386657714844,
+          46.31999969482422
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          46.31999969482422
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          50.02000045776367
+        ],
+        [
+          -476.4232482910156,
+          425.0386657714844,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 70,
+      "source_plan_edge_xy_m": [
+        [
+          -476.42324867214853,
+          425.03867978780715
+        ],
+        [
+          -479.3488772973299,
+          427.8121821418162
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 9.909753451045659e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7567,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12092,
+        12093,
+        12094,
+        12095
+      ],
+      "world_vertices_m": [
+        [
+          -476.4232482910156,
+          425.0386657714844,
+          27.773107528686523
+        ],
+        [
+          -476.9644775390625,
+          425.5517578125,
+          27.773107528686523
+        ],
+        [
+          -476.9644775390625,
+          425.5517578125,
+          46.31999969482422
+        ],
+        [
+          -476.4232482910156,
+          425.0386657714844,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 70,
+      "source_plan_edge_xy_m": [
+        [
+          -476.42324867214853,
+          425.03867978780715
+        ],
+        [
+          -479.3488772973299,
+          427.8121821418162
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 9.909753451045659e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7568,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12096,
+        12097,
+        12098,
+        12099
+      ],
+      "world_vertices_m": [
+        [
+          -478.8076171875,
+          427.299072265625,
+          27.773107528686523
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          27.773107528686523
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          46.31999969482422
+        ],
+        [
+          -478.8076171875,
+          427.299072265625,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 70,
+      "source_plan_edge_xy_m": [
+        [
+          -476.42324867214853,
+          425.03867978780715
+        ],
+        [
+          -479.3488772973299,
+          427.8121821418162
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 9.440719797485541e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7599,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12140,
+        12141,
+        12142,
+        12143
+      ],
+      "world_vertices_m": [
+        [
+          -479.348876953125,
+          427.81219482421875,
+          23.1200008392334
+        ],
+        [
+          -478.2599182128906,
+          429.0221252441406,
+          23.1200008392334
+        ],
+        [
+          -478.2599182128906,
+          429.0221252441406,
+          50.02000045776367
+        ],
+        [
+          -479.348876953125,
+          427.81219482421875,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 71,
+      "source_plan_edge_xy_m": [
+        [
+          -479.3488772973299,
+          427.8121821418162
+        ],
+        [
+          -478.25992999866224,
+          429.02211420397737
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 8.228271758805241e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7618,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12168,
+        12169,
+        12170,
+        12171
+      ],
+      "world_vertices_m": [
+        [
+          -478.2599182128906,
+          429.0221252441406,
+          23.1200008392334
+        ],
+        [
+          -479.1669006347656,
+          429.81390380859375,
+          23.1200008392334
+        ],
+        [
+          -479.1669006347656,
+          429.81390380859375,
+          50.02000045776367
+        ],
+        [
+          -478.2599182128906,
+          429.0221252441406,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 72,
+      "source_plan_edge_xy_m": [
+        [
+          -478.25992999866224,
+          429.02211420397737
+        ],
+        [
+          -479.1668968862294,
+          429.8139079795205
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.6067742157246707e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7656,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12224,
+        12225,
+        12226,
+        12227
+      ],
+      "world_vertices_m": [
+        [
+          -480.25732421875,
+          428.7040710449219,
+          23.1200008392334
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          23.1200008392334
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          27.760072708129883
+        ],
+        [
+          -480.25732421875,
+          428.7040710449219,
+          27.760072708129883
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 74,
+      "source_plan_edge_xy_m": [
+        [
+          -480.2573117688812,
+          428.7040622096001
+        ],
+        [
+          -483.18440797804675,
+          431.6777371480908
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 8.891378405276511e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7657,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12228,
+        12229,
+        12230,
+        12231
+      ],
+      "world_vertices_m": [
+        [
+          -480.25732421875,
+          428.7040710449219,
+          46.31999969482422
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          46.31999969482422
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          50.02000045776367
+        ],
+        [
+          -480.25732421875,
+          428.7040710449219,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 74,
+      "source_plan_edge_xy_m": [
+        [
+          -480.2573117688812,
+          428.7040622096001
+        ],
+        [
+          -483.18440797804675,
+          431.6777371480908
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 8.891378405276511e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7658,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12232,
+        12233,
+        12234,
+        12235
+      ],
+      "world_vertices_m": [
+        [
+          -480.25732421875,
+          428.7040710449219,
+          27.760072708129883
+        ],
+        [
+          -480.8089294433594,
+          429.2644348144531,
+          27.760072708129883
+        ],
+        [
+          -480.8089294433594,
+          429.2644348144531,
+          46.31999969482422
+        ],
+        [
+          -480.25732421875,
+          428.7040710449219,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 74,
+      "source_plan_edge_xy_m": [
+        [
+          -480.2573117688812,
+          428.7040622096001
+        ],
+        [
+          -483.18440797804675,
+          431.6777371480908
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.608751227896e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7659,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12236,
+        12237,
+        12238,
+        12239
+      ],
+      "world_vertices_m": [
+        [
+          -482.6328430175781,
+          431.11737060546875,
+          27.760072708129883
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          27.760072708129883
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          46.31999969482422
+        ],
+        [
+          -482.6328430175781,
+          431.11737060546875,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 74,
+      "source_plan_edge_xy_m": [
+        [
+          -480.2573117688812,
+          428.7040622096001
+        ],
+        [
+          -483.18440797804675,
+          431.6777371480908
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.7227308139737297e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7690,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12280,
+        12281,
+        12282,
+        12283
+      ],
+      "world_vertices_m": [
+        [
+          -483.1844177246094,
+          431.677734375,
+          23.1200008392334
+        ],
+        [
+          -482.0947265625,
+          432.7886962890625,
+          23.1200008392334
+        ],
+        [
+          -482.0947265625,
+          432.7886962890625,
+          50.02000045776367
+        ],
+        [
+          -483.1844177246094,
+          431.677734375,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 75,
+      "source_plan_edge_xy_m": [
+        [
+          -483.18440797804675,
+          431.6777371480908
+        ],
+        [
+          -482.09472688737065,
+          432.7886949872225
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 5.016346899681857e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7709,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12308,
+        12309,
+        12310,
+        12311
+      ],
+      "world_vertices_m": [
+        [
+          -482.0947265625,
+          432.7886962890625,
+          23.1200008392334
+        ],
+        [
+          -483.00244140625,
+          433.6805725097656,
+          23.1200008392334
+        ],
+        [
+          -483.00244140625,
+          433.6805725097656,
+          50.02000045776367
+        ],
+        [
+          -482.0947265625,
+          432.7886962890625,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 76,
+      "source_plan_edge_xy_m": [
+        [
+          -482.09472688737065,
+          432.7886949872225
+        ],
+        [
+          -483.00242756694615,
+          433.6805750550065
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.1514969622604472e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7747,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12364,
+        12365,
+        12366,
+        12367
+      ],
+      "world_vertices_m": [
+        [
+          -484.19189453125,
+          432.46954345703125,
+          23.1200008392334
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          23.1200008392334
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          27.616527557373047
+        ],
+        [
+          -484.19189453125,
+          432.46954345703125,
+          27.616527557373047
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 78,
+      "source_plan_edge_xy_m": [
+        [
+          -484.19190436688183,
+          432.46953092363395
+        ],
+        [
+          -487.1182667840716,
+          435.3431195698838
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.5833994040286406e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7748,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12368,
+        12369,
+        12370,
+        12371
+      ],
+      "world_vertices_m": [
+        [
+          -484.19189453125,
+          432.46954345703125,
+          46.31999969482422
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          46.31999969482422
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          50.02000045776367
+        ],
+        [
+          -484.19189453125,
+          432.46954345703125,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 78,
+      "source_plan_edge_xy_m": [
+        [
+          -484.19190436688183,
+          432.46953092363395
+        ],
+        [
+          -487.1182667840716,
+          435.3431195698838
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.5833994040286406e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7749,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12372,
+        12373,
+        12374,
+        12375
+      ],
+      "world_vertices_m": [
+        [
+          -484.19189453125,
+          432.46954345703125,
+          27.616527557373047
+        ],
+        [
+          -484.7332763671875,
+          433.00115966796875,
+          27.616527557373047
+        ],
+        [
+          -484.7332763671875,
+          433.00115966796875,
+          46.31999969482422
+        ],
+        [
+          -484.19189453125,
+          432.46954345703125,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 78,
+      "source_plan_edge_xy_m": [
+        [
+          -484.19190436688183,
+          432.46953092363395
+        ],
+        [
+          -487.1182667840716,
+          435.3431195698838
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.5833994040286406e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7750,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12376,
+        12377,
+        12378,
+        12379
+      ],
+      "world_vertices_m": [
+        [
+          -486.5768737792969,
+          434.8114929199219,
+          27.616527557373047
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          27.616527557373047
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          46.31999969482422
+        ],
+        [
+          -486.5768737792969,
+          434.8114929199219,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 78,
+      "source_plan_edge_xy_m": [
+        [
+          -484.19190436688183,
+          432.46953092363395
+        ],
+        [
+          -487.1182667840716,
+          435.3431195698838
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 2.083032477220307e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7781,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12420,
+        12421,
+        12422,
+        12423
+      ],
+      "world_vertices_m": [
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          23.1200008392334
+        ],
+        [
+          -486.0285949707031,
+          436.4529724121094,
+          23.1200008392334
+        ],
+        [
+          -486.0285949707031,
+          436.4529724121094,
+          50.02000045776367
+        ],
+        [
+          -487.1182556152344,
+          435.3431091308594,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 79,
+      "source_plan_edge_xy_m": [
+        [
+          -487.1182667840716,
+          435.3431195698838
+        ],
+        [
+          -486.0285856934281,
+          436.4529653398041
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.5283154333641535e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7800,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12448,
+        12449,
+        12450,
+        12451
+      ],
+      "world_vertices_m": [
+        [
+          -486.0285949707031,
+          436.4529724121094,
+          23.1200008392334
+        ],
+        [
+          -486.937744140625,
+          437.4449462890625,
+          23.1200008392334
+        ],
+        [
+          -486.937744140625,
+          437.4449462890625,
+          50.02000045776367
+        ],
+        [
+          -486.0285949707031,
+          436.4529724121094,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 80,
+      "source_plan_edge_xy_m": [
+        [
+          -486.0285856934281,
+          436.4529653398041
+        ],
+        [
+          -486.9377539569552,
+          437.4449316990387
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.7094683712991933e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7838,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12504,
+        12505,
+        12506,
+        12507
+      ],
+      "world_vertices_m": [
+        [
+          -488.0274353027344,
+          436.3350830078125,
+          23.1200008392334
+        ],
+        [
+          -490.95306396484375,
+          439.1097106933594,
+          23.1200008392334
+        ],
+        [
+          -490.95306396484375,
+          439.1097106933594,
+          27.45029067993164
+        ],
+        [
+          -488.0274353027344,
+          436.3350830078125,
+          27.45029067993164
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 82,
+      "source_plan_edge_xy_m": [
+        [
+          -488.02743504759866,
+          436.33508592911835
+        ],
+        [
+          -490.95306367278005,
+          439.109700353129
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 7.301740549466387e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7839,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12508,
+        12509,
+        12510,
+        12511
+      ],
+      "world_vertices_m": [
+        [
+          -488.0274353027344,
+          436.3350830078125,
+          46.31999969482422
+        ],
+        [
+          -490.95306396484375,
+          439.1097106933594,
+          46.31999969482422
+        ],
+        [
+          -490.95306396484375,
+          439.1097106933594,
+          50.02000045776367
+        ],
+        [
+          -488.0274353027344,
+          436.3350830078125,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 82,
+      "source_plan_edge_xy_m": [
+        [
+          -488.02743504759866,
+          436.33508592911835
+        ],
+        [
+          -490.95306367278005,
+          439.109700353129
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 7.301740549466387e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7840,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12512,
+        12513,
+        12514,
+        12515
+      ],
+      "world_vertices_m": [
+        [
+          -488.0274353027344,
+          436.3350830078125,
+          27.45029067993164
+        ],
+        [
+          -488.56866455078125,
+          436.848388671875,
+          27.45029067993164
+        ],
+        [
+          -488.56866455078125,
+          436.848388671875,
+          46.31999969482422
+        ],
+        [
+          -488.0274353027344,
+          436.3350830078125,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 82,
+      "source_plan_edge_xy_m": [
+        [
+          -488.02743504759866,
+          436.33508592911835
+        ],
+        [
+          -490.95306367278005,
+          439.109700353129
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 7.443119360884634e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7841,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12516,
+        12517,
+        12518,
+        12519
+      ],
+      "world_vertices_m": [
+        [
+          -490.41180419921875,
+          438.5964050292969,
+          27.45029067993164
+        ],
+        [
+          -490.95306396484375,
+          439.1097106933594,
+          27.45029067993164
+        ],
+        [
+          -490.95306396484375,
+          439.1097106933594,
+          46.31999969482422
+        ],
+        [
+          -490.41180419921875,
+          438.5964050292969,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 82,
+      "source_plan_edge_xy_m": [
+        [
+          -488.02743504759866,
+          436.33508592911835
+        ],
+        [
+          -490.95306367278005,
+          439.109700353129
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.856352716697677e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7891,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12588,
+        12589,
+        12590,
+        12591
+      ],
+      "world_vertices_m": [
+        [
+          -489.8633728027344,
+          440.21954345703125,
+          23.1200008392334
+        ],
+        [
+          -490.7710876464844,
+          441.1114196777344,
+          23.1200008392334
+        ],
+        [
+          -490.7710876464844,
+          441.1114196777344,
+          50.02000045776367
+        ],
+        [
+          -489.8633728027344,
+          440.21954345703125,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 84,
+      "source_plan_edge_xy_m": [
+        [
+          -489.8633825821366,
+          440.2195461230493
+        ],
+        [
+          -490.7710832617121,
+          441.11142619083324
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 7.718890799954876e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7929,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12644,
+        12645,
+        12646,
+        12647
+      ],
+      "world_vertices_m": [
+        [
+          -491.86151123046875,
+          440.0015869140625,
+          23.1200008392334
+        ],
+        [
+          -494.68731689453125,
+          442.77618408203125,
+          23.1200008392334
+        ],
+        [
+          -494.68731689453125,
+          442.77618408203125,
+          27.227825164794922
+        ],
+        [
+          -491.86151123046875,
+          440.0015869140625,
+          27.227825164794922
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 86,
+      "source_plan_edge_xy_m": [
+        [
+          -491.86149814433134,
+          440.00158042091294
+        ],
+        [
+          -494.6873310602205,
+          442.77619484492357
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 4.5351415238380535e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7930,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12648,
+        12649,
+        12650,
+        12651
+      ],
+      "world_vertices_m": [
+        [
+          -491.86151123046875,
+          440.0015869140625,
+          46.31999969482422
+        ],
+        [
+          -494.68731689453125,
+          442.77618408203125,
+          46.31999969482422
+        ],
+        [
+          -494.68731689453125,
+          442.77618408203125,
+          50.02000045776367
+        ],
+        [
+          -491.86151123046875,
+          440.0015869140625,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 86,
+      "source_plan_edge_xy_m": [
+        [
+          -491.86149814433134,
+          440.00158042091294
+        ],
+        [
+          -494.6873310602205,
+          442.77619484492357
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 4.5351415238380535e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7931,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12652,
+        12653,
+        12654,
+        12655
+      ],
+      "world_vertices_m": [
+        [
+          -491.86151123046875,
+          440.0015869140625,
+          27.227825164794922
+        ],
+        [
+          -492.38427734375,
+          440.514892578125,
+          27.227825164794922
+        ],
+        [
+          -492.38427734375,
+          440.514892578125,
+          46.31999969482422
+        ],
+        [
+          -491.86151123046875,
+          440.0015869140625,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 86,
+      "source_plan_edge_xy_m": [
+        [
+          -491.86149814433134,
+          440.00158042091294
+        ],
+        [
+          -494.6873310602205,
+          442.77619484492357
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 5.980056152673992e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7932,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12656,
+        12657,
+        12658,
+        12659
+      ],
+      "world_vertices_m": [
+        [
+          -494.1645202636719,
+          442.26287841796875,
+          27.227825164794922
+        ],
+        [
+          -494.68731689453125,
+          442.77618408203125,
+          27.227825164794922
+        ],
+        [
+          -494.68731689453125,
+          442.77618408203125,
+          46.31999969482422
+        ],
+        [
+          -494.1645202636719,
+          442.26287841796875,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 86,
+      "source_plan_edge_xy_m": [
+        [
+          -491.86149814433134,
+          440.00158042091294
+        ],
+        [
+          -494.6873310602205,
+          442.77619484492357
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.3110582603624178e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 7982,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12728,
+        12729,
+        12730,
+        12731
+      ],
+      "world_vertices_m": [
+        [
+          -493.59765625,
+          443.9861145019531,
+          23.1200008392334
+        ],
+        [
+          -494.6058654785156,
+          444.87689208984375,
+          23.1200008392334
+        ],
+        [
+          -494.6058654785156,
+          444.87689208984375,
+          50.02000045776367
+        ],
+        [
+          -493.59765625,
+          443.9861145019531,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 88,
+      "source_plan_edge_xy_m": [
+        [
+          -493.59764996957705,
+          443.9861269070847
+        ],
+        [
+          -494.60588015042055,
+          444.8768949048671
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.345484989255924e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8021,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12788,
+        12789,
+        12790,
+        12791
+      ],
+      "world_vertices_m": [
+        [
+          -495.6962890625,
+          443.7670593261719,
+          46.31999969482422
+        ],
+        [
+          -498.5221252441406,
+          446.5416564941406,
+          46.31999969482422
+        ],
+        [
+          -498.5221252441406,
+          446.5416564941406,
+          50.02000045776367
+        ],
+        [
+          -495.6962890625,
+          443.7670593261719,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 90,
+      "source_plan_edge_xy_m": [
+        [
+          -495.6962950330398,
+          443.7670491349467
+        ],
+        [
+          -498.522127948929,
+          446.5416635589574
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.1454908881053417e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8022,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12792,
+        12793,
+        12794,
+        12795
+      ],
+      "world_vertices_m": [
+        [
+          -495.6962890625,
+          443.7670593261719,
+          26.789630889892578
+        ],
+        [
+          -496.21905517578125,
+          444.2803649902344,
+          26.789630889892578
+        ],
+        [
+          -496.21905517578125,
+          444.2803649902344,
+          46.31999969482422
+        ],
+        [
+          -495.6962890625,
+          443.7670593261719,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 90,
+      "source_plan_edge_xy_m": [
+        [
+          -495.6962950330398,
+          443.7670491349467
+        ],
+        [
+          -498.522127948929,
+          446.5416635589574
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 2.1970106557565463e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8023,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12796,
+        12797,
+        12798,
+        12799
+      ],
+      "world_vertices_m": [
+        [
+          -497.99932861328125,
+          446.0283508300781,
+          26.789630889892578
+        ],
+        [
+          -498.5221252441406,
+          446.5416564941406,
+          26.789630889892578
+        ],
+        [
+          -498.5221252441406,
+          446.5416564941406,
+          46.31999969482422
+        ],
+        [
+          -497.99932861328125,
+          446.0283508300781,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 90,
+      "source_plan_edge_xy_m": [
+        [
+          -495.6962950330398,
+          443.7670491349467
+        ],
+        [
+          -498.522127948929,
+          446.5416635589574
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 7.719691620715144e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8073,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12868,
+        12869,
+        12870,
+        12871
+      ],
+      "world_vertices_m": [
+        [
+          -497.43170166015625,
+          447.6526184082031,
+          23.1200008392334
+        ],
+        [
+          -498.33941650390625,
+          448.4444274902344,
+          23.1200008392334
+        ],
+        [
+          -498.33941650390625,
+          448.4444274902344,
+          50.02000045776367
+        ],
+        [
+          -497.43170166015625,
+          447.6526184082031,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 92,
+      "source_plan_edge_xy_m": [
+        [
+          -497.4317130663097,
+          447.6526213988793
+        ],
+        [
+          -498.33941374585265,
+          448.44441517442243
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 7.4679489196845324e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8111,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12924,
+        12925,
+        12926,
+        12927
+      ],
+      "world_vertices_m": [
+        [
+          -499.4298400878906,
+          447.3345642089844,
+          23.1200008392334
+        ],
+        [
+          -502.356201171875,
+          450.2081604003906,
+          23.1200008392334
+        ],
+        [
+          -502.356201171875,
+          450.2081604003906,
+          27.190820693969727
+        ],
+        [
+          -499.4298400878906,
+          447.3345642089844,
+          27.190820693969727
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 94,
+      "source_plan_edge_xy_m": [
+        [
+          -499.4298286284719,
+          447.3345694045021
+        ],
+        [
+          -502.35619104566166,
+          450.208158050752
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.1736030969862368e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8112,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12928,
+        12929,
+        12930,
+        12931
+      ],
+      "world_vertices_m": [
+        [
+          -499.4298400878906,
+          447.3345642089844,
+          46.31999969482422
+        ],
+        [
+          -502.356201171875,
+          450.2081604003906,
+          46.31999969482422
+        ],
+        [
+          -502.356201171875,
+          450.2081604003906,
+          50.02000045776367
+        ],
+        [
+          -499.4298400878906,
+          447.3345642089844,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 94,
+      "source_plan_edge_xy_m": [
+        [
+          -499.4298286284719,
+          447.3345694045021
+        ],
+        [
+          -502.35619104566166,
+          450.208158050752
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.1736030969862368e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8113,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12932,
+        12933,
+        12934,
+        12935
+      ],
+      "world_vertices_m": [
+        [
+          -499.4298400878906,
+          447.3345642089844,
+          27.190820693969727
+        ],
+        [
+          -499.9712219238281,
+          447.8661804199219,
+          27.190820693969727
+        ],
+        [
+          -499.9712219238281,
+          447.8661804199219,
+          46.31999969482422
+        ],
+        [
+          -499.4298400878906,
+          447.3345642089844,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 94,
+      "source_plan_edge_xy_m": [
+        [
+          -499.4298286284719,
+          447.3345694045021
+        ],
+        [
+          -502.35619104566166,
+          450.208158050752
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.3442047710747809e-05
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8114,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        12936,
+        12937,
+        12938,
+        12939
+      ],
+      "world_vertices_m": [
+        [
+          -501.8148193359375,
+          449.6765441894531,
+          27.190820693969727
+        ],
+        [
+          -502.356201171875,
+          450.2081604003906,
+          27.190820693969727
+        ],
+        [
+          -502.356201171875,
+          450.2081604003906,
+          46.31999969482422
+        ],
+        [
+          -501.8148193359375,
+          449.6765441894531,
+          46.31999969482422
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 94,
+      "source_plan_edge_xy_m": [
+        [
+          -499.4298286284719,
+          447.3345694045021
+        ],
+        [
+          -502.35619104566166,
+          450.208158050752
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 5.41837518781355e-06
+    },
+    {
+      "object": "palace_stone",
+      "mesh": "palace_stone CP97 exact left ledge removal",
+      "face": 8164,
+      "material": "Pale weathered ashlar, original generic limestone",
+      "vertex_indices": [
+        13008,
+        13009,
+        13010,
+        13011
+      ],
+      "world_vertices_m": [
+        [
+          -501.2657775878906,
+          451.3179931640625,
+          23.1200008392334
+        ],
+        [
+          -501.97314453125,
+          452.1120300292969,
+          23.1200008392334
+        ],
+        [
+          -501.97314453125,
+          452.1120300292969,
+          50.02000045776367
+        ],
+        [
+          -501.2657775878906,
+          451.3179931640625,
+          50.02000045776367
+        ]
+      ],
+      "use_smooth": false,
+      "source_plan_segment": 96,
+      "source_plan_edge_xy_m": [
+        [
+          -501.2657761630424,
+          451.3180038206723
+        ],
+        [
+          -501.97315163199255,
+          452.1120217362186
+        ]
+      ],
+      "maximum_source_plan_xy_residual_m": 1.0818422068060585e-05
+    }
+  ],
+  "source_scope_count": 39,
+  "source_scope_segment_count": 19,
+  "actual_screen_face_scope_counts": {
+    "fixed": 196,
+    "translated": 247
+  },
+  "actual_native_aperture_metric_scale_refs": [
+    {
+      "face": 10918,
+      "sill_z_m": 27.773107528686523,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 18.546892166137695
+    },
+    {
+      "face": 10919,
+      "sill_z_m": 27.760072708129883,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 18.559926986694336
+    },
+    {
+      "face": 10920,
+      "sill_z_m": 27.616527557373047,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 18.703472137451172
+    },
+    {
+      "face": 10921,
+      "sill_z_m": 27.45029067993164,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 18.869709014892578
+    },
+    {
+      "face": 10922,
+      "sill_z_m": 27.227825164794922,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 19.092174530029297
+    },
+    {
+      "face": 10923,
+      "sill_z_m": 26.789630889892578,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 19.53036880493164
+    },
+    {
+      "face": 10924,
+      "sill_z_m": 27.190820693969727,
+      "lintel_z_m": 46.31999969482422,
+      "actual_height_m": 19.129179000854492
+    }
+  ],
+  "source_aperture_height_px": 239.0,
+  "source_pier_visible_height_px": 290.0,
+  "source_training_course_period_px": 20.880000000000003,
+  "representative_metric_course_height_m": 1.6485335741881049,
+  "representative_phase_anchor_z_m": 45.607056295642295,
+  "original_material_rules": {
+    "panel_factor_min_max": [
+      0.85,
+      1.1
+    ],
+    "joint_width_m": 0.012,
+    "joint_recess_bump_distance_m": 0.004,
+    "joint_color_factor": 0.88,
+    "joint_bump_strength": 0.8,
+    "same_horizontal_phase_all_faces": true,
+    "segment_specific_panel_seed": true,
+    "geometry_and_all_noneligible_faces_unchanged": true
+  },
+  "limits": "Metric scale maps independently qualified relative documentary course spacing to existing native modeled aperture heights. Not measured physical joint width/depth, exact stone material or individual course position. Recessed-joint width/depth original restrained inference, broad course color variation source analogue not source photo color. Exactly 39 currently observed source-qualified faces over 19 mapped plan segments; unobserved others unchanged."
+}
