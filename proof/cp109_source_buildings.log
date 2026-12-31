@@ -1,0 +1,60 @@
+{
+  "source_CP108_sha256": "5151786b895b203b5826318aa39d620ac4a4e0862f64e07a100022a9f43fafb7",
+  "source_BDTOPO_git_blob": "047c6e9fd885953ec2c2ae60ff55af262fd95fdd",
+  "source_CP14_git_blob": "d7468ec9bf9d3cfd99fab84fc6a596c15560c7c7",
+  "conservative_context_distance_m": 220,
+  "source_valid_tested_parts": 33,
+  "source_rejections": {
+    "invalid source eave": 1,
+    "no conservative volume": 58,
+    "uncertain base/precision": 176,
+    "light construction": 21
+  },
+  "tested_actual_miss": 1039,
+  "tested_actual_city_hits": 77,
+  "source_conservative_hits": 3,
+  "source_building_hit_counts": [
+    {
+      "source_building_id": "BATIMENT0000000245168586",
+      "counts": [
+        {
+          "key": [
+            "fixed",
+            "miss"
+          ],
+          "count": 1
+        },
+        {
+          "key": [
+            "translated",
+            "miss"
+          ],
+          "count": 1
+        }
+      ],
+      "source_id": "BATIMENT0000000245168586",
+      "source_native_feature_id": "batiment.28909212",
+      "source_object_nature": "Indiff\u00e9renci\u00e9e",
+      "already_matched_CP14_osm_ids": []
+    },
+    {
+      "source_building_id": "BATIMENT0000000245168491",
+      "counts": [
+        {
+          "key": [
+            "fixed",
+            "miss"
+          ],
+          "count": 1
+        }
+      ],
+      "source_id": "BATIMENT0000000245168491",
+      "source_native_feature_id": "batiment.28909130",
+      "source_object_nature": "Indiff\u00e9renci\u00e9e",
+      "already_matched_CP14_osm_ids": []
+    }
+  ],
+  "predeclared_broad_actual_miss_relevant_ids": [],
+  "source_relevance_gate": false,
+  "limits": "BD TOPO eave outline/lowest eave and ground/precision declared; inner-volume ray test is conservative source geometry hypothesis, not confirmed building absence or exact facade. A qualified hit needs actual native source identity and source locality/visibility proof before any geometry. No scene edits."
+}
