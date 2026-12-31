@@ -1,0 +1,7 @@
+CP97 native gates True 102 True True chosen trocadero_actual
+camera results {'trocadero_actual': {'fixed': (True, 21, 21, True), 'translated': (True, 21, 21, True)}, 'palace_reverse': {'fixed': (True, 21, 21, True), 'translated': (True, 21, 21, True)}}
+old box counts [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6] contacts [6.823937919616058e-05, 3.0517578125e-05, 3.0517578125e-05, 3.0517578125e-05, 3.0517578125e-05, 3.0517578125e-05, 3.0517578125e-05, 0.0, 0.0, 3.0517578125e-05, 3.0517578125e-05, 3.0517578125e-05, 0.0, 3.0517578125e-05, 3.0517578125e-05, 3.0517578125e-05, 6.823937919616058e-05] top occluded 0
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_selected_cp88.blend"
+
+Blender quit
