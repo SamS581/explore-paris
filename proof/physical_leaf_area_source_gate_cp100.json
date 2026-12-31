@@ -1,0 +1,69 @@
+{
+  "CP99_exact_source_geometry_sha256": "d60e5b64dce52eaada78b0106dbd9de8fd9a1850b6923eab8d4fee934f052f1b",
+  "CP99_native_preflight_sha256": "1ac5a07f5efdff11d10c8f3cd5e2e5d36e1aa0c76b7141a5da7b067aa01d0467",
+  "source_geometry_npz_sha256": "0842d0cad8daacdadb5d40c33067299b7f997fd7c30e8af679aaaf9dc68dc0fd",
+  "source_geometry_npz_bytes": 7779837,
+  "source_density_reference": "Fini et al. 2023, Science of the Total Environment 903,166198, Fig1 https://air.unimi.it/retrieve/65fb8401-a7b2-4e5b-a20c-a0036f505c09/STOTEN%20CO2assimilation%20and%20storage%202023.pdf#page=7 ; Aesculus park/street approx5/3.9, other depicted urban broadleaf approximately3.2\u20134.9. Generic LAI4 and Aesculus4.5 fixed before geometry.",
+  "source_leaf_optics_reference": "Hagemeier and Leuschner 2019 Forests10:925 https://www.mdpi.com/1999-4907/10/10/925 Table6, measured temperate sun-leaf broadleaf spectrum integrated PAR transmitted ~3\u20137% and specular-inclusive reflectance ~19\u201321%; energy-inspired RGB material approximation, not exact measured leaf reflectance.",
+  "source_leaf_shape_ref": "Original CP88/CP80 physical leaf shape manifests, RHS Aesculus https://www.rhs.org.uk/plants/585/aesculus-hippocastanum/details ; generic not precise species.",
+  "models": [
+    {
+      "osm_id": "node/3098031345",
+      "source_qualified_species": null,
+      "inferred_source_training_convex_hull_footprint_m2": 74.18873981619254,
+      "reference_representative_LAI": 4.0,
+      "actual_leaf_area_m2": 296.7559822373927,
+      "actual_LAI_geometry_over_source_hull": 4.0000137887855365,
+      "leaf_count": 76495,
+      "triangle_count": 305980,
+      "source_occupied_candidate_cells": 3832,
+      "source_occupied_selected_cells": 3832,
+      "held_nearest_occupied_cell_p90_m": 0.34279077023862675,
+      "held_within1p5m_fraction": 1.0,
+      "leaf_length_min_max_m": [
+        0.09000014796241311,
+        0.1299998405221387
+      ],
+      "leaf_width_min_max_m": [
+        0.05043676398766202,
+        0.08958556566726403
+      ],
+      "actual_branch_sections_unchanged": 222,
+      "source_footprint_limit": "Convex hull of associated training canopy points, not exact crown ground area."
+    },
+    {
+      "osm_id": "node/3098031333",
+      "source_qualified_species": {
+        "id": 108642,
+        "genus": "Aesculus",
+        "species": "hippocastanum",
+        "height_m": 18,
+        "circumference_cm": 223,
+        "distance_m": 1.725189004304609,
+        "next_margin_m": 4.502738283541019,
+        "mutual_margin_m": 4.5964785120093
+      },
+      "inferred_source_training_convex_hull_footprint_m2": 113.32498023891822,
+      "reference_representative_LAI": 4.5,
+      "actual_leaf_area_m2": 509.97957507439,
+      "actual_LAI_geometry_over_source_hull": 4.500151458215319,
+      "leaf_count": 83160,
+      "triangle_count": 332640,
+      "source_occupied_candidate_cells": 5664,
+      "source_occupied_selected_cells": 5346,
+      "held_nearest_occupied_cell_p90_m": 0.34769585036010825,
+      "held_within1p5m_fraction": 1.0,
+      "leaf_length_min_max_m": [
+        0.13,
+        0.1899982466050315
+      ],
+      "leaf_width_min_max_m": [
+        0.05980305988389094,
+        0.1120077398036869
+      ],
+      "actual_branch_sections_unchanged": 282,
+      "source_footprint_limit": "Convex hull of associated training canopy points, not exact crown ground area."
+    }
+  ],
+  "limits": "Physical geometry leaf area divided by source training hull, representative density analogue; not measured Paris individual LAI or true biological leaf geometry. Source held occupancy proximity is independent same-flight block validation, not individual leaf error. Inferred branch interior remains CP99 unchanged. No source photograph pixels or alpha cards. Native actual render/physical validation separate."
+}
