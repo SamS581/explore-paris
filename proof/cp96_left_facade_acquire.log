@@ -1,0 +1,12 @@
+verified exact range 0 226 total 227
+verified exact range 227 1417 total 1418
+verified exact range 113272041 113288072 total 17450
+verified exact range 36419626 36574632 total 172457
+verified exact range 37054272 37085366 total 203552
+verified exact range 44426578 44571733 total 348708
+verified exact range 45139931 45157181 total 365959
+verified exact range 74806548 75247052 total 806464
+verified exact range 82645534 82997409 total 1158340
+verified exact range 100018148 101573403 total 2713596
+verified exact range 111159409 113269756 total 4823944
+PASS exact bounded source 9233 {'1': 3414, '2': 2370, '4': 30, '5': 31, '6': 3319, '65': 69} 4823944 c93f93ff33854cd4ec4e3f889d638d4433ed6a9cad3441d452c5b8b6ea5b8d7a

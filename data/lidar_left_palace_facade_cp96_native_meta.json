@@ -1,0 +1,232 @@
+{
+  "source": "IGN LiDAR HD COPC native all hierarchy levels / Open Licence 2.0",
+  "license_catalog": "https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd",
+  "source_url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_KE_2025-06-06/LHD_FXX_0647_6863_PTS_LAMB93_IGN69.copc.laz",
+  "source_tile_record": "metadata.10704",
+  "tile_acquisition": "2023-03-03",
+  "datum": "LAMB93 / IGN69; Z relative to scene tower datum33.88m",
+  "tile_bytes": 113288904,
+  "tile_points": 17121872,
+  "source_minimum": [
+    647000.0,
+    6862000.0,
+    26.21
+  ],
+  "source_maximum": [
+    648000.0,
+    6863000.0,
+    104.42
+  ],
+  "bbox_epsg2154": [
+    647745.0,
+    6862650.5,
+    647770.5,
+    6862676.0
+  ],
+  "query_resolution_m": null,
+  "strict_transferred_bytes": 4823944,
+  "range_requests": [
+    {
+      "start": 0,
+      "end": 226,
+      "bytes": 227,
+      "sha256": "40338b666456634851b6960e89e70b65251d5aa33ebdc4adde042b5c3151df80"
+    },
+    {
+      "start": 227,
+      "end": 1417,
+      "bytes": 1191,
+      "sha256": "c560a9ef361c36a4c879a2dfc594183794f5b24b40f7510de25a67f2804a711a"
+    },
+    {
+      "start": 113272041,
+      "end": 113288072,
+      "bytes": 16032,
+      "sha256": "05d94e6530329f44e30060f16804b1fd02cfa453502703d458645d2f5b58df96"
+    },
+    {
+      "start": 36419626,
+      "end": 36574632,
+      "bytes": 155007,
+      "sha256": "b9cfad5eea1a2cc910d65685cfd4710c40d2e248b04c1114a735bda20d1bfdbe"
+    },
+    {
+      "start": 37054272,
+      "end": 37085366,
+      "bytes": 31095,
+      "sha256": "17b099cf78ab93aa69fd82f020637606b79fd80fb17a5187f0438114e32076e6"
+    },
+    {
+      "start": 44426578,
+      "end": 44571733,
+      "bytes": 145156,
+      "sha256": "64177b815ace9469d0d2ebf5d4c94b3b2917427080c357a1c0b28354f08d045b"
+    },
+    {
+      "start": 45139931,
+      "end": 45157181,
+      "bytes": 17251,
+      "sha256": "d0c5f823cf00da0e278ae6dc8f8dd8b02341d9f5f86a4e21cf55e173790d5bb8"
+    },
+    {
+      "start": 74806548,
+      "end": 75247052,
+      "bytes": 440505,
+      "sha256": "17d9b95395405e7d67d9254e534a827a8e2f2754929549c3816a03236c9cbb29"
+    },
+    {
+      "start": 82645534,
+      "end": 82997409,
+      "bytes": 351876,
+      "sha256": "27bb51776f9696c453e43960695e4ea39d369045162bb346d323cf15bda96676"
+    },
+    {
+      "start": 100018148,
+      "end": 101573403,
+      "bytes": 1555256,
+      "sha256": "ae125ba8dea25bfb35c22b8c88b20e671a3596f81388d710e5e8a7ecec47463c"
+    },
+    {
+      "start": 111159409,
+      "end": 113269756,
+      "bytes": 2110348,
+      "sha256": "d8504932e0a145d361581ca99043f1b71148adb29312364e515b48d04cb6f393"
+    }
+  ],
+  "byte_cap": 16000000,
+  "point_count": 9233,
+  "class_histogram": {
+    "1": 3414,
+    "2": 2370,
+    "4": 30,
+    "5": 31,
+    "6": 3319,
+    "65": 69
+  },
+  "source_z_range_m": [
+    58.36,
+    96.79
+  ],
+  "coordinate_affine": {
+    "origin_local_lambert": [
+      647757.75,
+      6862663.25
+    ],
+    "coefficients": [
+      [
+        -483.17447737421594,
+        402.8242054869826
+      ],
+      [
+        1.0001350843490162,
+        0.009018810000865463
+      ],
+      [
+        -0.009019466396709249,
+        1.0000622864822462
+      ]
+    ],
+    "control_lambert_xy": [
+      [
+        647745.0,
+        6862650.5
+      ],
+      [
+        647745.0,
+        6862676.0
+      ],
+      [
+        647770.5,
+        6862650.5
+      ],
+      [
+        647770.5,
+        6862676.0
+      ],
+      [
+        647757.75,
+        6862663.25
+      ],
+      [
+        647757.75,
+        6862650.5
+      ],
+      [
+        647757.75,
+        6862676.0
+      ],
+      [
+        647745.0,
+        6862663.25
+      ],
+      [
+        647770.5,
+        6862663.25
+      ]
+    ],
+    "control_scene_xy": [
+      [
+        -495.8111734417376,
+        389.9584188099621
+      ],
+      [
+        -496.04122595744764,
+        415.4600066316732
+      ],
+      [
+        -470.30778491343165,
+        390.188397981398
+      ],
+      [
+        -470.5377251839536,
+        415.6899867702811
+      ],
+      [
+        -483.17447737450925,
+        402.8242172415992
+      ],
+      [
+        -483.05947943037756,
+        390.0734224295511
+      ],
+      [
+        -483.28947582422677,
+        415.5750107301072
+      ],
+      [
+        -495.92619944681593,
+        402.70921338811894
+      ],
+      [
+        -470.42275479589966,
+        402.9391930376096
+      ]
+    ],
+    "held_max_residual_m": 1.1098094958130637e-05
+  },
+  "point_archive": "lidar_left_palace_facade_cp96_native_open.npz",
+  "archive_sha256": "c93f93ff33854cd4ec4e3f889d638d4433ed6a9cad3441d452c5b8b6ea5b8d7a",
+  "archive_bytes": 154862,
+  "predeclared_source_selection": {
+    "actual_left_front_source_segments": [
+      44,
+      61
+    ],
+    "horizontal_candidate_z_rel_band_m": [
+      48.65,
+      49.35
+    ],
+    "outward_station_offset_range_m": [
+      0,
+      2.5
+    ],
+    "same_flight_horizontal_held_cells": "((floor((cross+60)/.5)*13+floor(outward_station_offset/.5)*19)%5)==0",
+    "same_flight_vertical_held_cells": "((floor((cross+60)/.5)*13+floor(relative_z/.5)*19)%5)==0",
+    "horizontal_fit_p90_limit_m": 0.18,
+    "horizontal_cross_sector_width_m": 2.0,
+    "min_training_returns_per_sector": 3,
+    "min_held_returns_per_sector": 1,
+    "required_full_cross_sector_support": true
+  },
+  "limits": "Raw airborne native measured points, no source texture or exact facade/cornice underside guarantee. Local projection residual not source survey accuracy. Same-flight reserved spatial blocks not independent acquisition. Documentary photo only independent form corroboration. No scene geometry or inference selected by acquisition."
+}
