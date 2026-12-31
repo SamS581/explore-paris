@@ -1,0 +1,16 @@
+{
+  "source_CP88_semantic_audit_sha256": "54c399e55571c5084d0a85049125a3bde0b8c802b23a7ce5d3c859fa8a951570",
+  "selected_cache_binary_bytes": 51899625,
+  "selected_cache_binary_sha256": "6f9864bad6e7d883963f97629dfaaecb1d7c82e84831ef267568f550f2dbdd3e",
+  "context_exact_bytes": 2390730,
+  "context_uncompressed_sha256": "cbd3caf1612848a5c385f9bcd5d13943096fd71432509423f4a247d5cabb2541",
+  "context_gzip_bytes": 294171,
+  "context_gzip_sha256": "089e6e502405c28bfce6fd1b48ff7185fcd6fa8d047a5f86ec5f8c39c2fb5022",
+  "context_path": "proof/cp88_selected_cache_context_cp89.json.gz",
+  "CP89_candidate_rejected": true,
+  "actual_current_candidates": 143,
+  "actual_qualified": 9,
+  "actual_target_hits": 165,
+  "frozen_minimum": 200,
+  "limits": "Exact context losslessly compressed; decompress and compare original SHA. Compact selected cache binary owner-only, no Drive ID/link or public .blend. CP89 scan rejected below frozen relevance gate, no mutation. CP88 optional remains selected."
+}
