@@ -1,0 +1,223 @@
+{
+  "variant": "baseline",
+  "camera": {
+    "name": "fixed",
+    "position_m": [
+      -423.27301025390625,
+      415.3030090332031,
+      26.47377586364746
+    ],
+    "rotation": [
+      1.570796251296997,
+      -3.886031763045139e-08,
+      0.795050323009491
+    ],
+    "look_direction_xy": [
+      -0.713898831883992,
+      0.7002488542187496
+    ],
+    "eye_height_m": 1.65,
+    "lens_mm": 35.0,
+    "exposure": -0.699999988079071,
+    "resolution": [
+      640,
+      360
+    ],
+    "samples": 10,
+    "ground": [
+      24.823776245117188,
+      "IGN terrain, 25 m grid, ground datum at tower"
+    ],
+    "body_probes": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "ground": [
+          24.823776245117188,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.0,
+        "ground": [
+          24.796653747558594,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.16970562748477142,
+        "dy": 0.1697056274847714,
+        "ground": [
+          24.81096649169922,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 1.4695761589768237e-17,
+        "dy": 0.24,
+        "ground": [
+          24.82312774658203,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.1697056274847714,
+        "dy": 0.16970562748477142,
+        "ground": [
+          24.825706481933594,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.24,
+        "dy": 2.9391523179536474e-17,
+        "ground": [
+          24.81817626953125,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.16970562748477144,
+        "dy": -0.1697056274847714,
+        "ground": [
+          24.81391143798828,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -4.408728476930471e-17,
+        "dy": -0.24,
+        "ground": [
+          24.815353393554688,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.16970562748477136,
+        "dy": -0.16970562748477144,
+        "ground": [
+          24.82184600830078,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      }
+    ]
+  },
+  "native_preflight_sha256": "ba554c409c64ca63831366e9a15c69b918d5a563868ac8d23b01950ab7fcda4f",
+  "complete_CC0_asset_manifest_sha256": "2933bc975bce5aeb7108eb092e9342fd64f1e1caf427a1417b9229fcdabafc2d",
+  "baseline_exact_raw_sha256": null,
+  "actual_terrain_topology_sha256": "95f95112628eefa3e4aa402eede3633acfd71bb085f68f87b8a4b2eccd842254",
+  "actual_all_uv_hash": "e706b1aa135bd7496e12bfd6e99ed4b806c785f54e24e5c34b44b8089114a3a6",
+  "actual_mesh_and_all_uv_coordinates_unchanged": true,
+  "actual_other_mesh_bindings_unchanged": 251,
+  "actual_source_whole_faces": 67128,
+  "actual_new_slot": null,
+  "actual_original_graph_unchanged": true,
+  "actual_scan_roles": [],
+  "actual_native_ray_replay": [
+    {
+      "key": [
+        "natural",
+        "fixed",
+        "outside"
+      ],
+      "count": 1114
+    },
+    {
+      "key": [
+        "natural",
+        "fixed",
+        "scope"
+      ],
+      "count": 1190
+    },
+    {
+      "key": [
+        "natural",
+        "translated",
+        "outside"
+      ],
+      "count": 1095
+    },
+    {
+      "key": [
+        "natural",
+        "translated",
+        "scope"
+      ],
+      "count": 1209
+    },
+    {
+      "key": [
+        "prior_direct",
+        "outside"
+      ],
+      "count": 354
+    },
+    {
+      "key": [
+        "prior_screen",
+        "fixed",
+        "facade",
+        "outside"
+      ],
+      "count": 943
+    },
+    {
+      "key": [
+        "prior_screen",
+        "fixed",
+        "ground",
+        "outside"
+      ],
+      "count": 53
+    },
+    {
+      "key": [
+        "prior_screen",
+        "fixed",
+        "ground",
+        "scope"
+      ],
+      "count": 435
+    },
+    {
+      "key": [
+        "prior_screen",
+        "translated",
+        "facade",
+        "outside"
+      ],
+      "count": 943
+    },
+    {
+      "key": [
+        "prior_screen",
+        "translated",
+        "ground",
+        "outside"
+      ],
+      "count": 72
+    },
+    {
+      "key": [
+        "prior_screen",
+        "translated",
+        "ground",
+        "scope"
+      ],
+      "count": 416
+    }
+  ],
+  "actual_prior_CP100_controls_preserved": true,
+  "limits": "CP111 unaltered generic natural cut stone scan analogue, native2m repeat and .400m slabs, exact upper-parvis source scope. No claim actual granite, exact paving placement/reflectance, no tint or new geometry. Visual comparison mandatory."
+}
