@@ -1,0 +1,45 @@
+{
+  "CP105_CP106_registration_failed": true,
+  "nominal_mapping_only_no_registration_transform": true,
+  "source_refs": {
+    "2016-2020": "f497a32edb32caae480658eaa2db3dba022e7bdf85f7c036be79f5f0ba5c3b28",
+    "2021-2023": "a4015081f2e11220c0d96c57058e4a481f481f2003060a6decaeb595a72fa52f"
+  },
+  "source_mapped_parvis_blob": "5c996531a0620958976ed17a94554ccbef624d0c",
+  "conservative_common_open_apron_polygon_pixels": [
+    [
+      300.0,
+      365.0
+    ],
+    [
+      510.0,
+      155.0
+    ],
+    [
+      643.0,
+      288.0
+    ],
+    [
+      432.0,
+      499.0
+    ]
+  ],
+  "actual_view_counts": {
+    "fixed": {
+      "actual_upper_open_stone_hits": 411,
+      "actual_motif_extent_hits": 17,
+      "total_ground_hits": 461
+    },
+    "translated": {
+      "actual_upper_open_stone_hits": 362,
+      "actual_motif_extent_hits": 23,
+      "total_ground_hits": 438
+    }
+  },
+  "predeclared_nominal_pattern_source_gate": true,
+  "limits": "Simple geometric stone bands modeled approximately from nominal IGN map coordinates; not geodetically registered or surveyed layout, no copied imagery or ornamental artwork. Source contrasts are lighting-conditioned, not measured reflectance. Native roof/event excluded; no geometry edits, material or rendering selected."
+}
+(358, 413) 0.2 0.1 True True
+(418, 352) 0.0 0.1 True True
+(475, 293) 0.0 0.1 True True
+(587, 177) 0.2 0.1 True True
