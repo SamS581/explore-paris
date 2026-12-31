@@ -1,0 +1,39 @@
+{
+  "status": "scoped optional physical scene context selected after actual two-view matched visual review; main unchanged",
+  "selected_component": "CP88 21 representative old OSM proxy replacements on CP84 inactive source baseline",
+  "exact_actual_proof_commit": "c3d96e050364aa18c5e467d183bb5916c09c7947",
+  "fixed": {
+    "baseline_raw_sha256": "0c19e85621c230308c0e22db77b6b3fb23f1a373349520be2c9a173f16dee40a",
+    "candidate_raw_sha256": "aecc8741d1b7ee4474766a00296d41fd4ff66b91f3409ddd551d43bd05efd62f",
+    "actual_render_seconds": 21,
+    "full_pixel_abs_mean_8bit": 2.846963252314815,
+    "foliage_diagnostic_rows_50_145_abs_mean_8bit": 10.445729166666666,
+    "foreground_rows_240_end_abs_mean_8bit": 0.028914930555555555
+  },
+  "translated": {
+    "baseline_raw_sha256": "1e102707b622b9dfcbd08872411976d9e1394103135fc4d1a5acbb530f6d1c3b",
+    "candidate_raw_sha256": "11b9c0ba33731b761c1de2cce90a0b5dba8544270e9945cbf22730ff0038371d",
+    "actual_render_seconds": 23.16,
+    "full_pixel_abs_mean_8bit": 2.754658564814815,
+    "foliage_diagnostic_rows_50_145_abs_mean_8bit": 10.168640350877194,
+    "foreground_rows_240_end_abs_mean_8bit": 0.02056423611111111
+  },
+  "actual_both": {
+    "source_mapped_old_proxy_replacements": 21,
+    "original_generated_cards": 14015,
+    "current_target_old_proxy_rays": 247,
+    "representative_target_rays": 196,
+    "revealed_existing_scene_rays": 51,
+    "unrelated_unchanged": 555,
+    "source_bounded_new_occlusion": 7,
+    "other_mesh_bindings_exact": 129,
+    "route_support_and_head": 417,
+    "nonfoliage_controls": 692,
+    "foreground_controls": 912,
+    "basin_crest_controls": 154,
+    "fence": 74,
+    "eyes": 2,
+    "peak_mib": 1281.11
+  },
+  "review": "Both actual matched views show consistent elimination of several angular canopy proxies and more natural irregular branch silhouettes. Some replacement crowns are sparse, many remaining unselected fallback crowns still polygonal, and entire park/architecture/ground remains schematic. Pixel differences only quantify changed scene, not photo accuracy. Geometry coverage ignores alpha opacity. No exact new tree species, age, canopy or measured heights; existing inferred envelope and mapped old identities only. No source images embedded. CP80/CP84 source-qualified trees unchanged. CP85/86 rejected and CP87 unselected. Main CP2 unchanged; optional CP88 recipe is only source-scoped visual progression."
+}
