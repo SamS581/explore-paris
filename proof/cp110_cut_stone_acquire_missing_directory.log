@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/acquire_cut_stone_asset_cp110.py", line 24, in <module>
+    else:j,h,n=bounded_json(endpoint,path)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/acquire_cut_stone_asset_cp110.py", line 19, in bounded_json
+    j=json.loads(b);p.write_bytes(b);return j,sha(b),len(b)
+                    ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1036, in write_bytes
+    with self.open(mode='wb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/50e4f3f81e77/paris-experience-work/materials/floor_tiles_04_info_cp110.json'

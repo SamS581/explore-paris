@@ -1,0 +1,53 @@
+{
+  "source_CP110_sha256": "2fc6fe30edf6df113505f9cdc44fad9788c7d11cb94e69dceaeb55d3f731d878",
+  "asset": "floor_tiles_04",
+  "provider_page": "https://polyhaven.com/a/floor_tiles_04",
+  "author": "Rob Tuytel",
+  "license": "CC0 1.0 https://polyhaven.com/license",
+  "provider_documented_repeat_width_m": 4.0,
+  "provider_api_metadata": {
+    "info": {
+      "url": "https://api.polyhaven.com/info/floor_tiles_04",
+      "path": "materials/floor_tiles_04_info_cp110.json",
+      "sha256": "b0450b9e42b1479ad74e9d69e5d2970df829c7efe83efc71713ea832d5b87811",
+      "bytes": 971
+    },
+    "files": {
+      "url": "https://api.polyhaven.com/files/floor_tiles_04",
+      "path": "materials/floor_tiles_04_files_cp110.json",
+      "sha256": "8c03d77c79efe36ef8d438ab58960f867324f0741517f3b49b0134effa068528",
+      "bytes": 30658
+    }
+  },
+  "provider_info_dimensions": [
+    4000,
+    4000
+  ],
+  "files_1k": [
+    {
+      "role": "diff",
+      "size": 315465,
+      "source_md5": "0d7ce812a7183fea21d39d5c169eefdf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_04/floor_tiles_04_diff_1k.jpg",
+      "path": "materials/floor_tiles_04_diff_1k_cp110.jpg",
+      "sha256": "064fafb57de6f00d3d8f3b643a6a342c681a53949120b67608d31a54eceac88e"
+    },
+    {
+      "role": "normal",
+      "size": 155276,
+      "source_md5": "8768215ad979f9e08714ea9496b0b753",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_04/floor_tiles_04_nor_gl_1k.jpg",
+      "path": "materials/floor_tiles_04_normal_1k_cp110.jpg"
+    },
+    {
+      "role": "rough",
+      "size": 71241,
+      "source_md5": "8194c2ab14bc654f5fffb49cef429850",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_04/floor_tiles_04_rough_1k.jpg",
+      "path": "materials/floor_tiles_04_rough_1k_cp110.jpg"
+    }
+  ],
+  "initial_diffuse_downloaded": true,
+  "next_gate": "Provider native 4m width unchanged; inspect actual per-tile joint intervals along both repeat axes, representative median .30-.65m each. Source approximate slabs .345-.533m. Reject if material finish or native tile size mismatch. No arbitrary rescale, no tint or exact marble claim. Normal/rough only separate approval after diffuse gate.",
+  "limits": "Actual CC0 generic pale cut stone analog, not Paris photographed source or verified mineral. Metadata/optional diffuse only, no new actual material/geometry."
+}
