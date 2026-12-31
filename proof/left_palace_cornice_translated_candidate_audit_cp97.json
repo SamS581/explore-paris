@@ -1,0 +1,1104 @@
+{
+  "mode": "candidate",
+  "camera": {
+    "position_m": [
+      -423.6206970214844,
+      417.2725524902344,
+      26.823827743530273
+    ],
+    "rotation": [
+      1.7279351949691772,
+      3.673251214308948e-08,
+      1.745526671409607
+    ],
+    "lens_mm": 35.0,
+    "ground": [
+      25.173828125,
+      "IGN terrain, 25 m grid, ground datum at tower"
+    ],
+    "body_probes": [
+      {
+        "dx": 0,
+        "dy": 0,
+        "ground": [
+          25.173828125,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.0,
+        "ground": [
+          25.12329864501953,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.16970562748477142,
+        "dy": 0.1697056274847714,
+        "ground": [
+          25.191749572753906,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 1.4695761589768237e-17,
+        "dy": 0.24,
+        "ground": [
+          25.249061584472656,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.1697056274847714,
+        "dy": 0.16970562748477142,
+        "ground": [
+          25.26653289794922,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.24,
+        "dy": 2.9391523179536474e-17,
+        "ground": [
+          25.23371124267578,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -0.16970562748477144,
+        "dy": -0.1697056274847714,
+        "ground": [
+          25.189010620117188,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": -4.408728476930471e-17,
+        "dy": -0.24,
+        "ground": [
+          25.13465118408203,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      },
+      {
+        "dx": 0.16970562748477136,
+        "dy": -0.16970562748477144,
+        "ground": [
+          25.089881896972656,
+          "IGN terrain, 25 m grid, ground datum at tower"
+        ],
+        "clearance": null
+      }
+    ],
+    "exposure": -0.699999988079071,
+    "resolution": [
+      640,
+      360
+    ],
+    "samples": 10
+  },
+  "source_geometry_sha256": "8fa8074e50e4561494bf2d0abd8029201bb292b4c7c71f2e1d82fd96faba9a97",
+  "native_preflight_sha256": "c0e44bbcc0384d209be288e7f19c371e2c5a53e981bf2d8700bfe3e725f7a3f4",
+  "actual_old_box_faces_identified": 102,
+  "actual_old_faces_removed": 102,
+  "actual_prior_other_mesh_bindings": 240,
+  "actual_source_wall_contacts": 17,
+  "actual_source_held_top_targets": [
+    {
+      "source": {
+        "source_index": 1540,
+        "source_xyz_m": [
+          -476.719482421875,
+          405.7528381347656,
+          49.08000183105469
+        ],
+        "cross_m": -44.24368747783436,
+        "outward_station_offset_m": 2.0945057697764646,
+        "plane_predicted_z_rel_m": 49.09616902948834,
+        "source_z_abs_error_m": 0.016167198433649332,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1672,
+        "xyz_m": [
+          -476.719482421875,
+          405.7528381347656,
+          49.09617233276367
+        ],
+        "normal": [
+          -0.010616520419716835,
+          -0.2875431776046753,
+          0.9577088952064514
+        ]
+      },
+      "source_abs_residual_m": 0.016170501708984375,
+      "plane_abs_residual_m": 3.303275335042599e-06
+    },
+    {
+      "source": {
+        "source_index": 1648,
+        "source_xyz_m": [
+          -481.2298278808594,
+          404.5719909667969,
+          49.0
+        ],
+        "cross_m": -48.245057131465316,
+        "outward_station_offset_m": 2.381613061135866,
+        "plane_predicted_z_rel_m": 48.959772855003486,
+        "source_z_abs_error_m": 0.04022714499651414,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1210,
+        "xyz_m": [
+          -481.2298278808594,
+          404.5719909667969,
+          48.959774017333984
+        ],
+        "normal": [
+          0.08147276192903519,
+          -0.19910889863967896,
+          0.976584792137146
+        ]
+      },
+      "source_abs_residual_m": 0.040225982666015625,
+      "plane_abs_residual_m": 1.1623304985164395e-06
+    },
+    {
+      "source": {
+        "source_index": 1743,
+        "source_xyz_m": [
+          -486.1374816894531,
+          400.8672180175781,
+          48.970001220703125
+        ],
+        "cross_m": -54.32646916867805,
+        "outward_station_offset_m": 1.5648224742846253,
+        "plane_predicted_z_rel_m": 49.006018876195256,
+        "source_z_abs_error_m": 0.036017655492130984,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 550,
+        "xyz_m": [
+          -486.1374816894531,
+          400.8672180175781,
+          49.00601577758789
+        ],
+        "normal": [
+          0.1741381138563156,
+          -0.10535316914319992,
+          0.9790692925453186
+        ]
+      },
+      "source_abs_residual_m": 0.036014556884765625,
+      "plane_abs_residual_m": 3.098607365359385e-06
+    },
+    {
+      "source": {
+        "source_index": 1761,
+        "source_xyz_m": [
+          -487.4734802246094,
+          399.2849426269531,
+          49.09000015258789
+        ],
+        "cross_m": -56.39158516524512,
+        "outward_station_offset_m": 0.8048712419788799,
+        "plane_predicted_z_rel_m": 49.11936343739936,
+        "source_z_abs_error_m": 0.029363284811466883,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 330,
+        "xyz_m": [
+          -487.4734802246094,
+          399.2849426269531,
+          49.11935806274414
+        ],
+        "normal": [
+          0.2065131813287735,
+          -0.07141540199518204,
+          0.9758341312408447
+        ]
+      },
+      "source_abs_residual_m": 0.02935791015625,
+      "plane_abs_residual_m": 5.374655216883184e-06
+    },
+    {
+      "source": {
+        "source_index": 1768,
+        "source_xyz_m": [
+          -487.62213134765625,
+          395.8031005859375,
+          48.970001220703125
+        ],
+        "cross_m": -58.98136090972265,
+        "outward_station_offset_m": 0.9790040902238815,
+        "plane_predicted_z_rel_m": 49.03344987174787,
+        "source_z_abs_error_m": 0.06344865104474451,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 23,
+        "xyz_m": [
+          -487.62213134765625,
+          395.8031005859375,
+          49.03345489501953
+        ],
+        "normal": [
+          0.3238826394081116,
+          0.05733462795615196,
+          0.9443584084510803
+        ]
+      },
+      "source_abs_residual_m": 0.06345367431640625,
+      "plane_abs_residual_m": 5.023271661741546e-06
+    },
+    {
+      "source": {
+        "source_index": 2388,
+        "source_xyz_m": [
+          -483.66741943359375,
+          403.1398010253906,
+          48.939998626708984
+        ],
+        "cross_m": -50.97441654952679,
+        "outward_station_offset_m": 2.1824355843051038,
+        "plane_predicted_z_rel_m": 48.94665845722212,
+        "source_z_abs_error_m": 0.0066598305131364555,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 924,
+        "xyz_m": [
+          -483.66741943359375,
+          403.1398010253906,
+          48.9466552734375
+        ],
+        "normal": [
+          0.11061540246009827,
+          -0.1701539158821106,
+          0.979189395904541
+        ]
+      },
+      "source_abs_residual_m": 0.006656646728515625,
+      "plane_abs_residual_m": 3.1837846208304654e-06
+    },
+    {
+      "source": {
+        "source_index": 2434,
+        "source_xyz_m": [
+          -482.63037109375,
+          404.599365234375,
+          48.95000076293945
+        ],
+        "cross_m": -49.20624345392812,
+        "outward_station_offset_m": 1.6296103823971961,
+        "plane_predicted_z_rel_m": 49.09311304879086,
+        "source_z_abs_error_m": 0.14311228585140867,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1101,
+        "xyz_m": [
+          -482.63037109375,
+          404.599365234375,
+          49.09311294555664
+        ],
+        "normal": [
+          0.10014387965202332,
+          -0.1806107461452484,
+          0.9784431457519531
+        ]
+      },
+      "source_abs_residual_m": 0.1431121826171875,
+      "plane_abs_residual_m": 1.0323422117153314e-07
+    },
+    {
+      "source": {
+        "source_index": 2512,
+        "source_xyz_m": [
+          -478.2810363769531,
+          405.8887634277344,
+          49.15999984741211
+        ],
+        "cross_m": -45.24012693780469,
+        "outward_station_offset_m": 1.8394076688212593,
+        "plane_predicted_z_rel_m": 49.128282036657446,
+        "source_z_abs_error_m": 0.031717810754663844,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1540,
+        "xyz_m": [
+          -478.2810363769531,
+          405.8887634277344,
+          49.12828063964844
+        ],
+        "normal": [
+          0.012091845273971558,
+          -0.2661643326282501,
+          0.9638518691062927
+        ]
+      },
+      "source_abs_residual_m": 0.031719207763671875,
+      "plane_abs_residual_m": 1.3970090080306363e-06
+    },
+    {
+      "source": {
+        "source_index": 2518,
+        "source_xyz_m": [
+          -477.6803283691406,
+          405.8241882324219,
+          49.09000015258789
+        ],
+        "cross_m": -44.865582000116234,
+        "outward_station_offset_m": 1.9811791881226313,
+        "plane_predicted_z_rel_m": 49.106927632927295,
+        "source_z_abs_error_m": 0.01692748033940461,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1606,
+        "xyz_m": [
+          -477.6803283691406,
+          405.8241882324219,
+          49.10692596435547
+        ],
+        "normal": [
+          -0.010645902715623379,
+          -0.28756803274154663,
+          0.9577010869979858
+        ]
+      },
+      "source_abs_residual_m": 0.016925811767578125,
+      "plane_abs_residual_m": 1.6685718264852767e-06
+    },
+    {
+      "source": {
+        "source_index": 2523,
+        "source_xyz_m": [
+          -476.9783630371094,
+          405.6204833984375,
+          49.060001373291016
+        ],
+        "cross_m": -44.51945622369063,
+        "outward_station_offset_m": 2.278446511794872,
+        "plane_predicted_z_rel_m": 49.05355604562221,
+        "source_z_abs_error_m": 0.0064453276688070105,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1628,
+        "xyz_m": [
+          -476.9783630371094,
+          405.6204833984375,
+          49.053558349609375
+        ],
+        "normal": [
+          -0.010635326616466045,
+          -0.2875560224056244,
+          0.9577048420906067
+        ]
+      },
+      "source_abs_residual_m": 0.006443023681640625,
+      "plane_abs_residual_m": 2.3039871663854683e-06
+    },
+    {
+      "source": {
+        "source_index": 2542,
+        "source_xyz_m": [
+          -487.4024963378906,
+          399.1755676269531,
+          49.09000015258789
+        ],
+        "cross_m": -56.419961464639634,
+        "outward_station_offset_m": 0.9159337781967452,
+        "plane_predicted_z_rel_m": 49.09633714893222,
+        "source_z_abs_error_m": 0.006336996344330714,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 309,
+        "xyz_m": [
+          -487.4024963378906,
+          399.1755676269531,
+          49.09633255004883
+        ],
+        "normal": [
+          0.2065141499042511,
+          -0.07141434401273727,
+          0.9758339524269104
+        ]
+      },
+      "source_abs_residual_m": 0.0063323974609375,
+      "plane_abs_residual_m": 4.598883393214237e-06
+    },
+    {
+      "source": {
+        "source_index": 2547,
+        "source_xyz_m": [
+          -484.6045837402344,
+          402.8013000488281,
+          48.9900016784668
+        ],
+        "cross_m": -51.87232023322616,
+        "outward_station_offset_m": 1.7538880359949474,
+        "plane_predicted_z_rel_m": 49.015793335454674,
+        "source_z_abs_error_m": 0.02579165698787733,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 836,
+        "xyz_m": [
+          -484.6045837402344,
+          402.8013000488281,
+          49.01579666137695
+        ],
+        "normal": [
+          0.12796567380428314,
+          -0.15268565714359283,
+          0.9799550771713257
+        ]
+      },
+      "source_abs_residual_m": 0.02579498291015625,
+      "plane_abs_residual_m": 3.3259222789183696e-06
+    },
+    {
+      "source": {
+        "source_index": 2559,
+        "source_xyz_m": [
+          -487.08270263671875,
+          398.0982971191406,
+          48.93000030517578
+        ],
+        "cross_m": -56.96508844895807,
+        "outward_station_offset_m": 1.5873311844613909,
+        "plane_predicted_z_rel_m": 48.94982712435473,
+        "source_z_abs_error_m": 0.019826819178945243,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 264,
+        "xyz_m": [
+          -487.08270263671875,
+          398.0982971191406,
+          48.94982147216797
+        ],
+        "normal": [
+          0.20653289556503296,
+          -0.07139380276203156,
+          0.9758315086364746
+        ]
+      },
+      "source_abs_residual_m": 0.0198211669921875,
+      "plane_abs_residual_m": 5.6521867577430385e-06
+    },
+    {
+      "source": {
+        "source_index": 2560,
+        "source_xyz_m": [
+          -487.4173583984375,
+          397.49517822265625,
+          49.0099983215332
+        ],
+        "cross_m": -57.62999663834668,
+        "outward_station_offset_m": 1.283769369451484,
+        "plane_predicted_z_rel_m": 48.99823370449038,
+        "source_z_abs_error_m": 0.011764617042821612,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 198,
+        "xyz_m": [
+          -487.4173583984375,
+          397.49517822265625,
+          48.998233795166016
+        ],
+        "normal": [
+          0.24111585319042206,
+          -0.03441821038722992,
+          0.9698858261108398
+        ]
+      },
+      "source_abs_residual_m": 0.0117645263671875,
+      "plane_abs_residual_m": 9.067563411235824e-08
+    },
+    {
+      "source": {
+        "source_index": 2582,
+        "source_xyz_m": [
+          -487.1656799316406,
+          395.09710693359375,
+          48.939998626708984
+        ],
+        "cross_m": -59.1657393723769,
+        "outward_station_offset_m": 1.523036034460997,
+        "plane_predicted_z_rel_m": 48.91976916550314,
+        "source_z_abs_error_m": 0.02022946120584379,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1,
+        "xyz_m": [
+          -487.1656799316406,
+          395.09710693359375,
+          48.91976547241211
+        ],
+        "normal": [
+          0.3238767683506012,
+          0.05732952058315277,
+          0.9443607330322266
+        ]
+      },
+      "source_abs_residual_m": 0.020233154296875,
+      "plane_abs_residual_m": 3.6930910312094056e-06
+    },
+    {
+      "source": {
+        "source_index": 2590,
+        "source_xyz_m": [
+          -479.8583679199219,
+          405.55450439453125,
+          49.04999923706055
+        ],
+        "cross_m": -46.583278676842035,
+        "outward_station_offset_m": 1.9618776375305202,
+        "plane_predicted_z_rel_m": 49.07721763460111,
+        "source_z_abs_error_m": 0.02721839754056532,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1408,
+        "xyz_m": [
+          -479.8583679199219,
+          405.55450439453125,
+          49.077213287353516
+        ],
+        "normal": [
+          0.031519342213869095,
+          -0.24765361845493317,
+          0.9683358669281006
+        ]
+      },
+      "source_abs_residual_m": 0.02721405029296875,
+      "plane_abs_residual_m": 4.347247596570014e-06
+    },
+    {
+      "source": {
+        "source_index": 2632,
+        "source_xyz_m": [
+          -476.358642578125,
+          405.66607666015625,
+          49.029998779296875
+        ],
+        "cross_m": -44.05294870606811,
+        "outward_station_offset_m": 2.1910176604080824,
+        "plane_predicted_z_rel_m": 49.08037480104622,
+        "source_z_abs_error_m": 0.050376021749343636,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1716,
+        "xyz_m": [
+          -476.358642578125,
+          405.66607666015625,
+          49.080379486083984
+        ],
+        "normal": [
+          -0.03749004006385803,
+          -0.312473326921463,
+          0.9491864442825317
+        ]
+      },
+      "source_abs_residual_m": 0.050380706787109375,
+      "plane_abs_residual_m": 4.685037765739253e-06
+    },
+    {
+      "source": {
+        "source_index": 5884,
+        "source_xyz_m": [
+          -476.2214050292969,
+          405.97735595703125,
+          49.02000045776367
+        ],
+        "cross_m": -43.7346263433167,
+        "outward_station_offset_m": 1.6885700993515158,
+        "plane_predicted_z_rel_m": 49.188263132233914,
+        "source_z_abs_error_m": 0.1682626744702418,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1739,
+        "xyz_m": [
+          -476.2214050292969,
+          405.97735595703125,
+          49.18826675415039
+        ],
+        "normal": [
+          -0.03747677430510521,
+          -0.3124604821205139,
+          0.9491912126541138
+        ]
+      },
+      "source_abs_residual_m": 0.16826629638671875,
+      "plane_abs_residual_m": 3.621916476959086e-06
+    },
+    {
+      "source": {
+        "source_index": 5932,
+        "source_xyz_m": [
+          -477.90802001953125,
+          405.56207275390625,
+          49.029998779296875
+        ],
+        "cross_m": -45.21214675134846,
+        "outward_station_offset_m": 2.311128428936911,
+        "plane_predicted_z_rel_m": 49.03338769251877,
+        "source_z_abs_error_m": 0.0033889132218973828,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1540,
+        "xyz_m": [
+          -477.90802001953125,
+          405.56207275390625,
+          49.033390045166016
+        ],
+        "normal": [
+          0.012091845273971558,
+          -0.2661643326282501,
+          0.9638518691062927
+        ]
+      },
+      "source_abs_residual_m": 0.003391265869140625,
+      "plane_abs_residual_m": 2.352647243242245e-06
+    },
+    {
+      "source": {
+        "source_index": 6170,
+        "source_xyz_m": [
+          -485.3609924316406,
+          402.3844299316406,
+          49.02000045776367
+        ],
+        "cross_m": -52.69959764241198,
+        "outward_station_offset_m": 1.4170416080315107,
+        "plane_predicted_z_rel_m": 49.067756739945665,
+        "source_z_abs_error_m": 0.047756282181993015,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 727,
+        "xyz_m": [
+          -485.3609924316406,
+          402.3844299316406,
+          49.06775665283203
+        ],
+        "normal": [
+          0.14539718627929688,
+          -0.13496145606040955,
+          0.9801250696182251
+        ]
+      },
+      "source_abs_residual_m": 0.047756195068359375,
+      "plane_abs_residual_m": 8.711363364000135e-08
+    },
+    {
+      "source": {
+        "source_index": 6274,
+        "source_xyz_m": [
+          -487.7672119140625,
+          396.36187744140625,
+          49.0099983215332
+        ],
+        "cross_m": -58.68404326571508,
+        "outward_station_offset_m": 0.8483383281827344,
+        "plane_predicted_z_rel_m": 49.065705591704535,
+        "source_z_abs_error_m": 0.05570727017133237,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 67,
+        "xyz_m": [
+          -487.7672119140625,
+          396.36187744140625,
+          49.065711975097656
+        ],
+        "normal": [
+          0.26255905628204346,
+          -0.011103362776339054,
+          0.9648520350456238
+        ]
+      },
+      "source_abs_residual_m": 0.055713653564453125,
+      "plane_abs_residual_m": 6.383393120756864e-06
+    },
+    {
+      "source": {
+        "source_index": 6929,
+        "source_xyz_m": [
+          -475.78955078125,
+          405.7812194824219,
+          48.959999084472656
+        ],
+        "cross_m": -43.57224250104585,
+        "outward_station_offset_m": 1.9391186612004212,
+        "plane_predicted_z_rel_m": 49.14074819947454,
+        "source_z_abs_error_m": 0.1807491150018805,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1760,
+        "xyz_m": [
+          -475.78955078125,
+          405.7812194824219,
+          49.140750885009766
+        ],
+        "normal": [
+          -0.03746064007282257,
+          -0.31244561076164246,
+          0.9491968154907227
+        ]
+      },
+      "source_abs_residual_m": 0.18075180053710938,
+      "plane_abs_residual_m": 2.6855352288635004e-06
+    },
+    {
+      "source": {
+        "source_index": 7201,
+        "source_xyz_m": [
+          -483.7683410644531,
+          403.2389221191406,
+          49.0
+        ],
+        "cross_m": -50.97432437285877,
+        "outward_station_offset_m": 2.0409667500101705,
+        "plane_predicted_z_rel_m": 48.97528324651154,
+        "source_z_abs_error_m": 0.024716753488462473,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 924,
+        "xyz_m": [
+          -483.7683410644531,
+          403.2389221191406,
+          48.97528076171875
+        ],
+        "normal": [
+          0.11061540246009827,
+          -0.1701539158821106,
+          0.979189395904541
+        ]
+      },
+      "source_abs_residual_m": 0.02471923828125,
+      "plane_abs_residual_m": 2.4847927875271125e-06
+    },
+    {
+      "source": {
+        "source_index": 7209,
+        "source_xyz_m": [
+          -482.3994445800781,
+          404.5014343261719,
+          48.9900016784668
+        ],
+        "cross_m": -49.11445018829221,
+        "outward_station_offset_m": 1.8446437181447877,
+        "plane_predicted_z_rel_m": 49.051402356787506,
+        "source_z_abs_error_m": 0.061400678320708835,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1122,
+        "xyz_m": [
+          -482.3994445800781,
+          404.5014343261719,
+          49.05139923095703
+        ],
+        "normal": [
+          0.10012205690145493,
+          -0.18063247203826904,
+          0.9784413576126099
+        ]
+      },
+      "source_abs_residual_m": 0.061397552490234375,
+      "plane_abs_residual_m": 3.12583047445969e-06
+    },
+    {
+      "source": {
+        "source_index": 7297,
+        "source_xyz_m": [
+          -477.0081787109375,
+          405.6001892089844,
+          49.060001373291016
+        ],
+        "cross_m": -44.55482261327116,
+        "outward_station_offset_m": 2.3067776648450042,
+        "plane_predicted_z_rel_m": 49.0471317660752,
+        "source_z_abs_error_m": 0.012869607215812096,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1628,
+        "xyz_m": [
+          -477.0081787109375,
+          405.6001892089844,
+          49.0471305847168
+        ],
+        "normal": [
+          -0.010635326616466045,
+          -0.2875560224056244,
+          0.9577048420906067
+        ]
+      },
+      "source_abs_residual_m": 0.01287078857421875,
+      "plane_abs_residual_m": 1.1813584066544536e-06
+    },
+    {
+      "source": {
+        "source_index": 8161,
+        "source_xyz_m": [
+          -487.5156555175781,
+          397.30426025390625,
+          48.97999954223633
+        ],
+        "cross_m": -57.835125198274206,
+        "outward_station_offset_m": 1.176619156734347,
+        "plane_predicted_z_rel_m": 49.015898746937964,
+        "source_z_abs_error_m": 0.03589920470163577,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 176,
+        "xyz_m": [
+          -487.5156555175781,
+          397.30426025390625,
+          49.01589584350586
+        ],
+        "normal": [
+          0.24113231897354126,
+          -0.03440489619970322,
+          0.9698822498321533
+        ]
+      },
+      "source_abs_residual_m": 0.03589630126953125,
+      "plane_abs_residual_m": 2.9034321045173783e-06
+    },
+    {
+      "source": {
+        "source_index": 8442,
+        "source_xyz_m": [
+          -476.3077087402344,
+          405.5664978027344,
+          48.9900016784668
+        ],
+        "cross_m": -44.08837157443806,
+        "outward_station_offset_m": 2.339668044133962,
+        "plane_predicted_z_rel_m": 49.04960556974056,
+        "source_z_abs_error_m": 0.05960389127375976,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1716,
+        "xyz_m": [
+          -476.3077087402344,
+          405.5664978027344,
+          49.04960250854492
+        ],
+        "normal": [
+          -0.03749004006385803,
+          -0.312473326921463,
+          0.9491864442825317
+        ]
+      },
+      "source_abs_residual_m": 0.059600830078125,
+      "plane_abs_residual_m": 3.0611956347570413e-06
+    },
+    {
+      "source": {
+        "source_index": 8566,
+        "source_xyz_m": [
+          -486.6927795410156,
+          400.3321228027344,
+          49.040000915527344
+        ],
+        "cross_m": -55.09731970180849,
+        "outward_station_offset_m": 1.2867413562892054,
+        "plane_predicted_z_rel_m": 49.047196734020375,
+        "source_z_abs_error_m": 0.00719581849303097,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 484,
+        "xyz_m": [
+          -486.6927795410156,
+          400.3321228027344,
+          49.04719924926758
+        ],
+        "normal": [
+          0.17414060235023499,
+          -0.10535455495119095,
+          0.9790686964988708
+        ]
+      },
+      "source_abs_residual_m": 0.007198333740234375,
+      "plane_abs_residual_m": 2.5152472034051243e-06
+    },
+    {
+      "source": {
+        "source_index": 8614,
+        "source_xyz_m": [
+          -478.6492004394531,
+          405.6754150390625,
+          49.08000183105469
+        ],
+        "cross_m": -45.65024256619202,
+        "outward_station_offset_m": 2.068074783440572,
+        "plane_predicted_z_rel_m": 49.073990532675836,
+        "source_z_abs_error_m": 0.006011298378851393,
+        "split": "original_block_held"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1518,
+        "xyz_m": [
+          -478.6492004394531,
+          405.6754150390625,
+          49.07399368286133
+        ],
+        "normal": [
+          0.012103422544896603,
+          -0.26615554094314575,
+          0.9638541340827942
+        ]
+      },
+      "source_abs_residual_m": 0.006008148193359375,
+      "plane_abs_residual_m": 3.150185492017954e-06
+    },
+    {
+      "source": {
+        "source_index": 8619,
+        "source_xyz_m": [
+          -478.06976318359375,
+          405.7506408691406,
+          49.099998474121094
+        ],
+        "cross_m": -45.19078865946455,
+        "outward_station_offset_m": 2.045799500929853,
+        "plane_predicted_z_rel_m": 49.08748891373776,
+        "source_z_abs_error_m": 0.012509560383335838,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1541,
+        "xyz_m": [
+          -478.06976318359375,
+          405.7506408691406,
+          49.087486267089844
+        ],
+        "normal": [
+          0.012102008797228336,
+          -0.26615265011787415,
+          0.963854968547821
+        ]
+      },
+      "source_abs_residual_m": 0.01251220703125,
+      "plane_abs_residual_m": 2.6466479141618038e-06
+    },
+    {
+      "source": {
+        "source_index": 9135,
+        "source_xyz_m": [
+          -476.5630798339844,
+          406.154296875,
+          49.33000183105469
+        ],
+        "cross_m": -43.84756581916416,
+        "outward_station_offset_m": 1.4564372827714998,
+        "plane_predicted_z_rel_m": 49.233019683253545,
+        "source_z_abs_error_m": 0.09698214780114256,
+        "split": "whole_end_sector"
+      },
+      "actual": {
+        "object": "cp97_left_palace_cornice",
+        "face": 1738,
+        "xyz_m": [
+          -476.5630798339844,
+          406.154296875,
+          49.233028411865234
+        ],
+        "normal": [
+          -0.03747682645916939,
+          -0.3124605417251587,
+          0.9491912126541138
+        ]
+      },
+      "source_abs_residual_m": 0.09697341918945312,
+      "plane_abs_residual_m": 8.728611689434729e-06
+    }
+  ],
+  "actual_outer_visibility": [
+    {
+      "camera": "fixed",
+      "actual_source_outer_hits": 20,
+      "source_outer_samples": 21
+    },
+    {
+      "camera": "translated",
+      "actual_source_outer_hits": 21,
+      "source_outer_samples": 21
+    }
+  ],
+  "actual_prior_controls": [
+    417,
+    912,
+    692,
+    154,
+    74,
+    2,
+    160,
+    876,
+    28,
+    12,
+    135
+  ],
+  "limits": "Source-constrained broad top/width; lower fascia original modeled inference with same existing stone. No exact architectural ornament, hidden structure or independent survey. Matched raw from supported eye, no source-photo accuracy metric or new path access."
+}
