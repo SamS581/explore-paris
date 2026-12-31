@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/fit_left_palace_mns_tiers_cp90.py", line 80, in <module>
+    assert central.sum()>500 and not np.any(mid.ravel()&central)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
