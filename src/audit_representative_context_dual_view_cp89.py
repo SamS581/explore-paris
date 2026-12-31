@@ -6,6 +6,7 @@ import sys,pathlib,runpy,json,gzip,hashlib,collections,math,numpy as np
 from mathutils import Vector,Euler
 from PIL import Image
 R=pathlib.Path(__file__).resolve().parents[1];D=R/'data';F=R/'proof'
+save_source_cache='--save-cp88-cache' in sys.argv
 J=json.load(open(D/'representative_context_dual_view_cp89.json'));M=J['mask'];T=J['source_gate']
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 # Freeze actual raw source masks before actual scene replay. Pixel colors only
@@ -21,6 +22,9 @@ for camera,h in J['source_raw_shas'].items():
  cp=F/f'scene_audit_{camera}_candidate_cp62.json';assert sha(cp)==J['source_camera_audit_shas'][camera];poses[camera]=json.load(open(cp))
 assert sum(map(len,samples.values()))==4636
 sys.argv=[sys.argv[0],'--','--camera','distal_basin'];G=runpy.run_path(str(R/'src/render_representative_osm_context_cp88.py'))
+if save_source_cache:
+ from export_cp88_selected_cache_cp89 import export_cache
+ export_cache(G,poses)
 import bpy
 S=bpy.context.scene;bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();cam=S.camera
 assert S.render.resolution_x==640 and S.render.resolution_y==360
