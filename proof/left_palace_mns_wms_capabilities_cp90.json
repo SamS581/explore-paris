@@ -1,0 +1,462 @@
+{
+  "official_source": "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+  "official_license": "IGN Licence Ouverte 2.0",
+  "capabilities_url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+  "actual_url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+  "bytes": 969555,
+  "capabilities_sha256": "f43bbab6c58fbdeb658d45f1aac9a68d148da180398ec7c9816c4893eb5213c3",
+  "getmap_formats": [
+    "image/jpeg",
+    "image/png",
+    "image/tiff",
+    "image/geotiff",
+    "image/x-bil;bits=32"
+  ],
+  "exact_target_layer": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+  "target_matches": [
+    {
+      "name": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+      "title": "MNS issu de LiDAR HD en projection native",
+      "abstract": "Donn\u00e9es MNS d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD (projection native : EPSG:2154)",
+      "crs": [
+        "EPSG:2154"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2154",
+          "minx": "-16296.157783713657",
+          "maxx": "1290257.9134953772",
+          "miny": "5988565.9846309619",
+          "maxy": "7243561.0466641476"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    }
+  ],
+  "related_named_layers": [
+    {
+      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS",
+      "title": "Mod\u00e8le num\u00e9rique de surface",
+      "abstract": "Mod\u00e8le num\u00e9rique de surface (MNS). PNG ou TIFF + style hypso pour une visualisation dans SIG tel que QGIS et TIFF + style normal pour des valeurs brutes.",
+      "crs": [
+        "IGNF:WGS84G"
+      ],
+      "bbox": [
+        {
+          "CRS": "IGNF:WGS84G",
+          "minx": "-63.196777590000003",
+          "maxx": "55.863926030000002",
+          "miny": "-21.433778409999999",
+          "maxy": "51.220046619999998"
+        }
+      ],
+      "scale": [
+        "0.019158635820661282",
+        "156.94754464285714"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS.SHADOW",
+      "title": "Estompage appliqu\u00e9 au Mod\u00e8le Num\u00e9rique de Surface",
+      "abstract": "Mod\u00e8le num\u00e9rique de surface (MNS) avec un style par d\u00e9fault produisant de l\u2019estompage. PNG ou TIFF + style hypso pour une visualisation dans SIG tel que QGIS et TIFF + style normal pour des valeurs brutes.",
+      "crs": [
+        "IGNF:WGS84G"
+      ],
+      "bbox": [
+        {
+          "CRS": "IGNF:WGS84G",
+          "minx": "-63.196777590000003",
+          "maxx": "55.863926030000002",
+          "miny": "-21.433778409999999",
+          "maxy": "51.220046619999998"
+        }
+      ],
+      "scale": [
+        "0.019158635820661282",
+        "156.94754464285714"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_CLASS",
+      "title": "Carte de classe \"classique\"",
+      "abstract": "Simplification 2D de la classification du nuage de points LiDAR HD (donn\u00e9es analytiques)",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-19926188.851995971",
+          "maxx": "19926188.851995971",
+          "miny": "-12932243.111992029",
+          "maxy": "12932243.111992029"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "559082264.02871788"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_DENSITE-SOL",
+      "title": "Densit\u00e9 sol du LiDAR HD",
+      "abstract": "Densit\u00e9 de points class\u00e9s sols (2) dans le nuage de points LiDAR HD",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-19926188.851995971",
+          "maxx": "19926188.851995971",
+          "miny": "-12932243.111992029",
+          "maxy": "12932243.111992029"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "559082264.02871788"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_DENSITE-SURSOL",
+      "title": "Densit\u00e9 sursol du LiDAR HD",
+      "abstract": "Densit\u00e9 de points class\u00e9s sursols (3,4,5,6,64) dans le nuage de points LiDAR HD",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-19926188.851995971",
+          "maxx": "19926188.851995971",
+          "miny": "-12932243.111992029",
+          "maxy": "12932243.111992029"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "559082264.02871788"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+      "title": "MNH issu de LiDAR HD en projection native",
+      "abstract": "Donn\u00e9es MNH d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD (projection native : EPSG:2154)",
+      "crs": [
+        "EPSG:2154"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2154",
+          "minx": "-16296.157783713657",
+          "maxx": "1290257.9134953772",
+          "miny": "5988565.9846309619",
+          "maxy": "7243561.0466641476"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.RGR92UTM40S",
+      "title": "MNH issu de LiDAR HD RGR92UTM40S",
+      "abstract": "Donn\u00e9es MNH d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:2975"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2975",
+          "minx": "313722.72618701099",
+          "maxx": "380188.87713322119",
+          "miny": "7633526.9702537255",
+          "maxy": "7692370.1344196536"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW",
+      "title": "MNH issu de LiDAR HD",
+      "abstract": "Estompage issu du MNH LiDAR HD",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-20026376.393709917",
+          "maxx": "20026376.393709917",
+          "miny": "-15538711.09630922",
+          "maxy": "15538711.09630922"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "559082264.02871788"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNH_ELEVATION.ELEVATIONGRIDCOVERAGE.WGS84G",
+      "title": "MNH issu de LiDAR HD",
+      "abstract": "Donn\u00e9es MNH d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:4326",
+          "minx": "-80",
+          "maxx": "80",
+          "miny": "-179.90000000000001",
+          "maxy": "179.90000000000001"
+        }
+      ],
+      "scale": [
+        "0.019158635820661282",
+        "2511.1607142857142"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+      "title": "MNS issu de LiDAR HD en projection native",
+      "abstract": "Donn\u00e9es MNS d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD (projection native : EPSG:2154)",
+      "crs": [
+        "EPSG:2154"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2154",
+          "minx": "-16296.157783713657",
+          "maxx": "1290257.9134953772",
+          "miny": "5988565.9846309619",
+          "maxy": "7243561.0466641476"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.RGR92UTM40S",
+      "title": "MNS issu de LiDAR HD RGR92UTM40S",
+      "abstract": "Donn\u00e9es MNS d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:2975"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2975",
+          "minx": "313722.72618701099",
+          "maxx": "380188.87713322119",
+          "miny": "7633526.9702537255",
+          "maxy": "7692370.1344196536"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW",
+      "title": "MNS issu de LiDAR HD en projection native",
+      "abstract": "Estompage issu du MNS LiDAR HD",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-20026376.393709917",
+          "maxx": "20026376.393709917",
+          "miny": "-15538711.09630922",
+          "maxy": "15538711.09630922"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "559082264.02871788"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.WGS84G",
+      "title": "MNS issu de LiDAR HD",
+      "abstract": "Donn\u00e9es MNS d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:4326",
+          "minx": "-80",
+          "maxx": "80",
+          "miny": "-179.90000000000001",
+          "maxy": "179.90000000000001"
+        }
+      ],
+      "scale": [
+        "0.019158635820661282",
+        "2511.1607142857142"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+      "title": "MNT issu de LiDAR HD",
+      "abstract": "Donn\u00e9es MNT d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:2154"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2154",
+          "minx": "16372.464351552189",
+          "maxx": "1251078.4590231455",
+          "miny": "6025185.183145389",
+          "maxy": "7140463.0404521031"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.RGR92UTM40S",
+      "title": "MNT issu de LiDAR HD RGR92UTM40S",
+      "abstract": "Donn\u00e9es MNT d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:2975"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2975",
+          "minx": "313722.72618701099",
+          "maxx": "380188.87713322119",
+          "miny": "7633526.9702537255",
+          "maxy": "7692370.1344196536"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.SHADOW",
+      "title": "MNT issu de LiDAR HD",
+      "abstract": "Estompage issu du MNT LiDAR HD",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-20026376.393709917",
+          "maxx": "20026376.393709917",
+          "miny": "-15538711.09630922",
+          "maxy": "15538711.09630922"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "559082264.02871788"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.WGS84G",
+      "title": "MNT issu de LiDAR HD",
+      "abstract": "Donn\u00e9es MNT d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:4326",
+          "minx": "-80",
+          "maxx": "80",
+          "miny": "-179.90000000000001",
+          "maxy": "179.90000000000001"
+        }
+      ],
+      "scale": [
+        "0.019158635820661282",
+        "2511.1607142857142"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "IGNF_LIDAR-HD_MNT_ELEVATION.MIXED.WGS84G",
+      "title": "MNT issu de LiDAR HD",
+      "abstract": "Donn\u00e9es MNT d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD",
+      "crs": [
+        "EPSG:4326"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:4326",
+          "minx": "-80",
+          "maxx": "80",
+          "miny": "-179.90000000000001",
+          "maxy": "179.90000000000001"
+        }
+      ],
+      "scale": [
+        "0.019158635820661282",
+        "2511.1607142857142"
+      ],
+      "dimension": []
+    },
+    {
+      "name": "PLANIGN.LIDAR.TERRAIN",
+      "title": "Plan IGN Lidar Terrain",
+      "abstract": "Plan IGN Lidar Terrain",
+      "crs": [
+        "EPSG:3857"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:3857",
+          "minx": "-20037508.342789244",
+          "maxx": "20037508.342789244",
+          "miny": "-15538711.09630922",
+          "maxy": "15538711.09630922"
+        }
+      ],
+      "scale": [
+        "2132.7295838497821",
+        "8735660.3754487149"
+      ],
+      "dimension": []
+    }
+  ],
+  "target_raw_geotiff_advertised": true,
+  "limits": "Current public service metadata only. Exact raw layer EPSG:2154 and image/geotiff required before bounded 0.5m sample. Styled hillshade, RGB, unadvertised layer, or unknown datum not accepted. No pixel retrieval."
+}

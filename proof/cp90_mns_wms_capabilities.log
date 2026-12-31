@@ -1,0 +1,42 @@
+{
+  "official_source": "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+  "official_license": "IGN Licence Ouverte 2.0",
+  "capabilities_url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+  "actual_url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+  "bytes": 969555,
+  "capabilities_sha256": "f43bbab6c58fbdeb658d45f1aac9a68d148da180398ec7c9816c4893eb5213c3",
+  "getmap_formats": [
+    "image/jpeg",
+    "image/png",
+    "image/tiff",
+    "image/geotiff",
+    "image/x-bil;bits=32"
+  ],
+  "exact_target_layer": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+  "target_matches": [
+    {
+      "name": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+      "title": "MNS issu de LiDAR HD en projection native",
+      "abstract": "Donn\u00e9es MNS d\u00e9riv\u00e9es des donn\u00e9es LiDAR HD (projection native : EPSG:2154)",
+      "crs": [
+        "EPSG:2154"
+      ],
+      "bbox": [
+        {
+          "CRS": "EPSG:2154",
+          "minx": "-16296.157783713657",
+          "maxx": "1290257.9134953772",
+          "miny": "5988565.9846309619",
+          "maxy": "7243561.0466641476"
+        }
+      ],
+      "scale": [
+        "1785.7142857142856",
+        "468114285.71428567"
+      ],
+      "dimension": []
+    }
+  ],
+  "target_raw_geotiff_advertised": true,
+  "limits": "Current public service metadata only. Exact raw layer EPSG:2154 and image/geotiff required before bounded 0.5m sample. Styled hillshade, RGB, unadvertised layer, or unknown datum not accepted. No pixel retrieval."
+}
