@@ -1,0 +1,118 @@
+{
+  "source_refs_sha256": {
+    "west_pavilion_eutouring_2016_cp101.jpg": "1acbf51dfe6a28bfa35e0728ce8a02c8c044c4a75a687c4a961d57bf9eda00c8",
+    "upper_parvis_vellut_2017_960.jpg": "9327eb0bfb904b78ebbec10bd322db847863b0da5584e0fd15bcfa7882e069a2",
+    "visible_palace_ground_context_ortho_2016-2020_cp106.jpg": "f497a32edb32caae480658eaa2db3dba022e7bdf85f7c036be79f5f0ba5c3b28",
+    "visible_palace_ground_context_ortho_2021-2023_cp106.jpg": "a4015081f2e11220c0d96c57058e4a481f481f2003060a6decaeb595a72fa52f"
+  },
+  "source_ortho_frozen_center_hypotheses": [
+    [
+      250,
+      78
+    ],
+    [
+      270,
+      95
+    ],
+    [
+      250,
+      115
+    ],
+    [
+      231,
+      134
+    ],
+    [
+      269,
+      133
+    ]
+  ],
+  "cross_epoch_side_differences_m": [
+    0.19999999999999973,
+    0.0,
+    0.0,
+    0.09999999999999964,
+    0.0
+  ],
+  "qualified_module_slots": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "source_nominal_motif_side_m": 3.95,
+  "documentary_2016_outer_square_px": [
+    [
+      351.0,
+      630.0
+    ],
+    [
+      540.0,
+      630.0
+    ],
+    [
+      554.0,
+      660.0
+    ],
+    [
+      292.0,
+      660.0
+    ]
+  ],
+  "documentary_2016_same_depth_joint_estimates_px": [
+    [
+      348.0,
+      665.0
+    ],
+    [
+      383.0,
+      665.0
+    ],
+    [
+      420.0,
+      665.0
+    ],
+    [
+      453.0,
+      665.0
+    ],
+    [
+      487.0,
+      665.0
+    ],
+    [
+      521.0,
+      665.0
+    ]
+  ],
+  "documentary_2016_representative_slab_width_m": [
+    0.504255319148936,
+    0.5330699088145873,
+    0.4754407294832848,
+    0.489848024316108,
+    0.489848024316108
+  ],
+  "documentary_2016_median_slab_width_m": 0.489848024316108,
+  "documentary_2017_relative_scale": {
+    "pale_joint_row_y": 1205,
+    "pale_joint_x": [
+      719,
+      829,
+      932
+    ],
+    "dark_strip_row_y": 1175,
+    "dark_strip_edges_x": [
+      638,
+      777
+    ]
+  },
+  "documentary_2017_slab_to_broad_stripe_ratio": 0.7661870503597122,
+  "documentary_2017_contextual_width_m": [
+    0.3447841726618705,
+    0.3830935251798561
+  ],
+  "predeclared_representative_scale_gate": true,
+  "asset_prior": "Existing pavement_01 CC0 Rob Tuytel 1.5m physically scaled rough-hewn small tiles with deep joints. Candidate floor_tiles_04 CC0 Rob Tuytel 4m repeat smoother pale stone visually closer, provider calls marble but no actual Paris mineral claim. Native actual material/UV inspection and candidate asset physical per-tile repeat must qualify separately before any scene change.",
+  "limits": "Manual documentary approximate controls and nominal source GSD only, not independent survey. 2017 is a separate same-site relative scale/finish photo, exact broad stripe identity not established; .45-.50m stripe source is representative contextual prior, not actual measured photo scale. No photometric reflectance, no exact motifs, no photo pixels or artwork embedded. Source gate solely representative slab dimensions and finish."
+}
