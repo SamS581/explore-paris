@@ -1,0 +1,30 @@
+left_palace_mns_050m_cp90 80033 [56.28273391723633, 58.60899410247803, 75.56825637817383, 94.88401069641114, 96.70729064941406]
+right_palace_mns_control_050m_cp90 14913 [58.40771484375, 60.800150299072264, 90.32584381103516, 95.87429580688476, 96.70680236816406]
+{
+  "source_numeric_compatibility_gate": true,
+  "right_CP40_reserved_point_compatibility": {
+    "matched_held_points": 135,
+    "median_abs_m": 0.027405853271481817,
+    "p90_abs_m": 0.25016815185546626,
+    "median_signed_m": 0.020833129882809942,
+    "by_surface": {
+      "base_front": {
+        "n": 40,
+        "median_abs_m": 0.027181625366210938
+      },
+      "base_side": {
+        "n": 40,
+        "median_abs_m": 0.015280838012692755
+      },
+      "upper_deck": {
+        "n": 40,
+        "median_abs_m": 0.041533584594724005
+      },
+      "upper_rim": {
+        "n": 15,
+        "median_abs_m": 2.23643005371094
+      }
+    }
+  },
+  "bytes": 94946
+}
