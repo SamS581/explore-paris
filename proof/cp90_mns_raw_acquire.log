@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/50e4f3f81e77/paris-experience-work/src/acquire_left_palace_mns_raw_cp90.py", line 26, in <module>
+    epsg=subprocess.check_output(['gdalsrsinfo','-o','epsg',str(p)],text=True);assert 'EPSG:2154'in epsg,(name,epsg)
+                                                                                      ^^^^^^^^^^^^^^^^^^
+AssertionError: ('left_palace_mns_050m_cp90', '\n\nEPSG:-1\n\n')
