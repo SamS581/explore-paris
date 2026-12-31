@@ -1,0 +1,329 @@
+{
+  "source_context": "Actual independent photographs viewed before freezing pixel controls. Corners manual approximate, not survey; possible 3px near-view tracing uncertainty, greater on far thin bays. These source opening polygons are physical aperture edges, not image texture or artwork; source held view may reject inferred proportions.",
+  "views": [
+    {
+      "id": "nouhailler_2014",
+      "reference": "https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_(297).jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Palais_de_Chaillot_%28297%29.jpg/960px-Palais_de_Chaillot_%28297%29.jpg",
+      "date": "2014-10-25",
+      "photographer": "Patrick Nouhailler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "camera_geotag_lat_lon": [
+        48.862289,
+        2.288567
+      ],
+      "native_preview_dimensions": [
+        960,
+        640
+      ],
+      "approx_manual_opening_corners_tl_tr_br_bl": [
+        [
+          [
+            347,
+            253
+          ],
+          [
+            386,
+            258
+          ],
+          [
+            376,
+            506
+          ],
+          [
+            337,
+            505
+          ]
+        ],
+        [
+          [
+            432,
+            265
+          ],
+          [
+            465,
+            269
+          ],
+          [
+            459,
+            505
+          ],
+          [
+            429,
+            505
+          ]
+        ],
+        [
+          [
+            507,
+            277
+          ],
+          [
+            534,
+            281
+          ],
+          [
+            530,
+            507
+          ],
+          [
+            504,
+            507
+          ]
+        ],
+        [
+          [
+            575,
+            287
+          ],
+          [
+            599,
+            290
+          ],
+          [
+            598,
+            507
+          ],
+          [
+            575,
+            507
+          ]
+        ],
+        [
+          [
+            640,
+            298
+          ],
+          [
+            658,
+            301
+          ],
+          [
+            659,
+            507
+          ],
+          [
+            641,
+            507
+          ]
+        ],
+        [
+          [
+            700,
+            309
+          ],
+          [
+            718,
+            312
+          ],
+          [
+            720,
+            507
+          ],
+          [
+            702,
+            507
+          ]
+        ],
+        [
+          [
+            749,
+            319
+          ],
+          [
+            766,
+            322
+          ],
+          [
+            769,
+            507
+          ],
+          [
+            752,
+            507
+          ]
+        ]
+      ],
+      "qualitative": "West/Passy head pavilion esplanade-facing side, seven tall narrow metal-framed recessed bays; rectangular coffer soffit, cladding panels, dark geometric pavement. Source not copied."
+    },
+    {
+      "id": "eutouring_2016",
+      "reference": "https://commons.wikimedia.org/wiki/File:North_easterly_facade_of_Palais_de_Chaillot.jpg",
+      "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/North_easterly_facade_of_Palais_de_Chaillot.jpg/960px-North_easterly_facade_of_Palais_de_Chaillot.jpg",
+      "date": "2016-06-17",
+      "photographer": "Eutouring",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "camera_geotag_lat_lon": [
+        48.862527,
+        2.288325
+      ],
+      "camera_heading_deg": 225,
+      "native_preview_dimensions": [
+        960,
+        720
+      ],
+      "approx_manual_opening_corners_tl_tr_br_bl": [
+        [
+          [
+            230,
+            325
+          ],
+          [
+            266,
+            325
+          ],
+          [
+            266,
+            563
+          ],
+          [
+            230,
+            563
+          ]
+        ],
+        [
+          [
+            312,
+            325
+          ],
+          [
+            347,
+            325
+          ],
+          [
+            347,
+            563
+          ],
+          [
+            312,
+            563
+          ]
+        ],
+        [
+          [
+            393,
+            324
+          ],
+          [
+            429,
+            324
+          ],
+          [
+            429,
+            563
+          ],
+          [
+            393,
+            563
+          ]
+        ],
+        [
+          [
+            475,
+            324
+          ],
+          [
+            511,
+            324
+          ],
+          [
+            511,
+            562
+          ],
+          [
+            475,
+            562
+          ]
+        ],
+        [
+          [
+            557,
+            324
+          ],
+          [
+            593,
+            324
+          ],
+          [
+            593,
+            563
+          ],
+          [
+            557,
+            563
+          ]
+        ],
+        [
+          [
+            640,
+            324
+          ],
+          [
+            675,
+            324
+          ],
+          [
+            675,
+            563
+          ],
+          [
+            640,
+            563
+          ]
+        ],
+        [
+          [
+            721,
+            323
+          ],
+          [
+            758,
+            323
+          ],
+          [
+            758,
+            563
+          ],
+          [
+            721,
+            563
+          ]
+        ]
+      ],
+      "qualitative": "Direct independent same-side front photograph of seven openings, two interior narrow vertical mullions per bay, repeated horizontal glazing rail divisions, gold color, recessed dark glazing, pale modular stone cladding; geometric motifs on esplanade paving. No artwork replicated."
+    }
+  ],
+  "verified_official_references": [
+    {
+      "url": "https://www.oppic.fr/IMG/pdf/rapport_2011.pdf#page=118",
+      "basis": "OPPIC 2011 report, §48.4A, thin metal frames and large glazing dating to 1937; restoration including replacement glass completed December 2011. Not exact paint color or recess depth."
+    },
+    {
+      "url": "https://www.oppic.fr/article2003.html",
+      "basis": "OPPIC restoration scope documents natural stone and cement cladding. Rear cladding artificial stone separately documented; do not assume uniform limestone."
+    },
+    {
+      "url": "https://journals.openedition.org/insitu/pdf/44751#page=9",
+      "basis": "French heritage laboratory 2025 publication describes rear façade artificial stone slabs; not proof this esplanade-side panel has same material."
+    }
+  ],
+  "frozen_gate": {
+    "rectification_train": "outermost upper/low left corner of opening1 and upper/low right corner of opening7, per-image perspective rectification to common unit aperture band; no interior bay points in fit",
+    "held": "all four corners of interior five source apertures, compare independent normalized opening width/center and vertical extent; source views separately registered, no fitting held geometry",
+    "source_pixels_uncertainty": 3,
+    "source_held_height_band_error_p90_max": 0.055,
+    "source_held_centers_uniform_pitch_error_p90_full_width_max": 0.035,
+    "source_crossview_median_opening_width_to_pitch_abs_delta_max": 0.12,
+    "source_crossview_held_center_abs_delta_p90_full_width_max": 0.035,
+    "source_crossview_held_width_ratio_abs_delta_p90_max": 0.16,
+    "source_width_to_pitch_plausible_range": [
+      0.32,
+      0.62
+    ],
+    "requires_native_actual_face_and_plan_height": true,
+    "material_depth_not_measured": "No metric scale/recess depth without actual plan and native source; relative structural proportions only. Exact 7 bays hold; no facade ornament copy.",
+    "paving": "CP101 separate gate only if actual near ground rays hit dated stable patterned upper esplanade in orthos. No uniform overlay and no transfer lower parvis source to upper ground."
+  }
+}
