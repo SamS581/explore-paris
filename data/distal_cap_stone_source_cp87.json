@@ -1,0 +1,138 @@
+{
+  "source_CP62_hashes": {
+    "distal_basin_cut_cp62.json.gz": "54d8333bfe6a4aa14aaa81b12634012c5259ec454934f6e032ce9b7ec6008ac0",
+    "distal_basin_fit_cp62.json": "6db81a0debea5a49a3fdb1aa1b9eef933db7cdd9f4789e98b16c3fcfe54b5e73"
+  },
+  "sources": [
+    {
+      "role": "approximate joint pitch training, visible material separation",
+      "url": "https://commons.wikimedia.org/wiki/File:Fontaines_du_Trocad%C3%A9ro_2,_Paris_23_June_2013.jpg",
+      "author": "Guillaume Speurt",
+      "date": "2013-06-23",
+      "license": "CC BY-SA 2.0",
+      "photo_use": "Documentary reference only; no copied or embedded pixels. Frontal near-central cap visible despite water falling below; manual approximate image x trace."
+    },
+    {
+      "role": "independent qualitative confirmation of segmented tan cap and darker rectangular stone fascia",
+      "url": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+      "author": "xiquinhosilva",
+      "date": "2017-05-26",
+      "license": "CC BY 2.0",
+      "photo_use": "Documentary visual qualitative corroboration only; oblique angle and water operation prevent direct absolute reflectance or metric validation. Cap joints distinct; lower masonry block panels. No exact current condition claim."
+    }
+  ],
+  "source_trace": {
+    "display_px": [
+      960,
+      643
+    ],
+    "manual_center_x_px": 489,
+    "approximate_projected_half_width_px": 424,
+    "reference_radius_m": 13.2,
+    "train_joint_x_px": [
+      301,
+      366,
+      435,
+      491,
+      568,
+      644
+    ],
+    "held_joint_pair_x_px": [
+      [
+        247,
+        301
+      ],
+      [
+        644,
+        711
+      ],
+      [
+        711,
+        771
+      ]
+    ],
+    "train_joint_arc_spacing_m": [
+      2.178775855081705,
+      2.19938519386611,
+      1.747974665643512,
+      2.411626635043651,
+      2.4660883305530334
+    ],
+    "held_joint_arc_spacing_m": [
+      1.95413460700125,
+      2.3339242553542237,
+      2.33068228379883
+    ],
+    "training_median_m": 2.19938519386611,
+    "source_supported_model_arc_length_m": 41.19440711927265,
+    "approximate_block_count": 19,
+    "model_spacing_m": 2.168126690488034,
+    "held_abs_spacing_residuals_m": [
+      0.2139920834867839,
+      0.1657975648661898,
+      0.16255559331079628
+    ],
+    "max_held_residual_m": 0.2139920834867839,
+    "limits": "Manual 960px source preview. Perspective treated locally as orthographic circular arc in near-central front; source dimensions provide scale. Not calibrated photogrammetry, not an exact count or joint registration. Reserved intervals same photo, independent 2017 qualitative only. The pitch is an approximate modeling input, not a survey."
+  },
+  "material_model": {
+    "reference_cap_radius_m": 13.2,
+    "cap_joint_spacing_m": 2.168126690488034,
+    "cap_joint_width_m": 0.022,
+    "cap_joint_bump_m": 0.006,
+    "fascia_joint_width_m": 0.018,
+    "fascia_joint_bump_m": 0.004,
+    "surface_grain_bump_m": 0.0012,
+    "cap_linear_rgb": [
+      [
+        0.28,
+        0.2,
+        0.125
+      ],
+      [
+        0.47,
+        0.355,
+        0.24
+      ],
+      [
+        0.36,
+        0.255,
+        0.155
+      ],
+      [
+        0.16,
+        0.13,
+        0.095
+      ]
+    ],
+    "fascia_linear_rgb": [
+      [
+        0.18,
+        0.18,
+        0.17
+      ],
+      [
+        0.32,
+        0.315,
+        0.285
+      ],
+      [
+        0.255,
+        0.25,
+        0.23
+      ],
+      [
+        0.11,
+        0.11,
+        0.1
+      ]
+    ],
+    "limits": "Generic original dry mineral material and inferred micro joint width/depth; photo wet appearance is evidence of relative material distinction only, not measured dry albedo. No arbitrary scene lighting changes or source photo pixels."
+  },
+  "source_preflight_pass": true,
+  "prior_CP86_rejected": {
+    "commit": "656ed4f68d00b2ec393e71c7b9299db5cbc3c019",
+    "diagnosis": "Prior inferred paving clip exposes actual old main pool basin_bottom face6. Source ray crosses cut at s178.344 c11.406 z3.362 below source crest and old main water, source actual no mapped wall line within3m; only 3 low-class points in ±3m cell, all z6.5 from likely temporary structure. No side wall invented, no CP85 or CP86 integrated."
+  },
+  "limits": "CP87 material-only candidate on existing source-qualified CP62 cap/fascia, CP84 technical baseline. Preserve all source geometry and physical route. No new water operation, no claimed photorealism or exact source stone appearance."
+}
