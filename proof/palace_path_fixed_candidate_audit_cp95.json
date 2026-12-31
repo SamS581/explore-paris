@@ -1,0 +1,99 @@
+{
+  "camera": "fixed",
+  "actual_camera": {
+    "position_m": [
+      -302.0950012207031,
+      346.19500732421875,
+      8.723882675170898
+    ],
+    "rotation": [
+      1.7205884456634521,
+      -1.1987161485649267e-07,
+      1.0151922702789307
+    ],
+    "lens_mm": 24.0,
+    "ground": [
+      7.073883056640625,
+      "IGN terrain, 25 m grid, ground datum at tower"
+    ],
+    "eye_height_m": 1.6499996185302734,
+    "exposure": -0.699999988079071,
+    "resolution": [
+      640,
+      360
+    ],
+    "samples": 10
+  },
+  "source_CP95_preflight_sha256": "95aaa3da8c30dd6e2c1cc6c21fa847e3add694970040278f2c4c073864daafc6",
+  "source_CP91_actual_raw_sha256": "fed1815a00f0fbfcc99ee93962c1949951bfc60f436be5fc98666fa0accd0ff7",
+  "actual_exact_terrain_mesh_uv_material_index_sha256": "b068aa4897cf536416cb77add1a19fb289c6ebddda1010a9c1551f8b249d3fa1",
+  "actual_all_other_bindings_unchanged": 240,
+  "actual_target_before_after": {
+    "fixed": 399,
+    "translated": 397
+  },
+  "actual_mapped_parent_material_faces": 17793,
+  "actual_original_tint": [
+    1.2760883569717407,
+    1.9241565465927124,
+    2.730980634689331
+  ],
+  "actual_candidate_tint": [
+    1.301133394241333,
+    1.9036797285079956,
+    2.8610453605651855
+  ],
+  "source_display_linear_chroma_base": [
+    1.076433193264319,
+    1.0,
+    0.9090315421864285
+  ],
+  "source_same_image_chroma_train_median": [
+    1.131878325499601,
+    1.0,
+    1.0
+  ],
+  "luma_normalized_60pct_chroma_factor": [
+    1.0196264104424102,
+    0.9893580201715414,
+    1.0476256109869428
+  ],
+  "actual_wear_noise": {
+    "uv_scale_2m": true,
+    "scale_per_uv_unit": 0.75,
+    "detail": 2.0,
+    "roughness": 0.6,
+    "distortion": 0.15,
+    "neutral_multiplier_clamp": [
+      0.9,
+      1.1
+    ]
+  },
+  "actual_scan_images_preserved": [
+    "asphalt_03_diff_1k.jpg",
+    "asphalt_03_normal_1k.jpg",
+    "asphalt_03_rough_1k.jpg"
+  ],
+  "actual_normal_roughness_links_preserved": [
+    [
+      "Normal Map",
+      "Normal"
+    ],
+    [
+      "Image Texture.002",
+      "Color"
+    ]
+  ],
+  "actual_prior_geometry_controls": [
+    417,
+    912,
+    692,
+    154,
+    74,
+    2,
+    9,
+    160,
+    876
+  ],
+  "limits": "Source-relative chroma from one documentary photo and current render, not calibrated illumination or measured reflectance. Existing CC0 scan and original generic broad wear; selected mapped path material only. No geometry, walking access, source material composition or full realism claim. Actual fixed and translated pair required."
+}
