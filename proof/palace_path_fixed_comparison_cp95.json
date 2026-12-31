@@ -1,0 +1,58 @@
+{
+  "camera": "fixed",
+  "base_raw_sha256": "fed1815a00f0fbfcc99ee93962c1949951bfc60f436be5fc98666fa0accd0ff7",
+  "candidate_raw_sha256": "f3a10b723a1b73d59a7e2f30abdbdfab7107158bd74192ca67e05bfc1c4a93a2",
+  "actual_candidate_audit_sha256": "6bdb909a7040d12c9524c9622d5ca70964e099745dbe1d7cea7580ae5a91f8ac",
+  "target_samples": 399,
+  "unrelated_material_control_samples": 217,
+  "baseline": {
+    "median_srgb_255": [
+      185,
+      179,
+      171
+    ],
+    "relative_chroma_RG_BG": [
+      1.0762316792723239,
+      0.9034007446678631
+    ],
+    "linear_display_relative_luma_p10_50_90": [
+      0.9316161959425613,
+      1,
+      1.0635946076209373
+    ]
+  },
+  "candidate": {
+    "median_srgb_255": [
+      185,
+      178,
+      173
+    ],
+    "relative_chroma_RG_BG": [
+      1.0897318920791583,
+      0.9386431932246428
+    ],
+    "linear_display_relative_luma_p10_50_90": [
+      0.9318753798902546,
+      1,
+      1.0593949042691335
+    ]
+  },
+  "mean_abs_target_change_255": 0.8771929824561403,
+  "target_pixel_max_channel_change_gt10_fraction": 0,
+  "whole_frame_mean_abs_change_255": 0.1360185185185185,
+  "unrelated_control_mean_abs_change_255": 0,
+  "unrelated_control_gt10_fraction": 0,
+  "source_sameimage_training_chroma": [
+    1.131878325499601,
+    1
+  ],
+  "source_sameimage_held_chroma": [
+    1.1355998452394587,
+    1.0164015438197678
+  ],
+  "baseline_training_relative_chroma_distance": 0.11148078474368175,
+  "candidate_training_relative_chroma_distance": 0.07443775646627403,
+  "baseline_sameimage_held_chroma_distance": 0.1276470122614327,
+  "candidate_sameimage_held_chroma_distance": 0.09027862545691462,
+  "limits": "Actual image comparison only, no aligned source-photo pixel measurement. Source relative chroma is lighting/WB dependent; actual variation is display-space contrast, not material roughness. Unrelated control rays may show small indirect illumination changes. Visual reviewer decides whether aggregate/path looks more credible; no automatic photorealism or selection claim."
+}
