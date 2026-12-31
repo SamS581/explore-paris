@@ -1,0 +1,2 @@
+PASS source solids [('cp91_left_palace_intermediate_source_shell', 1306, 1959, 1133.8386152213973, 1, 1, 3265), ('cp91_left_palace_upper_source_shell', 596, 886, 343.0966305811096, 2, 0, 1478)]
+PASS all 5912 source centers,876 protected, source footprint clipping [1.481188522523098, 1.1368683772161603e-13]
