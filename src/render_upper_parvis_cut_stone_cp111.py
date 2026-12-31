@@ -76,9 +76,9 @@ counts=collections.Counter()
 for r in E['J']['rows']: # exact CP108 source rows, not CP111 preflight scope
  h=K['cast'](r['origin_m'],r['direction']);hit=cmp(r['actual'],h);counts[('natural',r['camera'],'scope'if hit else'outside')]+=1
 assert counts['natural','fixed','scope']>=1190 and counts['natural','translated','scope']>=1206
-for r in K['J']['actual_direct_probes']:
+for r in V['J']['actual_direct_probes']:
  h=K['cast'](r['origin_m'],r['direction'],8.);hit=cmp(r['actual_hit'],h);counts['prior_direct','scope'if hit else'outside']+=1
-for r in K['J']['actual_screen_rows']:
+for r in V['J']['actual_screen_rows']:
  h=K['cast'](r['origin_m'],r['direction']);hit=cmp(r['actual'],h);counts['prior_screen',r['camera'],r['region'],'scope'if hit else'outside']+=1
 G['prior']();assert G['body']()==(G['ground'],G['bc'])
 for r in G['held']:
