@@ -1,0 +1,6 @@
+CP99 native contact gate True candidates 11 selected 2 hits 1040 count [(('translated', 'leaf3'), 520), (('fixed', 'leaf3'), 510), (('fixed', 'leaf1'), 221), (('translated', 'leaf1'), 204), (('fixed', 'leaf0'), 87), (('translated', 'leaf0'), 82), (('fixed', 'window'), 62), (('translated', 'leaf2'), 59), (('fixed', 'leaf2'), 54), (('translated', 'window'), 45), (('fixed', 'window_frame'), 3), (('fixed', 'palace_stone'), 3), (('translated', 'palace_stone'), 3), (('translated', 'window_frame'), 3), (('translated', 'palace_shadow'), 1)]
+selected [('node/3098031345', {'fixed': 314, 'translated': 330}, [-504.66, 380.65], None), ('node/3098031333', {'fixed': 197, 'translated': 199}, [-507.23, 373.12], {'id': 108642, 'genus': 'Aesculus', 'species': 'hippocastanum', 'height_m': 18, 'circumference_cm': 223, 'distance_m': 1.725189004304609, 'next_margin_m': 4.502738283541019, 'mutual_margin_m': 4.5964785120093})]
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_selected_cp88.blend"
+
+Blender quit
