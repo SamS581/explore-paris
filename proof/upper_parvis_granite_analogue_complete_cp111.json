@@ -1,0 +1,63 @@
+{
+  "source_CP110_sha256": "2fc6fe30edf6df113505f9cdc44fad9788c7d11cb94e69dceaeb55d3f731d878",
+  "prior_floor_tiles04_native_scale_rejected": true,
+  "original_CP111_operational_budget_failure_preserved": true,
+  "approved_exact_asset_operational_budget_bytes": {
+    "per_map": 1000000,
+    "all_three": 2500000,
+    "actually_downloaded": 918404
+  },
+  "asset": "granite_tile_04",
+  "provider_page": "https://polyhaven.com/a/granite_tile_04",
+  "author": "Amal Kumar",
+  "license": "CC0 1.0 https://polyhaven.com/license",
+  "provider_dimensions_mm": [
+    2000,
+    2000
+  ],
+  "provider_repeat_width_m": 2.0,
+  "metadata": {
+    "info": {
+      "url": "https://api.polyhaven.com/info/granite_tile_04",
+      "path": "materials/granite_tile_04_info_cp111.json",
+      "sha256": "424ec6924765f7ef7e793da9057e2ed07fe5f8682c35730726d491b6905bfab9",
+      "bytes": 940
+    },
+    "files": {
+      "url": "https://api.polyhaven.com/files/granite_tile_04",
+      "path": "materials/granite_tile_04_files_cp111.json",
+      "sha256": "0502cbbfc9be3059775a33e09e6d5a7f6095f57c1447e8e528c9f90656398a7d",
+      "bytes": 26874
+    }
+  },
+  "files_1k": [
+    {
+      "role": "diff",
+      "size": 918404,
+      "source_md5": "595d91a7ea4a3c4f9ba63186b070a2a4",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_diff_1k.jpg",
+      "path": "materials/granite_tile_04_diff_1k_cp111.jpg",
+      "sha256": "b9398f9d9a2b0aa66cb869bbcff4582a686f90aaefb1b03dea872db15369de61"
+    },
+    {
+      "role": "normal",
+      "size": 677810,
+      "source_md5": "93cbb06b6a7a9fad7771589964b3c282",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_nor_gl_1k.jpg",
+      "path": "materials/granite_tile_04_normal_1k_cp111.jpg",
+      "sha256": "985ee06cbf14c8cfdcead64761bc8eaeebe489a5b5572f846d4d5de60407a075"
+    },
+    {
+      "role": "rough",
+      "size": 822862,
+      "source_md5": "fab7e07c5bff35aa99c2b7d203a8dd6f",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_rough_1k.jpg",
+      "path": "materials/granite_tile_04_rough_1k_cp111.jpg",
+      "sha256": "657b6a1c7c96a9b9cf43e02bd32c46acfa7fdc4fc44e20ef1bc5be7d9df84656"
+    }
+  ],
+  "initial_diffuse_only": false,
+  "predeclared_native_scale_gate": "Actual 1024\u00b2 diffuse independent joint-spacing median .30\u2013.65m both axes at original 2m native repeat. No resizing metric tile scale, no arbitrary tint or source exact mineral/reflectance claim. Clear smooth cut stone slab appearance with fine seams required. If fail stop material search; no normal/rough or scene change.",
+  "source_native_scale_proof_sha256": "3ee3fb77dc9237e396de7748144be62c2ac0428e340f93b76f6991fed1b41075",
+  "all_three_exact_1k_maps_bytes": 2419076
+}
