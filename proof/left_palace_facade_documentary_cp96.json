@@ -1,0 +1,29 @@
+{
+  "source": "Documentary source, no source pixels embedded in geometry or material; no copied inscription, sculpture or protected relief.",
+  "photo": {
+    "file": "references/left_palace_xiquinho_2017_cp96.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+    "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg/960px-Paris_75016_Fontaines_du_Trocad%C3%A9ro_20170526_(03).jpg",
+    "author": "xiquinhosilva",
+    "date": "2017-05-26",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "f5a97cb8065ff3def0f9e55581a9dffbeb025d8261bab026553e1dfbcdd474b3",
+    "bytes": 198747,
+    "width": 960,
+    "height": 641,
+    "camera_latlon": [
+      48.860658,
+      2.290702
+    ]
+  },
+  "independent_existing": {
+    "file": "references/distal_palais_discoa340_2022_cp68.jpg",
+    "author": "DiscoA340",
+    "date": "2022-07-19",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Palais_de_Chaillot_in_July_2022.jpg",
+    "sha256": "3bead98b107828bbcac77be3e5cdb6e253c8d33e7d3c151510c5dc3553639e5e"
+  },
+  "observed": "Both documentary views show broad horizontal projecting layered band above central tall glazing, separate from upper roof cap. Existing CP42 left central glass already present; CP57 cornice right-only. Approximate visible photo proportions not calibrated depth, no mirror symmetry. Need actual left MNS broad horizontal ledge qualification before modeling."
+}
