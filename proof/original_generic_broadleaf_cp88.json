@@ -1,0 +1,47 @@
+{
+  "assets": [
+    {
+      "file": "original_generic_broadleaf_cp88_0.png",
+      "sha256": "53166581783ccc81e89ac66ec3c9fbf625e6551f193bb64d6f7c1c9342830c47",
+      "pixels": [
+        512,
+        512
+      ],
+      "leaf_count": 11,
+      "opaque_coverage_fraction": 0.12208175659179688
+    },
+    {
+      "file": "original_generic_broadleaf_cp88_1.png",
+      "sha256": "5766fe8f043720787c475b46e507c7454260664642ba270b078adc274bdb7fad",
+      "pixels": [
+        512,
+        512
+      ],
+      "leaf_count": 11,
+      "opaque_coverage_fraction": 0.11793136596679688
+    },
+    {
+      "file": "original_generic_broadleaf_cp88_2.png",
+      "sha256": "1fd7d5fe901e7f94f36f8300807cd671868b490a0d16454446790a2e92cd33e2",
+      "pixels": [
+        512,
+        512
+      ],
+      "leaf_count": 11,
+      "opaque_coverage_fraction": 0.12454605102539062
+    },
+    {
+      "file": "original_generic_broadleaf_cp88_3.png",
+      "sha256": "580bcef0ea8f51b01a72eb37656d54a550e845895a7eb457077fa69af0f2280c",
+      "pixels": [
+        512,
+        512
+      ],
+      "leaf_count": 11,
+      "opaque_coverage_fraction": 0.123626708984375
+    }
+  ],
+  "license": "Original generated graphical assets in this repository, no external pixels or exact species depiction. Representative procedural branch/leaf pattern.",
+  "physical_card_dimensions_m": "0.65\u20130.82 height \u00d7 0.55\u20130.76 width, leaves approx .07\u2013.13m length",
+  "limits": "Small alpha card visual analog for existing OSM-mapped context, not individual measured tree."
+}
