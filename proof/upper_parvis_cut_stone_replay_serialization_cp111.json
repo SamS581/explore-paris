@@ -1,0 +1,92 @@
+{
+  "source_exact_preflight_sha256": "ba554c409c64ca63831366e9a15c69b918d5a563868ac8d23b01950ab7fcda4f",
+  "direct_python_equal": false,
+  "canonical_JSON_exact_equal": true,
+  "actual_canonical_sha256": "c52c4dbada3d132bce89e013ba29bfc27f2e8b97bcfde35c95e73f337df1cc0e",
+  "archive_canonical_sha256": "c52c4dbada3d132bce89e013ba29bfc27f2e8b97bcfde35c95e73f337df1cc0e",
+  "type_difference_counts": {
+    "tuple->list": 11
+  },
+  "type_difference_examples": [
+    {
+      "path": "$.actual_original_paving_links[0]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('Principled BSDF', 'BSDF', 'Material Output', 'Surface')",
+      "archive_repr": "['Principled BSDF', 'BSDF', 'Material Output', 'Surface']"
+    },
+    {
+      "path": "$.actual_original_paving_links[1]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('UV Map', 'UV', 'Image Texture', 'Vector')",
+      "archive_repr": "['UV Map', 'UV', 'Image Texture', 'Vector']"
+    },
+    {
+      "path": "$.actual_original_paving_links[2]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('UV Map', 'UV', 'Image Texture.001', 'Vector')",
+      "archive_repr": "['UV Map', 'UV', 'Image Texture.001', 'Vector']"
+    },
+    {
+      "path": "$.actual_original_paving_links[3]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('UV Map', 'UV', 'Image Texture.002', 'Vector')",
+      "archive_repr": "['UV Map', 'UV', 'Image Texture.002', 'Vector']"
+    },
+    {
+      "path": "$.actual_original_paving_links[4]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('Image Texture', 'Color', 'Principled BSDF', 'Base Color')",
+      "archive_repr": "['Image Texture', 'Color', 'Principled BSDF', 'Base Color']"
+    },
+    {
+      "path": "$.actual_original_paving_links[5]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('Image Texture.002', 'Color', 'Principled BSDF', 'Roughness')",
+      "archive_repr": "['Image Texture.002', 'Color', 'Principled BSDF', 'Roughness']"
+    },
+    {
+      "path": "$.actual_original_paving_links[6]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('Image Texture.001', 'Color', 'Normal Map', 'Color')",
+      "archive_repr": "['Image Texture.001', 'Color', 'Normal Map', 'Color']"
+    },
+    {
+      "path": "$.actual_original_paving_links[7]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('Normal Map', 'Normal', 'Principled BSDF', 'Normal')",
+      "archive_repr": "['Normal Map', 'Normal', 'Principled BSDF', 'Normal']"
+    },
+    {
+      "path": "$.actual_original_packed_scan_maps[0].vector_from[0]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('UV Map', 'UV')",
+      "archive_repr": "['UV Map', 'UV']"
+    },
+    {
+      "path": "$.actual_original_packed_scan_maps[1].vector_from[0]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('UV Map', 'UV')",
+      "archive_repr": "['UV Map', 'UV']"
+    },
+    {
+      "path": "$.actual_original_packed_scan_maps[2].vector_from[0]",
+      "actual_type": "tuple",
+      "archive_type": "list",
+      "actual_repr": "('UV Map', 'UV')",
+      "archive_repr": "['UV Map', 'UV']"
+    }
+  ],
+  "semantic_difference_counts": {},
+  "semantic_difference_examples": [],
+  "limits": "No source/scene changes; original exact CP111 preflight replay and all gates unchanged. Canonical exact equality serializes tuples/lists as same JSON arrays; this is diagnostic, not render authorization or tolerance change."
+}
