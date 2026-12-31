@@ -1,0 +1,1295 @@
+{
+  "actual_confirmed": 196,
+  "actual_control": 0,
+  "contact_n": 42,
+  "max_face_residual": 1.6842499899638597e-05,
+  "actual_floor_support_count": 42,
+  "actual_cap_support_count": 42,
+  "camera_support_count": 11
+}
+{
+  "actual_overheads_removed": 81,
+  "actual_predicted_checks": 81,
+  "prior_mean_sky_open": 0.04938271604938271,
+  "after_mean_sky_open": 14.777777777777779,
+  "actual_route_support_n": 417,
+  "route_lost": 0,
+  "route_changed": 0,
+  "supported_eyes": 11,
+  "old_unchanged_paving_faces": 8163,
+  "new_residual_faces": 51
+}
+{
+  "all_geometry_hashes": 67,
+  "unchanged_materials": 65,
+  "actual_aperture_rays": 28,
+  "max_recess_residual_m": 4.315837287515549e-05,
+  "actual_route_clear": true,
+  "actual_overheads_removed": 81
+}
+{
+  "actual_tread_footings": 265,
+  "actual_connector_samples": 417,
+  "actual_connector_lost": 0,
+  "actual_connector_grade_changed": 40,
+  "actual_connector_max_grade_change_m": 0.063568115234375,
+  "actual_tread_route_body_clear": 40,
+  "actual_eyes": 11,
+  "explicit_stair_mid_diagnostic_reanchor": {
+    "name": "stair_mid",
+    "prior_support_m": 15.241226196289062,
+    "new_source_tread_support_m": 15.213356018066406,
+    "grade_delta_m": -0.02787017822265625,
+    "prior_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.891225814819336
+    ],
+    "actual_diagnostic_eye_m": [
+      -395.9122009277344,
+      423.5159912109375,
+      16.86335563659668
+    ],
+    "eye_clearance_m": 1.6499996185302734,
+    "only_nonrendered_diagnostic_reanchored": true
+  },
+  "actual_analytical_confirmed": 59,
+  "actual_stair_controls": 0,
+  "actual_unchanged_terrain_faces": 363532
+}
+{
+  "actual_wall_faces_removed": 2,
+  "actual_unchanged_wall_faces": 9585,
+  "actual_slot_backing_rays": 12,
+  "actual_slot_max_residual_m": 0.0,
+  "central_aperture_rays": 28,
+  "prior_tread_footing": 265
+}
+{
+  "actual_prior_thin_ledge_faces_removed": 96,
+  "actual_other_stone_faces_unchanged": 9497,
+  "actual_source_top_held_rays": 29,
+  "actual_source_top_p90_m": 0.053101348876953114,
+  "actual_top_interp_max_m": 2.8487290890666372e-06,
+  "actual_upper_roof_rays": 135,
+  "central_recess_rays": 28,
+  "flanking_slot_rays": 12
+}
+{
+  "actual_unchanged_prior_material_bindings": 71,
+  "actual_new_objects": [
+    {
+      "name": "cp59_first_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 51.400001525878906,
+      "z_max": 53.81800079345703
+    },
+    {
+      "name": "cp59_first_fascia_rib_relief",
+      "faces": 464,
+      "vertices": 640,
+      "z_min": 51.43000030517578,
+      "z_max": 57.060001373291016
+    },
+    {
+      "name": "cp59_second_fascia_panels",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 110.0999984741211,
+      "z_max": 112.01799774169922
+    },
+    {
+      "name": "cp59_second_fascia_rib_relief",
+      "faces": 344,
+      "vertices": 480,
+      "z_min": 110.12999725341797,
+      "z_max": 115.05999755859375
+    },
+    {
+      "name": "cp59_first_documented_upper_glass",
+      "faces": 1,
+      "vertices": 4,
+      "z_min": 60.20000076293945,
+      "z_max": 64.19999694824219
+    },
+    {
+      "name": "cp59_first_documented_upper_frame",
+      "faces": 145,
+      "vertices": 196,
+      "z_min": 60.18000030517578,
+      "z_max": 64.4000015258789
+    },
+    {
+      "name": "cp59_summit_enclosed_exterior",
+      "faces": 4,
+      "vertices": 16,
+      "z_min": 276.3500061035156,
+      "z_max": 280.8500061035156
+    },
+    {
+      "name": "cp59_summit_enclosed_frames",
+      "faces": 220,
+      "vertices": 304,
+      "z_min": 276.3500061035156,
+      "z_max": 281.0899963378906
+    }
+  ],
+  "actual_new_fascia_surface_rays": [
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 0,
+      "actual_hit": [
+        -11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 1,
+      "actual_hit": [
+        -37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        37.4501953125,
+        -11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        24.2901611328125,
+        -24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 2,
+      "actual_hit": [
+        11.130126953125,
+        -37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        11.130126953125,
+        37.4501953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        24.2901611328125,
+        24.2901611328125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "first",
+      "side": 3,
+      "actual_hit": [
+        37.4501953125,
+        11.130126953125,
+        52.599998474121094
+      ],
+      "expected_z": 52.6
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -21.79098892211914,
+        6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 0,
+      "actual_hit": [
+        -6.452569484710693,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -6.452569007873535,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 1,
+      "actual_hit": [
+        -21.79098892211914,
+        -6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        21.79098892211914,
+        -6.452569007873535,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        14.12177848815918,
+        -14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 2,
+      "actual_hit": [
+        6.452569484710693,
+        -21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        6.452569007873535,
+        21.79098892211914,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        14.12177848815918,
+        14.12177848815918,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    },
+    {
+      "band": "second",
+      "side": 3,
+      "actual_hit": [
+        21.79098892211914,
+        6.452569484710693,
+        111.05000305175781
+      ],
+      "expected_z": 111.05
+    }
+  ],
+  "actual_camera_xyz_m": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_camera_rotation": [
+    1.7354439496994019,
+    2.445114262172865e-07,
+    -2.3466906547546387
+  ],
+  "actual_ground_support_m": 24.823789215087892,
+  "actual_horizontal_translation_m": 0.0,
+  "actual_clearance_m": 1.65,
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_source_top_held": 29,
+  "actual_prior_roof_held": 135,
+  "actual_prior_central_recesses": 28,
+  "actual_prior_flanking_recesses": 12,
+  "actual_prior_tread_footings": 265,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": []
+}
+{
+  "actual_pair_spacing_m": [
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444,
+    15.0000027974444,
+    15.0,
+    15.0,
+    15.0,
+    15.0000027974444
+  ],
+  "actual_upper_cross_members": 80,
+  "actual_exact_prior_arch_removal": {
+    "iron": {
+      "exact_beam_components": 364,
+      "exact_removed_faces": 2184,
+      "other_faces_preserved": 7962
+    },
+    "iron_dark": {
+      "exact_beam_components": 164,
+      "exact_removed_faces": 984,
+      "other_faces_preserved": 1330
+    }
+  },
+  "actual_old_other_mesh_hashes_unchanged": 77,
+  "actual_new_objects": [
+    {
+      "name": "cp60_pedestal_inner_support",
+      "vertices": 64,
+      "faces": 48
+    },
+    {
+      "name": "cp61_paired_arch_chord_plates",
+      "vertices": 12288,
+      "faces": 9216
+    },
+    {
+      "name": "cp61_paired_arch_open_web",
+      "vertices": 56256,
+      "faces": 42192
+    },
+    {
+      "name": "cp61_paired_first_floor_spandrel",
+      "vertices": 3904,
+      "faces": 2928
+    },
+    {
+      "name": "cp61_upper_transverse_cross_braces",
+      "vertices": 640,
+      "faces": 480
+    }
+  ],
+  "actual_arch_endpoint_pedestal_ground_contact": [
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5629024505615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5556221008300781,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4856452941894531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.47027587890625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5793633460998535,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.5720834732055664,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.5061798095703125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.4908103942871094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.05199098587036133,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.09971809387207031,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0862417221069336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.019909381866455078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.024850845336914062,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.06662511825561523,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.10521602630615234,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.04638385772705078,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.9002747535705566,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.846076488494873,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.28943967819213867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.1316981315612793,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.909947395324707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.8557500839233398,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.2994523048400879,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.14171123504638672,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6597104072570801,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6257357597351074,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.0416569709777832,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0756382942199707,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6681170463562012,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.6311664581298828,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.04913616180419922,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0741109848022461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        -10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.33507537841796875,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        -8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34640026092529297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        -64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4911484718322754,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        -66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5170340538024902,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        -10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.34356069564819336,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        -8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.3548855781555176,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        -65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5009913444519043,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        -67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.5268774032592773,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4854888916015625,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5404958724975586,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        -54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6647257804870605,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        -56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7108349800109863,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        -0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.47664451599121094,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.5252227783203125,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        -54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6563315391540527,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        -56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6994643211364746,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.479955673217773,
+        64.81404113769531,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.24959850311279297,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.457630157470703,
+        66.83636474609375,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.12340497970581055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        64.81404113769531,
+        10.479955673217773,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7659850120544434,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        66.83636474609375,
+        8.457630157470703,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.6931805610656738,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        10.904219627380371,
+        65.2383041381836,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.26351356506347656,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        8.8818941116333,
+        67.26062774658203,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.13732099533081055,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        65.2383041381836,
+        10.904219627380371,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": -0.777524471282959,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        67.26062774658203,
+        8.8818941116333,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.7047214508056641,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -0.12664639949798584,
+        54.20743942260742,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.0951070785522461,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -2.1489717960357666,
+        56.22976303100586,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.17033767700195312,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.20743942260742,
+        -0.12664639949798584,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4802207946777344,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.22976303100586,
+        -2.1489717960357666,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4510993957519531,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        0.29761767387390137,
+        54.6317024230957,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": 0.08438348770141602,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        -1.7247077226638794,
+        56.654029846191406,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000160932541,
+      "actual_terrain_z_m": 0.1671137809753418,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        54.6317024230957,
+        0.29761767387390137,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.48902463912963867,
+      "bottom_gap_m": 0.0
+    },
+    {
+      "arch_endpoint_xyz_m": [
+        56.654029846191406,
+        -1.7247077226638794,
+        0.1550000011920929
+      ],
+      "actual_pedestal_top_m": 0.1550000011920929,
+      "actual_terrain_z_m": -0.4534749984741211,
+      "bottom_gap_m": 0.0
+    }
+  ],
+  "actual_spandrel_fascia_contact_rays": [
+    {
+      "side": 0,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 0,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 1,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 2,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": -18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    },
+    {
+      "side": 3,
+      "x_m": 18.0,
+      "actual_top_chord_to_fascia_m": 0.22490232685468364
+    }
+  ],
+  "actual_max_foot_bottom_gap_m": 0.0,
+  "actual_main_route_source_samples_near_tower": 118,
+  "actual_main_route_nearest_footprint_clearance_m": 10.091629179958675,
+  "actual_main_route_first_hit_height_unchanged": true,
+  "actual_prior_route_support": 417,
+  "actual_prior_route_support_lost": [],
+  "actual_prior_treads": 265,
+  "actual_prior_new_fascia_rays": 24,
+  "actual_camera": [
+    -423.27301025390625,
+    415.3030090332031,
+    26.47377586364746
+  ],
+  "actual_exposure": -0.699999988079071
+}
+{
+  "camera_positions": [
+    {
+      "position_m": [
+        -263.4652099609375,
+        303.7691955566406,
+        5.479795932769775
+      ],
+      "support_z_m": 3.8297958374023438,
+      "support_object": "paving",
+      "mapped_way": "way/1192650211",
+      "along_segment_m": 1.0,
+      "eye_clearance_m": 1.65,
+      "body_radius_m": 0.24,
+      "body_hits": []
+    },
+    {
+      "position_m": [
+        -262.07562255859375,
+        305.2076110839844,
+        5.5437493324279785
+      ],
+      "support_z_m": 3.893749237060547,
+      "support_object": "road",
+      "mapped_way": "way/1192650211",
+      "along_segment_m": 3.0,
+      "eye_clearance_m": 1.65,
+      "body_radius_m": 0.24,
+      "body_hits": []
+    }
+  ],
+  "first_hit_above_inferred_water_count": 10,
+  "probe_count": 102,
+  "first_hit_object_count": {
+    "no hit": 31,
+    "IGN terrain, 25 m grid, ground datum at tower": 71
+  }
+}
+{
+  "actual_source_terrain_other_faces_preserved": 363136,
+  "actual_source_terrain_cut_faces": 786,
+  "actual_exact_residual_faces": 565,
+  "actual_exact_old_coping_removal": {
+    "limestone": {
+      "exact_box_matches": 13,
+      "removed_faces": 78,
+      "other_faces_unchanged": 6514
+    },
+    "stone_light": {
+      "exact_box_matches": 13,
+      "removed_faces": 78,
+      "other_faces_unchanged": 18786
+    }
+  },
+  "actual_other_mesh_hashes_unchanged": 81,
+  "actual_all_camera_path_support_unchanged": true,
+  "actual_connector_support_samples_after_edit": 417,
+  "actual_connector_support_loss_after_edit": 0,
+  "actual_catch_water_first_hit_count": 102,
+  "actual_controls_changed": [],
+  "actual_floor_backing_rays": 26,
+  "actual_new_objects": [
+    {
+      "name": "cp62_retained_shortened_side_wall",
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "cp62_retained_shortened_side_cap",
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "cp62_rounded_inner_lip",
+      "vertices": 5152,
+      "faces": 1288
+    },
+    {
+      "name": "cp62_municipal_outer_crest",
+      "vertices": 3840,
+      "faces": 960
+    },
+    {
+      "name": "cp62_catch_water_visual",
+      "vertices": 960,
+      "faces": 320
+    },
+    {
+      "name": "cp62_inferred_unsupported_floor_only",
+      "vertices": 1392,
+      "faces": 464
+    },
+    {
+      "name": "cp62_main_missing_distal_water_only",
+      "vertices": 522,
+      "faces": 174
+    },
+    {
+      "name": "cp62_main_missing_distal_floor_only",
+      "vertices": 522,
+      "faces": 174
+    }
+  ],
+  "actual_camera": "distal_basin",
+  "actual_camera_xyz_m": [
+    -263.4652099609375,
+    303.7691955566406,
+    5.479795932769775
+  ],
+  "actual_camera_rotation": [
+    1.487983226776123,
+    -6.318597911558754e-08,
+    2.244842290878296
+  ],
+  "actual_exposure": -0.699999988079071,
+  "actual_prior_connector_417": 417,
+  "actual_prior_connector_loss": [],
+  "actual_prior_treads_265": 265,
+  "actual_prior_tower_source_support_64": 64
+}
+{'actual_camera': 'distal_basin', 'actual_all_912_predicted_first_hits_match': True, 'actual_max_offline_ray_delta_m': 6.108170462870199e-05, 'actual_changed_source_vertex_count': 28, 'actual_affected_incident_faces': [19717, 19718, 19719, 19721, 20061, 20062, 20063, 20064, 20065, 20405, 20406, 20407, 20408, 20409, 20749, 20750, 20752, 20753], 'actual_other_vertex_heights_unchanged': 228143, 'actual_all_XY_topology_UV_material_and_shading_flags_unchanged': True, 'actual_cp62_catch_crest_and_controls_unchanged': 154, 'actual_connector_route_417_unchanged': 417, 'actual_camera_anchors_and_24cm_clearance_unchanged': 2, 'actual_changed_independently_source_requalified_controls': 294, 'actual_unchanged_controls': 218, 'actual_counts': [{'key': ['distal_basin', 'right_near_stone_control', 'changed_front', True], 'count': 128}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', 'changed_front', True], 'count': 128}, {'key': ['distal_basin', 'right_black_strip', 'changed_front', True], 'count': 124}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'changed_front', True], 'count': 122}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', 'identical', True], 'count': 115}, {'key': ['distal_basin', 'left_near_stone_control', 'identical', True], 'count': 103}, {'key': ['distal_basin', 'left_black_patch', 'identical', False], 'count': 81}, {'key': ['distal_basin_translate2m', 'left_black_patch', 'identical', False], 'count': 69}, {'key': ['distal_basin', 'left_near_stone_control', 'changed_front', True], 'count': 25}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', 'changed_front', True], 'count': 13}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'identical', False], 'count': 3}, {'key': ['distal_basin', 'right_black_strip', 'identical', False], 'count': 1}], 'limits': 'Source-supported Z correction at same exact coarse corner coordinates, all coincident duplicates and incident source faces. No arbitrary interpolation inserted or materials changed; original coarse triangles remain linear approximation between corrected and unchanged vertices. Actual source-cell held representation samples are same flight used in full TIN, independent municipal labels separate. Exact frozen camera-support faces excluded. Need actual front-hit and physical seam/route check before selection. CP66 retains same aerial source material; appearance not altered.'}
+{'actual_camera': 'distal_basin', 'actual_source_complete_CP66_geometry_preserved': True, 'actual_prior_original_vertices_unchanged': 228171, 'actual_new_split_vertices': 279, 'actual_whole_faces_material_changed': 1213, 'actual_original_crossing_faces_replaced': 249, 'actual_new_planar_triangles': 789, 'actual_max_parent_plane_position_error_m': 2.2366646135196788e-07, 'actual_max_split_UV_interpolation_roundoff': 7.627617122807351e-06, 'actual_original_normals_preserved_p99_angle_deg': 0.0, 'actual_max_normal_encoding_angle_deg': 0.01978234015405178, 'actual_912_original_hit_positions_unchanged_max_m': 4.325309932879855e-05, 'actual_original_parent_face_map_exact': True, 'actual_source_lawn_changes': 356, 'actual_source_requalified_bright_lawn_controls': 114, 'actual_counts': [{'key': ['distal_basin', 'right_black_strip', True], 'count': 121}, {'key': ['distal_basin', 'right_black_strip', False], 'count': 4}, {'key': ['distal_basin', 'left_black_patch', False], 'count': 81}, {'key': ['distal_basin', 'right_near_stone_control', False], 'count': 50}, {'key': ['distal_basin', 'right_near_stone_control', True], 'count': 78}, {'key': ['distal_basin', 'left_near_stone_control', False], 'count': 109}, {'key': ['distal_basin', 'left_near_stone_control', True], 'count': 19}, {'key': ['distal_basin_translate2m', 'right_black_strip', True], 'count': 121}, {'key': ['distal_basin_translate2m', 'right_black_strip', False], 'count': 4}, {'key': ['distal_basin_translate2m', 'left_black_patch', False], 'count': 69}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', False], 'count': 116}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', True], 'count': 12}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', False], 'count': 123}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', True], 'count': 5}], 'actual_154_catch_crest_controls_unchanged': 154, 'actual_417_connector_unchanged': 417, 'actual_2_camera_anchors_clear': 2, 'limits': 'Mapped garden outline not surveyed lawn boundary; conservative 0.8m inset, right sector only, retain uncertain edge and unsupported ground. Ortho source epochs for source class/relative color, no imagery embedded. Exact CP66 Z plane of every source triangle retained, new material only on inside polygons; no grade, path, water, rim or lighting change. Leafy grass generic CC0 physical scan, not exact measured Paris species/reflectance. Source-requalified visible lawn controls explicitly changed.'}
+{'actual_camera': 'distal_basin', 'actual_source_post_count': 9, 'actual_source_line_count': 7, 'actual_footprint_ground_contact_rays': 81, 'actual_old_154_basin_crest_controls_unchanged': 154, 'actual_old_417_route_unchanged': 417, 'actual_2_camera_clearance_unchanged': 2, 'actual_all_prior_mesh_bindings_counts_unchanged': 92, 'actual_new_meshes': [{'name': 'cp68_low_garden_post_footings', 'vertices': 288, 'faces': 162}, {'name': 'cp68_low_garden_fence_posts', 'vertices': 216, 'faces': 126}, {'name': 'cp68_low_garden_single_bar', 'vertices': 480, 'faces': 288}], 'actual_912_old_rays_rechecked': 912, 'actual_ray_counts': [{'key': ['distal_basin', 'left_near_stone_control', 'unchanged'], 'count': 128}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', 'unchanged'], 'count': 128}, {'key': ['distal_basin', 'right_black_strip', 'unchanged'], 'count': 125}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', 'unchanged'], 'count': 122}, {'key': ['distal_basin', 'right_near_stone_control', 'unchanged'], 'count': 108}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'unchanged'], 'count': 108}, {'key': ['distal_basin', 'left_black_patch', 'unchanged'], 'count': 81}, {'key': ['distal_basin_translate2m', 'left_black_patch', 'unchanged'], 'count': 69}, {'key': ['distal_basin', 'right_near_stone_control', 'mapped_new_fence_occlusion'], 'count': 20}, {'key': ['distal_basin_translate2m', 'right_black_strip', 'mapped_new_fence_occlusion'], 'count': 17}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', 'mapped_new_fence_occlusion'], 'count': 6}], 'limits': 'Actual low dark single-bar in dated 2022/2017 reference, source measured plan circles/lines; 0.4m top bar height and diameters approximate image scale, no exact historic/current height survey. Small post center connectors only within 0.23m mapped endpoint distance, exact source polyline otherwise. Reject unsupported spans rather than bridge. No wall, no copied image/sculpture, no safety-rated fence claim.'}
+{'actual_camera': 'distal_basin', 'actual_source_CP68_geometry_preserved': True, 'actual_original_vertices_unchanged': 228450, 'actual_whole_faces_material_changed': 125, 'actual_crossing_faces_replaced': 104, 'actual_new_planar_triangles': 414, 'actual_max_parent_plane_error_m': 1.1368683772161603e-13, 'actual_max_UV_roundoff': 7.586168834450291e-06, 'actual_normal_preserved_p99_deg': 0.0, 'actual_new_foreground_ray_hit_positions_unchanged_max_m': 4.3168908301377394e-05, 'actual_new_foreground_ray_counts': [{'key': ['distal_basin', True], 'count': 1139}, {'key': ['distal_basin', False], 'count': 621}, {'key': ['distal_basin_translate2m', True], 'count': 1451}, {'key': ['distal_basin_translate2m', False], 'count': 309}], 'actual_old_912_first_hits_preserved_material_requalified_counts': [{'key': ['distal_basin', 'right_black_strip', False], 'count': 125}, {'key': ['distal_basin', 'left_black_patch', False], 'count': 81}, {'key': ['distal_basin', 'right_near_stone_control', True], 'count': 11}, {'key': ['distal_basin', 'right_near_stone_control', False], 'count': 117}, {'key': ['distal_basin', 'left_near_stone_control', False], 'count': 75}, {'key': ['distal_basin', 'left_near_stone_control', True], 'count': 53}, {'key': ['distal_basin_translate2m', 'right_black_strip', False], 'count': 124}, {'key': ['distal_basin_translate2m', 'right_black_strip', True], 'count': 1}, {'key': ['distal_basin_translate2m', 'left_black_patch', False], 'count': 69}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', True], 'count': 64}, {'key': ['distal_basin_translate2m', 'right_near_stone_control', False], 'count': 64}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', False], 'count': 52}, {'key': ['distal_basin_translate2m', 'left_near_stone_control', True], 'count': 76}], 'actual_154_basin_crest_controls': 154, 'actual_fence_top_and_rail_probes_unchanged': 74, 'actual_417_connector': 417, 'actual_2_supported_eye_clearance': 2, 'limits': 'Only exact ortho plane faces, original CP68 planar geometry, active material0; no existing asphalt, grass, or paving changed. Generic source-relative aggregate sidewalk, no exact measured reflectance. Exact parent map generated using already independently verified CP67 triangulation; actual face/position/normal and visibility will be checked before select.'}
+{'camera': 'distal_basin', 'source_CP79_association_sha256': '3f22e436d866b3d3ea6c0edc045dea42a135a2f6339d59b8a540593291255df6', 'source_top8_ids': [262909, 108231, 108347, 108937, 262998, 263430, 263314, 108229], 'unchanged_other_mesh_binding_counts': 90, 'actual_417_route_support_and_head_clearance': 417, 'actual_154_basin_crest': 154, 'actual_camera_eye_support_count': 2, 'actual_fence_support_count': 74, 'actual_old_912_foreground_rays_unchanged': 912, 'actual_frozen_809_green_ray_counts': {'unchanged_unselected_raw_hit': 709, 'new_source_tree_occlusion': 32, 'selected_old_source_blob_replaced': 68}, 'limits': 'Existing CP71 only; eight exact isolated original visual tree blobs and trunks. Seven species/height/circumference/location source-scaled inferred branch/canopy shapes; one measured occupancy-constrained Paulownia. No ground or other geometry edits. Actual ray occlusion is not photometric alpha evaluation. New tree assets original, source leaf morphology only.'}
+{'camera': 'distal_basin', 'source_CP82_actual_audit_sha256': 'b77c9a5b8f9bc146fa6b528d3b7c2829147f1c6b02987dd7b49b84e3abdfe62a', 'source_main_water_polygon_area_m2': 2453.28440306066, 'source_main_water_level_inferred_m': 3.4199999999999946, 'actual_source_component_faces_reversed': [2937, 2938, 2939, 2940, 2941, 2942, 2943, 2944, 2945, 2946, 2947, 2948, 2949, 2950, 2951, 2952, 2953, 2954, 2955], 'actual_component_vertices_preserved': 21, 'actual_other_basin_faces_preserved': 2972, 'actual_all_basin_vertices_exact': 2021, 'actual_edge_incidence_exact': True, 'actual_other_mesh_bindings_exact': 133, 'actual_water_material_unchanged': 'Fountain basin water, inactive jets, inferred optical material', 'material_ior': 1.3329999446868896, 'material_transmission_weight': 0.6600000262260437, 'material_roughness': 0.12999999523162842, 'actual_692_hits_positions_and_face_IDs_unchanged': 692, 'actual_106_incorrect_visible_main_water_normals_now_upward': 106, 'actual_upward_sun_visibility_offset_m': 0.03, 'actual_source_106_offset_up_open': 106, 'actual_source_106_offset_sun_open': 106, 'actual_top_down_positions_exact_normal_up_count': 106, 'actual_air_incidence_angle_min_median_max_deg': [85.67312107769422, 86.65351706233645, 87.48571082917816], 'hypothetical_water_to_air_critical_angle_deg': 48.6066290890639, 'limits': 'Exact source main water polygon winding only. Existing CP82 upward/sun self-hits at near-zero distance arose from canceled +/-0.015m offset with downward normal; here physical +0.03m above plane. No duplicate-water claim or change. IOR/transmission unchanged; angle metric describes physical interface orientation, not observed photometric effect. Source level remains inferred, no new operation or stone material.', 'actual_417_route': 417, 'actual_154_basin': 154, 'actual_74_fence': 74, 'actual_2_eyes': 2, 'actual_912_foreground': 912}
+{'actual_qualified': 21, 'hits': 247, 'gate': True, 'rejected': [{'osm_id': 'node/3098030906', 'reason': 'actual footprint or route support failed', 'source_route_nearest_m': 108.23544936849477}], 'selected': [('node/3098030743', 38), ('node/3098030883', 28), ('node/3098030856', 13), ('node/3098030870', 17), ('node/3098030812', 15), ('node/3098030837', 14), ('node/11244138982', 12), ('node/3098030848', 12), ('node/3098030832', 10), ('node/11244138981', 10), ('node/3098030886', 10), ('node/3098030829', 9), ('node/3098030413', 10), ('node/3098030817', 8), ('node/3098030895', 8), ('node/2165076588', 9), ('node/3098030858', 6), ('node/2165076590', 2), ('node/3098030874', 6), ('node/2165076593', 5), ('node/3098030847', 5)]}
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_static_cp42.blend"
+
+Blender quit
