@@ -1,0 +1,5 @@
+CP111 original native graph/UV exact {'World UV': {'repeat_m': 1.5, 'max_abs_uv_residual': 1.438612431851474e-05, 'p90_abs_uv_residual': 1.438612431851474e-05}, 'World UV 2m': {'repeat_m': 2.0, 'max_abs_uv_residual': 0.0, 'p90_abs_uv_residual': 0.0}} scope faces 67128 view scope {'fixed': {'original_actual_mapped_upper_stone_hits': 1213, 'eligible_exact_whole_face_hits': 1190}, 'translated': {'original_actual_mapped_upper_stone_hits': 1207, 'eligible_exact_whole_face_hits': 1206}} gate True
+Blender 4.3.2
+Read blend: "/workspace/scratch/50e4f3f81e77/paris-experience-work/proof/paris_pilot_selected_cp88.blend"
+
+Blender quit
