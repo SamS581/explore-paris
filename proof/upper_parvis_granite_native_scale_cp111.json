@@ -1,0 +1,79 @@
+{
+  "source_manifest_sha256": "328f8ced71f5e84e7b36a532d0f344ee4be607ff0c65c05cc5b1c59479e17336",
+  "actual_diffuse_sha256": "b9398f9d9a2b0aa66cb869bbcff4582a686f90aaefb1b03dea872db15369de61",
+  "provider_native_repeat_m": 2.0,
+  "native_joint_profiles": {
+    "x": {
+      "frozen_approx_joint_centers_px": [
+        98,
+        303,
+        507,
+        712,
+        917
+      ],
+      "actual_profile_min_joint_centers_px": [
+        98,
+        302,
+        507,
+        712,
+        917
+      ],
+      "spacing_m": [
+        0.3984375,
+        0.400390625,
+        0.400390625,
+        0.400390625
+      ],
+      "median_spacing_m": 0.400390625,
+      "joint_half_contrast_width_m": [
+        0.005859375,
+        0.005859375,
+        0.005859375,
+        0.005859375,
+        0.0078125
+      ],
+      "joint_relative_luminance_contrast": [
+        0.40497720515361735,
+        0.42672264527299897,
+        0.4588582230546365,
+        0.3986263502076305,
+        0.37884115394352447
+      ]
+    },
+    "y": {
+      "frozen_approx_joint_centers_px": [
+        204,
+        409,
+        614,
+        819
+      ],
+      "actual_profile_min_joint_centers_px": [
+        205,
+        409,
+        614,
+        819
+      ],
+      "spacing_m": [
+        0.3984375,
+        0.400390625,
+        0.400390625
+      ],
+      "median_spacing_m": 0.400390625,
+      "joint_half_contrast_width_m": [
+        0.00390625,
+        0.005859375,
+        0.005859375,
+        0.005859375
+      ],
+      "joint_relative_luminance_contrast": [
+        0.3927509686163395,
+        0.37480608854045494,
+        0.3776224689950094,
+        0.4085099137617729
+      ]
+    }
+  },
+  "native_scale_and_fine_joint_gate": true,
+  "visual_finish_context": "Actual 1K diffuse shows regular cut square neutral brown-gray Natural stone grain, continuous thin joints; independent official provider daylight walkway reference shows low-relief pale-gray slabs. This is closer source slab scale/finish than rough-hewn pavers, but diffuse darker than Paris pale documentary and actual mineral unknown; unaltered optical visual comparison mandatory, no correction tint. Actual normal/rough not yet acquired.",
+  "limits": "Actual native diffuse source only, not exact Paris stone or scene visual gain, no scene mutation. No native tile-size rescale."
+}
