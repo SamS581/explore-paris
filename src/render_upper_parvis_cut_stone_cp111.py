@@ -12,7 +12,7 @@ def blob(p):
 P=argparse.ArgumentParser();P.add_argument('--camera',choices=('fixed','translated'),required=True);P.add_argument('--variant',choices=('baseline','candidate'),required=True);P.add_argument('--render',action='store_true');A=P.parse_args(sys.argv[sys.argv.index('--')+1:]if '--'in sys.argv else [])
 p0=F/'upper_parvis_cut_stone_native_preflight_cp111.json.gz';assert sha(p0)=='ba554c409c64ca63831366e9a15c69b918d5a563868ac8d23b01950ab7fcda4f';J=json.load(gzip.open(p0));assert J['predeclared_broad_native_scope_gate'] and J['exact_whole_face_scope_count']==67128
 rp=R/'src/audit_upper_parvis_cut_stone_cp111.py';assert blob(rp)=='c4b34fc79c77982ed3d7afde1d1b8abbbce746db';s=rp.read_text();marker="with gzip.open(F/'upper_parvis_cut_stone_native_preflight_cp111.json.gz','wt')";assert s.count(marker)==1
-E={'__file__':str(rp),'__name__':'__main__'};exec(compile(s[:s.index(marker)],str(rp),'exec'),E);assert E['O']==J
+E={'__file__':str(rp),'__name__':'__main__'};exec(compile(s[:s.index(marker)],str(rp),'exec'),E);assert json.dumps(E['O'],sort_keys=True,separators=(',',':'),allow_nan=False)==json.dumps(J,sort_keys=True,separators=(',',':'),allow_nan=False) # exact canonical replay, source diagnostic confirmed tuple/list only
 V=E['E'];K=V['E'];C=K['G'];G=C['G'];H=C['H'];S=bpy.context.scene
 def refresh():
  bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
